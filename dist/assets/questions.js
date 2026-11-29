@@ -1,5 +1,6 @@
 import {matematica51a100} from './matematica-51-100.js?v=1';
 import {matematica101a150} from './matematica-101-150.js?v=1';
+import {matematica151a200} from './matematica-151-200.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23546,6 +23547,14 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica101a150Integral={numbers:Array.from({length:50},(_,i)=>101+i),date:'2026-11-29',status:'substituicao integral'};
+const letrasRevisao151='BEACDDAEBCCDBAEACBEDADCEBACEDBACBEDACBDEADACEBCADBEC';
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<151||q.number>200)return q;
+  const i=q.number-151,[stem,correct,wrong,explanation]=matematica151a200[i],answer=letrasRevisao151[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  return {...q,stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica151a200Integral={numbers:Array.from({length:50},(_,i)=>151+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

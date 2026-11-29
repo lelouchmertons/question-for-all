@@ -6,6 +6,7 @@ import {matematica251a300} from './matematica-251-300.js?v=1';
 import {matematica351a400} from './matematica-351-400.js?v=1';
 import {matematica401a450} from './matematica-401-450.js?v=1';
 import {matematica451a500} from './matematica-451-500.js?v=1';
+import {matematica501a550} from './matematica-501-550.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23601,6 +23602,15 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,topic,area:'Probabilidade, contagem e estatística',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica451a500Integral={numbers:Array.from({length:50},(_,i)=>451+i),date:'2026-11-29',status:'substituicao integral'};
+const letrasRevisao501='BEACDDAEBCCDBAEACBEDADCEBACEDBACBEDACBDEADACEBCADBEC';
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<501||q.number>550)return q;
+  const i=q.number-501,[stem,correct,wrong,explanation]=matematica501a550[i],answer=letrasRevisao501[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  const topic=i<25?'Conjuntos - inclusão e exclusão':i<30?'Conjuntos - divisibilidade':i<35?'Conjuntos e probabilidade':i<44?'Conjuntos - operações e relações':i<47?'Subconjuntos e contagem':'Produto cartesiano';
+  return {...q,topic,area:'Teoria de conjuntos',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica501a550Integral={numbers:Array.from({length:50},(_,i)=>501+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

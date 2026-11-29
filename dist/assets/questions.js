@@ -23467,6 +23467,64 @@ const matematicaReworkLoteCincoRespostas=["E","C","A","D","B","B","E","A","C","D
 const matematicaReworkLoteCincoContextos=["Em modelo de crescimento de uma cultura controlada, ","Durante análise de grandezas exponenciais em relatório técnico, ","Em estimativa de ordem de grandeza, ","Ao simplificar expressão algébrica de um modelo, ","Em cálculo de escala logarítmica, ","Na conversão de medida muito pequena, ","Em simulação de depreciação de ativo, ","Ao resolver parâmetro de base exponencial, ","Na manipulação de potências em cálculo científico, ","Em medida expressa em escala logarítmica, "];
 questionBank.questions=questionBank.questions.map(q=>{if(q.subjectId!=="matematica"||q.number<301||q.number>350)return q;const answer=matematicaReworkLoteCincoRespostas[q.number-301],correct=q.options.find(o=>o.letter===q.answer).text,rest=q.options.filter(o=>o.letter!==q.answer).map(o=>o.text);rest.splice(letrasAlternativas.indexOf(answer),0,correct);const context=q.number<=330?matematicaReworkLoteCincoContextos[(q.number-301)%10]:`Em análise aplicada de ${q.topic.toLowerCase()}, `;return {...q,stem:context+q.stem.charAt(0).toLowerCase()+q.stem.slice(1),explanation:`${q.explanation} A resolução exige identificar corretamente as condições do modelo e verificar o resultado por substituição ou interpretação geométrica.`,answer,options:rest.map((text,i)=>({letter:letrasAlternativas[i],text}))};});
 questionBank.review.matematicaReworkLoteCincoCompleto=Array.from({length:50},(_,i)=>i+301);
+// Substituição integral: cada linha contém problema, resposta, quatro distratores e resolução.
+const matematica301Integral=[
+["Uma cultura possui 300 células e dobra a cada 20 minutos. Após uma hora, retiram-se 25% das células. Quantas restam?","1.800",["900","1.200","2.100","2.400"],"Em 60 minutos ocorrem três duplicações: 300×2³=2.400. A retirada deixa 75% do total: 2.400×0,75=1.800."],
+["Um modelo P(t)=200×3ᵗ descreve uma população. Em que instante ela terá aumentado 5.200 unidades em relação ao início?","t=3",["t=2","t=4","t=5","t=6"],"O alvo é 200+5.200=5.400. Logo 3ᵗ=5.400/200=27=3³ e t=3; o aumento não deve ser confundido com o total final."],
+["Um sensor usa L=10 log₁₀(I/I₀). Se L aumenta de 30 para 50, por qual fator I se multiplica, mantido I₀?","100",["2","20","10","1.000"],"Subtraindo as leituras, 20=10 log₁₀(I₂/I₁). Assim log₁₀(I₂/I₁)=2, e o fator é 10²=100."],
+["Um algoritmo executa 2ⁿ operações e outro 2ⁿ⁺³. O segundo é executado duas vezes e o primeiro quatro vezes. Qual a razão entre os totais?","4",["2","8","12","16"],"Os totais são 2×2ⁿ⁺³=16×2ⁿ e 4×2ⁿ. A razão é 16/4=4, independentemente de n."],
+["A concentração C satisfaz log₂(C/5)=4. Após diluição que reduz C a 25% do valor original, qual é a concentração final?","20",["10","40","60","80"],"C/5=2⁴=16, portanto C=80. A concentração final corresponde a 0,25×80=20."],
+["Uma partícula tem massa 7,2×10⁻⁸ g. Qual a massa, em gramas, de 2,5×10⁶ partículas iguais?","0,18",["0,018","1,8","18","180"],"Multiplicam-se coeficientes e potências: 7,2×2,5×10⁻²=18×10⁻²=0,18 g."],
+["Um equipamento vale 12.800 reais e perde metade de seu valor a cada três anos. Após quantos anos valerá 1.600 reais?","9",["3","6","12","15"],"A razão final é 1.600/12.800=1/8=(1/2)³. São três períodos de três anos, totalizando nove anos."],
+["Se log₃ A=4 e log₃ B=2, quanto vale log₃(A/√B)?","3",["1","2","4","6"],"Pelas propriedades, log₃(A/√B)=log₃ A−(1/2)log₃ B=4−1=3."],
+["Um volume inicial V é multiplicado por 2³ e depois dividido por 4². Qual percentual do volume inicial permanece?","50%",["25%","75%","100%","200%"],"O fator acumulado é 8/16=1/2. Portanto permanece metade, equivalente a 50% de V."],
+["Uma escala define p=−log₁₀ C. Se p passa de 3 para 5, a concentração final é que fração da inicial?","1/100",["1/2","1/10","1/1.000","100"],"As concentrações são 10⁻³ e 10⁻⁵. A razão final/inicial é 10⁻⁵/10⁻³=10⁻²=1/100."],
+["Resolva 4ˣ⁻¹=8ˣ⁻² e determine 2ˣ.","256",["16","32","64","128"],"Escrevendo na base 2: 2x−2=3x−6, donde x=4. Assim 2ˣ=16."],
+["Uma quantidade triplica em dois anos. Mantido o crescimento exponencial, em quantos anos será 81 vezes a inicial?","8",["4","6","10","12"],"Como 81=3⁴, são necessárias quatro triplicações. Cada uma dura dois anos, resultando em oito anos."],
+["Dado log₅(x−4)=2, qual o valor de √(x+7)?","6",["5","7","8","9"],"A equação dá x−4=25, então x=29. Logo √(x+7)=√36=6; x também satisfaz o domínio x>4."],
+["A razão (3ⁿ⁺²−3ⁿ)/(3ⁿ⁺¹) representa um índice. Qual é seu valor para qualquer inteiro n?","8/3",["2","3","4/3","9/2"],"Fatorando 3ⁿ no numerador, obtém-se 3ⁿ(9−1)/(3×3ⁿ)=8/3."],
+["Um arquivo de 6,4×10⁹ bytes é dividido em blocos de 8×10⁵ bytes. Quantos blocos completos são formados?","8.000",["800","80.000","800.000","8.000.000"],"A divisão é (6,4/8)×10⁴=0,8×10⁴=8.000. As unidades de bytes se cancelam."],
+["Uma solução de 9ˣ=27 é usada no cálculo de 4ˣ. Qual é esse último valor?","8",["4","6","9","16"],"Na base 3, 3²ˣ=3³ implica x=3/2. Logo 4³ᐟ²=(√4)³=8."],
+["Se log₂ a=−3 e log₂ b=5, quanto vale log₂(ab²)?","7",["−1","2","5","13"],"Aplicando produto e potência: log₂(ab²)=log₂ a+2 log₂ b=−3+10=7."],
+["Um estoque possui 2¹⁰ peças. Separaram-se 2⁸ para inspeção e descartou-se metade das restantes. Quantas peças ficaram disponíveis?","384",["256","512","640","768"],"Após separar 256 de 1.024, restam 768. O descarte de metade deixa 768/2=384 disponíveis."],
+["Considere log₁₀ 2≈0,301. Quantos algarismos possui o inteiro 2²⁰?","7",["5","6","8","9"],"log₁₀(2²⁰)≈6,02, logo 10⁶<2²⁰<10⁷. Um inteiro nesse intervalo possui sete algarismos."],
+["Na equação 2ˣ⁺¹+2ˣ=96, qual é o valor de x?","5",["3","4","6","7"],"Fatorando 2ˣ, temos 3×2ˣ=96. Portanto 2ˣ=32=2⁵, e x=5."],
+["Uma dose contém 3,2×10⁻³ g por mL. Quantos miligramas há em 2,5 mL?","8",["0,008","0,8","80","800"],"A massa é 3,2×2,5×10⁻³=8×10⁻³ g. Como 1 g=1.000 mg, o resultado é 8 mg."],
+["Resolva log₂ x+log₂(x−2)=3 no domínio real.","x=4",["x=−2","x=2","x=6","x=8"],"O domínio exige x>2. O produto x(x−2)=8 dá x²−2x−8=0, com raízes 4 e −2. Apenas 4 é admissível."],
+["Se log₉ 3=a, quanto vale 1/a+log₃ 9?","4",["1","2","3","6"],"Como 9¹ᐟ²=3, a=1/2 e 1/a=2. Além disso log₃ 9=2. A soma é 4."],
+["Um processo conserva 2/3 do material a cada etapa. Partindo de 810 g, quantos gramas restam após três etapas?","240",["180","270","360","540"],"A conservação acumulada é (2/3)³=8/27. Assim 810×8/27=30×8=240 g."],
+["Resolva 5²ˣ−6×5ˣ+5=0. Qual a soma das soluções reais?","1",["0","2","5","6"],"Tomando y=5ˣ>0, y²−6y+5=0 dá y=1 ou 5. Logo x=0 ou 1, cuja soma é 1."],
+["Se log₁₀ A=6 e log₁₀ B=2, qual é o valor de log₁₀(A²/B³)?","6",["2","4","8","10"],"As propriedades levam a 2 log A−3 log B=12−6=6. Não se dividem os logaritmos do numerador e do denominador."],
+["Um laboratório recebe 2,5×10⁶ unidades e utiliza 3×10⁵. O restante é dividido igualmente entre quatro setores. Quantas unidades recebe cada setor?","5,5×10⁵",["5,5×10⁴","6,25×10⁵","2,2×10⁶","8,8×10⁶"],"Primeiro igualam-se as potências: 2,5×10⁶−0,3×10⁶=2,2×10⁶. Dividindo por quatro: 0,55×10⁶=5,5×10⁵."],
+["Para x positivo, simplifique [(x⁻²)³×x⁹]/x e avalie em x=3.","9",["1","3","27","81"],"Os expoentes se somam e subtraem: −6+9−1=2. A expressão é x², que para x=3 vale 9."],
+["Uma substância de 640 mg tem meia-vida de duas horas. Após seis horas, retiram-se 30 mg da quantidade remanescente. Quanto resta?","50 mg",["10 mg","40 mg","80 mg","130 mg"],"Seis horas representam três meias-vidas: 640/8=80 mg. Após retirar 30 mg, restam 50 mg."],
+["Qual é o conjunto solução de log₂(x−1)+log₂(5−x)≥2?","{3}",["(1,5)","[2,4]","(−∞,3]","∅"],"O domínio é 1<x<5. O produto (x−1)(5−x)≥4 equivale a −(x−3)²≥0, possível somente em x=3."],
+["Um móvel parte de (−5,−2), desloca-se 8 unidades à direita e 6 para cima. Qual a distância entre partida e chegada?","10",["5","8","12","14"],"O vetor deslocamento é (8,6). A distância é √(8²+6²)=√100=10, embora o percurso horizontal e vertical some 14."],
+["Uma reta passa por (0,1) e (2,7). Em qual abscissa ela alcança ordenada 16?","5",["3","4","6","7"],"O coeficiente angular é (7−1)/2=3, logo y=3x+1. Para y=16, 3x=15 e x=5."],
+["Uma região circular tem equação (x−3)²+(y+1)²≤16. Qual a maior abscissa de seus pontos?","7",["3","4","5","19"],"O centro é (3,−1) e o raio é 4. O ponto mais à direita possui abscissa 3+4=7."],
+["Uma reta passa por (1,3) com inclinação 2. Onde ela intercepta o eixo das ordenadas?","(0,1)",["(0,−1)","(0,2)","(1,0)","(0,3)"],"Usando y−3=2(x−1), resulta y=2x+1. Fazendo x=0, obtemos y=1."],
+["O ponto (−3,4) é refletido no eixo x e depois transladado cinco unidades à direita. Qual sua posição final?","(2,−4)", ["(−2,4)","(2,4)","(8,−4)","(−3,−1)"],"A reflexão no eixo x troca o sinal da ordenada: (−3,−4). A translação soma 5 à abscissa, produzindo (2,−4)."],
+["Um ponto P=(4,k) está a cinco unidades de A=(1,2). Se k>2, determine k.","6",["−2","4","5","7"],"A distância impõe (4−1)²+(k−2)²=25. Então (k−2)²=16, k=6 ou −2. A condição k>2 seleciona 6."],
+["O ponto médio de AB é (5,5), e A=(2,3). Qual a soma das coordenadas de B?","15",["10","12","14","16"],"Pelas fórmulas do ponto médio, (2+xB)/2=5 e (3+yB)/2=5. Assim B=(8,7) e a soma é 15."],
+["A reta que passa por (1,2) e (3,8) é paralela a y=ax−4. Qual a ordenada desta última em x=5?","11",["9","10","12","15"],"O coeficiente angular da primeira é 6/2=3. Por paralelismo a=3, logo em x=5 temos y=15−4=11."],
+["O ponto de interseção de y=2x+1 e y=−x+7 tem soma das coordenadas igual a:","7",["4","5","6","8"],"Igualando as ordenadas, 2x+1=−x+7 dá x=2 e y=5. A soma é 2+5=7."],
+["Um ponto no eixo y está a seis unidades da origem e tem ordenada negativa. Qual a distância dele a (8,0)?","10",["6","8","12","14"],"O ponto é (0,−6). A distância até (8,0) é √(8²+6²)=10."],
+["As retas y=4x−1 e y=4x+7 são paralelas. Qual a diferença entre suas ordenadas para uma mesma abscissa?","8",["4","6","7","16"],"Subtraindo as expressões, (4x+7)−(4x−1)=8. A diferença vertical constante não deve ser confundida com distância perpendicular."],
+["Uma reta perpendicular a y=x/2+3 passa por (2,1). Qual sua ordenada na origem?","5",["−5","−3","3","4"],"O coeficiente perpendicular é −2. Em y=−2x+b, substituindo (2,1), 1=−4+b dá b=5."],
+["A circunferência (x−1)²+(y+2)²=9 tem centro C. Qual a distância de C ao ponto (5,1)?","5",["3","4","6","7"],"O centro é (1,−2). A diferença até (5,1) é (4,3), cuja norma é √(16+9)=5."],
+["Uma translação leva A=(−2,5) a A'=(2,2). Aplicada a B=(3,−1), qual é B'?","(7,−4)",["(5,1)","(−1,2)","(7,2)","(1,4)"],"O vetor de translação é (2−(−2),2−5)=(4,−3). Somando-o a B resulta (7,−4)."],
+["O ponto (−4,3) sofre reflexão no eixo y e, depois, na origem. Qual a posição final?","(−4,−3)",["(4,3)","(4,−3)","(−3,−4)","(−4,3)"],"A primeira reflexão produz (4,3). A reflexão na origem troca ambos os sinais, chegando a (−4,−3)."],
+["Os pontos (1,1), (2,3) e (k,9) pertencem à mesma reta. Qual o valor de k?","5",["3","4","6","7"],"A reta pelos dois primeiros tem inclinação 2 e equação y=2x−1. Para y=9, temos 2k=10 e k=5."],
+["As retas y=x+1 e y=−x+5 encontram-se em P. Qual a distância de P à origem?","√13",["√5","√10","5","13"],"O encontro resolve 2x=4: P=(2,3). Sua distância à origem é √(2²+3²)=√13."],
+["Um retângulo de vértices (0,0), (6,0), (6,4), (0,4) contém um triângulo com base igual ao lado maior e altura 3. Qual área do retângulo fica fora do triângulo?","15",["9","12","18","21"],"A área retangular é 6×4=24. A triangular é 6×3/2=9. A diferença é 24−9=15."],
+["A reta y=−x+4 intercepta os dois eixos. Qual a área do triângulo formado por esses interceptos e pela origem?","8",["4","6","12","16"],"Os interceptos são (4,0) e (0,4). Formam catetos de comprimento 4; a área é 4×4/2=8."],
+["Um ponto (x,0), com x<0, está equidistante de (−7,0) e da origem. Qual é x?","−3,5",["−7","−1,5","3,5","7"],"No eixo x, o ponto equidistante das duas extremidades é o ponto médio: x=(−7+0)/2=−3,5."]
+];
+// Corrige a resposta da equação exponencial Q311 antes da montagem das alternativas.
+matematica301Integral[10][1]="16";matematica301Integral[10][2]=["32","64","128","256"];
+const matematica301Letras="CEADBBDACEEBACDADCBEAECDABBEDACDABECCBEADADCEBAEBACBD";
+questionBank.questions=questionBank.questions.map(q=>{if(q.subjectId!=="matematica"||q.number<301||q.number>350)return q;const i=q.number-301,[stem,correct,wrong,explanation]=matematica301Integral[i],answer=matematica301Letras[i],texts=[...wrong];texts.splice("ABCDE".indexOf(answer),0,correct);return {...q,stem,explanation,answer,options:texts.map((text,j)=>({letter:"ABCDE"[j],text}))};});
+questionBank.review.matematica301SubstituicaoIntegral=Array.from({length:50},(_,i)=>301+i);
 
 // Mantém a numeração sequencial também na ordem física do banco, inclusive quando
 // lotes de uma mesma matéria foram publicados em momentos diferentes.

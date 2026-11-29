@@ -4,6 +4,7 @@ import {matematica151a200} from './matematica-151-200.js?v=1';
 import {matematica201a250} from './matematica-201-250.js?v=1';
 import {matematica251a300} from './matematica-251-300.js?v=1';
 import {matematica351a400} from './matematica-351-400.js?v=1';
+import {matematica401a450} from './matematica-401-450.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23583,6 +23584,14 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,topic:assuntosRevisao351[i],area:'Geometria plana',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica351a400Integral={numbers:Array.from({length:50},(_,i)=>351+i),date:'2026-11-29',status:'substituicao integral'};
+const letrasRevisao401='DEACBBACEDCEBDABEDACBACEDACBEDACEDBABCAEDBAEDCACBEADB';
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<401||q.number>450)return q;
+  const i=q.number-401,[stem,correct,wrong,explanation,,,topic]=matematica401a450[i],answer=letrasRevisao401[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  return {...q,topic,area:'Geometria espacial e medidas',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica401a450Integral={numbers:Array.from({length:50},(_,i)=>401+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

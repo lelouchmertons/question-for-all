@@ -1,4 +1,4 @@
-import { questionBank } from "./questions.js?v=241";
+import { questionBank } from "./questions.js?v=242";
 
 const STORAGE_KEY = "caderno330-progress-v1";
 const FOCUS_KEY = "caderno330-focus-mode";

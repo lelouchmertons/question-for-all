@@ -1,3 +1,4 @@
+import {matematica51a100} from './matematica-51-100.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23528,6 +23529,14 @@ questionBank.review.matematica301SubstituicaoIntegral=Array.from({length:50},(_,
 
 // Mantém a numeração sequencial também na ordem física do banco, inclusive quando
 // lotes de uma mesma matéria foram publicados em momentos diferentes.
+const letrasRevisao51='DEACBBACEDCEBDABEDACBACEDACBEDACEDBABCAEDBAEDCACBEADB';
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<51||q.number>100)return q;
+  const i=q.number-51,[stem,correct,wrong,explanation]=matematica51a100[i],answer=letrasRevisao51[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  return {...q,stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica51a100Integral={numbers:Array.from({length:50},(_,i)=>51+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

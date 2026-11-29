@@ -1,4 +1,4 @@
-const CACHE = "caderno330-v259";
+const CACHE = "caderno330-v260";
 const ASSETS = [
   "./",
   "index.html",
@@ -9,8 +9,9 @@ const ASSETS = [
   "assets/all-might-hair-a.png?v=1",
   "assets/all-might-chest.svg?v=2",
   "assets/styles.css?v=25",
-  "assets/app.js?v=244",
-  "assets/questions.js?v=235"
+  "assets/app.js?v=245",
+  "assets/questions.js?v=236",
+  "assets/matematica-51-100.js?v=1"
 ];
 
 self.addEventListener("install", event => {

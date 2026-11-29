@@ -3,6 +3,7 @@ import {matematica101a150} from './matematica-101-150.js?v=1';
 import {matematica151a200} from './matematica-151-200.js?v=1';
 import {matematica201a250} from './matematica-201-250.js?v=1';
 import {matematica251a300} from './matematica-251-300.js?v=1';
+import {matematica351a400} from './matematica-351-400.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23573,6 +23574,15 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica251a300Integral={numbers:Array.from({length:50},(_,i)=>251+i),date:'2026-11-29',status:'substituicao integral'};
+const letrasRevisao351='BEACDDAEBCCDBAEACBEDADCEBACEDBACBEDACBDEADACEBCADBEC';
+const assuntosRevisao351=['Semelhança de triângulos','Perímetro de retângulo','Área de retângulo','Coroa circular','Teorema de Pitágoras','Área de triângulo','Perímetro de retângulo','Áreas compostas','Área de círculo','Teorema de Pitágoras','Área de triângulo','Perímetro de retângulo','Áreas compostas','Setor circular','Teorema de Pitágoras','Área de triângulo','Perímetro de retângulo','Áreas compostas','Comprimento de circunferência','Teorema de Pitágoras','Áreas compostas','Área de retângulo','Setor circular','Semelhança de triângulos','Teorema de Pitágoras','Área de losango','Perímetro de figuras','Áreas compostas','Escala','Teorema de Pitágoras','Semelhança de triângulos','Áreas compostas','Áreas compostas','Área de triângulo','Áreas compostas','Teorema de Pitágoras','Área de triângulo','Perímetro de retângulo','Área de círculo','Teorema de Pitágoras','Semelhança de triângulos','Perímetro de figuras','Área de retângulo','Coroa circular','Áreas compostas','Perímetro de figuras','Escala','Setor circular','Teorema de Pitágoras','Área de triângulo'];
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<351||q.number>400)return q;
+  const i=q.number-351,[stem,correct,wrong,explanation]=matematica351a400[i],answer=letrasRevisao351[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  return {...q,topic:assuntosRevisao351[i],area:'Geometria plana',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica351a400Integral={numbers:Array.from({length:50},(_,i)=>351+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

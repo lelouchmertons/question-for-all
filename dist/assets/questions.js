@@ -14,6 +14,7 @@ import {matematica701a750} from './matematica-701-750.js?v=1';
 import {matematica751a800} from './matematica-751-800.js?v=1';
 import {matematica801a850} from './matematica-801-850.js?v=1';
 import {matematica851a900} from './matematica-851-900.js?v=1';
+import {matematica901a950} from './matematica-901-950.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23681,6 +23682,15 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,topic,area:'Lógica dos predicados e conjuntos',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica851a900Integral={numbers:Array.from({length:50},(_,i)=>851+i),date:'2026-11-29',status:'substituicao integral'};
+const letrasRevisao901='BEACDDAEBCCDBAEACBEDADCEBACEDBACBEDACBDEADACEBCADBEC';
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<901||q.number>950)return q;
+  const i=q.number-901,[stem,correct,wrong,explanation]=matematica901a950[i],answer=letrasRevisao901[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  const topic=i<7?'Conjuntos numéricos e operações':i<10?'Números complexos':i<20?'Orientação espacial e temporal':i<35?'Sistemas lineares':i<45?'Modelagem com equações e sistemas':'Determinantes e sistemas';
+  return {...q,topic,area:i<10?'Fundamentos numéricos':i<20?'Raciocínio aplicado':'Álgebra e modelagem',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica901a950Integral={numbers:Array.from({length:50},(_,i)=>901+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

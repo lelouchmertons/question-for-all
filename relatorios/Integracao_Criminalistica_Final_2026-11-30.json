@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "adapter": "Node VM with isolated DOM/storage; not an interactive browser",
+  "subjectsInSimulator": 10,
+  "criminalisticaCount": 500,
+  "topicRanges": [
+    {
+      "area": "Balística externa",
+      "first": 455,
+      "last": 478,
+      "count": 24
+    },
+    {
+      "area": "Balística interna",
+      "first": 434,
+      "last": 454,
+      "count": 21
+    },
+    {
+      "area": "Balística terminal",
+      "first": 479,
+      "last": 500,
+      "count": 22
+    },
+    {
+      "area": "Balística: fundamentos, resíduos e confronto",
+      "first": 422,
+      "last": 433,
+      "count": 12
+    },
+    {
+      "area": "Cadeia de custódia",
+      "first": 155,
+      "last": 196,
+      "count": 42
+    },
+    {
+      "area": "Classificação, isolamento e exame de locais",
+      "first": 99,
+      "last": 154,
+      "count": 56
+    },
+    {
+      "area": "Documentoscopia",
+      "first": 400,
+      "last": 409,
+      "count": 10
+    },
+    {
+      "area": "Fundamentos, histórico e doutrina",
+      "first": 1,
+      "last": 19,
+      "count": 19
+    },
+    {
+      "area": "Locais contra a dignidade sexual",
+      "first": 304,
+      "last": 324,
+      "count": 21
+    },
+    {
+      "area": "Locais contra a pessoa e a vida",
+      "first": 262,
+      "last": 282,
+      "count": 21
+    },
+    {
+      "area": "Locais contra o patrimônio",
+      "first": 283,
+      "last": 303,
+      "count": 21
+    },
+    {
+      "area": "Método, documentação e laudo pericial",
+      "first": 197,
+      "last": 261,
+      "count": 65
+    },
+    {
+      "area": "Papiloscopia e genética forense",
+      "first": 391,
+      "last": 399,
+      "count": 9
+    },
+    {
+      "area": "Prova e corpo de delito",
+      "first": 20,
+      "last": 60,
+      "count": 41
+    },
+    {
+      "area": "Requisição, modalidades e prazos de perícia",
+      "first": 61,
+      "last": 98,
+      "count": 38
+    },
+    {
+      "area": "Vestígios de interesse forense e classificações",
+      "first": 325,
+      "last": 390,
+      "count": 66
+    },
+    {
+      "area": "Vestígios digitais e informática forense",
+      "first": 410,
+      "last": 421,
+      "count": 12
+    }
+  ],
+  "randomSelectionChecks": [
+    {
+      "count": 5,
+      "selectedTopics": 17,
+      "trials": 40,
+      "distinctTopics": 5
+    },
+    {
+      "count": 17,
+      "selectedTopics": 17,
+      "trials": 40,
+      "distinctTopics": 17
+    },
+    {
+      "count": 25,
+      "selectedTopics": 17,
+      "trials": 40,
+      "distinctTopics": 17
+    }
+  ],
+  "checked": [
+    "all current subjects visible",
+    "practice area filters",
+    "contiguous display numbers",
+    "wrong filter after renumbering",
+    "progress versions",
+    "topic diversity with fewer/equal/more questions",
+    "restricted topics",
+    "multiple subject order",
+    "hidden correctness and pending answers",
+    "automatic finish",
+    "elapsed time and per-subject/topic results",
+    "local save without duplication",
+    "historical result preserved",
+    "review errors and return to results without configuration",
+    "practice jump by display number and recording by stable ID"
+  ]
+}

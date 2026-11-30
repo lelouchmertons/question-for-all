@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "baseline": "daf4c64",
   "baselineFileSHA256": "7895779213bb1fd598432994fa7fdc468f004603701ba75b49cabcf55e604cf1",
-  "status": "proposed_not_applied",
+  "status": "completed",
   "subject": "criminalistica",
   "totalQuestions": 500,
   "repeatedFamilies": [
@@ -4595,5 +4595,18 @@
     "As quotas são das 280 substituições, não a distribuição final das 500.",
     "O diagnóstico de repetição não afirma que todos os comandos de uma família sejam literalmente iguais.",
     "Nenhum arquivo do site foi alterado por este script."
-  ]
+  ],
+  "execution": {
+    "completedDate": "2026-11-30",
+    "actualBatches": 6,
+    "finalCombinedOriginalLots": [
+      6,
+      7
+    ],
+    "finalReplacements": 58,
+    "completedInterventions": 308,
+    "remainingInterventions": 0,
+    "closureReport": "Execucao_Criminalistica_Final_2026-11-30.json",
+    "originalLotsRetainedForAudit": true
+  }
 }

@@ -1,0 +1,147 @@
+CRIMINALÍSTICA — LOTE FINAL UNIFICADO E FECHAMENTO DO PLANO
+Data: 30/11/2026 | Base anterior: c6a06cb | Base do plano: daf4c64
+
+ESCOPO CONCLUÍDO
+Por solicitação do usuário, os lotes originais 6 (50) e 7 (8) foram executados
+juntos: 58 substituições completas, incluindo o fechamento previsto no lote 7.
+Não foi acrescentada outra série de reformas. A execução teve seis entregas,
+preservando os sete grupos originais no manifesto para rastreabilidade.
+As 58 incluem 13 de vestígios/comparação, 15 de balística interna, 15 de externa
+e 15 de terminal. Foram escritos enunciados, cinco alternativas, gabarito,
+explicação e referência; há 232 razões internas de rejeição de distratores.
+
+CONTABILIDADE DO PLANO COMPLETO
+308 intervenções concluídas: 280 substituições e 28 ajustes localizados.
+192 questões preservadas em conteúdo, como previsto no diagnóstico.
+500 de Criminalística; 5.250 no site. Nenhuma questão adicionada ao total.
+70 inversões históricas removidas e 70 famílias antigas de opções idênticas
+resolvidas. Não restam IDs pendentes no manifesto.
+Os 442 conteúdos anteriores desta matéria e as 4.750 questões das outras
+matérias foram preservados nesta entrega. Só área e número de exibição foram
+reorganizados dentro de Criminalística. IDs e versões mantêm a identidade.
+
+REVISÃO EDITORIAL DO LOTE FINAL
+Revisão de cada enunciado, resposta, explicação e quatro distratores.
+Na comparação com itens já reformulados, quatro propostas iniciais foram
+substituídas antes da publicação para evitar mera repetição de objetivos:
+- ID 410: de sobreposição de intervalos para cancelamento de erro aditivo comum;
+- ID 413: de precisão/viés para resolução de indicação versus incerteza;
+- ID 417: de mudança de matriz para seletividade e reação cruzada demonstrada;
+- ID 425: de orçamento de amostra para síntese ponderada de grupos materiais.
+O ID 472 foi refinado para propagação espacial de um limite angular,
+evitando repetir discussão de viés instrumental. Corrigida a ordem de grandeza
+de um distrator no ID 495: ausência de conversão de 10 g produz −1.500 N·s.
+Modelos delimitam condições e unidades; resultados não são estendidos a
+conclusões de autoria, lesão ou distância sem dados que as sustentem.
+Há fundamentos e aplicação; o nível não é medido por texto longo e não se
+promete dificuldade idêntica ou garantia de erro zero.
+
+CONFERÊNCIA INTEGRADA DAS 500
+- Conferência de todos os campos, IDs, numeração, cinco opções e respostas.
+- Nenhuma repetição exata de enunciado ou conjunto de opções, inclusive após
+  retirar os cinco prefixos cosméticos identificados no diagnóstico.
+- Nenhuma referência detectada a questão/enunciado/caso anterior.
+- Triagem lexical das 58 contra as 500, com Jaccard > 0,33: sem alertas.
+  O controle lexical não certifica independência semântica; os objetivos foram
+  comparados editorialmente, resultando nas substituições acima.
+- Gabaritos nas 500: A=112, B=89, C=104, D=101, E=94.
+- Concordância de gabarito a cinco posições: 19,0%; maior sequência igual: 5.
+- Nenhuma correta do lote final supera 1,65 vez o maior distrator.
+- Opções numéricas simples nos IDs 425, 467, 478 e 497 em ordem crescente.
+- Soluções independentes dos modelos de medição, sensibilidade/especificidade,
+  média ponderada, reta, referência angular, momento/energia, atraso sonoro,
+  propagação angular, tempo, fragmentação, impulso e percurso oblíquo.
+
+COBERTURA DO EDITAL
+Os 12 núcleos do recorte fornecido têm testemunhos por ID, número atual e
+objetivo no JSON. Essa conferência usa o conteúdo e objetivo dos itens,
+não somente a presença de palavras em rótulos de filtro.
+- Definição, histórico e doutrina: criminalistica-101 (nº 5), criminalistica-103 (nº 6), criminalistica-105 (nº 8), criminalistica-106 (nº 9), criminalistica-109 (nº 11), criminalistica-104 (nº 7)
+- Requisição de perícia e delimitação do objeto: criminalistica-259 (nº 92), criminalistica-188 (nº 75), criminalistica-252 (nº 86), criminalistica-361 (nº 97)
+- Principais perícias previstas no CPP: criminalistica-138 (nº 34), criminalistica-140 (nº 36), criminalistica-143 (nº 38), criminalistica-147 (nº 41), criminalistica-172 (nº 62), criminalistica-173 (nº 63), criminalistica-178 (nº 67), criminalistica-183 (nº 71), criminalistica-185 (nº 73), criminalistica-262 (nº 94)
+- Conceito, classificação, isolamento e preservação de locais: criminalistica-264 (nº 130), criminalistica-265 (nº 131), criminalistica-267 (nº 132), criminalistica-268 (nº 133), criminalistica-269 (nº 134), criminalistica-270 (nº 135), criminalistica-274 (nº 138), criminalistica-284 (nº 146)
+- Cadeia de custódia: conceito, etapas e fases: criminalistica-299 (nº 173), criminalistica-300 (nº 174), criminalistica-295 (nº 170), criminalistica-298 (nº 172), criminalistica-303 (nº 177), criminalistica-304 (nº 178), criminalistica-319 (nº 192)
+- Prova: conceito, objeto, confissão, testemunho, documento e perícia: criminalistica-154 (nº 47), criminalistica-120 (nº 20), criminalistica-123 (nº 22), criminalistica-125 (nº 24), criminalistica-127 (nº 25), criminalistica-159 (nº 51), criminalistica-149 (nº 43), criminalistica-134 (nº 31), criminalistica-139 (nº 35)
+- Perícia direta e indireta: criminalistica-190 (nº 77), criminalistica-164 (nº 55), criminalistica-140 (nº 36), criminalistica-356 (nº 96)
+- Perícia: definição, requisição e prazos: criminalistica-174 (nº 64), criminalistica-175 (nº 65), criminalistica-170 (nº 61), criminalistica-172 (nº 62), criminalistica-199 (nº 84), criminalistica-259 (nº 92)
+- Corpo de delito e exame: criminalistica-129 (nº 27), criminalistica-134 (nº 31), criminalistica-139 (nº 35), criminalistica-170 (nº 61)
+- Finalidades dos levantamentos contra pessoa, patrimônio e dignidade sexual: criminalistica-324 (nº 265), criminalistica-329 (nº 269), criminalistica-337 (nº 275), criminalistica-345 (nº 283), criminalistica-350 (nº 287), criminalistica-353 (nº 289), criminalistica-370 (nº 304), criminalistica-377 (nº 309), criminalistica-393 (nº 323)
+- Vestígios de interesse forense e classificações: criminalistica-399 (nº 367), criminalistica-419 (nº 384), criminalistica-424 (nº 388), criminalistica-395 (nº 364), criminalistica-398 (nº 366), criminalistica-400 (nº 368), criminalistica-405 (nº 372), criminalistica-417 (nº 382)
+- Balística interna, externa e terminal: criminalistica-427 (nº 435), criminalistica-432 (nº 439), criminalistica-435 (nº 442), criminalistica-440 (nº 446), criminalistica-452 (nº 459), criminalistica-453 (nº 460), criminalistica-462 (nº 467), criminalistica-472 (nº 475), criminalistica-477 (nº 481), criminalistica-480 (nº 484), criminalistica-483 (nº 486), criminalistica-487 (nº 489), criminalistica-497 (nº 497)
+
+As quotas das 280 substituições foram cumpridas: fundamentos 15; prova/corpo
+de delito 40; requisição/modalidades/prazos 35; locais 25; custódia 20;
+locais específicos 60 (20 por cenário); vestígios 25; balística 60 (20 por ramo).
+Essas quotas não são os totais finais das áreas, que incluem os itens preservados.
+
+ASSUNTOS AGRUPADOS NA NUMERAÇÃO DE EXIBIÇÃO
+001–019 | Fundamentos, histórico e doutrina | 19 questões
+020–060 | Prova e corpo de delito | 41 questões
+061–098 | Requisição, modalidades e prazos de perícia | 38 questões
+099–154 | Classificação, isolamento e exame de locais | 56 questões
+155–196 | Cadeia de custódia | 42 questões
+197–261 | Método, documentação e laudo pericial | 65 questões
+262–282 | Locais contra a pessoa e a vida | 21 questões
+283–303 | Locais contra o patrimônio | 21 questões
+304–324 | Locais contra a dignidade sexual | 21 questões
+325–390 | Vestígios de interesse forense e classificações | 66 questões
+391–399 | Papiloscopia e genética forense | 9 questões
+400–409 | Documentoscopia | 10 questões
+410–421 | Vestígios digitais e informática forense | 12 questões
+422–433 | Balística: fundamentos, resíduos e confronto | 12 questões
+434–454 | Balística interna | 21 questões
+455–478 | Balística externa | 24 questões
+479–500 | Balística terminal | 22 questões
+
+O mapa completo antigo/atual consta no JSON. A renumeração é idempotente e
+não muda o texto, as opções, a letra correta ou a versão dos conteúdos mantidos.
+As substitutas têm versão criminalistica-reforma-20261130-final; respostas
+antigas continuam armazenadas e não passam a contar como respostas às novas.
+
+CORREÇÃO DE INTEGRAÇÃO IDENTIFICADA NO FECHAMENTO
+O simulado ainda enumerava só as cinco matérias antigas. Corrigida a lista
+para incluir as dez existentes, com ordem recomendada e inclusão automática
+de matérias futuras. Criminalística agora aparece entre as opções do simulado.
+
+TESTES DAS FUNÇÕES REAIS DO APLICATIVO
+Execução do aplicativo em Node VM com DOM e armazenamento isolados; não usa
+nem altera os dados de estudo do usuário. As funções reais, sem reimplementação
+do sorteio, passaram por:
+- Exibição de dez matérias, contagens e 17 assuntos de Criminalística;
+- Filtros de prática, estatísticas por matéria e revisão de erros;
+- Navegação pelo novo número, preservando leitura/escrita do progresso por ID;
+- 40 sorteios para cada configuração de 5, 17 e 25 questões com 17 assuntos:
+  um assunto distinto por questão até cobrir o mínimo entre os dois totais;
+- Restrição a assuntos escolhidos e montagem com múltiplas matérias;
+- Seleção pendente, ausência de correção imediata e término automático;
+- Tempo, acertos por matéria/assunto, salvamento local sem duplicação;
+- Preservação de resultado histórico, explicação das erradas e retorno ao
+  resultado sem reabrir configuração de novo simulado.
+
+REPRODUÇÃO
+node scripts/verify-criminalistica-final.mjs
+node scripts/verify-criminalistica-app-final.mjs
+node --check: módulos, banco, aplicativo, service worker e verificadores.
+git diff --check.
+Todos aprovados. As verificações antigas por lote usam snapshots históricos;
+o teste final verifica cumulativamente os 308 IDs e preservação dos anteriores.
+
+FONTES E VERSÕES
+URLs por chave no módulo e no JSON. POPs Senasp/2024 de local e balística;
+orientações técnicas NIST e material didático arquivado do NIJ; boletins de
+órgãos periciais e resumo de estudo experimental para os recortes pertinentes.
+Fontes estrangeiras não são apresentadas como lei brasileira. Não se reproduz
+a formulação histórica de certeza absoluta na individualização de marcas.
+A referência experimental de cavidade é usada para distinguir estados do alvo,
+sem extrapolar automaticamente o simulante para dano humano.
+Aplicativo v272, banco v263, cache caderno330-v287; 29 módulos no pré-cache.
+
+LIMITES DO FECHAMENTO
+Esta entrega integra revisões feitas lote a lote. Não é uma nova certificação
+científica e normativa individual das 192 preservadas nem garantia de que o
+estudo isolado do banco assegure aprovação. Fundamentos podem ser mais simples
+que problemas de análise sem que isso obrigue outra reescrita integral.
+Não houve teste visual/interativo de navegador; testes de funções e conferência
+remota de arquivos têm limites distintos e suas evidências ficam registradas.
+Planejamento de Criminalística encerrado, com zero intervenções pendentes.
+Publicação remota será registrada após sua conferência.

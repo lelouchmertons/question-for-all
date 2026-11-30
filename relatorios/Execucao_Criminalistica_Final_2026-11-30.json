@@ -1,0 +1,5406 @@
+{
+  "date": "2026-11-30",
+  "status": "passed",
+  "combinedOriginalLots": [
+    6,
+    7
+  ],
+  "replaced": 58,
+  "total": 5250,
+  "criminalistica": 500,
+  "accumulatedInterventions": 308,
+  "accumulatedReplacements": 280,
+  "accumulatedLocalizedRepairs": 28,
+  "preservedContent": 192,
+  "priorContentRecordsPreserved": 442,
+  "otherSubjectsUnchanged": 4750,
+  "remainingPlannedInterventions": 0,
+  "remainingLots": 0,
+  "knownHistoricalPolarityErrorsRemoved": 70,
+  "formerRepeatedFamiliesResolved": 70,
+  "duplicates": {
+    "stems": [],
+    "optionSets": []
+  },
+  "dependencyFlags": [],
+  "lexicalScreen": {
+    "scope": "58 replacements against all 500; stem and correct text; token Jaccard > 0.33",
+    "flags": [],
+    "limitation": "No flags does not establish absence of semantic overlap."
+  },
+  "wholeSubjectAnswers": {
+    "counts": {
+      "A": 112,
+      "B": 89,
+      "C": 104,
+      "D": 101,
+      "E": 94
+    },
+    "lag5": 0.1898989898989899,
+    "maxRun": 5
+  },
+  "finalRanges": [
+    {
+      "area": "Fundamentos, histórico e doutrina",
+      "first": 1,
+      "last": 19,
+      "count": 19
+    },
+    {
+      "area": "Prova e corpo de delito",
+      "first": 20,
+      "last": 60,
+      "count": 41
+    },
+    {
+      "area": "Requisição, modalidades e prazos de perícia",
+      "first": 61,
+      "last": 98,
+      "count": 38
+    },
+    {
+      "area": "Classificação, isolamento e exame de locais",
+      "first": 99,
+      "last": 154,
+      "count": 56
+    },
+    {
+      "area": "Cadeia de custódia",
+      "first": 155,
+      "last": 196,
+      "count": 42
+    },
+    {
+      "area": "Método, documentação e laudo pericial",
+      "first": 197,
+      "last": 261,
+      "count": 65
+    },
+    {
+      "area": "Locais contra a pessoa e a vida",
+      "first": 262,
+      "last": 282,
+      "count": 21
+    },
+    {
+      "area": "Locais contra o patrimônio",
+      "first": 283,
+      "last": 303,
+      "count": 21
+    },
+    {
+      "area": "Locais contra a dignidade sexual",
+      "first": 304,
+      "last": 324,
+      "count": 21
+    },
+    {
+      "area": "Vestígios de interesse forense e classificações",
+      "first": 325,
+      "last": 390,
+      "count": 66
+    },
+    {
+      "area": "Papiloscopia e genética forense",
+      "first": 391,
+      "last": 399,
+      "count": 9
+    },
+    {
+      "area": "Documentoscopia",
+      "first": 400,
+      "last": 409,
+      "count": 10
+    },
+    {
+      "area": "Vestígios digitais e informática forense",
+      "first": 410,
+      "last": 421,
+      "count": 12
+    },
+    {
+      "area": "Balística: fundamentos, resíduos e confronto",
+      "first": 422,
+      "last": 433,
+      "count": 12
+    },
+    {
+      "area": "Balística interna",
+      "first": 434,
+      "last": 454,
+      "count": 21
+    },
+    {
+      "area": "Balística externa",
+      "first": 455,
+      "last": 478,
+      "count": 24
+    },
+    {
+      "area": "Balística terminal",
+      "first": 479,
+      "last": 500,
+      "count": 22
+    }
+  ],
+  "numberMapping": [
+    {
+      "id": "criminalistica-001",
+      "previousNumber": 1,
+      "number": 1,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-034",
+      "previousNumber": 34,
+      "number": 2,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-038",
+      "previousNumber": 38,
+      "number": 3,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-050",
+      "previousNumber": 50,
+      "number": 4,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-101",
+      "previousNumber": 101,
+      "number": 5,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-103",
+      "previousNumber": 103,
+      "number": 6,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-104",
+      "previousNumber": 104,
+      "number": 7,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-105",
+      "previousNumber": 105,
+      "number": 8,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-106",
+      "previousNumber": 106,
+      "number": 9,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-108",
+      "previousNumber": 108,
+      "number": 10,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-109",
+      "previousNumber": 109,
+      "number": 11,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-110",
+      "previousNumber": 110,
+      "number": 12,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-111",
+      "previousNumber": 111,
+      "number": 13,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-112",
+      "previousNumber": 112,
+      "number": 14,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-114",
+      "previousNumber": 114,
+      "number": 15,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-115",
+      "previousNumber": 115,
+      "number": 16,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-117",
+      "previousNumber": 117,
+      "number": 17,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-118",
+      "previousNumber": 118,
+      "number": 18,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-119",
+      "previousNumber": 119,
+      "number": 19,
+      "area": "Fundamentos, histórico e doutrina"
+    },
+    {
+      "id": "criminalistica-120",
+      "previousNumber": 120,
+      "number": 20,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-122",
+      "previousNumber": 122,
+      "number": 21,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-123",
+      "previousNumber": 123,
+      "number": 22,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-124",
+      "previousNumber": 124,
+      "number": 23,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-125",
+      "previousNumber": 125,
+      "number": 24,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-127",
+      "previousNumber": 127,
+      "number": 25,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-128",
+      "previousNumber": 128,
+      "number": 26,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-129",
+      "previousNumber": 129,
+      "number": 27,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-130",
+      "previousNumber": 130,
+      "number": 28,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-131",
+      "previousNumber": 131,
+      "number": 29,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-133",
+      "previousNumber": 133,
+      "number": 30,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-134",
+      "previousNumber": 134,
+      "number": 31,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-135",
+      "previousNumber": 135,
+      "number": 32,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-137",
+      "previousNumber": 137,
+      "number": 33,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-138",
+      "previousNumber": 138,
+      "number": 34,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-139",
+      "previousNumber": 139,
+      "number": 35,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-140",
+      "previousNumber": 140,
+      "number": 36,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-142",
+      "previousNumber": 142,
+      "number": 37,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-143",
+      "previousNumber": 143,
+      "number": 38,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-144",
+      "previousNumber": 144,
+      "number": 39,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-145",
+      "previousNumber": 145,
+      "number": 40,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-147",
+      "previousNumber": 147,
+      "number": 41,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-148",
+      "previousNumber": 148,
+      "number": 42,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-149",
+      "previousNumber": 149,
+      "number": 43,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-150",
+      "previousNumber": 150,
+      "number": 44,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-152",
+      "previousNumber": 152,
+      "number": 45,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-153",
+      "previousNumber": 153,
+      "number": 46,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-154",
+      "previousNumber": 154,
+      "number": 47,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-155",
+      "previousNumber": 155,
+      "number": 48,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-157",
+      "previousNumber": 157,
+      "number": 49,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-158",
+      "previousNumber": 158,
+      "number": 50,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-159",
+      "previousNumber": 159,
+      "number": 51,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-160",
+      "previousNumber": 160,
+      "number": 52,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-162",
+      "previousNumber": 162,
+      "number": 53,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-163",
+      "previousNumber": 163,
+      "number": 54,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-164",
+      "previousNumber": 164,
+      "number": 55,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-165",
+      "previousNumber": 165,
+      "number": 56,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-167",
+      "previousNumber": 167,
+      "number": 57,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-168",
+      "previousNumber": 168,
+      "number": 58,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-169",
+      "previousNumber": 169,
+      "number": 59,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-351",
+      "previousNumber": 351,
+      "number": 60,
+      "area": "Prova e corpo de delito"
+    },
+    {
+      "id": "criminalistica-170",
+      "previousNumber": 170,
+      "number": 61,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-172",
+      "previousNumber": 172,
+      "number": 62,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-173",
+      "previousNumber": 173,
+      "number": 63,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-174",
+      "previousNumber": 174,
+      "number": 64,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-175",
+      "previousNumber": 175,
+      "number": 65,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-177",
+      "previousNumber": 177,
+      "number": 66,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-178",
+      "previousNumber": 178,
+      "number": 67,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-179",
+      "previousNumber": 179,
+      "number": 68,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-180",
+      "previousNumber": 180,
+      "number": 69,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-182",
+      "previousNumber": 182,
+      "number": 70,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-183",
+      "previousNumber": 183,
+      "number": 71,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-184",
+      "previousNumber": 184,
+      "number": 72,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-185",
+      "previousNumber": 185,
+      "number": 73,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-187",
+      "previousNumber": 187,
+      "number": 74,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-188",
+      "previousNumber": 188,
+      "number": 75,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-189",
+      "previousNumber": 189,
+      "number": 76,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-190",
+      "previousNumber": 190,
+      "number": 77,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-192",
+      "previousNumber": 192,
+      "number": 78,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-193",
+      "previousNumber": 193,
+      "number": 79,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-194",
+      "previousNumber": 194,
+      "number": 80,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-195",
+      "previousNumber": 195,
+      "number": 81,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-197",
+      "previousNumber": 197,
+      "number": 82,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-198",
+      "previousNumber": 198,
+      "number": 83,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-199",
+      "previousNumber": 199,
+      "number": 84,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-200",
+      "previousNumber": 200,
+      "number": 85,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-252",
+      "previousNumber": 252,
+      "number": 86,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-253",
+      "previousNumber": 253,
+      "number": 87,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-254",
+      "previousNumber": 254,
+      "number": 88,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-255",
+      "previousNumber": 255,
+      "number": 89,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-257",
+      "previousNumber": 257,
+      "number": 90,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-258",
+      "previousNumber": 258,
+      "number": 91,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-259",
+      "previousNumber": 259,
+      "number": 92,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-260",
+      "previousNumber": 260,
+      "number": 93,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-262",
+      "previousNumber": 262,
+      "number": 94,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-263",
+      "previousNumber": 263,
+      "number": 95,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-356",
+      "previousNumber": 356,
+      "number": 96,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-361",
+      "previousNumber": 361,
+      "number": 97,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-366",
+      "previousNumber": 366,
+      "number": 98,
+      "area": "Requisição, modalidades e prazos de perícia"
+    },
+    {
+      "id": "criminalistica-003",
+      "previousNumber": 3,
+      "number": 99,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-004",
+      "previousNumber": 4,
+      "number": 100,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-005",
+      "previousNumber": 5,
+      "number": 101,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-021",
+      "previousNumber": 21,
+      "number": 102,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-022",
+      "previousNumber": 22,
+      "number": 103,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-023",
+      "previousNumber": 23,
+      "number": 104,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-025",
+      "previousNumber": 25,
+      "number": 105,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-026",
+      "previousNumber": 26,
+      "number": 106,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-039",
+      "previousNumber": 39,
+      "number": 107,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-042",
+      "previousNumber": 42,
+      "number": 108,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-176",
+      "previousNumber": 176,
+      "number": 109,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-201",
+      "previousNumber": 201,
+      "number": 110,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-202",
+      "previousNumber": 202,
+      "number": 111,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-203",
+      "previousNumber": 203,
+      "number": 112,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-204",
+      "previousNumber": 204,
+      "number": 113,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-205",
+      "previousNumber": 205,
+      "number": 114,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-206",
+      "previousNumber": 206,
+      "number": 115,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-211",
+      "previousNumber": 211,
+      "number": 116,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-212",
+      "previousNumber": 212,
+      "number": 117,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-226",
+      "previousNumber": 226,
+      "number": 118,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-227",
+      "previousNumber": 227,
+      "number": 119,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-228",
+      "previousNumber": 228,
+      "number": 120,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-229",
+      "previousNumber": 229,
+      "number": 121,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-230",
+      "previousNumber": 230,
+      "number": 122,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-231",
+      "previousNumber": 231,
+      "number": 123,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-232",
+      "previousNumber": 232,
+      "number": 124,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-242",
+      "previousNumber": 242,
+      "number": 125,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-244",
+      "previousNumber": 244,
+      "number": 126,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-245",
+      "previousNumber": 245,
+      "number": 127,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-246",
+      "previousNumber": 246,
+      "number": 128,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-250",
+      "previousNumber": 250,
+      "number": 129,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-264",
+      "previousNumber": 264,
+      "number": 130,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-265",
+      "previousNumber": 265,
+      "number": 131,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-267",
+      "previousNumber": 267,
+      "number": 132,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-268",
+      "previousNumber": 268,
+      "number": 133,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-269",
+      "previousNumber": 269,
+      "number": 134,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-270",
+      "previousNumber": 270,
+      "number": 135,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-272",
+      "previousNumber": 272,
+      "number": 136,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-273",
+      "previousNumber": 273,
+      "number": 137,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-274",
+      "previousNumber": 274,
+      "number": 138,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-275",
+      "previousNumber": 275,
+      "number": 139,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-277",
+      "previousNumber": 277,
+      "number": 140,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-278",
+      "previousNumber": 278,
+      "number": 141,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-279",
+      "previousNumber": 279,
+      "number": 142,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-280",
+      "previousNumber": 280,
+      "number": 143,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-282",
+      "previousNumber": 282,
+      "number": 144,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-283",
+      "previousNumber": 283,
+      "number": 145,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-284",
+      "previousNumber": 284,
+      "number": 146,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-285",
+      "previousNumber": 285,
+      "number": 147,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-287",
+      "previousNumber": 287,
+      "number": 148,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-288",
+      "previousNumber": 288,
+      "number": 149,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-289",
+      "previousNumber": 289,
+      "number": 150,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-290",
+      "previousNumber": 290,
+      "number": 151,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-292",
+      "previousNumber": 292,
+      "number": 152,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-293",
+      "previousNumber": 293,
+      "number": 153,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-294",
+      "previousNumber": 294,
+      "number": 154,
+      "area": "Classificação, isolamento e exame de locais"
+    },
+    {
+      "id": "criminalistica-006",
+      "previousNumber": 6,
+      "number": 155,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-007",
+      "previousNumber": 7,
+      "number": 156,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-008",
+      "previousNumber": 8,
+      "number": 157,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-009",
+      "previousNumber": 9,
+      "number": 158,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-010",
+      "previousNumber": 10,
+      "number": 159,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-011",
+      "previousNumber": 11,
+      "number": 160,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-012",
+      "previousNumber": 12,
+      "number": 161,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-014",
+      "previousNumber": 14,
+      "number": 162,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-028",
+      "previousNumber": 28,
+      "number": 163,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-029",
+      "previousNumber": 29,
+      "number": 164,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-041",
+      "previousNumber": 41,
+      "number": 165,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-095",
+      "previousNumber": 95,
+      "number": 166,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-221",
+      "previousNumber": 221,
+      "number": 167,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-222",
+      "previousNumber": 222,
+      "number": 168,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-223",
+      "previousNumber": 223,
+      "number": 169,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-295",
+      "previousNumber": 295,
+      "number": 170,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-297",
+      "previousNumber": 297,
+      "number": 171,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-298",
+      "previousNumber": 298,
+      "number": 172,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-299",
+      "previousNumber": 299,
+      "number": 173,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-300",
+      "previousNumber": 300,
+      "number": 174,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-301",
+      "previousNumber": 301,
+      "number": 175,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-302",
+      "previousNumber": 302,
+      "number": 176,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-303",
+      "previousNumber": 303,
+      "number": 177,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-304",
+      "previousNumber": 304,
+      "number": 178,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-305",
+      "previousNumber": 305,
+      "number": 179,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-306",
+      "previousNumber": 306,
+      "number": 180,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-307",
+      "previousNumber": 307,
+      "number": 181,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-308",
+      "previousNumber": 308,
+      "number": 182,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-309",
+      "previousNumber": 309,
+      "number": 183,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-310",
+      "previousNumber": 310,
+      "number": 184,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-311",
+      "previousNumber": 311,
+      "number": 185,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-312",
+      "previousNumber": 312,
+      "number": 186,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-313",
+      "previousNumber": 313,
+      "number": 187,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-314",
+      "previousNumber": 314,
+      "number": 188,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-315",
+      "previousNumber": 315,
+      "number": 189,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-317",
+      "previousNumber": 317,
+      "number": 190,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-318",
+      "previousNumber": 318,
+      "number": 191,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-319",
+      "previousNumber": 319,
+      "number": 192,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-456",
+      "previousNumber": 456,
+      "number": 193,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-461",
+      "previousNumber": 461,
+      "number": 194,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-476",
+      "previousNumber": 476,
+      "number": 195,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-481",
+      "previousNumber": 481,
+      "number": 196,
+      "area": "Cadeia de custódia"
+    },
+    {
+      "id": "criminalistica-013",
+      "previousNumber": 13,
+      "number": 197,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-019",
+      "previousNumber": 19,
+      "number": 198,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-020",
+      "previousNumber": 20,
+      "number": 199,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-030",
+      "previousNumber": 30,
+      "number": 200,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-031",
+      "previousNumber": 31,
+      "number": 201,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-033",
+      "previousNumber": 33,
+      "number": 202,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-036",
+      "previousNumber": 36,
+      "number": 203,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-040",
+      "previousNumber": 40,
+      "number": 204,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-048",
+      "previousNumber": 48,
+      "number": 205,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-049",
+      "previousNumber": 49,
+      "number": 206,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-051",
+      "previousNumber": 51,
+      "number": 207,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-052",
+      "previousNumber": 52,
+      "number": 208,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-053",
+      "previousNumber": 53,
+      "number": 209,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-054",
+      "previousNumber": 54,
+      "number": 210,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-082",
+      "previousNumber": 82,
+      "number": 211,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-084",
+      "previousNumber": 84,
+      "number": 212,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-085",
+      "previousNumber": 85,
+      "number": 213,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-086",
+      "previousNumber": 86,
+      "number": 214,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-091",
+      "previousNumber": 91,
+      "number": 215,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-094",
+      "previousNumber": 94,
+      "number": 216,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-096",
+      "previousNumber": 96,
+      "number": 217,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-097",
+      "previousNumber": 97,
+      "number": 218,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-098",
+      "previousNumber": 98,
+      "number": 219,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-099",
+      "previousNumber": 99,
+      "number": 220,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-100",
+      "previousNumber": 100,
+      "number": 221,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-146",
+      "previousNumber": 146,
+      "number": 222,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-207",
+      "previousNumber": 207,
+      "number": 223,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-208",
+      "previousNumber": 208,
+      "number": 224,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-209",
+      "previousNumber": 209,
+      "number": 225,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-210",
+      "previousNumber": 210,
+      "number": 226,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-219",
+      "previousNumber": 219,
+      "number": 227,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-220",
+      "previousNumber": 220,
+      "number": 228,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-235",
+      "previousNumber": 235,
+      "number": 229,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-236",
+      "previousNumber": 236,
+      "number": 230,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-237",
+      "previousNumber": 237,
+      "number": 231,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-238",
+      "previousNumber": 238,
+      "number": 232,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-239",
+      "previousNumber": 239,
+      "number": 233,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-240",
+      "previousNumber": 240,
+      "number": 234,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-241",
+      "previousNumber": 241,
+      "number": 235,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-247",
+      "previousNumber": 247,
+      "number": 236,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-248",
+      "previousNumber": 248,
+      "number": 237,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-249",
+      "previousNumber": 249,
+      "number": 238,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-296",
+      "previousNumber": 296,
+      "number": 239,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-316",
+      "previousNumber": 316,
+      "number": 240,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-321",
+      "previousNumber": 321,
+      "number": 241,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-326",
+      "previousNumber": 326,
+      "number": 242,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-331",
+      "previousNumber": 331,
+      "number": 243,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-336",
+      "previousNumber": 336,
+      "number": 244,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-341",
+      "previousNumber": 341,
+      "number": 245,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-346",
+      "previousNumber": 346,
+      "number": 246,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-371",
+      "previousNumber": 371,
+      "number": 247,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-396",
+      "previousNumber": 396,
+      "number": 248,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-401",
+      "previousNumber": 401,
+      "number": 249,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-411",
+      "previousNumber": 411,
+      "number": 250,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-416",
+      "previousNumber": 416,
+      "number": 251,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-421",
+      "previousNumber": 421,
+      "number": 252,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-431",
+      "previousNumber": 431,
+      "number": 253,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-436",
+      "previousNumber": 436,
+      "number": 254,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-441",
+      "previousNumber": 441,
+      "number": 255,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-446",
+      "previousNumber": 446,
+      "number": 256,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-451",
+      "previousNumber": 451,
+      "number": 257,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-471",
+      "previousNumber": 471,
+      "number": 258,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-486",
+      "previousNumber": 486,
+      "number": 259,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-491",
+      "previousNumber": 491,
+      "number": 260,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-496",
+      "previousNumber": 496,
+      "number": 261,
+      "area": "Método, documentação e laudo pericial"
+    },
+    {
+      "id": "criminalistica-320",
+      "previousNumber": 320,
+      "number": 262,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-322",
+      "previousNumber": 322,
+      "number": 263,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-323",
+      "previousNumber": 323,
+      "number": 264,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-324",
+      "previousNumber": 324,
+      "number": 265,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-325",
+      "previousNumber": 325,
+      "number": 266,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-327",
+      "previousNumber": 327,
+      "number": 267,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-328",
+      "previousNumber": 328,
+      "number": 268,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-329",
+      "previousNumber": 329,
+      "number": 269,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-330",
+      "previousNumber": 330,
+      "number": 270,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-332",
+      "previousNumber": 332,
+      "number": 271,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-333",
+      "previousNumber": 333,
+      "number": 272,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-334",
+      "previousNumber": 334,
+      "number": 273,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-335",
+      "previousNumber": 335,
+      "number": 274,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-337",
+      "previousNumber": 337,
+      "number": 275,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-338",
+      "previousNumber": 338,
+      "number": 276,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-339",
+      "previousNumber": 339,
+      "number": 277,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-340",
+      "previousNumber": 340,
+      "number": 278,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-342",
+      "previousNumber": 342,
+      "number": 279,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-343",
+      "previousNumber": 343,
+      "number": 280,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-344",
+      "previousNumber": 344,
+      "number": 281,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-376",
+      "previousNumber": 376,
+      "number": 282,
+      "area": "Locais contra a pessoa e a vida"
+    },
+    {
+      "id": "criminalistica-345",
+      "previousNumber": 345,
+      "number": 283,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-347",
+      "previousNumber": 347,
+      "number": 284,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-348",
+      "previousNumber": 348,
+      "number": 285,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-349",
+      "previousNumber": 349,
+      "number": 286,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-350",
+      "previousNumber": 350,
+      "number": 287,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-352",
+      "previousNumber": 352,
+      "number": 288,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-353",
+      "previousNumber": 353,
+      "number": 289,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-354",
+      "previousNumber": 354,
+      "number": 290,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-355",
+      "previousNumber": 355,
+      "number": 291,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-357",
+      "previousNumber": 357,
+      "number": 292,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-358",
+      "previousNumber": 358,
+      "number": 293,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-359",
+      "previousNumber": 359,
+      "number": 294,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-360",
+      "previousNumber": 360,
+      "number": 295,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-362",
+      "previousNumber": 362,
+      "number": 296,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-363",
+      "previousNumber": 363,
+      "number": 297,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-364",
+      "previousNumber": 364,
+      "number": 298,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-365",
+      "previousNumber": 365,
+      "number": 299,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-367",
+      "previousNumber": 367,
+      "number": 300,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-368",
+      "previousNumber": 368,
+      "number": 301,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-369",
+      "previousNumber": 369,
+      "number": 302,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-381",
+      "previousNumber": 381,
+      "number": 303,
+      "area": "Locais contra o patrimônio"
+    },
+    {
+      "id": "criminalistica-370",
+      "previousNumber": 370,
+      "number": 304,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-372",
+      "previousNumber": 372,
+      "number": 305,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-373",
+      "previousNumber": 373,
+      "number": 306,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-374",
+      "previousNumber": 374,
+      "number": 307,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-375",
+      "previousNumber": 375,
+      "number": 308,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-377",
+      "previousNumber": 377,
+      "number": 309,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-378",
+      "previousNumber": 378,
+      "number": 310,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-379",
+      "previousNumber": 379,
+      "number": 311,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-380",
+      "previousNumber": 380,
+      "number": 312,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-382",
+      "previousNumber": 382,
+      "number": 313,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-383",
+      "previousNumber": 383,
+      "number": 314,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-384",
+      "previousNumber": 384,
+      "number": 315,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-385",
+      "previousNumber": 385,
+      "number": 316,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-386",
+      "previousNumber": 386,
+      "number": 317,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-387",
+      "previousNumber": 387,
+      "number": 318,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-388",
+      "previousNumber": 388,
+      "number": 319,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-389",
+      "previousNumber": 389,
+      "number": 320,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-390",
+      "previousNumber": 390,
+      "number": 321,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-392",
+      "previousNumber": 392,
+      "number": 322,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-393",
+      "previousNumber": 393,
+      "number": 323,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-394",
+      "previousNumber": 394,
+      "number": 324,
+      "area": "Locais contra a dignidade sexual"
+    },
+    {
+      "id": "criminalistica-002",
+      "previousNumber": 2,
+      "number": 325,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-015",
+      "previousNumber": 15,
+      "number": 326,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-016",
+      "previousNumber": 16,
+      "number": 327,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-018",
+      "previousNumber": 18,
+      "number": 328,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-024",
+      "previousNumber": 24,
+      "number": 329,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-027",
+      "previousNumber": 27,
+      "number": 330,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-032",
+      "previousNumber": 32,
+      "number": 331,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-035",
+      "previousNumber": 35,
+      "number": 332,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-037",
+      "previousNumber": 37,
+      "number": 333,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-043",
+      "previousNumber": 43,
+      "number": 334,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-047",
+      "previousNumber": 47,
+      "number": 335,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-055",
+      "previousNumber": 55,
+      "number": 336,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-056",
+      "previousNumber": 56,
+      "number": 337,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-057",
+      "previousNumber": 57,
+      "number": 338,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-058",
+      "previousNumber": 58,
+      "number": 339,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-059",
+      "previousNumber": 59,
+      "number": 340,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-060",
+      "previousNumber": 60,
+      "number": 341,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-061",
+      "previousNumber": 61,
+      "number": 342,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-076",
+      "previousNumber": 76,
+      "number": 343,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-080",
+      "previousNumber": 80,
+      "number": 344,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-081",
+      "previousNumber": 81,
+      "number": 345,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-087",
+      "previousNumber": 87,
+      "number": 346,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-088",
+      "previousNumber": 88,
+      "number": 347,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-089",
+      "previousNumber": 89,
+      "number": 348,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-090",
+      "previousNumber": 90,
+      "number": 349,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-093",
+      "previousNumber": 93,
+      "number": 350,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-213",
+      "previousNumber": 213,
+      "number": 351,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-214",
+      "previousNumber": 214,
+      "number": 352,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-215",
+      "previousNumber": 215,
+      "number": 353,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-216",
+      "previousNumber": 216,
+      "number": 354,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-224",
+      "previousNumber": 224,
+      "number": 355,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-225",
+      "previousNumber": 225,
+      "number": 356,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-243",
+      "previousNumber": 243,
+      "number": 357,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-271",
+      "previousNumber": 271,
+      "number": 358,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-276",
+      "previousNumber": 276,
+      "number": 359,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-281",
+      "previousNumber": 281,
+      "number": 360,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-286",
+      "previousNumber": 286,
+      "number": 361,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-291",
+      "previousNumber": 291,
+      "number": 362,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-391",
+      "previousNumber": 391,
+      "number": 363,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-395",
+      "previousNumber": 395,
+      "number": 364,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-397",
+      "previousNumber": 397,
+      "number": 365,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-398",
+      "previousNumber": 398,
+      "number": 366,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-399",
+      "previousNumber": 399,
+      "number": 367,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-400",
+      "previousNumber": 400,
+      "number": 368,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-402",
+      "previousNumber": 402,
+      "number": 369,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-403",
+      "previousNumber": 403,
+      "number": 370,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-404",
+      "previousNumber": 404,
+      "number": 371,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-405",
+      "previousNumber": 405,
+      "number": 372,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-406",
+      "previousNumber": 406,
+      "number": 373,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-407",
+      "previousNumber": 407,
+      "number": 374,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-408",
+      "previousNumber": 408,
+      "number": 375,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-409",
+      "previousNumber": 409,
+      "number": 376,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-410",
+      "previousNumber": 410,
+      "number": 377,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-412",
+      "previousNumber": 412,
+      "number": 378,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-413",
+      "previousNumber": 413,
+      "number": 379,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-414",
+      "previousNumber": 414,
+      "number": 380,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-415",
+      "previousNumber": 415,
+      "number": 381,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-417",
+      "previousNumber": 417,
+      "number": 382,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-418",
+      "previousNumber": 418,
+      "number": 383,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-419",
+      "previousNumber": 419,
+      "number": 384,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-420",
+      "previousNumber": 420,
+      "number": 385,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-422",
+      "previousNumber": 422,
+      "number": 386,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-423",
+      "previousNumber": 423,
+      "number": 387,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-424",
+      "previousNumber": 424,
+      "number": 388,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-425",
+      "previousNumber": 425,
+      "number": 389,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-426",
+      "previousNumber": 426,
+      "number": 390,
+      "area": "Vestígios de interesse forense e classificações"
+    },
+    {
+      "id": "criminalistica-017",
+      "previousNumber": 17,
+      "number": 391,
+      "area": "Papiloscopia e genética forense"
+    },
+    {
+      "id": "criminalistica-044",
+      "previousNumber": 44,
+      "number": 392,
+      "area": "Papiloscopia e genética forense"
+    },
+    {
+      "id": "criminalistica-102",
+      "previousNumber": 102,
+      "number": 393,
+      "area": "Papiloscopia e genética forense"
+    },
+    {
+      "id": "criminalistica-107",
+      "previousNumber": 107,
+      "number": 394,
+      "area": "Papiloscopia e genética forense"
+    },
+    {
+      "id": "criminalistica-113",
+      "previousNumber": 113,
+      "number": 395,
+      "area": "Papiloscopia e genética forense"
+    },
+    {
+      "id": "criminalistica-116",
+      "previousNumber": 116,
+      "number": 396,
+      "area": "Papiloscopia e genética forense"
+    },
+    {
+      "id": "criminalistica-121",
+      "previousNumber": 121,
+      "number": 397,
+      "area": "Papiloscopia e genética forense"
+    },
+    {
+      "id": "criminalistica-136",
+      "previousNumber": 136,
+      "number": 398,
+      "area": "Papiloscopia e genética forense"
+    },
+    {
+      "id": "criminalistica-141",
+      "previousNumber": 141,
+      "number": 399,
+      "area": "Papiloscopia e genética forense"
+    },
+    {
+      "id": "criminalistica-046",
+      "previousNumber": 46,
+      "number": 400,
+      "area": "Documentoscopia"
+    },
+    {
+      "id": "criminalistica-062",
+      "previousNumber": 62,
+      "number": 401,
+      "area": "Documentoscopia"
+    },
+    {
+      "id": "criminalistica-063",
+      "previousNumber": 63,
+      "number": 402,
+      "area": "Documentoscopia"
+    },
+    {
+      "id": "criminalistica-077",
+      "previousNumber": 77,
+      "number": 403,
+      "area": "Documentoscopia"
+    },
+    {
+      "id": "criminalistica-126",
+      "previousNumber": 126,
+      "number": 404,
+      "area": "Documentoscopia"
+    },
+    {
+      "id": "criminalistica-132",
+      "previousNumber": 132,
+      "number": 405,
+      "area": "Documentoscopia"
+    },
+    {
+      "id": "criminalistica-251",
+      "previousNumber": 251,
+      "number": 406,
+      "area": "Documentoscopia"
+    },
+    {
+      "id": "criminalistica-256",
+      "previousNumber": 256,
+      "number": 407,
+      "area": "Documentoscopia"
+    },
+    {
+      "id": "criminalistica-261",
+      "previousNumber": 261,
+      "number": 408,
+      "area": "Documentoscopia"
+    },
+    {
+      "id": "criminalistica-266",
+      "previousNumber": 266,
+      "number": 409,
+      "area": "Documentoscopia"
+    },
+    {
+      "id": "criminalistica-151",
+      "previousNumber": 151,
+      "number": 410,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-156",
+      "previousNumber": 156,
+      "number": 411,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-161",
+      "previousNumber": 161,
+      "number": 412,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-166",
+      "previousNumber": 166,
+      "number": 413,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-171",
+      "previousNumber": 171,
+      "number": 414,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-181",
+      "previousNumber": 181,
+      "number": 415,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-186",
+      "previousNumber": 186,
+      "number": 416,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-191",
+      "previousNumber": 191,
+      "number": 417,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-196",
+      "previousNumber": 196,
+      "number": 418,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-233",
+      "previousNumber": 233,
+      "number": 419,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-234",
+      "previousNumber": 234,
+      "number": 420,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-466",
+      "previousNumber": 466,
+      "number": 421,
+      "area": "Vestígios digitais e informática forense"
+    },
+    {
+      "id": "criminalistica-045",
+      "previousNumber": 45,
+      "number": 422,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-064",
+      "previousNumber": 64,
+      "number": 423,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-068",
+      "previousNumber": 68,
+      "number": 424,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-069",
+      "previousNumber": 69,
+      "number": 425,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-072",
+      "previousNumber": 72,
+      "number": 426,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-073",
+      "previousNumber": 73,
+      "number": 427,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-074",
+      "previousNumber": 74,
+      "number": 428,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-075",
+      "previousNumber": 75,
+      "number": 429,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-078",
+      "previousNumber": 78,
+      "number": 430,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-079",
+      "previousNumber": 79,
+      "number": 431,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-083",
+      "previousNumber": 83,
+      "number": 432,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-092",
+      "previousNumber": 92,
+      "number": 433,
+      "area": "Balística: fundamentos, resíduos e confronto"
+    },
+    {
+      "id": "criminalistica-065",
+      "previousNumber": 65,
+      "number": 434,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-427",
+      "previousNumber": 427,
+      "number": 435,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-428",
+      "previousNumber": 428,
+      "number": 436,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-429",
+      "previousNumber": 429,
+      "number": 437,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-430",
+      "previousNumber": 430,
+      "number": 438,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-432",
+      "previousNumber": 432,
+      "number": 439,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-433",
+      "previousNumber": 433,
+      "number": 440,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-434",
+      "previousNumber": 434,
+      "number": 441,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-435",
+      "previousNumber": 435,
+      "number": 442,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-437",
+      "previousNumber": 437,
+      "number": 443,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-438",
+      "previousNumber": 438,
+      "number": 444,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-439",
+      "previousNumber": 439,
+      "number": 445,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-440",
+      "previousNumber": 440,
+      "number": 446,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-442",
+      "previousNumber": 442,
+      "number": 447,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-443",
+      "previousNumber": 443,
+      "number": 448,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-444",
+      "previousNumber": 444,
+      "number": 449,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-445",
+      "previousNumber": 445,
+      "number": 450,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-447",
+      "previousNumber": 447,
+      "number": 451,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-448",
+      "previousNumber": 448,
+      "number": 452,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-449",
+      "previousNumber": 449,
+      "number": 453,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-450",
+      "previousNumber": 450,
+      "number": 454,
+      "area": "Balística interna"
+    },
+    {
+      "id": "criminalistica-066",
+      "previousNumber": 66,
+      "number": 455,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-071",
+      "previousNumber": 71,
+      "number": 456,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-217",
+      "previousNumber": 217,
+      "number": 457,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-218",
+      "previousNumber": 218,
+      "number": 458,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-452",
+      "previousNumber": 452,
+      "number": 459,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-453",
+      "previousNumber": 453,
+      "number": 460,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-454",
+      "previousNumber": 454,
+      "number": 461,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-455",
+      "previousNumber": 455,
+      "number": 462,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-457",
+      "previousNumber": 457,
+      "number": 463,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-458",
+      "previousNumber": 458,
+      "number": 464,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-459",
+      "previousNumber": 459,
+      "number": 465,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-460",
+      "previousNumber": 460,
+      "number": 466,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-462",
+      "previousNumber": 462,
+      "number": 467,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-463",
+      "previousNumber": 463,
+      "number": 468,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-464",
+      "previousNumber": 464,
+      "number": 469,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-465",
+      "previousNumber": 465,
+      "number": 470,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-467",
+      "previousNumber": 467,
+      "number": 471,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-468",
+      "previousNumber": 468,
+      "number": 472,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-469",
+      "previousNumber": 469,
+      "number": 473,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-470",
+      "previousNumber": 470,
+      "number": 474,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-472",
+      "previousNumber": 472,
+      "number": 475,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-473",
+      "previousNumber": 473,
+      "number": 476,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-474",
+      "previousNumber": 474,
+      "number": 477,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-475",
+      "previousNumber": 475,
+      "number": 478,
+      "area": "Balística externa"
+    },
+    {
+      "id": "criminalistica-067",
+      "previousNumber": 67,
+      "number": 479,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-070",
+      "previousNumber": 70,
+      "number": 480,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-477",
+      "previousNumber": 477,
+      "number": 481,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-478",
+      "previousNumber": 478,
+      "number": 482,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-479",
+      "previousNumber": 479,
+      "number": 483,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-480",
+      "previousNumber": 480,
+      "number": 484,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-482",
+      "previousNumber": 482,
+      "number": 485,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-483",
+      "previousNumber": 483,
+      "number": 486,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-484",
+      "previousNumber": 484,
+      "number": 487,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-485",
+      "previousNumber": 485,
+      "number": 488,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-487",
+      "previousNumber": 487,
+      "number": 489,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-488",
+      "previousNumber": 488,
+      "number": 490,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-489",
+      "previousNumber": 489,
+      "number": 491,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-490",
+      "previousNumber": 490,
+      "number": 492,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-492",
+      "previousNumber": 492,
+      "number": 493,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-493",
+      "previousNumber": 493,
+      "number": 494,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-494",
+      "previousNumber": 494,
+      "number": 495,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-495",
+      "previousNumber": 495,
+      "number": 496,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-497",
+      "previousNumber": 497,
+      "number": 497,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-498",
+      "previousNumber": 498,
+      "number": 498,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-499",
+      "previousNumber": 499,
+      "number": 499,
+      "area": "Balística terminal"
+    },
+    {
+      "id": "criminalistica-500",
+      "previousNumber": 500,
+      "number": 500,
+      "area": "Balística terminal"
+    }
+  ],
+  "newQuestionDistribution": [
+    {
+      "theme": "Fundamentos, histórico e doutrina",
+      "count": 15
+    },
+    {
+      "theme": "Prova e corpo de delito",
+      "count": 40
+    },
+    {
+      "theme": "Requisição, modalidades e prazos de perícia",
+      "count": 35
+    },
+    {
+      "theme": "Classificação, isolamento e exame de locais",
+      "count": 25
+    },
+    {
+      "theme": "Cadeia de custódia",
+      "count": 20
+    },
+    {
+      "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+      "count": 60,
+      "subdivisions": [
+        {
+          "subtheme": "Vida e pessoa",
+          "count": 20
+        },
+        {
+          "subtheme": "Patrimônio",
+          "count": 20
+        },
+        {
+          "subtheme": "Dignidade sexual",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "theme": "Vestígios de interesse forense e classificações",
+      "count": 25
+    },
+    {
+      "theme": "Balística forense",
+      "count": 60,
+      "subdivisions": [
+        {
+          "subtheme": "Interna",
+          "count": 20
+        },
+        {
+          "subtheme": "Externa",
+          "count": 20
+        },
+        {
+          "subtheme": "Terminal",
+          "count": 20
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "requirement": "Definição, histórico e doutrina",
+      "witnesses": [
+        {
+          "id": "criminalistica-101",
+          "number": 5,
+          "topic": "Objeto da Criminalística e limites da conclusão"
+        },
+        {
+          "id": "criminalistica-103",
+          "number": 6,
+          "topic": "Histórico: base do sistema de Bertillon"
+        },
+        {
+          "id": "criminalistica-105",
+          "number": 8,
+          "topic": "Histórico: contribuição de Juan Vucetich"
+        },
+        {
+          "id": "criminalistica-106",
+          "number": 9,
+          "topic": "Histórico: Francis Galton e Finger Prints"
+        },
+        {
+          "id": "criminalistica-109",
+          "number": 11,
+          "topic": "Histórico: sistematização de Hans Gross"
+        },
+        {
+          "id": "criminalistica-104",
+          "number": 7,
+          "topic": "Princípio da troca e transferência secundária"
+        }
+      ]
+    },
+    {
+      "requirement": "Requisição de perícia e delimitação do objeto",
+      "witnesses": [
+        {
+          "id": "criminalistica-259",
+          "number": 92,
+          "topic": "Requisição ao órgão pericial e definição do objeto"
+        },
+        {
+          "id": "criminalistica-188",
+          "number": 75,
+          "topic": "Quesito com premissa não demonstrada"
+        },
+        {
+          "id": "criminalistica-252",
+          "number": 86,
+          "topic": "Requisições distintas e objeto compartilhado"
+        },
+        {
+          "id": "criminalistica-361",
+          "number": 97,
+          "topic": "Requisição de perícia"
+        }
+      ]
+    },
+    {
+      "requirement": "Principais perícias previstas no CPP",
+      "witnesses": [
+        {
+          "id": "criminalistica-138",
+          "number": 34,
+          "topic": "Rompimento de obstáculo: objeto do exame"
+        },
+        {
+          "id": "criminalistica-140",
+          "number": 36,
+          "topic": "Avaliação indireta de coisa indisponível"
+        },
+        {
+          "id": "criminalistica-143",
+          "number": 38,
+          "topic": "Fotografia do cadáver: estado encontrado"
+        },
+        {
+          "id": "criminalistica-147",
+          "number": 41,
+          "topic": "Incêndio: extensão do objeto pericial"
+        },
+        {
+          "id": "criminalistica-172",
+          "number": 62,
+          "topic": "Autópsia: prazo e exceção fundamentada"
+        },
+        {
+          "id": "criminalistica-173",
+          "number": 63,
+          "topic": "Exumação: organização e documentação da diligência"
+        },
+        {
+          "id": "criminalistica-178",
+          "number": 67,
+          "topic": "Escritos de comparação: autenticidade do padrão"
+        },
+        {
+          "id": "criminalistica-183",
+          "number": 71,
+          "topic": "Instrumentos da infração: natureza e eficiência"
+        },
+        {
+          "id": "criminalistica-185",
+          "number": 73,
+          "topic": "Exame complementar: relação com o primeiro exame"
+        },
+        {
+          "id": "criminalistica-262",
+          "number": 94,
+          "topic": "Exame externo em morte violenta: condições legais"
+        }
+      ]
+    },
+    {
+      "requirement": "Conceito, classificação, isolamento e preservação de locais",
+      "witnesses": [
+        {
+          "id": "criminalistica-264",
+          "number": 130,
+          "topic": "Local imediato, mediato e relacionado: critério operacional"
+        },
+        {
+          "id": "criminalistica-265",
+          "number": 131,
+          "topic": "Local alterado e utilidade remanescente"
+        },
+        {
+          "id": "criminalistica-267",
+          "number": 132,
+          "topic": "Local misto: integração de ambientes"
+        },
+        {
+          "id": "criminalistica-268",
+          "number": 133,
+          "topic": "Rota controlada de acesso à cena"
+        },
+        {
+          "id": "criminalistica-269",
+          "number": 134,
+          "topic": "Ampliação do perímetro e gestão do acesso"
+        },
+        {
+          "id": "criminalistica-270",
+          "number": 135,
+          "topic": "Risco imediato e sequência do atendimento"
+        },
+        {
+          "id": "criminalistica-274",
+          "number": 138,
+          "topic": "Método de busca conforme ambiente e cobertura"
+        },
+        {
+          "id": "criminalistica-284",
+          "number": 146,
+          "topic": "Alterações por socorro e reconstrução do estado anterior"
+        }
+      ]
+    },
+    {
+      "requirement": "Cadeia de custódia: conceito, etapas e fases",
+      "witnesses": [
+        {
+          "id": "criminalistica-299",
+          "number": 173,
+          "topic": "Reconhecimento, fixação e coleta: distinção de etapas"
+        },
+        {
+          "id": "criminalistica-300",
+          "number": 174,
+          "topic": "Processamento, armazenamento e descarte"
+        },
+        {
+          "id": "criminalistica-295",
+          "number": 170,
+          "topic": "Transporte na cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-298",
+          "number": 172,
+          "topic": "Recebimento formal e transferência de posse"
+        },
+        {
+          "id": "criminalistica-303",
+          "number": 177,
+          "topic": "Identificador do item e histórico de lacres"
+        },
+        {
+          "id": "criminalistica-304",
+          "number": 178,
+          "topic": "Rompimento de lacre e continuidade da rastreabilidade"
+        },
+        {
+          "id": "criminalistica-319",
+          "number": 192,
+          "topic": "Acesso à central de custódia"
+        }
+      ]
+    },
+    {
+      "requirement": "Prova: conceito, objeto, confissão, testemunho, documento e perícia",
+      "witnesses": [
+        {
+          "id": "criminalistica-154",
+          "number": 47,
+          "topic": "Objeto da prova e utilidade de quesito"
+        },
+        {
+          "id": "criminalistica-120",
+          "number": 20,
+          "topic": "Valor da confissão e confronto com vestígios"
+        },
+        {
+          "id": "criminalistica-123",
+          "number": 22,
+          "topic": "Divisibilidade da confissão"
+        },
+        {
+          "id": "criminalistica-125",
+          "number": 24,
+          "topic": "Retratação e valor probatório da confissão"
+        },
+        {
+          "id": "criminalistica-127",
+          "number": 25,
+          "topic": "Elementos investigativos e depoimento repetível"
+        },
+        {
+          "id": "criminalistica-159",
+          "number": 51,
+          "topic": "Observação testemunhal e conclusão especializada"
+        },
+        {
+          "id": "criminalistica-149",
+          "number": 43,
+          "topic": "Documento como fonte de exame pericial"
+        },
+        {
+          "id": "criminalistica-134",
+          "number": 31,
+          "topic": "Confissão e indispensabilidade do exame"
+        },
+        {
+          "id": "criminalistica-139",
+          "number": 35,
+          "topic": "Desaparecimento dos vestígios e prova testemunhal"
+        }
+      ]
+    },
+    {
+      "requirement": "Perícia direta e indireta",
+      "witnesses": [
+        {
+          "id": "criminalistica-190",
+          "number": 77,
+          "topic": "Exame direto do objeto fora da cena"
+        },
+        {
+          "id": "criminalistica-164",
+          "number": 55,
+          "topic": "Exame indireto e limites dos registros"
+        },
+        {
+          "id": "criminalistica-140",
+          "number": 36,
+          "topic": "Avaliação indireta de coisa indisponível"
+        },
+        {
+          "id": "criminalistica-356",
+          "number": 96,
+          "topic": "Exame direto e indireto"
+        }
+      ]
+    },
+    {
+      "requirement": "Perícia: definição, requisição e prazos",
+      "witnesses": [
+        {
+          "id": "criminalistica-174",
+          "number": 64,
+          "topic": "Prazo do laudo e prorrogação excepcional"
+        },
+        {
+          "id": "criminalistica-175",
+          "number": 65,
+          "topic": "Esclarecimentos periciais: antecedência dos quesitos"
+        },
+        {
+          "id": "criminalistica-170",
+          "number": 61,
+          "topic": "Exame de corpo de delito: dia e hora"
+        },
+        {
+          "id": "criminalistica-172",
+          "number": 62,
+          "topic": "Autópsia: prazo e exceção fundamentada"
+        },
+        {
+          "id": "criminalistica-199",
+          "number": 84,
+          "topic": "Exame complementar de lesão: marco temporal"
+        },
+        {
+          "id": "criminalistica-259",
+          "number": 92,
+          "topic": "Requisição ao órgão pericial e definição do objeto"
+        }
+      ]
+    },
+    {
+      "requirement": "Corpo de delito e exame",
+      "witnesses": [
+        {
+          "id": "criminalistica-129",
+          "number": 27,
+          "topic": "Corpo de delito em infração patrimonial"
+        },
+        {
+          "id": "criminalistica-134",
+          "number": 31,
+          "topic": "Confissão e indispensabilidade do exame"
+        },
+        {
+          "id": "criminalistica-139",
+          "number": 35,
+          "topic": "Desaparecimento dos vestígios e prova testemunhal"
+        },
+        {
+          "id": "criminalistica-170",
+          "number": 61,
+          "topic": "Exame de corpo de delito: dia e hora"
+        }
+      ]
+    },
+    {
+      "requirement": "Finalidades dos levantamentos contra pessoa, patrimônio e dignidade sexual",
+      "witnesses": [
+        {
+          "id": "criminalistica-324",
+          "number": 265,
+          "topic": "Local contra a vida: possível deslocamento do corpo"
+        },
+        {
+          "id": "criminalistica-329",
+          "number": 269,
+          "topic": "Sequência relativa: sobreposição e premissas"
+        },
+        {
+          "id": "criminalistica-337",
+          "number": 275,
+          "topic": "Reconstrução sob versões incompatíveis do local"
+        },
+        {
+          "id": "criminalistica-345",
+          "number": 283,
+          "topic": "Face de contato e vestígios de rompimento"
+        },
+        {
+          "id": "criminalistica-350",
+          "number": 287,
+          "topic": "Variabilidade das marcas em padrões experimentais"
+        },
+        {
+          "id": "criminalistica-353",
+          "number": 289,
+          "topic": "Vinculação de bem por identificadores concordantes"
+        },
+        {
+          "id": "criminalistica-370",
+          "number": 304,
+          "topic": "Consentimento específico para procedimento invasivo"
+        },
+        {
+          "id": "criminalistica-377",
+          "number": 309,
+          "topic": "Compatibilização de análises concorrentes num mesmo objeto"
+        },
+        {
+          "id": "criminalistica-393",
+          "number": 323,
+          "topic": "Conteúdo clínico e conclusão de exame de local"
+        }
+      ]
+    },
+    {
+      "requirement": "Vestígios de interesse forense e classificações",
+      "witnesses": [
+        {
+          "id": "criminalistica-399",
+          "number": 367,
+          "topic": "Vestígio introduzido deliberadamente e finalidade de simulação"
+        },
+        {
+          "id": "criminalistica-419",
+          "number": 384,
+          "topic": "Vestígio latente e resultado de revelação"
+        },
+        {
+          "id": "criminalistica-424",
+          "number": 388,
+          "topic": "Deposição acidental e relação com o fato"
+        },
+        {
+          "id": "criminalistica-395",
+          "number": 364,
+          "topic": "Classificações simultâneas de vestígio e suporte"
+        },
+        {
+          "id": "criminalistica-398",
+          "number": 366,
+          "topic": "Amostra questionada, referência e controle do suporte"
+        },
+        {
+          "id": "criminalistica-400",
+          "number": 368,
+          "topic": "Registro por adição e por remoção de material"
+        },
+        {
+          "id": "criminalistica-405",
+          "number": 372,
+          "topic": "Ajuste físico de superfícies de fratura"
+        },
+        {
+          "id": "criminalistica-417",
+          "number": 382,
+          "topic": "Seletividade e reação cruzada demonstrada"
+        }
+      ]
+    },
+    {
+      "requirement": "Balística interna, externa e terminal",
+      "witnesses": [
+        {
+          "id": "criminalistica-427",
+          "number": 435,
+          "topic": "Componentes do cartucho e fontes de informação"
+        },
+        {
+          "id": "criminalistica-432",
+          "number": 439,
+          "topic": "Divergência de características de raiamento em condições suficientes"
+        },
+        {
+          "id": "criminalistica-435",
+          "number": 442,
+          "topic": "Exame de eficiência atual e reconstrução histórica"
+        },
+        {
+          "id": "criminalistica-440",
+          "number": 446,
+          "topic": "Percussão documentada e efetiva deflagração"
+        },
+        {
+          "id": "criminalistica-452",
+          "number": 459,
+          "topic": "Linha de visada e trajetória sob gravidade"
+        },
+        {
+          "id": "criminalistica-453",
+          "number": 460,
+          "topic": "Extrapolação local de segmento retilíneo"
+        },
+        {
+          "id": "criminalistica-462",
+          "number": 467,
+          "topic": "Quantidade de movimento e energia em dois vestígios"
+        },
+        {
+          "id": "criminalistica-472",
+          "number": 475,
+          "topic": "Incerteza angular e amplitude de região extrapolada"
+        },
+        {
+          "id": "criminalistica-477",
+          "number": 481,
+          "topic": "Deformação do projétil e condições do alvo"
+        },
+        {
+          "id": "criminalistica-480",
+          "number": 484,
+          "topic": "Cavidade transitória e configuração residual"
+        },
+        {
+          "id": "criminalistica-483",
+          "number": 486,
+          "topic": "Face do cone de fratura em vidro sob critério confirmado"
+        },
+        {
+          "id": "criminalistica-487",
+          "number": 489,
+          "topic": "Variabilidade experimental na estimativa de distância"
+        },
+        {
+          "id": "criminalistica-497",
+          "number": 497,
+          "topic": "Espessura normal e extensão de trajeto oblíquo na placa"
+        }
+      ]
+    }
+  ],
+  "correctLetterCounts": {
+    "A": 10,
+    "B": 8,
+    "C": 18,
+    "D": 16,
+    "E": 6
+  },
+  "periodicMatch": 0.2830188679245283,
+  "longCorrect": [],
+  "orderedNumericOriginalNumbers": [
+    425,
+    467,
+    478,
+    497
+  ],
+  "independentModels": {
+    "correctedCoordinates": [
+      20,
+      25
+    ],
+    "sensitivity": 0.875,
+    "specificity": 0.9,
+    "weighted": 0.046,
+    "slope": 0.09999999999999998,
+    "intercept": 1,
+    "momentum": [
+      3.2,
+      3.2
+    ],
+    "energy": [
+      640,
+      320
+    ],
+    "soundDistance": 102,
+    "spreads": [
+      0.1,
+      0.4
+    ],
+    "travel": 0.4,
+    "initialEnergy": 250,
+    "fragmentEnergy": [
+      40,
+      30
+    ],
+    "loss": 180,
+    "impulse": -1.5,
+    "length": 40
+  },
+  "offlineModules": 29,
+  "sources": {
+    "LOCAL": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/analise-e-pesquisa/pop/pops-pericia-criminal-2024-local-de-crime-vol-6-pdf.pdf/@@download/file",
+    "BALISTICA": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/analise-e-pesquisa/pop/pops-pericia-criminal-2024-balistica-forense-vol-3-pdf.pdf",
+    "VALIDACAO": "https://doi.org/10.6028/NIST.IR.8589",
+    "MARCAS": "https://nij.ojp.gov/nij-hosted-online-training-courses/firearms-examiner-training/module-09/possible-toolmarks",
+    "COMPARACAO": "https://nij.ojp.gov/nij-hosted-online-training-courses/firearms-examiner-training/module-09/afte-theory-identification",
+    "IMPACTO": "https://nij.ojp.gov/nij-hosted-online-training-courses/firearms-examiner-training/module-10/effects-firing",
+    "DISTANCIA": "https://nij.ojp.gov/nij-hosted-online-training-courses/firearms-examiner-training/module-12/distance-determination",
+    "GSR": "https://www.nist.gov/system/files/documents/2016/11/28/guidelines_for_gunshot_residue_distance_determinations.pdf",
+    "VIDRO": "https://oag.ca.gov/system/files/media/peb-09.pdf",
+    "RECUPERACAO": "https://www.in.gov/isp/labs/files/PEB-11_Firearms_07-1-25.pdf",
+    "CAVIDADE": "https://pubmed.ncbi.nlm.nih.gov/21813255/",
+    "CONTAMINACAO": "https://www.gov.uk/government/publications/crime-scene-dna-anti-contamination-guidance/contamination-controls-scene-of-crime-accessible"
+  },
+  "editorialDecisions": [
+    {
+      "id": "criminalistica-405",
+      "originalNumber": 405,
+      "number": 372,
+      "objective": "Ajuste físico de superfícies de fratura",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "A",
+      "correctText": "Uma relação de ajuste físico entre os fragmentos, além da compatibilidade de composição.",
+      "distractorReview": [
+        {
+          "text": "Apenas outra medida da cor, sem informação sobre a antiga continuidade entre os fragmentos.",
+          "reason": "Contornos recíprocos e continuidade de marca acrescentam informação geométrica."
+        },
+        {
+          "text": "Uma estimativa direta do horário da fratura a partir da composição química concordante.",
+          "reason": "Não foi demonstrado método de datação."
+        },
+        {
+          "text": "A identificação de quem rompeu a peça pela correspondência dos relevos de fratura.",
+          "reason": "Continuidade material não identifica o agente da ruptura."
+        },
+        {
+          "text": "A demonstração de que todas as peças do mesmo modelo têm as mesmas superfícies irregulares de fratura.",
+          "reason": "Compartilhar modelo não implica compartilhar fraturas acidentais."
+        }
+      ],
+      "reference": "LOCAL: confronto de fragmentos; geometria descrita no caso"
+    },
+    {
+      "id": "criminalistica-407",
+      "originalNumber": 407,
+      "number": 374,
+      "objective": "Escolha de característica com poder discriminante no conjunto conhecido",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "B",
+      "correctText": "Considerar conjuntamente índice de refração e densidade.",
+      "distractorReview": [
+        {
+          "text": "Usar somente índice de refração, que distingue B de A e de C.",
+          "reason": "A tem o mesmo índice que B."
+        },
+        {
+          "text": "Usar somente densidade, que distingue B de A e de C.",
+          "reason": "C tem a mesma densidade que B."
+        },
+        {
+          "text": "Usar apenas a quantidade de referências que compartilham alguma propriedade com B.",
+          "reason": "Contagem de semelhanças parciais não distingue as combinações."
+        },
+        {
+          "text": "Converter a coincidência de uma propriedade em origem exclusiva, antes de examinar a outra.",
+          "reason": "A coincidência parcial mantém mais de uma referência compatível."
+        }
+      ],
+      "reference": "LOCAL: comparação de materiais; modelo de propriedades fornecido"
+    },
+    {
+      "id": "criminalistica-408",
+      "originalNumber": 408,
+      "number": 375,
+      "objective": "Resultados complementares e repetição da mesma informação",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "C",
+      "correctText": "Repetição da propriedade óptica e informação química complementar não são o mesmo tipo de acréscimo probatório.",
+      "distractorReview": [
+        {
+          "text": "Cada equipamento produz necessariamente uma evidência estatisticamente independente dos demais.",
+          "reason": "Equipamentos distintos não demonstram independência dos resultados."
+        },
+        {
+          "text": "O terceiro exame deve ser desconsiderado porque usa princípio diferente do primeiro.",
+          "reason": "Princípio diferente pode fornecer informação complementar pertinente."
+        },
+        {
+          "text": "A concordância óptica repetida substitui qualquer pergunta sobre composição química.",
+          "reason": "As propriedades respondem a dimensões distintas do confronto."
+        },
+        {
+          "text": "Três resultados concordantes autorizam multiplicar quaisquer probabilidades sem avaliar dependência.",
+          "reason": "A composição probabilística exige modelo de dependência apropriado."
+        }
+      ],
+      "reference": "VALIDACAO; LOCAL: integração de exames; princípios analíticos informados"
+    },
+    {
+      "id": "criminalistica-410",
+      "originalNumber": 410,
+      "number": 377,
+      "objective": "Erro comum de origem e diferença de coordenadas",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "C",
+      "correctText": "Cancela na diferença, que permanece 5,0 mm, embora as coordenadas individuais precisem de correção.",
+      "distractorReview": [
+        {
+          "text": "Deve ser somado duas vezes, produzindo extensão corrigida de 6,6 mm.",
+          "reason": "O mesmo termo aditivo aparece nos dois valores e se cancela na subtração."
+        },
+        {
+          "text": "Deve ser subtraído duas vezes, produzindo extensão corrigida de 3,4 mm.",
+          "reason": "Corrigir ambos os extremos não equivale a reduzir a diferença em 1,6 mm."
+        },
+        {
+          "text": "Transforma a diferença em 0,8 mm, que passa a representar o tamanho da marca.",
+          "reason": "Deslocamento da origem não é a extensão entre pontos."
+        },
+        {
+          "text": "Prova que a diferença é nula, pois ambas as coordenadas compartilham um erro.",
+          "reason": "Erro comum não torna iguais coordenadas distintas."
+        }
+      ],
+      "reference": "VALIDACAO; modelo de erro aditivo comum explicitado"
+    },
+    {
+      "id": "criminalistica-412",
+      "originalNumber": 412,
+      "number": 378,
+      "objective": "Controle de campo e branco de processamento",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "D",
+      "correctText": "Investigar introdução do material na coleta ou no trajeto, avaliando também se os controles representam adequadamente o processamento.",
+      "distractorReview": [
+        {
+          "text": "Atribuir o resultado da amostra à sua origem no fato, pois o branco de laboratório negativo elimina toda contaminação anterior.",
+          "reason": "O branco de laboratório não controla etapas anteriores à sua preparação."
+        },
+        {
+          "text": "Atribuir a positividade exclusivamente à bancada do laboratório, desprezando a diferença entre os controles.",
+          "reason": "O padrão não localiza exclusivamente a bancada como fonte."
+        },
+        {
+          "text": "Subtrair numericamente a positividade do controle de campo da amostra e declarar resultado zero.",
+          "reason": "Resultados qualitativos não admitem essa correção aritmética."
+        },
+        {
+          "text": "Tratar o controle de campo como referência da pessoa investigada e atribuir a ela a contaminação.",
+          "reason": "Controle de campo não é perfil ou material de referência pessoal."
+        }
+      ],
+      "reference": "CONTAMINACAO: controles e prevenção; desenho de controles informado"
+    },
+    {
+      "id": "criminalistica-413",
+      "originalNumber": 413,
+      "number": 379,
+      "objective": "Resolução de indicação e incerteza do resultado",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "A",
+      "correctText": "As casas decimais da indicação não substituem a incerteza avaliada para o resultado.",
+      "distractorReview": [
+        {
+          "text": "A indicação com três casas garante incerteza máxima de 0,001 mm, independentemente da avaliação.",
+          "reason": "Resolução de indicação não determina sozinha a incerteza total."
+        },
+        {
+          "text": "A incerteza deve ser dividida por mil porque o visor tem três casas decimais.",
+          "reason": "Número de casas não fornece esse fator de redução."
+        },
+        {
+          "text": "O instrumento não pode exibir números com incrementos menores que a incerteza do procedimento.",
+          "reason": "Resolução fina pode coexistir com incerteza maior."
+        },
+        {
+          "text": "A maior quantidade de algarismos torna dispensáveis calibração e avaliação das condições de uso.",
+          "reason": "Algarismos exibidos não demonstram rastreabilidade ou desempenho."
+        }
+      ],
+      "reference": "VALIDACAO; metrologia do procedimento descrito"
+    },
+    {
+      "id": "criminalistica-415",
+      "originalNumber": 415,
+      "number": 381,
+      "objective": "Limites de detecção e quantificação",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "B",
+      "correctText": "Reportar a detecção, com a limitação de quantificação abaixo do limite validado.",
+      "distractorReview": [
+        {
+          "text": "Reportar exatamente 3,000 unidades com a mesma confiança dos resultados acima de 5.",
+          "reason": "A quantificação nessa faixa não foi validada."
+        },
+        {
+          "text": "Reportar ausência porque qualquer sinal abaixo de 5 é indetectável.",
+          "reason": "Confunde limite de quantificação com limite de detecção."
+        },
+        {
+          "text": "Reportar 5 unidades, arredondando o sinal até o primeiro valor quantificável.",
+          "reason": "O limite não pode substituir a concentração da amostra."
+        },
+        {
+          "text": "Reportar 1 unidade porque todo sinal detectado equivale ao limite de detecção.",
+          "reason": "Detecção acima do limite não implica igualdade a ele."
+        }
+      ],
+      "reference": "VALIDACAO; faixas de desempenho explicitadas"
+    },
+    {
+      "id": "criminalistica-417",
+      "originalNumber": 417,
+      "number": 382,
+      "objective": "Seletividade e reação cruzada demonstrada",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "D",
+      "correctText": "Resposta cruzada com Z, que limita atribuir o positivo exclusivamente à presença de X.",
+      "distractorReview": [
+        {
+          "text": "Falha de sensibilidade para X, porque o teste não detectou a amostra de X puro.",
+          "reason": "A amostra de X foi positiva."
+        },
+        {
+          "text": "Contaminação demonstrada do branco, suficiente para explicar todos os resultados.",
+          "reason": "O branco foi negativo; não há demonstração dessa contaminação."
+        },
+        {
+          "text": "Especificidade exclusiva para X, confirmada pelo positivo em Z sem X.",
+          "reason": "A resposta a Z contradiz exclusividade para X."
+        },
+        {
+          "text": "Ausência de qualquer interferência, pois um branco negativo elimina reatividade com outras substâncias.",
+          "reason": "Branco negativo não elimina a resposta cruzada observada em Z."
+        }
+      ],
+      "reference": "VALIDACAO: seletividade; controles de composição conhecida fornecidos"
+    },
+    {
+      "id": "criminalistica-418",
+      "originalNumber": 418,
+      "number": 383,
+      "objective": "Sensibilidade e especificidade em ensaio de desempenho",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "C",
+      "correctText": "Sensibilidade de 87,5% e especificidade de 90%.",
+      "distractorReview": [
+        {
+          "text": "Sensibilidade de 90% e especificidade de 87,5%.",
+          "reason": "Inverte os denominadores das duas medidas."
+        },
+        {
+          "text": "Sensibilidade de 35% e especificidade de 54%.",
+          "reason": "Usa o total de cem amostras como denominador de ambas."
+        },
+        {
+          "text": "Sensibilidade de 12,5% e especificidade de 10%.",
+          "reason": "São as taxas complementares de falha."
+        },
+        {
+          "text": "Sensibilidade de 85,4% e especificidade de 91,5%.",
+          "reason": "Usa os grupos de resultados positivos e negativos, não os estados reais definidos."
+        }
+      ],
+      "reference": "VALIDACAO; definições e dados de desempenho fornecidos"
+    },
+    {
+      "id": "criminalistica-420",
+      "originalNumber": 420,
+      "number": 385,
+      "objective": "Pontuação de busca e escala de força da evidência",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "E",
+      "correctText": "Priorizar candidatos para confronto, sem concluir que o primeiro é duas vezes mais provável como fonte.",
+      "distractorReview": [
+        {
+          "text": "Afirmar probabilidade de origem de 92%, pois o máximo da escala é 100.",
+          "reason": "O manual distingue pontuação e probabilidade."
+        },
+        {
+          "text": "Dividir 92 por 46 e obter razão de verossimilhança igual a 2.",
+          "reason": "A escala não foi calibrada como razão de verossimilhança."
+        },
+        {
+          "text": "Excluir o segundo candidato por estar abaixo da metade do máximo, mesmo sem critério de exclusão.",
+          "reason": "Não foi dado esse critério decisório."
+        },
+        {
+          "text": "Atribuir ao primeiro a origem exclusiva sem confronto, pois a diferença é de 46 pontos.",
+          "reason": "Distância na pontuação não individualiza a fonte."
+        }
+      ],
+      "reference": "VALIDACAO; escala operacional explicitada"
+    },
+    {
+      "id": "criminalistica-422",
+      "originalNumber": 422,
+      "number": 386,
+      "objective": "Repetição técnica e amostras independentes",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "C",
+      "correctText": "Um ponto amostrado, com três análises de alíquotas do mesmo extrato.",
+      "distractorReview": [
+        {
+          "text": "Três pontos amostrados, porque cada leitura instrumental equivale a nova coleta espacial.",
+          "reason": "Alíquotas do mesmo extrato não criam locais de origem distintos."
+        },
+        {
+          "text": "Três objetos examinados, porque a divisão do extrato triplica a fonte material.",
+          "reason": "Fracionamento não triplica o objeto de origem."
+        },
+        {
+          "text": "Nenhum ponto amostrado, pois repetição técnica elimina a coleta que gerou o extrato.",
+          "reason": "A coleta existiu e permanece identificável."
+        },
+        {
+          "text": "Um ponto novo a cada resultado concordante, totalizando três fontes independentes.",
+          "reason": "Concordância não transforma dependência material em independência."
+        }
+      ],
+      "reference": "VALIDACAO; desenho amostral descrito"
+    },
+    {
+      "id": "criminalistica-423",
+      "originalNumber": 423,
+      "number": 387,
+      "objective": "Interferência do suporte no sinal de revelação",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "E",
+      "correctText": "Comparar suporte e mancha por procedimento discriminante, considerando o sinal de fundo do tecido.",
+      "distractorReview": [
+        {
+          "text": "Atribuir toda área fluorescente ao material procurado, sem distinguir o fundo do suporte.",
+          "reason": "Há hipótese de emissão pelo próprio tecido."
+        },
+        {
+          "text": "Concluir ausência do material procurado apenas porque o suporte também fluoresce.",
+          "reason": "Interferência não demonstra ausência."
+        },
+        {
+          "text": "Multiplicar a intensidade visual pela área para obter identidade individual do doador.",
+          "reason": "Intensidade e área não individualizam pessoa."
+        },
+        {
+          "text": "Usar fluorescência semelhante para concluir que a mancha e o tecido têm necessariamente a mesma composição.",
+          "reason": "Emissão semelhante não implica composição idêntica."
+        }
+      ],
+      "reference": "LOCAL: revelação e seleção de exames; interferência informada"
+    },
+    {
+      "id": "criminalistica-425",
+      "originalNumber": 425,
+      "number": 389,
+      "objective": "Síntese ponderada de grupos materiais distintos",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "C",
+      "correctText": "4,6%.",
+      "distractorReview": [
+        {
+          "text": "2,0%.",
+          "reason": "Usa apenas o primeiro grupo."
+        },
+        {
+          "text": "4,0%.",
+          "reason": "É a média simples das porcentagens, que ignora as massas diferentes."
+        },
+        {
+          "text": "5,0%.",
+          "reason": "Não resulta da soma ponderada dos valores fornecidos."
+        },
+        {
+          "text": "6,0%.",
+          "reason": "Usa apenas o grupo mais pesado como substituto de todo o conjunto."
+        }
+      ],
+      "reference": "LOCAL: amostragem e interpretação de materiais; modelo de ponderação fornecido"
+    },
+    {
+      "id": "criminalistica-427",
+      "originalNumber": 427,
+      "number": 435,
+      "objective": "Componentes do cartucho e fontes de informação",
+      "area": "Balística interna",
+      "answer": "A",
+      "correctText": "A iniciação envolve a espoleta; o propelente gera gases; o projétil pode receber marcas durante a passagem pelo cano.",
+      "distractorReview": [
+        {
+          "text": "A iniciação ocorre pelo raiamento; o estojo atua como propelente; a espoleta é o elemento que percorre o cano.",
+          "reason": "Confunde componentes e funções."
+        },
+        {
+          "text": "O propelente forma apenas marcas de impacto no alvo; a espoleta fornece exclusivamente o calibre nominal.",
+          "reason": "Propelente e espoleta têm funções no disparo, não essas funções exclusivas."
+        },
+        {
+          "text": "O estojo e o projétil são o mesmo componente em fases distintas, com mudança de nome após o disparo.",
+          "reason": "São componentes distintos."
+        },
+        {
+          "text": "As marcas de cano se formam no estojo, enquanto as marcas de percussão se formam ordinariamente no projétil.",
+          "reason": "Inverte os suportes dos vestígios descritos."
+        }
+      ],
+      "reference": "BALISTICA; MARCAS; componentes e fenômenos do disparo"
+    },
+    {
+      "id": "criminalistica-428",
+      "originalNumber": 428,
+      "number": 436,
+      "objective": "Impressão e estriamento em marcas de arma",
+      "area": "Balística interna",
+      "answer": "A",
+      "correctText": "Marca impressa e marca estriada.",
+      "distractorReview": [
+        {
+          "text": "Marca estriada e marca impressa.",
+          "reason": "Inverte contato de impressão e deslizamento."
+        },
+        {
+          "text": "Duas marcas de raiamento do projétil, sem relação com contato no estojo.",
+          "reason": "Os suportes descritos são estojos, com mecanismos próprios."
+        },
+        {
+          "text": "Duas marcas de impacto no alvo, por serem posteriores à fabricação do cartucho.",
+          "reason": "As descrições não indicam interação com alvo."
+        },
+        {
+          "text": "Marca impressa e característica nominal de calibre, sem marca de contato no segundo caso.",
+          "reason": "As linhas de deslizamento são marcas de contato, não calibre nominal."
+        }
+      ],
+      "reference": "MARCAS: firing pin impressions e marcas estriadas"
+    },
+    {
+      "id": "criminalistica-430",
+      "originalNumber": 430,
+      "number": 438,
+      "objective": "Características de fabricação e marcas posteriores",
+      "area": "Balística interna",
+      "answer": "C",
+      "correctText": "As inscrições podem informar a munição, enquanto marcas de contato podem ser pertinentes ao confronto com a arma.",
+      "distractorReview": [
+        {
+          "text": "A inscrição de fábrica individualiza a arma, enquanto as marcas de contato só informam o fabricante da munição.",
+          "reason": "Inverte os alcances usuais das informações."
+        },
+        {
+          "text": "Toda marca microscópica é necessariamente anterior à inscrição, independentemente de sua formação.",
+          "reason": "Tamanho da marca não estabelece essa precedência."
+        },
+        {
+          "text": "Inscrições e marcas de contato identificam diretamente o usuário que disparou.",
+          "reason": "Nenhum desses dados, isoladamente, identifica o usuário."
+        },
+        {
+          "text": "A presença de inscrição impede que mecanismos da arma deixem outras marcas no estojo.",
+          "reason": "Os dois conjuntos podem coexistir."
+        }
+      ],
+      "reference": "BALISTICA: confronto; MARCAS: fontes de marcas em estojos"
+    },
+    {
+      "id": "criminalistica-432",
+      "originalNumber": 432,
+      "number": 439,
+      "objective": "Divergência de características de raiamento em condições suficientes",
+      "area": "Balística interna",
+      "answer": "D",
+      "correctText": "Incompatibilidade de características de classe que sustenta a exclusão dessa arma nas condições descritas.",
+      "distractorReview": [
+        {
+          "text": "Identificação da arma pelo fato de ambos os registros conterem raiamento.",
+          "reason": "Presença genérica de raiamento não supera diferenças de classe."
+        },
+        {
+          "text": "Inconclusão obrigatória porque características de classe nunca podem excluir uma arma.",
+          "reason": "Diferenças de classe confiáveis podem sustentar exclusão."
+        },
+        {
+          "text": "Compatibilidade de fonte, pois o calibre nominal prevalece sobre número e sentido das impressões.",
+          "reason": "Calibre não elimina a divergência de raiamento."
+        },
+        {
+          "text": "Prova de que o projétil foi disparado por arma de outro usuário específico.",
+          "reason": "Excluir uma arma não identifica outra nem seu usuário."
+        }
+      ],
+      "reference": "BALISTICA: características de classe; COMPARACAO: exclusão"
+    },
+    {
+      "id": "criminalistica-433",
+      "originalNumber": 433,
+      "number": 440,
+      "objective": "Marcas da face da culatra e área de confronto",
+      "area": "Balística interna",
+      "answer": "C",
+      "correctText": "A base e a superfície da espoleta dos estojos-padrão, nas áreas de contato correspondentes.",
+      "distractorReview": [
+        {
+          "text": "As impressões de raiamento nas laterais dos projéteis-padrão, sem exame dos estojos.",
+          "reason": "Raiamento e contato com face da culatra são conjuntos diferentes."
+        },
+        {
+          "text": "A ponta dos projéteis-padrão, usando danos de impacto como padrão da culatra.",
+          "reason": "Danos de impacto não são a região homóloga."
+        },
+        {
+          "text": "O corpo do cartucho ainda não utilizado, tomando inscrições de fábrica como reprodução da culatra.",
+          "reason": "Inscrições industriais não reproduzem aquele contato de disparo."
+        },
+        {
+          "text": "Somente a marca do extrator no aro, considerada necessariamente idêntica à impressão da culatra.",
+          "reason": "Extrator e culatra podem deixar marcas distintas."
+        }
+      ],
+      "reference": "MARCAS: breech face marks"
+    },
+    {
+      "id": "criminalistica-435",
+      "originalNumber": 435,
+      "number": 442,
+      "objective": "Exame de eficiência atual e reconstrução histórica",
+      "area": "Balística interna",
+      "answer": "D",
+      "correctText": "O funcionamento foi demonstrado nas condições do ensaio, sem estabelecer sozinho o estado da arma na data anterior.",
+      "distractorReview": [
+        {
+          "text": "O funcionamento atual comprova que a arma estava exatamente no mesmo estado meses antes.",
+          "reason": "Condição atual não demonstra estabilidade histórica sem dados adicionais."
+        },
+        {
+          "text": "O resultado identifica o disparo investigado como produzido por essa arma, sem confronto de vestígios.",
+          "reason": "Eficiência e atribuição de fonte são quesitos diferentes."
+        },
+        {
+          "text": "A eficiência atual exclui a possibilidade de qualquer intervenção entre o fato e a apreensão.",
+          "reason": "O ensaio não reconstitui todo o histórico de intervenções."
+        },
+        {
+          "text": "O resultado permite identificar quem utilizou a arma no fato, mesmo sem outros elementos.",
+          "reason": "Funcionamento não individualiza usuário."
+        }
+      ],
+      "reference": "BALISTICA: exame de eficiência em arma de fogo"
+    },
+    {
+      "id": "criminalistica-437",
+      "originalNumber": 437,
+      "number": 443,
+      "objective": "Substituição de cano e referência temporal do confronto",
+      "area": "Balística interna",
+      "answer": "A",
+      "correctText": "Não resolve por si a hipótese de disparo pelo conjunto que existia antes da substituição.",
+      "distractorReview": [
+        {
+          "text": "Exclui necessariamente o conjunto anterior, pois a identificação externa da arma não mudou.",
+          "reason": "O componente que produz as marcas comparadas foi substituído."
+        },
+        {
+          "text": "Identifica o conjunto anterior porque toda divergência demonstra uma troca de cano.",
+          "reason": "A troca é premissa independente; divergência não identifica a fonte anterior."
+        },
+        {
+          "text": "Pode ser convertido em concordância pela comparação apenas do número de série do corpo da arma.",
+          "reason": "Número de série não reproduz marcas do cano anterior."
+        },
+        {
+          "text": "Demonstra que o projétil é posterior à substituição, contrariando sua origem documentada.",
+          "reason": "O confronto divergente não estabelece essa cronologia."
+        }
+      ],
+      "reference": "BALISTICA: adequação dos padrões; IMPACTO: marcas de passagem pelo cano"
+    },
+    {
+      "id": "criminalistica-438",
+      "originalNumber": 438,
+      "number": 444,
+      "objective": "Compatibilidade nominal e componentes de cartuchos distintos",
+      "area": "Balística interna",
+      "answer": "C",
+      "correctText": "A designação nominal não esgota composição, construção e demais características das duas munições.",
+      "distractorReview": [
+        {
+          "text": "A designação nominal obriga igualdade de todos os componentes, de modo que qualquer diferença de resíduo prova troca de amostras.",
+          "reason": "O nome nominal não impõe igualdade integral."
+        },
+        {
+          "text": "O fabricante da arma determina sozinho a composição de toda munição que nela possa ser usada.",
+          "reason": "Arma e composição da munição não têm essa relação exclusiva."
+        },
+        {
+          "text": "O lote informa apenas a identidade do atirador e não tem relação possível com comparação de munições.",
+          "reason": "Lote é informação de produção, não identificação de usuário."
+        },
+        {
+          "text": "A diferença de projétil muda necessariamente o sentido de giro de qualquer cano, dispensando exame.",
+          "reason": "O sentido de giro é característica do raiamento, não consequência necessária da troca descrita."
+        }
+      ],
+      "reference": "BALISTICA; DISTANCIA: padrões e variáveis da munição"
+    },
+    {
+      "id": "criminalistica-440",
+      "originalNumber": 440,
+      "number": 446,
+      "objective": "Percussão documentada e efetiva deflagração",
+      "area": "Balística interna",
+      "answer": "D",
+      "correctText": "Houve contato compatível com percussão; a marca não demonstra sozinha deflagração do propelente.",
+      "distractorReview": [
+        {
+          "text": "Houve necessariamente lançamento do projétil, pois toda impressão de percutor comprova o ciclo completo.",
+          "reason": "Contato de percussão não implica deflagração bem-sucedida."
+        },
+        {
+          "text": "O cartucho nunca esteve em contato com mecanismo de arma, porque permaneceu não deflagrado.",
+          "reason": "A marca pode registrar contato mesmo sem disparo."
+        },
+        {
+          "text": "A impressão identifica a pessoa que acionou o mecanismo, independentemente de qualquer outro dado.",
+          "reason": "Marca mecânica não identifica usuário."
+        },
+        {
+          "text": "A profundidade aparente permite datar em horas a tentativa de iniciação sem método adicional.",
+          "reason": "A marca não fornece essa datação."
+        }
+      ],
+      "reference": "MARCAS: firing pin impressions; BALISTICA: eficiência de cartuchos"
+    },
+    {
+      "id": "criminalistica-442",
+      "originalNumber": 442,
+      "number": 447,
+      "objective": "Marcas por manuseio mecânico sem disparo",
+      "area": "Balística interna",
+      "answer": "D",
+      "correctText": "As estrias podem registrar extração sem constituir prova de que esse cartucho foi disparado.",
+      "distractorReview": [
+        {
+          "text": "A presença de qualquer estria prova que o propelente deflagrou.",
+          "reason": "Estrias mecânicas podem surgir sem deflagração."
+        },
+        {
+          "text": "Marcas de extração só podem ocorrer em projéteis, nunca em cartuchos ou estojos.",
+          "reason": "O suporte descrito é compatível com ação do extrator."
+        },
+        {
+          "text": "O cartucho precisa ser classificado como projétil recuperado do alvo por apresentar contato metálico.",
+          "reason": "Contato não muda a natureza do componente."
+        },
+        {
+          "text": "A marca do extrator estabelece automaticamente o horário em que o cartucho deixou a arma.",
+          "reason": "Não foi demonstrado método de datação."
+        }
+      ],
+      "reference": "MARCAS: extractor marks e chamber marks"
+    },
+    {
+      "id": "criminalistica-443",
+      "originalNumber": 443,
+      "number": 448,
+      "objective": "Inconclusão por informação insuficiente no confronto",
+      "area": "Balística interna",
+      "answer": "D",
+      "correctText": "Confronto inconclusivo quanto à fonte, com explicitação da insuficiência observada.",
+      "distractorReview": [
+        {
+          "text": "Identificação positiva porque qualquer área concordante elimina fontes alternativas.",
+          "reason": "A premissa informa insuficiência para atribuição."
+        },
+        {
+          "text": "Exclusão porque a ausência de microestrias úteis equivale a divergência de classe.",
+          "reason": "Falta de informação não é diferença demonstrada."
+        },
+        {
+          "text": "Ausência de disparo, pois marcas insuficientes só ocorrem em objetos que não passaram por cano.",
+          "reason": "Insuficiência pode decorrer de dano ou preservação parcial."
+        },
+        {
+          "text": "Identificação do fabricante como substituta automática da identificação do exemplar da arma.",
+          "reason": "Fabricante e exemplar são níveis diferentes de fonte."
+        }
+      ],
+      "reference": "BALISTICA: confronto e qualidade; COMPARACAO: categorias de conclusão"
+    },
+    {
+      "id": "criminalistica-445",
+      "originalNumber": 445,
+      "number": 450,
+      "objective": "Busca em banco balístico e confirmação da associação",
+      "area": "Balística interna",
+      "answer": "D",
+      "correctText": "Indicação de candidato para confronto e avaliação da possível associação entre ocorrências.",
+      "distractorReview": [
+        {
+          "text": "Identificação conclusiva do mesmo atirador, pois o banco compara pessoas diretamente.",
+          "reason": "O sistema compara vestígios, não identifica diretamente pessoas."
+        },
+        {
+          "text": "Prova suficiente de mesma arma sem avaliação das características e limitações da indicação.",
+          "reason": "O candidato de busca exige confronto apropriado."
+        },
+        {
+          "text": "Demonstração de que as ocorrências aconteceram no mesmo dia, por apresentarem semelhança de marcas.",
+          "reason": "Similaridade não fornece essa cronologia."
+        },
+        {
+          "text": "Exclusão de qualquer outra origem porque o algoritmo apresentou um primeiro colocado.",
+          "reason": "Ranking não elimina outras fontes."
+        }
+      ],
+      "reference": "BALISTICA: sistemas de confronto e correlação; distinção entre triagem e conclusão"
+    },
+    {
+      "id": "criminalistica-447",
+      "originalNumber": 447,
+      "number": 451,
+      "objective": "Força resultante variável no percurso interno",
+      "area": "Balística interna",
+      "answer": "D",
+      "correctText": "Aumento no primeiro trecho e manutenção no segundo.",
+      "distractorReview": [
+        {
+          "text": "Valor constante no primeiro trecho e redução no segundo.",
+          "reason": "Força positiva implica aceleração positiva; força nula não implica redução."
+        },
+        {
+          "text": "Aumento idêntico nos dois trechos, pois permanecer no cano basta para manter aceleração positiva.",
+          "reason": "A aceleração depende da força resultante."
+        },
+        {
+          "text": "Redução no primeiro trecho e aumento no segundo.",
+          "reason": "Inverte a relação entre força e variação da velocidade."
+        },
+        {
+          "text": "Valor nulo no segundo trecho, porque ausência de força significa ausência de movimento.",
+          "reason": "Força nula implica velocidade constante, não necessariamente zero."
+        }
+      ],
+      "reference": "Física: dinâmica; modelo interno delimitado"
+    },
+    {
+      "id": "criminalistica-448",
+      "originalNumber": 448,
+      "number": 452,
+      "objective": "Fenômeno observado e posição no ciclo balístico",
+      "area": "Balística interna",
+      "answer": "D",
+      "correctText": "Balística interna, externa e terminal.",
+      "distractorReview": [
+        {
+          "text": "Balística externa, interna e terminal.",
+          "reason": "Inverte interior do cano e voo."
+        },
+        {
+          "text": "Balística interna, terminal e externa.",
+          "reason": "Inverte voo e interação com alvo."
+        },
+        {
+          "text": "Balística terminal, externa e interna.",
+          "reason": "Inverte fenômenos internos e efeitos no alvo."
+        },
+        {
+          "text": "Balística externa, terminal e interna.",
+          "reason": "Desloca os três recortes de fase."
+        }
+      ],
+      "reference": "BALISTICA; classificação conceitual dos ramos"
+    },
+    {
+      "id": "criminalistica-450",
+      "originalNumber": 450,
+      "number": 454,
+      "objective": "Feição compartilhada de fabricação no confronto balístico",
+      "area": "Balística interna",
+      "answer": "A",
+      "correctText": "O detalhe compartilhado tem capacidade limitada de discriminar entre esses exemplares e exige avaliação das demais características.",
+      "distractorReview": [
+        {
+          "text": "A coincidência passa a individualizar cada exemplar ao mesmo tempo, sem contradição entre fontes.",
+          "reason": "Uma feição compartilhada não individualiza isoladamente cada fonte."
+        },
+        {
+          "text": "O compartilhamento exclui todas as armas que apresentam a feição, inclusive possíveis produtoras da marca.",
+          "reason": "Redução de discriminação não equivale a exclusão."
+        },
+        {
+          "text": "O processo industrial identifica o usuário da arma que produziu o vestígio questionado.",
+          "reason": "Produção da peça não identifica usuário."
+        },
+        {
+          "text": "A semelhança demonstra fabricação das marcas pelo perito, dispensando avaliar sua origem industrial.",
+          "reason": "Não há dado de produção artificial pelo examinador."
+        }
+      ],
+      "reference": "BALISTICA; COMPARACAO: características de classe, subclasse e individuais"
+    },
+    {
+      "id": "criminalistica-452",
+      "originalNumber": 452,
+      "number": 459,
+      "objective": "Linha de visada e trajetória sob gravidade",
+      "area": "Balística externa",
+      "answer": "C",
+      "correctText": "A trajetória pode ser curva e interceptar a linha reta sem coincidir com ela em todo o percurso.",
+      "distractorReview": [
+        {
+          "text": "A coincidência em um ponto impõe coincidência em todos os demais pontos do voo.",
+          "reason": "Interseção não implica identidade entre curva e reta."
+        },
+        {
+          "text": "A gravidade altera apenas a energia, sem modificar a forma espacial do percurso.",
+          "reason": "A aceleração gravitacional modifica a componente vertical do movimento."
+        },
+        {
+          "text": "A linha de visada se curva necessariamente na mesma proporção que a trajetória do projétil.",
+          "reason": "A linha de referência foi definida como reta."
+        },
+        {
+          "text": "O alinhamento visual de dois pontos elimina a necessidade de considerar gravidade em qualquer distância.",
+          "reason": "Alinhamento observado não remove uma força do modelo."
+        }
+      ],
+      "reference": "Física: movimento sob gravidade; referência geométrica explicitada"
+    },
+    {
+      "id": "criminalistica-453",
+      "originalNumber": 453,
+      "number": 460,
+      "objective": "Extrapolação local de segmento retilíneo",
+      "area": "Balística externa",
+      "answer": "A",
+      "correctText": "1,0 m, sem que a extrapolação identifique sozinha a posição da boca da arma.",
+      "distractorReview": [
+        {
+          "text": "0,2 m, identificando necessariamente a altura da boca da arma.",
+          "reason": "É a variação entre as duas alturas, não o intercepto; a origem não foi fixada."
+        },
+        {
+          "text": "1,2 m, porque a primeira altura medida deve ser mantida em qualquer x.",
+          "reason": "A trajetória tem inclinação não nula."
+        },
+        {
+          "text": "1,6 m, pois o valor de z aumenta quando se recua de x=2 para x=0.",
+          "reason": "O recuo diminui z segundo a inclinação dada."
+        },
+        {
+          "text": "2,0 m, obtido pela soma das duas distâncias horizontais e divisão por três.",
+          "reason": "A operação não calcula o intercepto da reta."
+        }
+      ],
+      "reference": "LOCAL: reconstrução espacial; modelo linear fornecido"
+    },
+    {
+      "id": "criminalistica-455",
+      "originalNumber": 455,
+      "number": 462,
+      "objective": "Projeção plana e informação tridimensional ausente",
+      "area": "Balística externa",
+      "answer": "A",
+      "correctText": "As cotas verticais dos pontos, em referência espacial compatível.",
+      "distractorReview": [
+        {
+          "text": "A cor do traço da planta, sem qualquer medição de altura.",
+          "reason": "Convenção de desenho não recupera coordenada ausente."
+        },
+        {
+          "text": "O número de casas decimais da distância horizontal, ainda sem cotas.",
+          "reason": "Precisão horizontal não informa o sentido vertical."
+        },
+        {
+          "text": "O nome dos cômodos atravessados, tomado como substituto da diferença de altura.",
+          "reason": "Nome de ambiente não determina cota do vestígio."
+        },
+        {
+          "text": "A ampliação da planta sem nova informação espacial.",
+          "reason": "Ampliação não cria coordenada vertical."
+        }
+      ],
+      "reference": "LOCAL: croqui e reconstrução; geometria de projeções"
+    },
+    {
+      "id": "criminalistica-457",
+      "originalNumber": 457,
+      "number": 463,
+      "objective": "Vento e modelo que inclui resistência do ar",
+      "area": "Balística externa",
+      "answer": "A",
+      "correctText": "Reconhecer que o primeiro modelo não representa esse efeito e avaliar os parâmetros aerodinâmicos pertinentes no segundo.",
+      "distractorReview": [
+        {
+          "text": "Atribuir a diferença lateral exclusivamente à gravidade, que atua horizontalmente no modelo.",
+          "reason": "A gravidade foi considerada vertical."
+        },
+        {
+          "text": "Exigir a mesma previsão lateral dos dois modelos, pois condições iniciais iguais eliminam efeitos das forças.",
+          "reason": "Forças diferentes podem produzir trajetórias diferentes."
+        },
+        {
+          "text": "Calcular o desvio multiplicando apenas velocidade do vento por massa do projétil, sem modelo de interação.",
+          "reason": "Essa operação não define deslocamento nem contempla a interação."
+        },
+        {
+          "text": "Usar o fato de haver vento para fixar um desvio exato, independentemente de duração e condições do voo.",
+          "reason": "Presença de vento não fornece sozinha um valor quantitativo."
+        }
+      ],
+      "reference": "Física: forças e movimento; comparação de modelos explicitada"
+    },
+    {
+      "id": "criminalistica-458",
+      "originalNumber": 458,
+      "number": 464,
+      "objective": "Convenções angulares na descrição de trajetória",
+      "area": "Balística externa",
+      "answer": "E",
+      "correctText": "60° com a normal.",
+      "distractorReview": [
+        {
+          "text": "30° com a normal.",
+          "reason": "Mantém o número e troca a referência sem conversão."
+        },
+        {
+          "text": "90° com a normal.",
+          "reason": "Isso representaria segmento paralelo ao plano."
+        },
+        {
+          "text": "120° como ângulo agudo com a normal.",
+          "reason": "Além de não ser agudo, não é o complemento solicitado."
+        },
+        {
+          "text": "0° com a normal.",
+          "reason": "Isso representaria segmento perpendicular ao plano."
+        }
+      ],
+      "reference": "Geometria: referências angulares de trajetória"
+    },
+    {
+      "id": "criminalistica-460",
+      "originalNumber": 460,
+      "number": 466,
+      "objective": "Curvatura e aceleração no ponto mais alto do voo",
+      "area": "Balística externa",
+      "answer": "B",
+      "correctText": "Componente vertical da velocidade nula e aceleração gravitacional ainda dirigida para baixo.",
+      "distractorReview": [
+        {
+          "text": "Velocidade e aceleração integralmente nulas, com suspensão temporária do movimento.",
+          "reason": "A componente horizontal e a aceleração não desaparecem."
+        },
+        {
+          "text": "Componente vertical máxima para cima e aceleração nula.",
+          "reason": "No ponto mais alto, a componente vertical é zero."
+        },
+        {
+          "text": "Componente horizontal nula e aceleração horizontal máxima.",
+          "reason": "O modelo só considera aceleração vertical."
+        },
+        {
+          "text": "Aceleração para cima, porque o projétil ainda ocupa sua maior altura.",
+          "reason": "Altura máxima não inverte o sentido da gravidade."
+        }
+      ],
+      "reference": "Física: voo idealizado sob gravidade"
+    },
+    {
+      "id": "criminalistica-462",
+      "originalNumber": 462,
+      "number": 467,
+      "objective": "Quantidade de movimento e energia em dois vestígios",
+      "area": "Balística externa",
+      "answer": "D",
+      "correctText": "A e B têm a mesma quantidade de movimento; A tem o dobro da energia cinética de B.",
+      "distractorReview": [
+        {
+          "text": "A e B têm a mesma energia e a mesma quantidade de movimento.",
+          "reason": "A energia depende do quadrado da velocidade."
+        },
+        {
+          "text": "A tem metade da quantidade de movimento de B e a mesma energia.",
+          "reason": "Os produtos mv são iguais, mas as energias não."
+        },
+        {
+          "text": "B tem o dobro da energia de A porque possui o dobro da massa.",
+          "reason": "A diferença de velocidade também deve ser considerada."
+        },
+        {
+          "text": "A tem o dobro de ambas as grandezas de B.",
+          "reason": "A quantidade de movimento é igual para os dois."
+        }
+      ],
+      "reference": "Física: quantidade de movimento e energia; modelo comparativo"
+    },
+    {
+      "id": "criminalistica-463",
+      "originalNumber": 463,
+      "number": 468,
+      "objective": "Papel da massa no modelo sem arrasto",
+      "area": "Balística externa",
+      "answer": "D",
+      "correctText": "As trajetórias coincidem nesse modelo, embora as massas e energias possam ser diferentes.",
+      "distractorReview": [
+        {
+          "text": "O mais pesado tem necessariamente maior aceleração gravitacional nesse mesmo campo.",
+          "reason": "No modelo, a aceleração gravitacional não depende da massa."
+        },
+        {
+          "text": "O mais leve fica sem ação gravitacional por ter menor quantidade de movimento.",
+          "reason": "Quantidade de movimento não elimina o peso."
+        },
+        {
+          "text": "A igualdade de velocidade inicial exige igualdade de energia cinética apesar das massas diferentes.",
+          "reason": "Com velocidade igual, a energia depende da massa."
+        },
+        {
+          "text": "A massa maior produz desvio lateral mesmo sem força lateral no modelo.",
+          "reason": "Não foi incluída força que produza esse desvio."
+        }
+      ],
+      "reference": "Física: modelo gravitacional delimitado"
+    },
+    {
+      "id": "criminalistica-465",
+      "originalNumber": 465,
+      "number": 470,
+      "objective": "Descontinuidade de trajetória após interação com obstáculo",
+      "area": "Balística externa",
+      "answer": "C",
+      "correctText": "Prolongar o segmento posterior através da superfície como se não tivesse havido mudança de direção.",
+      "distractorReview": [
+        {
+          "text": "Separar os segmentos anterior e posterior na representação da reconstrução.",
+          "reason": "Essa separação corresponde à interação descrita."
+        },
+        {
+          "text": "Examinar a geometria e os vestígios no ponto de mudança.",
+          "reason": "São dados pertinentes à reconstrução."
+        },
+        {
+          "text": "Distinguir os pontos efetivamente medidos das posições apenas inferidas.",
+          "reason": "Isso torna o alcance da reconstrução verificável."
+        },
+        {
+          "text": "Avaliar percursos anteriores compatíveis com a interação demonstrada.",
+          "reason": "É um objetivo adequado, sem ignorar a mudança de direção."
+        }
+      ],
+      "reference": "LOCAL: reconstrução; interação e geometria dadas"
+    },
+    {
+      "id": "criminalistica-467",
+      "originalNumber": 467,
+      "number": 471,
+      "objective": "Atraso de propagação sonora em registro sincronizado",
+      "area": "Balística externa",
+      "answer": "C",
+      "correctText": "102 m.",
+      "distractorReview": [
+        {
+          "text": "1,02 m.",
+          "reason": "Introduz fator de cem na conversão do tempo."
+        },
+        {
+          "text": "34 m.",
+          "reason": "Equivale a usar 0,10 s, não os 0,30 s dados."
+        },
+        {
+          "text": "113,3 m.",
+          "reason": "A operação 34/0,30 não corresponde a velocidade vezes tempo."
+        },
+        {
+          "text": "1.133,3 m.",
+          "reason": "Divide velocidade pelo tempo em vez de multiplicar."
+        }
+      ],
+      "reference": "Física: propagação e sincronização; modelo audiovisual delimitado"
+    },
+    {
+      "id": "criminalistica-468",
+      "originalNumber": 468,
+      "number": 472,
+      "objective": "Movimento de rotação e movimento do centro de massa",
+      "area": "Balística externa",
+      "answer": "C",
+      "correctText": "Trajetória do centro de massa e orientação do eixo são descrições distintas, que não precisam coincidir a cada instante.",
+      "distractorReview": [
+        {
+          "text": "O eixo longitudinal é necessariamente a própria linha de trajetória em todos os instantes.",
+          "reason": "A orientação pode diferir da direção do movimento."
+        },
+        {
+          "text": "A presença de rotação prova que o centro de massa permanece imóvel.",
+          "reason": "Rotação e translação podem coexistir."
+        },
+        {
+          "text": "A orientação do eixo, isoladamente, fornece a identidade da arma e do usuário.",
+          "reason": "Orientação no voo não individualiza fonte e usuário."
+        },
+        {
+          "text": "A representação do centro de massa elimina a necessidade de informar hipóteses do modelo.",
+          "reason": "Toda reconstrução depende de dados e hipóteses pertinentes."
+        }
+      ],
+      "reference": "Física: translação e orientação; variáveis do modelo explicitadas"
+    },
+    {
+      "id": "criminalistica-470",
+      "originalNumber": 470,
+      "number": 474,
+      "objective": "Sentido demonstrado e posição de origem não determinada",
+      "area": "Balística externa",
+      "answer": "B",
+      "correctText": "Definir o sentido do segmento estudado, mantendo em aberto a posição exata de origem ao longo das possibilidades compatíveis.",
+      "distractorReview": [
+        {
+          "text": "Localizar a boca da arma no primeiro ponto perfurado, pois ele é o primeiro ponto medido.",
+          "reason": "Primeiro vestígio medido não é necessariamente ponto de emissão."
+        },
+        {
+          "text": "Determinar a identidade do atirador pela orientação do segmento.",
+          "reason": "Orientação não individualiza pessoa."
+        },
+        {
+          "text": "Fixar a distância de disparo pelo simples fato de haver duas perfurações alinhadas.",
+          "reason": "Alinhamento e sentido não fornecem sozinhos a distância de origem."
+        },
+        {
+          "text": "Afirmar que o trajeto anterior inteiro foi retilíneo, mesmo sem informação sobre obstáculos.",
+          "reason": "O modelo foi delimitado ao trecho estudado."
+        }
+      ],
+      "reference": "LOCAL: trajetória e limites da reconstrução"
+    },
+    {
+      "id": "criminalistica-472",
+      "originalNumber": 472,
+      "number": 475,
+      "objective": "Incerteza angular e amplitude de região extrapolada",
+      "area": "Balística externa",
+      "answer": "E",
+      "correctText": "0,10 m e 0,40 m, respectivamente.",
+      "distractorReview": [
+        {
+          "text": "0,10 m e 0,10 m, porque o limite angular é o mesmo.",
+          "reason": "Mesmo ângulo produz afastamento linear maior a distância maior."
+        },
+        {
+          "text": "0,40 m e 0,10 m, respectivamente.",
+          "reason": "Inverte os resultados das duas distâncias."
+        },
+        {
+          "text": "5,02 m e 20,02 m, respectivamente.",
+          "reason": "Soma grandezas sem aplicar a relação fornecida."
+        },
+        {
+          "text": "0,02 m e 0,02 m, usando a tangente diretamente como comprimento.",
+          "reason": "Tangente é adimensional e precisa ser multiplicada por L."
+        }
+      ],
+      "reference": "Geometria: propagação espacial do limite angular; modelo dado"
+    },
+    {
+      "id": "criminalistica-473",
+      "originalNumber": 473,
+      "number": 476,
+      "objective": "Balanço de energia com trabalho dissipativo",
+      "area": "Balística externa",
+      "answer": "A",
+      "correctText": "A energia cinética final é menor, porque a variação de energia potencial gravitacional é nula e há trabalho dissipativo.",
+      "distractorReview": [
+        {
+          "text": "As energias são iguais porque alturas iguais eliminam qualquer efeito de resistência do ar.",
+          "reason": "Altura igual elimina variação potencial, não dissipação."
+        },
+        {
+          "text": "A energia final é maior porque o trabalho negativo se soma como ganho ao projétil.",
+          "reason": "Trabalho negativo reduz a energia mecânica."
+        },
+        {
+          "text": "A energia final é necessariamente zero, independentemente do valor do trabalho dissipativo.",
+          "reason": "Trabalho negativo não implica parada completa."
+        },
+        {
+          "text": "A diferença entre energias é dada apenas pela diferença de massa, que não varia no caso.",
+          "reason": "Massa constante não impede perda de energia por força dissipativa."
+        }
+      ],
+      "reference": "Física: teorema trabalho–energia; modelo delimitado"
+    },
+    {
+      "id": "criminalistica-475",
+      "originalNumber": 475,
+      "number": 478,
+      "objective": "Velocidade média e velocidade num ponto",
+      "area": "Balística externa",
+      "answer": "C",
+      "correctText": "A velocidade média: o tempo é 0,40 s.",
+      "distractorReview": [
+        {
+          "text": "A velocidade pontual como constante: o tempo é necessariamente 0,30 s.",
+          "reason": "Uma velocidade pontual não substitui a média informada."
+        },
+        {
+          "text": "A soma das duas velocidades: o tempo é aproximadamente 0,17 s.",
+          "reason": "Somar média e valor pontual não produz grandeza pertinente."
+        },
+        {
+          "text": "A diferença entre as velocidades: o tempo é 1,20 s.",
+          "reason": "A diferença de velocidades não é a velocidade média do percurso."
+        },
+        {
+          "text": "O produto entre percurso e velocidade média: o tempo é 36.000 s.",
+          "reason": "A relação dimensional correta é distância dividida por velocidade."
+        }
+      ],
+      "reference": "Física: velocidade média e tempo de voo; dados do modelo"
+    },
+    {
+      "id": "criminalistica-477",
+      "originalNumber": 477,
+      "number": 481,
+      "objective": "Deformação do projétil e condições do alvo",
+      "area": "Balística terminal",
+      "answer": "E",
+      "correctText": "Considerar as propriedades dos alvos e as condições de interação antes de atribuir a diferença a maior velocidade.",
+      "distractorReview": [
+        {
+          "text": "Ordenar diretamente as velocidades pela deformação, independentemente dos materiais atingidos.",
+          "reason": "A deformação depende também das condições e propriedades da interação."
+        },
+        {
+          "text": "Tratar toda diferença de deformação como prova de calibres nominais diferentes.",
+          "reason": "Mesmo calibre e construção podem apresentar deformações distintas."
+        },
+        {
+          "text": "Usar apenas a massa final para reconstituir a forma original, sem avaliar eventual perda de fragmentos.",
+          "reason": "Massa final não restitui sozinha forma nem perdas."
+        },
+        {
+          "text": "Atribuir o projétil mais deformado a um usuário específico por sua aparência final.",
+          "reason": "Deformação não identifica usuário."
+        }
+      ],
+      "reference": "IMPACTO: danos e limitações do projétil recuperado"
+    },
+    {
+      "id": "criminalistica-478",
+      "originalNumber": 478,
+      "number": 482,
+      "objective": "Balanço de energia com fragmentação conhecida",
+      "area": "Balística terminal",
+      "answer": "C",
+      "correctText": "180 J.",
+      "distractorReview": [
+        {
+          "text": "40 J.",
+          "reason": "É a energia final do fragmento de 2 g, não a redução total."
+        },
+        {
+          "text": "70 J.",
+          "reason": "É a soma das energias finais."
+        },
+        {
+          "text": "210 J.",
+          "reason": "Desconta apenas a energia de um dos fragmentos."
+        },
+        {
+          "text": "250 J.",
+          "reason": "É a energia inicial, sem descontar os fragmentos que saíram."
+        }
+      ],
+      "reference": "Física: balanço de energia e fragmentação; modelo delimitado"
+    },
+    {
+      "id": "criminalistica-480",
+      "originalNumber": 480,
+      "number": 484,
+      "objective": "Cavidade transitória e configuração residual",
+      "area": "Balística terminal",
+      "answer": "D",
+      "correctText": "A expansão transitória e o trajeto residual representam estados diferentes da interação com o alvo.",
+      "distractorReview": [
+        {
+          "text": "A dimensão máxima da expansão é necessariamente a largura do trajeto residual após a retração.",
+          "reason": "A retração descrita distingue as duas configurações."
+        },
+        {
+          "text": "A imagem final permite observar diretamente toda a evolução temporal que não foi registrada.",
+          "reason": "Configuração final não reproduz toda a sequência."
+        },
+        {
+          "text": "A cavidade transitória demonstra que nenhum material foi deformado durante a passagem.",
+          "reason": "A expansão é justamente uma resposta dinâmica do alvo."
+        },
+        {
+          "text": "O trajeto residual determina, sem modelo adicional, a extensão exata de lesão em qualquer tecido humano.",
+          "reason": "Um alvo de ensaio não permite essa extrapolação universal."
+        }
+      ],
+      "reference": "CAVIDADE: estudo experimental; estados observados fornecidos no caso"
+    },
+    {
+      "id": "criminalistica-482",
+      "originalNumber": 482,
+      "number": 485,
+      "objective": "Diâmetro do orifício e resposta do suporte",
+      "area": "Balística terminal",
+      "answer": "C",
+      "correctText": "A resposta mecânica dos suportes pode modificar o diâmetro final em relação ao projétil.",
+      "distractorReview": [
+        {
+          "text": "O menor orifício corresponde obrigatoriamente ao menor calibre, sem considerar retração.",
+          "reason": "O suporte elástico pode reduzir a abertura remanescente."
+        },
+        {
+          "text": "O maior orifício mede necessariamente o diâmetro original do projétil, mesmo com perda de material.",
+          "reason": "Fragmentação do suporte pode ampliar a abertura."
+        },
+        {
+          "text": "Dois diâmetros finais diferentes demonstram necessariamente duas armas de calibres distintos.",
+          "reason": "Os materiais têm respostas diferentes."
+        },
+        {
+          "text": "A espessura visual da borda substitui todo exame de projétil ou resíduo na identificação do calibre.",
+          "reason": "Uma feição isolada não fornece essa substituição."
+        }
+      ],
+      "reference": "LOCAL; IMPACTO: interação projétil–alvo; respostas dos suportes informadas"
+    },
+    {
+      "id": "criminalistica-483",
+      "originalNumber": 483,
+      "number": 486,
+      "objective": "Face do cone de fratura em vidro sob critério confirmado",
+      "area": "Balística terminal",
+      "answer": "B",
+      "correctText": "De A para B.",
+      "distractorReview": [
+        {
+          "text": "De B para A.",
+          "reason": "Inverte entrada e saída segundo o critério confirmado."
+        },
+        {
+          "text": "Paralelo à placa, sem passagem entre as faces.",
+          "reason": "Contraria a perfuração através da placa descrita."
+        },
+        {
+          "text": "Nos dois sentidos simultaneamente, porque o cone é um volume tridimensional.",
+          "reason": "A geometria tridimensional não implica dois sentidos do mesmo percurso."
+        },
+        {
+          "text": "Um sentido indeterminável mesmo aceitando integralmente o critério e a orientação fornecidos.",
+          "reason": "As premissas permitem distinguir as faces nesse caso."
+        }
+      ],
+      "reference": "VIDRO: direção de impacto; critério de fratura confirmado no caso"
+    },
+    {
+      "id": "criminalistica-485",
+      "originalNumber": 485,
+      "number": 488,
+      "objective": "Depósito de passagem do projétil e distância de disparo",
+      "area": "Balística terminal",
+      "answer": "B",
+      "correctText": "Pode apoiar a interpretação de passagem do projétil, sem fornecer uma distância de disparo.",
+      "distractorReview": [
+        {
+          "text": "Determina disparo encostado porque qualquer depósito metálico implica contato da boca da arma.",
+          "reason": "Depósito de passagem não exige esse contato."
+        },
+        {
+          "text": "Fornece distância exata pela simples presença de cobre, sem padrões comparativos.",
+          "reason": "Presença não estabelece uma escala de distância."
+        },
+        {
+          "text": "Exclui a passagem de projétil, pois cobre só pode vir de resíduos de espoleta.",
+          "reason": "O cenário demonstra depósito compatível com o projétil."
+        },
+        {
+          "text": "Individualiza a arma pelo elemento cobre, mesmo sem confronto de marcas ou referências.",
+          "reason": "Composição compartilhada não individualiza a arma."
+        }
+      ],
+      "reference": "DISTANCIA; GSR: bullet wipe e alcance da determinação de distância"
+    },
+    {
+      "id": "criminalistica-487",
+      "originalNumber": 487,
+      "number": 489,
+      "objective": "Variabilidade experimental na estimativa de distância",
+      "area": "Balística terminal",
+      "answer": "C",
+      "correctText": "As duas distâncias permanecem compatíveis nesse confronto; não há discriminação entre elas pelos dados fornecidos.",
+      "distractorReview": [
+        {
+          "text": "A distância é exatamente 50 cm porque é a média das duas distâncias testadas.",
+          "reason": "A média não se torna estimativa exata pela sobreposição."
+        },
+        {
+          "text": "A distância é 40 cm porque sempre prevalece o ensaio mais próximo.",
+          "reason": "Não existe esse critério de escolha informado."
+        },
+        {
+          "text": "A distância é 60 cm porque sempre prevalece o ensaio mais distante.",
+          "reason": "O limite mais distante não se torna o valor exato do evento."
+        },
+        {
+          "text": "O padrão questionado precisa ter sido formado por dois disparos, um em cada distância.",
+          "reason": "Compatibilidade com dois padrões não demonstra dois eventos."
+        }
+      ],
+      "reference": "DISTANCIA; GSR: reprodução, comparação e variabilidade"
+    },
+    {
+      "id": "criminalistica-488",
+      "originalNumber": 488,
+      "number": 490,
+      "objective": "Fragmentos de um projétil e contagem de disparos",
+      "area": "Balística terminal",
+      "answer": "D",
+      "correctText": "Os três fragmentos não demonstram três disparos; o conjunto examinado corresponde a um projétil.",
+      "distractorReview": [
+        {
+          "text": "O número de disparos é exatamente três porque cada fragmento é uma unidade recuperada.",
+          "reason": "Fragmentos não equivalem a projéteis independentes."
+        },
+        {
+          "text": "O evento inteiro teve exatamente um disparo, pois um projétil foi reconstruído.",
+          "reason": "O conjunto não exclui disparos que não produziram material recuperado."
+        },
+        {
+          "text": "O ajuste físico informa necessariamente três armas diferentes com a mesma composição.",
+          "reason": "Continuidade de um projétil não demonstra pluralidade de armas."
+        },
+        {
+          "text": "A fragmentação permite identificar o usuário sem qualquer dado pessoal ou contextual.",
+          "reason": "Fragmentação não individualiza quem disparou."
+        }
+      ],
+      "reference": "IMPACTO; LOCAL: fragmentação, ajuste e contagem de vestígios"
+    },
+    {
+      "id": "criminalistica-490",
+      "originalNumber": 490,
+      "number": 492,
+      "objective": "Transferência de material de alvo intermediário",
+      "area": "Balística terminal",
+      "answer": "C",
+      "correctText": "Caracterizar os depósitos e confrontá-los com referências dos dois suportes, preservando sua localização no projétil.",
+      "distractorReview": [
+        {
+          "text": "Atribuir todos os depósitos ao último alvo, pois materiais anteriores não podem permanecer aderidos.",
+          "reason": "Pode haver transporte de material de interação anterior."
+        },
+        {
+          "text": "Atribuir todos os depósitos à composição original do projétil, sem examinar material dos alvos.",
+          "reason": "Depósitos podem provir de suportes atingidos."
+        },
+        {
+          "text": "Misturar os depósitos antes de registrar sua distribuição e atribuir a mistura a cada ponto da superfície.",
+          "reason": "Isso perde localização e cria atribuições espaciais indevidas."
+        },
+        {
+          "text": "Usar apenas a cor dominante para estabelecer ordem e origem exclusiva das duas partículas.",
+          "reason": "Cor isolada não resolve composição, origem e sequência."
+        }
+      ],
+      "reference": "IMPACTO: depósitos e dano em projétil; LOCAL: confronto de materiais"
+    },
+    {
+      "id": "criminalistica-492",
+      "originalNumber": 492,
+      "number": 493,
+      "objective": "Simulante e validade da extrapolação para alvo real",
+      "area": "Balística terminal",
+      "answer": "C",
+      "correctText": "A validade da representação do alvo e das condições relevantes, não apenas a repetibilidade dos ensaios no bloco.",
+      "distractorReview": [
+        {
+          "text": "A repetibilidade no bloco demonstra automaticamente equivalência com qualquer estrutura real.",
+          "reason": "Consistência interna não prova validade de toda extrapolação."
+        },
+        {
+          "text": "A transparência do bloco garante igualdade de composição com qualquer tecido real.",
+          "reason": "Propriedade óptica não demonstra equivalência material."
+        },
+        {
+          "text": "A maior profundidade no bloco identifica necessariamente maior dano em toda região anatômica.",
+          "reason": "Resposta e consequências dependem do alvo e do contexto."
+        },
+        {
+          "text": "A ausência de estruturas heterogêneas no bloco elimina a necessidade de considerá-las no alvo real.",
+          "reason": "Limitação do modelo não elimina características do fenômeno representado."
+        }
+      ],
+      "reference": "VALIDACAO; CAVIDADE: modelo experimental e limitações de extrapolação"
+    },
+    {
+      "id": "criminalistica-493",
+      "originalNumber": 493,
+      "number": 494,
+      "objective": "Localização prévia de projéteis e recuperação documentada",
+      "area": "Balística terminal",
+      "answer": "D",
+      "correctText": "Registrar localização e identificação nas imagens e manter a correspondência individual durante a recuperação.",
+      "distractorReview": [
+        {
+          "text": "Reunir todos os fragmentos num recipiente antes de registrar de qual posição cada um veio.",
+          "reason": "Perde a correspondência espacial e individual."
+        },
+        {
+          "text": "Atribuir posições pela ordem em que os fragmentos chegarem ao laboratório, sem registro do ato de recuperação.",
+          "reason": "Ordem de chegada não reconstrói localização original."
+        },
+        {
+          "text": "Tratar toda imagem radiopaca como projétil completo e dispensar exame do material recuperado.",
+          "reason": "Fragmentos e outros materiais podem exigir caracterização."
+        },
+        {
+          "text": "Descartar as imagens após a recuperação, pois presença física do metal substitui sua localização anterior.",
+          "reason": "O item recuperado não conserva sozinho a posição no alvo."
+        }
+      ],
+      "reference": "RECUPERACAO: localização e preservação; LOCAL: documentação"
+    },
+    {
+      "id": "criminalistica-495",
+      "originalNumber": 495,
+      "number": 496,
+      "objective": "Impulso e variação de quantidade de movimento no impacto",
+      "area": "Balística terminal",
+      "answer": "E",
+      "correctText": "−1,5 N·s, oposto ao sentido positivo adotado.",
+      "distractorReview": [
+        {
+          "text": "+1,5 N·s, no mesmo sentido da velocidade inicial.",
+          "reason": "Inverte o sinal da variação de quantidade de movimento."
+        },
+        {
+          "text": "−1.500 N·s, obtido sem converter gramas para quilogramas.",
+          "reason": "A conversão de massa para SI é necessária."
+        },
+        {
+          "text": "−1,5 J, pois impulso e energia têm a mesma unidade.",
+          "reason": "Impulso é medido em N·s, não em joules."
+        },
+        {
+          "text": "0 N·s, porque a massa permaneceu constante.",
+          "reason": "Velocidade variável produz variação de quantidade de movimento com massa constante."
+        }
+      ],
+      "reference": "Física: impulso e quantidade de movimento; modelo unidimensional"
+    },
+    {
+      "id": "criminalistica-497",
+      "originalNumber": 497,
+      "number": 497,
+      "objective": "Espessura normal e extensão de trajeto oblíquo na placa",
+      "area": "Balística terminal",
+      "answer": "D",
+      "correctText": "40 mm.",
+      "distractorReview": [
+        {
+          "text": "10 mm.",
+          "reason": "Multiplica a espessura pelo cosseno em vez de dividir."
+        },
+        {
+          "text": "20 mm.",
+          "reason": "Ignora a obliquidade do percurso."
+        },
+        {
+          "text": "23,1 mm.",
+          "reason": "Usa aproximadamente o cosseno de 30°, trocando a referência angular."
+        },
+        {
+          "text": "80 mm.",
+          "reason": "Aplica um fator extra de dois sem base geométrica."
+        }
+      ],
+      "reference": "Geometria: percurso oblíquo em placa; premissas explicitadas"
+    },
+    {
+      "id": "criminalistica-498",
+      "originalNumber": 498,
+      "number": 498,
+      "objective": "Barreira entre disparo e suporte pesquisado",
+      "area": "Balística terminal",
+      "answer": "B",
+      "correctText": "O possível efeito de interposição e retenção de resíduos pela camada externa.",
+      "distractorReview": [
+        {
+          "text": "O negativo interno como prova de longa distância, independentemente da camada externa.",
+          "reason": "A barreira pode afetar deposição no suporte interno."
+        },
+        {
+          "text": "A transferência automática de todo resíduo externo ao tecido interno, mesmo sem detecção.",
+          "reason": "Não há essa equivalência necessária entre camadas."
+        },
+        {
+          "text": "A ausência interna como demonstração de que o projétil não atravessou a camada externa.",
+          "reason": "O percurso foi estabelecido; negativo de resíduo não o invalida por si."
+        },
+        {
+          "text": "A presença externa como medida exata da distância sem padrões comparativos pertinentes.",
+          "reason": "Depósito exige interpretação e comparação apropriadas."
+        }
+      ],
+      "reference": "DISTANCIA; GSR: interposição de objetos e limites da ausência de resíduos"
+    },
+    {
+      "id": "criminalistica-500",
+      "originalNumber": 500,
+      "number": 500,
+      "objective": "Sobreposição de perfurações e unidade de evento",
+      "area": "Balística terminal",
+      "answer": "B",
+      "correctText": "A abertura final única não invalida os dois impactos documentados; a sobreposição limita a contagem pelo dano remanescente.",
+      "distractorReview": [
+        {
+          "text": "Um único orifício final demonstra necessariamente um único impacto, tornando falso o registro por simples contagem.",
+          "reason": "Sobreposição e perda de bordas podem unir danos."
+        },
+        {
+          "text": "Cada borda irregular deve ser contada como terceiro impacto, mesmo sem demonstração de mecanismo.",
+          "reason": "Irregularidades não correspondem automaticamente a eventos adicionais."
+        },
+        {
+          "text": "Os dois impactos provam duas armas distintas, independentemente de confronto.",
+          "reason": "Pluralidade de impactos não fixa pluralidade de armas."
+        },
+        {
+          "text": "O registro dispensa qualquer relação espacial com a placa porque autenticidade e correspondência são a mesma questão.",
+          "reason": "Autenticidade não elimina a necessidade de vincular registro e objeto."
+        }
+      ],
+      "reference": "LOCAL: integração temporal e espacial; IMPACTO: dano remanescente"
+    }
+  ],
+  "limits": [
+    "Structural tests and absence of literal duplicates are not a guarantee of scientific validity or absence of conceptual overlap.",
+    "Closure integrates per-batch reviews; it is not a new individual scientific/legal certification of all 192 preserved questions.",
+    "Application functions are tested separately in an isolated DOM adapter; no interactive browser layout test."
+  ]
+}

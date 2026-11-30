@@ -1,16 +1,16 @@
-import { questionBank } from "./questions.js?v=262";
+import { questionBank } from "./questions.js?v=263";
 import { progressKey, progressRecord } from "./progress-identity.js?v=1";
 
 const STORAGE_KEY = "caderno330-progress-v1";
 const FOCUS_KEY = "caderno330-focus-mode";
 const SIMULATION_STORAGE_KEY = "caderno330-simulations-v1";
-const recommendedOrder = ["portugues", "matematica", "direito-constitucional", "direito-administrativo", "farmacia"];
+const recommendedOrder = ["portugues", "ingles", "matematica", "direito-constitucional", "direito-administrativo", "direito-penal", "direito-processual-penal", "medicina-legal", "criminalistica", "farmacia"];
 const ids = ["subject-filter","topic-filter","order-filter","question-number","setup-message","start-study","open-simulator","simulador","back-from-simulator","simulator-config","sim-total","sim-subjects","sim-message","start-simulation","simulation-results","simulation-summary","simulation-subject-results","simulation-topic-results","save-simulation","review-simulation-errors","new-simulation","simulation-history-list","answered-count","answered-total","correct-count","wrong-count","accuracy-rate","progress-fill","progress-subject-filter","reset-progress","reset-dialog","estudo","back-home","session-position","session-label","question-strip","question-subject","question-display-number","question-topic","question-stem","alternatives","confirm-answer","answer-hint","feedback","feedback-result","feedback-explanation","correct-answer","feedback-topic","previous-question","next-question","focus-toggle","total-count"];
 const els = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
 let progress = loadJson(STORAGE_KEY, {});
 let savedSimulations = loadJson(SIMULATION_STORAGE_KEY, []);
 let session = [], cursor = 0, selectedAnswer = null, revealed = false, studyMode = "practice", simulation = null;
-let simulatorOrder = recommendedOrder.filter(id => questionBank.subjects.some(subject => subject.id === id));
+let simulatorOrder = [...new Set([...recommendedOrder, ...orderedSubjects().map(subject => subject.id)])].filter(id => questionBank.subjects.some(subject => subject.id === id));
 let simulatorSettings = Object.fromEntries(questionBank.subjects.map(subject => [subject.id, { enabled: false, count: 0, topics: [] }]));
 
 function loadJson(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; } }

@@ -1,0 +1,205 @@
+MATEMÁTICA — AUDITORIA, LOTE 2 EXECUTADO
+Data: 30/11/2026 | Base de comparação: commit 120deb8
+
+ESCOPO
+Reescritas as 30 posições previamente aprovadas:
+35, 44, 46, 50, 313, 323, 328, 334, 350, 518,
+565, 609, 636, 638, 646, 754, 764, 767, 772, 785,
+827, 830, 846, 908, 909, 923, 928, 946, 950, 954.
+
+Nenhuma posição foi acrescentada ao lote. Os assuntos, áreas, IDs e números
+foram preservados. O banco mantém 1.000 questões de Matemática e 5.250 no total.
+As alternativas e o gabarito foram atualizados junto com cada enunciado.
+
+MUDANÇA EDITORIAL
+Os itens deixaram de pedir quase exclusivamente substituição imediata em
+fórmula ou reconhecimento isolado. O lote passa a exigir, conforme o assunto,
+escolha de modelo, combinação de restrições, análise de domínio, identificação
+de condições necessárias/suficientes ou interpretação do resultado obtido.
+O critério foi a exigência de raciocínio, não o tamanho do enunciado.
+Permanece variação de dificuldade entre os itens; não se pretende uniformidade.
+
+RESOLUÇÕES E CONFERÊNCIA DOS DISTRATORES
+
+35 — Comissões: 15. Das 3×C(4,2)=18 comissões, retiram-se as três com Ana e
+     Bruno juntos. Conferência independente por enumeração de todos os subconjuntos
+     de três servidores. As alternativas exploram contagem sem impedimento,
+     eliminação excessiva e confusão entre escolha e ordenação.
+
+44 — Trapézio: 76 m². A altura é 8, obtida com projeção horizontal 6 e lado 10.
+     O segmento a meia altura mede 16. A região inferior tem área 76; a superior,
+     52; a total, 128. Validação independente pela fórmula do polígono com vértices
+     (0,0),(22,0),(19,4),(3,4). Distratores distinguem a região pedida de outras áreas
+     e o uso incorreto de base ou altura.
+
+46 — Cilindro: (6.000π−1.000) L. Conservação da água inicial, acréscimo e volume
+     deslocado pelo bloco: 12π+V+1=18π, em m³. Cada alternativa foi convertida em
+     altura final; uma única atinge 4,5 m. A imersão não cria água nem altera a
+     quantidade inicialmente presente. Distratores omitem/invertem o deslocamento
+     ou calculam incorretamente a diferença de níveis.
+
+50 — Reta e transformações: (2,1). A reta original y=2x+2 torna-se y=−2x+2 pela
+     reflexão e y=−2x+5 pela translação. Intersecta y=x−1 em (2,1). Todas as opções
+     foram testadas nas duas condições; omitir ou trocar transformações gera as
+     outras posições propostas.
+
+313 — Logaritmo com base variável: conjunto vazio. A base exige x>1 e x≠2.
+      O argumento (x−5/2)²+3/4 é sempre positivo. A igualdade com (x−1)² produz
+      a única candidata x=2, inadmissível por tornar a base igual a 1. O item foi
+      diferenciado dos exercícios existentes de soma de logaritmos. As alternativas
+      incluem o candidato algébrico, fronteiras indevidas e erro na base.
+
+323 — Mudança de base: (a+2)/(a+1). log₂12=2+a e log₂6=1+a. A divisão produz
+      a representação exata. Conferência numérica adicional diferencia as cinco
+      fórmulas; a justificativa algébrica fundamenta a identidade. Distratores
+      invertem a razão ou aplicam incorretamente propriedades dos logaritmos.
+
+328 — Potências: 47. O quadrado da relação dá x+1/x=7, e novo quadrado fornece
+      x²+1/x²=49−2. Foram encontradas e verificadas ambas as soluções positivas de
+      x pela equação em √x. As duas produzem 47. Distratores omitem termos mistos
+      ou confundem valores intermediários com o resultado pedido.
+
+334 — Reta perpendicular: k=5/3 e intercepto (9,0). Inclinações têm produto −1;
+      depois, y=0 determina o intercepto. Cada par oferecido foi testado nessas duas
+      condições. Distratores confundem paralelismo, inclinação e intercepto.
+
+350 — Equidistância: (11/5,6/5). Igualar os quadrados das distâncias produz
+      3x+2y=9; sua interseção com y=x−1 determina o ponto. Todos os candidatos
+      pertencem à reta, mas só um também é equidistante, eliminando uma pista fácil.
+
+518 — Inclusão e exclusão: 60 pessoas em exatamente dois conjuntos. A união é
+      170, a interseção tripla é 20 e a soma das interseções aos pares é 120.
+      Exatamente dois =120−3×20. Reconstruídas todas as sete regiões do diagrama:
+      30,30,30,30,20,10,20. A única configuração compatível tem todas as regiões
+      não negativas. As alternativas exploram contagens indevidas da tripla.
+
+565 — PA: n=20. As condições determinam a₁=16 e razão 4. A soma cresce,
+      S₁₉=988 e S₂₀=1.080. Conferência por solução do sistema e acumulação dos
+      termos. Distratores são índices vizinhos, exigindo conferir a minimalidade.
+
+609 — Combinatória: 60 números. Unidade 0 permite três escolhas para o milhar
+      e 4×3 para o meio; unidade 5 permite duas escolhas para o milhar e 4×3 para
+      o meio. Total 36+24. Enumeração independente de todos os números de quatro
+      algarismos maiores que 3.000 confirma a contagem. Distratores confundem as
+      restrições de milhar, unidade e repetição.
+
+636 — Determinantes: −36. det(C)=2³×(−1/2)×3=−12. A troca de linhas e a
+      multiplicação de outra por −3 têm fator conjunto 3. Validação adicional com
+      matrizes concretas não diagonais, inversa, transposição e operações de linha.
+      A prova geral usa as propriedades do determinante, não um exemplo isolado.
+      Distratores omitem operações, erram sinal ou aplicam o escalar uma só vez.
+
+638 — Sistema singular: k=3; (x,y)=(4−3t,t), t real. Nesse valor, as equações
+      são equivalentes; nos demais, o determinante 3−k é não nulo. As famílias
+      propostas foram testadas como identidades lineares em t. Distratores erram
+      o parâmetro de singularidade ou a parametrização da solução.
+
+646 — Produto de matrizes: BA tem ordem 3, é idempotente e tem determinante zero.
+      A associatividade dá (BA)²=B(AB)A=BA. Como A tem duas linhas e três colunas,
+      Av=0 admite vetor não nulo; esse vetor também pertence ao núcleo de BA.
+      Logo BA é singular. Um exemplo concreto com AB=I₂ refuta todas as outras
+      descrições oferecidas; o argumento anterior comprova a necessidade geral.
+
+754 — Módulo e calibração: [38,53]. A interseção das faixas de entrada é [15,20].
+      A transformação crescente y=3x−7 leva os extremos a 38 e 53. Os intervalos
+      errados ignoram uma condição ou aplicam incorretamente a calibração.
+
+764 — Módulo e quadrática: soma −1. No ramo x≥3/2, o discriminante é negativo.
+      No outro, as duas raízes de x²+x−3 são admissíveis e somam −1. Conferidos
+      os dois ramos, os intervalos de validade e a equação original. Distratores
+      representam sinais ou somas de candidatos inadequados.
+
+767 — Módulos simultâneos: [−4,−1]∪[3,6]. A soma das distâncias impõe [−4,6];
+      a segunda condição retira o intervalo aberto (−1,3). Conferidos todos os
+      pontos de mudança, extremos e regiões intermediárias. Distratores alteram
+      limites, inclusão de extremos ou o centro da segunda condição.
+
+772 — Localização de raízes: 8<k<14. A soma das raízes é 9 e o produto é k.
+      Se r∈(1,2), a outra raiz 9−r fica em (7,8), e r(9−r) percorre (8,14).
+      O argumento recíproco usa a mudança de sinal em cada intervalo. Conferidos
+      os extremos e intervalos de todos os distratores com as raízes explícitas.
+
+785 — Positividade restrita e duas raízes: 3<k<4. No intervalo [0,1], o mínimo
+      é k−3, que deve ser positivo. Duas raízes distintas exigem k<4. Distratores
+      confundem mínimo global e restrito ou incluem as fronteiras k=3 e k=4.
+
+827 — Restos simultâneos: 43. As duas condições fixam n≡22 (mod 65); o menor
+      complemento não negativo é 43. Enumerados os 65 resíduos e todos os possíveis
+      complementos. Considerar apenas um dos divisores não resolve a questão.
+
+830 — Algarismos e divisibilidade: 504. Os números admissíveis são 4.320, 4.428
+      e 4.824. A diferença entre o maior e o menor é 504. Conferência por varredura
+      independente de todos os números de quatro algarismos. É necessário combinar
+      divisibilidade por 4 e por 9; os fatores são coprimos.
+
+846 — Menor número sob duas condições: 1.062. Escrevendo n=18q, obtém-se
+      q≡3 (mod 4) e q≥56; o primeiro q é 59. A varredura a partir de 1.000 comprova
+      a minimalidade. Todos os candidatos são múltiplos de 18; somente um também
+      deixa o resto solicitado por 24.
+
+908 — Complexo com conjugado: Re(z²)=−7. A aplicação z↦(1−i)z+2z̄ determina
+      z=3−4i; seu quadrado é −7−24i. O sistema real foi construído pelas imagens
+      de 1 e i e resolvido independentemente. Distratores confundem módulo ao
+      quadrado, componente imaginária e sinais da parte real.
+
+909 — Módulo e lugar geométrico: |z|²=20. A equidistância fixa Re(z)=4; a
+      circunferência fornece Im(z)=4 ou −2. A restrição negativa seleciona −2.
+      Verificadas as distâncias e ambas as interseções. Distratores confundem
+      distância à origem, distância a i e a solução com sinal incorreto.
+
+923 — Modelagem por sistema linear: R$ 331,60. A parcela fixa é 40 e a unitária,
+      18. O desconto incide em 18×18=324, resultando em 40+0,9×324. Conferência
+      por eliminação no sistema de preços. Os distratores omitem a parcela fixa,
+      descontam o total, confundem a base do desconto ou não o aplicam.
+
+928 — Sistema com parâmetro e positividade: k>0 e k≠2. No caso único,
+      x=y=2/k. k=0 dá incompatibilidade e k=2 infinitas soluções. Conferidos
+      singularidades, sinais e valores de cada lado dos pontos excluídos.
+
+946 — Sistema impossível: {−1}. O determinante só pode se anular em −1,1,2.
+      Em −1 as duas primeiras equações se contradizem; em 1 e 2 há infinitas
+      soluções. Verificação independente por comparação dos postos da matriz
+      dos coeficientes e da ampliada nos valores singulares. Não se confunde
+      determinante nulo com ausência de solução.
+
+950 — Determinante e sistema triangular: x+y+z=5. O determinante fornece k=−2;
+      a solução é (4,−1,2). Conferência por eliminação no sistema completo,
+      independente da substituição retroativa usada na explicação.
+
+954 — Potências complexas: 4. Numerador 32i, denominador 8i. Conferência por
+      multiplicações complexas repetidas e divisão pelo conjugado, sem usar o
+      ciclo simplificado da justificativa. Distratores confundem módulo e fase.
+
+VERIFICAÇÕES GERAIS
+- node scripts/verify-math-audit-lote2.mjs
+  Exatamente 30 questões modificadas frente a 120deb8; 30 resoluções verificadas.
+  As cinco alternativas de cada uma foram confrontadas com as condições do item.
+- node scripts/verify-math-audit-lote1.mjs --allow-later-lots
+  Os 13 itens do lote anterior continuam aprovados; há 43 alterações acumuladas
+  desde a base da auditoria. A opção permite validar o lote antigo após novo lote.
+- Nas 5.250 questões: IDs únicos, cinco opções com letras válidas, gabarito válido,
+  textos de opções distintos e campos necessários preenchidos.
+- Matemática mantém a sequência 1–1.000 e não tem enunciados textualmente duplicados
+  após normalização que preserva operadores. A triagem de semelhanças foi usada
+  como apoio à leitura, e não como prova automática de ausência de redundância.
+- Conferidas as maiores aproximações textuais com questões remanescentes. O novo
+  Q313 foi reformulado para base variável; Q908 inclui conjugado; Q638 exige a
+  família completa de soluções; Q609 combina terminação e limite inferior.
+- 617 verificações numéricas embutidas aprovadas. Eram 624 antes deste lote:
+  sete verificações de conteúdos substituídos foram retiradas em Q638, Q646,
+  Q908, Q909, Q928, Q946 e Q954. As novas resoluções são cobertas pelo teste do lote.
+- Para afirmações em domínio infinito, o relatório registra a prova algébrica;
+  amostras numéricas nos testes são verificações complementares, não a prova.
+- Sintaxe e integridade dos imports/precache conferidas; sem mudanças na interface.
+
+VERSÕES DE CACHE
+questions.js v255; app.js v264; cache caderno330-v279.
+Módulos 501–550, 551–600, 601–650, 751–800, 901–950 e 951–1.000: v2.
+Módulo 801–850: v3, preservando também a alteração feita no lote anterior.
+
+PLANO RESTANTE
+Lote 3: reorganização dos gabaritos para eliminar sequências repetidas e revisão
+dos metadados prevista, inclusive Q562.
+Lote 4: auditoria final de aceitação.
+Não foram acrescentados novos lotes. Este documento não aprova antecipadamente
+o banco inteiro nem exige que todos os itens tenham dificuldade idêntica.

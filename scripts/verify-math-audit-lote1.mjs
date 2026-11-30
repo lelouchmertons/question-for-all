@@ -14,8 +14,12 @@ const baselineSource = headFile('questions.js').replace(/from\s+'\.\/(matematica
 const { questionBank: before } = await import(dataModule(baselineSource));
 const previous = new Map(before.questions.map(q => [q.id,q]));
 const changed = questionBank.questions.filter(q => JSON.stringify(q)!==JSON.stringify(previous.get(q.id)));
-assert.deepEqual(changed.map(q=>q.number).sort((a,b)=>a-b), target);
-assert(changed.every(q=>q.subjectId==='matematica'));
+if (process.argv.includes('--allow-later-lots')) {
+  assert.deepEqual(changed.filter(q=>q.subjectId==='matematica'&&target.includes(q.number)).map(q=>q.number).sort((a,b)=>a-b),target);
+} else {
+  assert.deepEqual(changed.map(q=>q.number).sort((a,b)=>a-b), target);
+  assert(changed.every(q=>q.subjectId==='matematica'));
+}
 assert.equal(questionBank.questions.length,5250);
 const math = questionBank.questions.filter(q=>q.subjectId==='matematica');
 assert.equal(math.length,1000);
@@ -170,6 +174,8 @@ for(const [,url] of source.matchAll(/from '\.\/(matematica-[^']+)'/g)) {
 }
 const app=fs.readFileSync('dist/assets/app.js','utf8');
 const html=fs.readFileSync('dist/index.html','utf8');
-assert(app.includes('./questions.js?v=254')&&sw.includes('assets/questions.js?v=254'));
-assert(html.includes('assets/app.js?v=263')&&sw.includes('assets/app.js?v=263'));
-console.log(JSON.stringify({status:'passed',changed:changed.length,mathematics:math.length,total:questionBank.questions.length,numericalChecks,coverage:{sentences:4,concepts:2,discrimination:2}},null,2));
+const questionsUrl=app.match(/from "\.\/(questions\.js\?v=\d+)"/)[1];
+const appUrl=html.match(/src="(assets\/app\.js\?v=\d+)"/)[1];
+assert(sw.includes(`assets/${questionsUrl}`));
+assert(sw.includes(appUrl));
+console.log(JSON.stringify({status:'passed',targetVerified:target.length,changedSinceBaseline:changed.length,mathematics:math.length,total:questionBank.questions.length,numericalChecks,coverage:{sentences:4,concepts:2,discrimination:2}},null,2));

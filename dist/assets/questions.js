@@ -6,16 +6,16 @@ import {matematica251a300} from './matematica-251-300.js?v=1';
 import {matematica351a400} from './matematica-351-400.js?v=2';
 import {matematica401a450} from './matematica-401-450.js?v=2';
 import {matematica451a500} from './matematica-451-500.js?v=1';
-import {matematica501a550} from './matematica-501-550.js?v=1';
-import {matematica551a600} from './matematica-551-600.js?v=1';
-import {matematica601a650} from './matematica-601-650.js?v=1';
+import {matematica501a550} from './matematica-501-550.js?v=2';
+import {matematica551a600} from './matematica-551-600.js?v=2';
+import {matematica601a650} from './matematica-601-650.js?v=2';
 import {matematica651a700} from './matematica-651-700.js?v=1';
 import {matematica701a750} from './matematica-701-750.js?v=2';
-import {matematica751a800} from './matematica-751-800.js?v=1';
-import {matematica801a850} from './matematica-801-850.js?v=2';
+import {matematica751a800} from './matematica-751-800.js?v=2';
+import {matematica801a850} from './matematica-801-850.js?v=3';
 import {matematica851a900} from './matematica-851-900.js?v=2';
-import {matematica901a950} from './matematica-901-950.js?v=1';
-import {matematica951a1000} from './matematica-951-1000.js?v=1';
+import {matematica901a950} from './matematica-901-950.js?v=2';
+import {matematica951a1000} from './matematica-951-1000.js?v=2';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -1175,31 +1175,31 @@ export const questionBank = {
       "number": 35,
       "topic": "Análise combinatória",
       "area": "Análise combinatória",
-      "stem": "Uma comissão com 3 membros será formada a partir de 7 servidores, sem distinção de funções. O número de comissões possíveis é:",
+      "stem": "Entre sete servidores, três são analistas e quatro são técnicos. Uma comissão terá um analista e dois técnicos, sem distinção de funções entre os técnicos. Por impedimento, a analista Ana e o técnico Bruno não podem participar juntos. Quantas comissões podem ser formadas?",
       "options": [
         {
           "letter": "A",
-          "text": "32."
+          "text": "12."
         },
         {
           "letter": "B",
-          "text": "21."
+          "text": "15."
         },
         {
           "letter": "C",
-          "text": "30."
+          "text": "18."
         },
         {
           "letter": "D",
-          "text": "35."
+          "text": "21."
         },
         {
           "letter": "E",
-          "text": "28."
+          "text": "30."
         }
       ],
-      "answer": "D",
-      "explanation": "Como a ordem não importa, usa-se combinação: C(7,3) = 7!/(3!4!) = (7 x 6 x 5)/(3 x 2 x 1) = 35."
+      "answer": "B",
+      "explanation": "Sem o impedimento, seriam 3×C(4,2)=18 comissões. Nas comissões proibidas, Ana e Bruno já estão escolhidos e o outro técnico pode ser qualquer um dos três restantes: há 3 casos. Restam 18−3=15 comissões. A ordem dos dois técnicos não gera comissões diferentes."
     },
     {
       "id": "matematica-036",
@@ -1463,31 +1463,31 @@ export const questionBank = {
       "number": 44,
       "topic": "Geometria plana - trapézio",
       "area": "Geometria plana",
-      "stem": "Um trapézio tem bases paralelas medindo 12 cm e 20 cm e altura igual a 7 cm. Sua área é:",
+      "stem": "Um trapézio isósceles tem bases de 10 m e 22 m e lados não paralelos de 10 m. Um segmento paralelo às bases, situado a 4 m da base menor, divide o trapézio em duas regiões. Qual é a área da região que contém a base maior?",
       "options": [
         {
           "letter": "A",
-          "text": "104 cm²."
+          "text": "52 m²."
         },
         {
           "letter": "B",
-          "text": "98 cm²."
+          "text": "64 m²."
         },
         {
           "letter": "C",
-          "text": "108 cm²."
+          "text": "76 m²."
         },
         {
           "letter": "D",
-          "text": "224 cm²."
+          "text": "88 m²."
         },
         {
           "letter": "E",
-          "text": "112 cm²."
+          "text": "128 m²."
         }
       ],
-      "answer": "E",
-      "explanation": "A área do trapézio é A = (B + b)h/2. Portanto, A = (20 + 12) · 7/2 = 16 · 7 = 112 cm²."
+      "answer": "C",
+      "explanation": "Cada projeção horizontal de um lado oblíquo mede (22−10)/2=6 m. Pelo teorema de Pitágoras, a altura é √(10²−6²)=8 m. O segmento está na metade da altura e mede (10+22)/2=16 m, pela variação linear das seções paralelas. A região inferior tem altura 4 m e bases 16 m e 22 m: sua área é (16+22)×4/2=76 m². Os 52 m² correspondem à região superior."
     },
     {
       "id": "matematica-045",
@@ -1527,31 +1527,31 @@ export const questionBank = {
       "number": 46,
       "topic": "Geometria espacial - cilindro",
       "area": "Geometria espacial",
-      "stem": "Um reservatório cilíndrico reto possui raio interno de 3 m e altura de 10 m. Desprezando a espessura das paredes, sua capacidade geométrica é:",
+      "stem": "Um reservatório cilíndrico reto, de raio interno 2 m e altura 5 m, contém água até 3 m de altura. Um bloco cúbico maciço de aresta 1 m é então mantido totalmente imerso, sem perda de água. Quantos litros de água devem ser acrescentados para que o nível alcance 90% da altura do reservatório, mantendo-se o bloco imerso?",
       "options": [
         {
           "letter": "A",
-          "text": "30π m³."
+          "text": "(4.000π − 1.000) L."
         },
         {
           "letter": "B",
-          "text": "900π m³."
+          "text": "6.000π L."
         },
         {
           "letter": "C",
-          "text": "180π m³."
+          "text": "(6.000π + 1.000) L."
         },
         {
           "letter": "D",
-          "text": "90π m³."
+          "text": "(6.000π − 1.000) L."
         },
         {
           "letter": "E",
-          "text": "60π m³."
+          "text": "(8.000π − 1.000) L."
         }
       ],
       "answer": "D",
-      "explanation": "O volume do cilindro é V = πr²h. Substituindo r = 3 e h = 10, obtém-se V = π · 9 · 10 = 90π m³."
+      "explanation": "A água inicialmente ocupa π×2²×3=12π m³. O nível desejado é 0,9×5=4,5 m, correspondendo a 18π m³ de volume interno ocupado por água e bloco. Como o bloco desloca 1 m³, o volume final de água será 18π−1 m³. Devem ser acrescentados (18π−1)−12π=6π−1 m³, ou 6.000π−1.000 litros. O bloco não aumenta a quantidade de água já existente."
     },
     {
       "id": "matematica-047",
@@ -1655,31 +1655,31 @@ export const questionBank = {
       "number": 50,
       "topic": "Geometria analítica - equação da reta",
       "area": "Geometria analítica",
-      "stem": "A reta que passa pelo ponto (2, -1) e tem coeficiente angular igual a 3 pode ser representada por:",
+      "stem": "A reta r passa por (1,4) e (3,8). Primeiro, todos os seus pontos são refletidos em relação ao eixo y; depois, a reta obtida é transladada 3 unidades para cima. Em que ponto a reta resultante intersecta a reta y=x−1?",
       "options": [
         {
           "letter": "A",
-          "text": "y = 3x + 5."
+          "text": "(−6,−7)."
         },
         {
           "letter": "B",
-          "text": "y = 2x - 5."
+          "text": "(0,−1)."
         },
         {
           "letter": "C",
-          "text": "y = -3x + 5."
+          "text": "(1,0)."
         },
         {
           "letter": "D",
-          "text": "y = 3x - 7."
+          "text": "(2,1)."
         },
         {
           "letter": "E",
-          "text": "y = -3x - 7."
+          "text": "(2/3,−1/3)."
         }
       ],
       "answer": "D",
-      "explanation": "Usando a forma ponto-inclinação, y - (-1) = 3(x - 2). Assim, y + 1 = 3x - 6 e, portanto, y = 3x - 7."
+      "explanation": "A reta original tem coeficiente angular (8−4)/(3−1)=2 e equação y=2x+2. A reflexão no eixo y troca x por −x, dando y=−2x+2. A translação para cima produz y=−2x+5. No encontro com y=x−1, temos −2x+5=x−1, logo x=2 e y=1. A ordem e o eixo das transformações determinam a reta correta."
     },
     {
       "id": "matematica-051",
@@ -23499,7 +23499,7 @@ const matematica301Integral=[
 ["Uma escala define p=−log₁₀ C. Se p passa de 3 para 5, a concentração final é que fração da inicial?","1/100",["1/2","1/10","1/1.000","100"],"As concentrações são 10⁻³ e 10⁻⁵. A razão final/inicial é 10⁻⁵/10⁻³=10⁻²=1/100."],
 ["Resolva 4ˣ⁻¹=8ˣ⁻² e determine 2ˣ.","256",["16","32","64","128"],"Escrevendo na base 2: 2x−2=3x−6, donde x=4. Assim 2ˣ=16."],
 ["Uma quantidade triplica em dois anos. Mantido o crescimento exponencial, em quantos anos será 81 vezes a inicial?","8",["4","6","10","12"],"Como 81=3⁴, são necessárias quatro triplicações. Cada uma dura dois anos, resultando em oito anos."],
-["Dado log₅(x−4)=2, qual o valor de √(x+7)?","6",["5","7","8","9"],"A equação dá x−4=25, então x=29. Logo √(x+7)=√36=6; x também satisfaz o domínio x>4."],
+["O logaritmo de x²−5x+7 na base x−1 é igual a 2. Qual é o conjunto-solução real dessa equação?","∅",["{1}","{2}","{1,2}","{7/5}"],"A base deve satisfazer x−1>0 e x−1≠1, isto é, x>1 e x≠2. O argumento é sempre positivo, pois x²−5x+7=(x−5/2)²+3/4. Pela definição de logaritmo, x²−5x+7=(x−1)², que se reduz a −3x+6=0 e fornece x=2. Esse valor tornaria a base igual a 1, não admitida. Portanto o conjunto-solução é vazio."],
 ["A razão (3ⁿ⁺²−3ⁿ)/(3ⁿ⁺¹) representa um índice. Qual é seu valor para qualquer inteiro n?","8/3",["2","3","4/3","9/2"],"Fatorando 3ⁿ no numerador, obtém-se 3ⁿ(9−1)/(3×3ⁿ)=8/3."],
 ["Um arquivo de 6,4×10⁹ bytes é dividido em blocos de 8×10⁵ bytes. Quantos blocos completos são formados?","8.000",["800","80.000","800.000","8.000.000"],"A divisão é (6,4/8)×10⁴=0,8×10⁴=8.000. As unidades de bytes se cancelam."],
 ["Uma solução de 9ˣ=27 é usada no cálculo de 4ˣ. Qual é esse último valor?","8",["4","6","9","16"],"Na base 3, 3²ˣ=3³ implica x=3/2. Logo 4³ᐟ²=(√4)³=8."],
@@ -23509,18 +23509,18 @@ const matematica301Integral=[
 ["Na equação 2ˣ⁺¹+2ˣ=96, qual é o valor de x?","5",["3","4","6","7"],"Fatorando 2ˣ, temos 3×2ˣ=96. Portanto 2ˣ=32=2⁵, e x=5."],
 ["Uma dose contém 3,2×10⁻³ g por mL. Quantos miligramas há em 2,5 mL?","8",["0,008","0,8","80","800"],"A massa é 3,2×2,5×10⁻³=8×10⁻³ g. Como 1 g=1.000 mg, o resultado é 8 mg."],
 ["Seja D={1,2,3} e P(x,y) a relação 2x+y=7, com x,y∈D. Na expressão ∃y∈D P(x,y), como se classifica a sentença e quais valores de x a tornam verdadeira?","É aberta em x, com conjunto-verdade {2,3}.",["É aberta em x, com conjunto-verdade {1,2}.","É aberta em x, com conjunto-verdade {3}.","É fechada e verdadeira para todos os valores de x.","É aberta em y, com conjunto-verdade {1,3}."],"O quantificador liga y, mas deixa x livre. Para x=1, seria necessário y=5, fora de D. Para x=2, y=3 serve; para x=3, y=1 serve. Logo a sentença é aberta em x e seu conjunto-verdade é {2,3}. Quantificar y não equivale a quantificar x."],
-["Se log₉ 3=a, quanto vale 1/a+log₃ 9?","4",["1","2","3","6"],"Como 9¹ᐟ²=3, a=1/2 e 1/a=2. Além disso log₃ 9=2. A soma é 4."],
+["Se a=log₂3, qual expressão representa exatamente log₆12 em função de a?","(a+2)/(a+1)",["(a+1)/(a+2)","2a/(a+1)","(a+2)/a","a/(a+2)"],"Mudando a base para 2, log₆12=log₂12/log₂6. Como 12=4×3 e 6=2×3, o numerador é 2+a e o denominador é 1+a. Logo a expressão é (a+2)/(a+1). A mudança de base exige dividir os dois logaritmos, preservando sua ordem."],
 ["Um processo conserva 2/3 do material a cada etapa. Partindo de 810 g, quantos gramas restam após três etapas?","240",["180","270","360","540"],"A conservação acumulada é (2/3)³=8/27. Assim 810×8/27=30×8=240 g."],
 ["Resolva 5²ˣ−6×5ˣ+5=0. Qual a soma das soluções reais?","1",["0","2","5","6"],"Tomando y=5ˣ>0, y²−6y+5=0 dá y=1 ou 5. Logo x=0 ou 1, cuja soma é 1."],
 ["Se log₁₀ A=6 e log₁₀ B=2, qual é o valor de log₁₀(A²/B³)?","6",["2","4","8","10"],"As propriedades levam a 2 log A−3 log B=12−6=6. Não se dividem os logaritmos do numerador e do denominador."],
 ["Um laboratório recebe 2,5×10⁶ unidades e utiliza 3×10⁵. O restante é dividido igualmente entre quatro setores. Quantas unidades recebe cada setor?","5,5×10⁵",["5,5×10⁴","6,25×10⁵","2,2×10⁶","8,8×10⁶"],"Primeiro igualam-se as potências: 2,5×10⁶−0,3×10⁶=2,2×10⁶. Dividindo por quatro: 0,55×10⁶=5,5×10⁵."],
-["Para x positivo, simplifique [(x⁻²)³×x⁹]/x e avalie em x=3.","9",["1","3","27","81"],"Os expoentes se somam e subtraem: −6+9−1=2. A expressão é x², que para x=3 vale 9."],
+["Um real x>0 satisfaz √x+1/√x=3. Qual é o valor de x²+1/x²?","47",["7","14","45","49"],"Elevando a igualdade ao quadrado, x+2+1/x=9, de modo que x+1/x=7. Elevando esta última igualdade ao quadrado, x²+2+1/x²=49. Assim x²+1/x²=47. O termo misto vale 2 em ambas as expansões e não pode ser omitido. As duas soluções positivas possíveis para x produzem esse mesmo valor."],
 ["Uma substância de 640 mg tem meia-vida de duas horas. Após seis horas, retiram-se 30 mg da quantidade remanescente. Quanto resta?","50 mg",["10 mg","40 mg","80 mg","130 mg"],"Seis horas representam três meias-vidas: 640/8=80 mg. Após retirar 30 mg, restam 50 mg."],
 ["Qual é o conjunto solução de log₂(x−1)+log₂(5−x)≥2?","{3}",["(1,5)","[2,4]","(−∞,3]","∅"],"O domínio é 1<x<5. O produto (x−1)(5−x)≥4 equivale a −(x−3)²≥0, possível somente em x=3."],
 ["Um móvel parte de (−5,−2), desloca-se 8 unidades à direita e 6 para cima. Qual a distância entre partida e chegada?","10",["5","8","12","14"],"O vetor deslocamento é (8,6). A distância é √(8²+6²)=√100=10, embora o percurso horizontal e vertical some 14."],
 ["Uma reta passa por (0,1) e (2,7). Em qual abscissa ela alcança ordenada 16?","5",["3","4","6","7"],"O coeficiente angular é (7−1)/2=3, logo y=3x+1. Para y=16, 3x=15 e x=5."],
 ["Uma região circular tem equação (x−3)²+(y+1)²≤16. Qual a maior abscissa de seus pontos?","7",["3","4","5","19"],"O centro é (3,−1) e o raio é 4. O ponto mais à direita possui abscissa 3+4=7."],
-["Uma reta passa por (1,3) com inclinação 2. Onde ela intercepta o eixo das ordenadas?","(0,1)",["(0,−1)","(0,2)","(1,0)","(0,3)"],"Usando y−3=2(x−1), resulta y=2x+1. Fazendo x=0, obtemos y=1."],
+["A reta r tem equação (k−1)x+2y=6 e deve ser perpendicular à reta s: y=3x−4. Qual é o valor de k e em que ponto r intercepta o eixo x?","k=5/3 e intercepto (9,0).",["k=7 e intercepto (1,0).","k=1/3 e intercepto (−9,0).","k=5/3 e intercepto (3,0).","k=−5 e intercepto (−1,0)."],"A inclinação de r é −(k−1)/2 e a de s é 3. Pela perpendicularidade, −3(k−1)/2=−1, de onde k=5/3. Na reta r, fazendo y=0, obtém-se (2/3)x=6 e x=9. O intercepto procurado é (9,0), e não o intercepto (0,3) no eixo y."],
 ["O ponto (−3,4) é refletido no eixo x e depois transladado cinco unidades à direita. Qual sua posição final?","(2,−4)", ["(−2,4)","(2,4)","(8,−4)","(−3,−1)"],"A reflexão no eixo x troca o sinal da ordenada: (−3,−4). A translação soma 5 à abscissa, produzindo (2,−4)."],
 ["Um ponto P=(4,k) está a cinco unidades de A=(1,2). Se k>2, determine k.","6",["−2","4","5","7"],"A distância impõe (4−1)²+(k−2)²=25. Então (k−2)²=16, k=6 ou −2. A condição k>2 seleciona 6."],
 ["O ponto médio de AB é (5,5), e A=(2,3). Qual a soma das coordenadas de B?","15",["10","12","14","16"],"Pelas fórmulas do ponto médio, (2+xB)/2=5 e (3+yB)/2=5. Assim B=(8,7) e a soma é 15."],
@@ -23536,7 +23536,7 @@ const matematica301Integral=[
 ["As retas y=x+1 e y=−x+5 encontram-se em P. Qual a distância de P à origem?","√13",["√5","√10","5","13"],"O encontro resolve 2x=4: P=(2,3). Sua distância à origem é √(2²+3²)=√13."],
 ["Um retângulo de vértices (0,0), (6,0), (6,4), (0,4) contém um triângulo com base igual ao lado maior e altura 3. Qual área do retângulo fica fora do triângulo?","15",["9","12","18","21"],"A área retangular é 6×4=24. A triangular é 6×3/2=9. A diferença é 24−9=15."],
 ["A reta y=−x+4 intercepta os dois eixos. Qual a área do triângulo formado por esses interceptos e pela origem?","8",["4","6","12","16"],"Os interceptos são (4,0) e (0,4). Formam catetos de comprimento 4; a área é 4×4/2=8."],
-["Um ponto (x,0), com x<0, está equidistante de (−7,0) e da origem. Qual é x?","−3,5",["−7","−1,5","3,5","7"],"No eixo x, o ponto equidistante das duas extremidades é o ponto médio: x=(−7+0)/2=−3,5."]
+["Um ponto P pertence à reta y=x−1 e é equidistante de A=(−2,1) e B=(4,5). Quais são as coordenadas de P?","(11/5,6/5)",["(7/5,2/5)","(9/5,4/5)","(13/5,8/5)","(3,2)"],"Igualar os quadrados das distâncias dá (x+2)²+(y−1)²=(x−4)²+(y−5)². Cancelando os termos quadráticos, resulta 12x+8y=36, ou 3x+2y=9. Com y=x−1, temos 5x=11, x=11/5 e y=6/5. Não basta pertencer à reta: é necessário satisfazer também a equidistância."]
 ];
 // Corrige a resposta da equação exponencial Q311 antes da montagem das alternativas.
 matematica301Integral[10][1]="16";matematica301Integral[10][2]=["32","64","128","256"];
@@ -23720,6 +23720,10 @@ questionBank.questions=questionBank.questions.map(q=>{
 questionBank.review.matematicaAuditoria20261130Lote1={
   numbers:[17,26,38,40,322,338,341,356,400,433,711,849,893],
   date:'2026-11-30',status:'correcoes editoriais e oito substituicoes de cobertura'
+};
+questionBank.review.matematicaAuditoria20261130Lote2={
+  numbers:[35,44,46,50,313,323,328,334,350,518,565,609,636,638,646,754,764,767,772,785,827,830,846,908,909,923,928,946,950,954],
+  date:'2026-11-30',status:'reescrita de 30 questoes com revisao de raciocinio e distratores'
 };
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);

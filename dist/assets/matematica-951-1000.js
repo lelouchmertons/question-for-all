@@ -3,7 +3,7 @@ export const matematica951a1000 = [
 ['Para z=3−2i e w=1+4i, qual a parte imaginária de zw−z?','12',['8','10','11','14'],'zw=3+12i−2i−8i²=11+10i. Subtraindo z, obtém-se 8+12i. A parte imaginária é 12.',()=> (3*4-2*1)-(-2),12],
 ['Um número z=a+bi satisfaz z+conjugado(z)=10 e z−conjugado(z)=−6i. Qual é |z|²?','34',['16','25','36','64'],'A soma fornece 2a=10, logo a=5. A diferença fornece 2bi=−6i, logo b=−3. Assim |z|²=25+9=34.',()=> (10/2)**2+(-6/2)**2,34],
 ['Qual é a parte real de (4+2i)/(1+i)?','3',['1','2','4','6'],'Multiplicando pelo conjugado do denominador, (4+2i)(1−i)/2=(6−2i)/2=3−i. A parte real é 3.',()=> (4+2)/2,3],
-['Para z=1+i, qual é o valor de z⁴?','−4',['4','4i','−4i','−2'],'z²=1+2i+i²=2i. Portanto z⁴=(2i)²=−4.',()=>-4,-4],
+['Considerando i²=−1, qual é o valor do número complexo w=(1+i)¹⁰/(1−i)⁶?','4',['−4','−4i','4i','16'],'Como (1+i)²=2i e (1+i)⁴=−4, temos (1+i)⁸=16 e (1+i)¹⁰=32i. De modo análogo, (1−i)²=−2i, (1−i)⁴=−4 e (1−i)⁶=8i. O denominador é não nulo, e w=32i/(8i)=4. É preciso considerar tanto os módulos quanto o ciclo das potências de i.'],
 ['Se z=2−i, qual o valor de |z²|²?','25',['5','10','20','125'],'Como |z|²=2²+1²=5, temos |z²|²=|z|⁴=25. O cálculo distingue módulo e quadrado do módulo.',()=> (2**2+(-1)**2)**2,25],
 ['Qual o número complexo z que satisfaz (1−i)z=3+i?','1+2i',['2+i','1−2i','2−i','−1+2i'],'Dividindo por 1−i e racionalizando, z=(3+i)(1+i)/2=(2+4i)/2=1+2i.'],
 ['Para z=−3+4i, qual a soma de z com seu inverso multiplicativo?','−78/25+(96/25)i',['−72/25+(104/25)i','−78/25+(104/25)i','−72/25+(96/25)i','−3+(1/4)i'],'Como 1/z=(−3−4i)/25, a soma é (−75−3)/25+(100−4)i/25=−78/25+(96/25)i.',()=>-3+(-3)/25,-78/25],

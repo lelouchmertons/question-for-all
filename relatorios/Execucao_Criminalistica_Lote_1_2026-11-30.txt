@@ -73,6 +73,13 @@ A publicação é verificada separadamente por scripts/verify-live-bank.mjs:
 HTTP, MIME e hashes dos arquivos e imports. Resultado no JSON de publicação
 quando concluído; esse teste não substitui interação visual com o navegador.
 
+PUBLICAÇÃO CONFIRMADA
+Commit de conteúdo: d0d086f, enviado a origin/main.
+https://question-for-all.vercel.app/ — verificação de 25 arquivos aprovada:
+HTTP 200, MIME JavaScript e SHA-256 normalizado correspondentes aos arquivos locais.
+Inclui o módulo das cinquenta substituições, identidade de progresso, aplicativo,
+banco e service worker. Evidência: Publicacao_Criminalistica_Lote_1_2026-11-30.json.
+
 PRÓXIMO LOTE
 Lote 2: 22 substituições, incluindo as vinte inversões restantes e a questão 175,
 mais 28 ajustes localizados. Não regenerar o plano a partir do banco já modificado;

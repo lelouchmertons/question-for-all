@@ -1,0 +1,1478 @@
+{
+  "date": "2026-11-30",
+  "lot": 3,
+  "status": "passed",
+  "total": 5250,
+  "criminalistica": 500,
+  "replaced": 50,
+  "otherQuestionsUnchangedSinceLot2": 5200,
+  "accumulatedInterventions": 150,
+  "accumulatedReplacements": 122,
+  "accumulatedRepairs": 28,
+  "remainingPlannedInterventions": 158,
+  "remainingLots": 4,
+  "knownRemainingPolarityErrors": [],
+  "areas": {
+    "Fundamentos, histórico e doutrina": 10,
+    "Prova e corpo de delito": 30,
+    "Requisição, modalidades e prazos de perícia": 10
+  },
+  "correctLetterCounts": {
+    "A": 15,
+    "B": 6,
+    "C": 12,
+    "D": 9,
+    "E": 8
+  },
+  "periodicMatch": 0.2,
+  "longCorrect": [],
+  "independentModels": [
+    {
+      "number": 155,
+      "lr": 30,
+      "scope": "quantity and distinction from posterior probability"
+    },
+    {
+      "number": 157,
+      "jointLR": 4
+    },
+    {
+      "number": 158,
+      "percentage": 10
+    },
+    {
+      "number": 160,
+      "intersection": [
+        10.100000000000001,
+        10.2
+      ]
+    },
+    {
+      "number": 165,
+      "feasibleListedAllocations": [
+        {
+          "a": 2,
+          "b": 3,
+          "reserve": 3
+        }
+      ]
+    }
+  ],
+  "offlineModules": 25,
+  "sources": {
+    "CPP": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "LOCAL": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/analise-e-pesquisa/pop/pops-pericia-criminal-2024-local-de-crime-vol-6-pdf.pdf/@@download/file",
+    "HIST_FBI": "https://www.fbi.gov/history/history-of-the-fbi/the-fbi-and-the-american-gangster",
+    "HIST_NIJ": "https://www.ojp.gov/pdffiles1/nij/225321.pdf",
+    "BIAS": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/914259/217_FSR-G-217_Cognitive_bias_appendix_Issue_2.pdf",
+    "LR": "https://nij.ojp.gov/nij-hosted-online-training-courses/population-genetics-and-statistics-forensic-analysts/statistics/logical-approach/likelihood-ratio",
+    "NIST": "https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8351.pdf"
+  },
+  "editorialDecisions": [
+    {
+      "id": "criminalistica-103",
+      "number": 103,
+      "action": "replace_entire_exercise",
+      "objective": "Histórico: base do sistema de Bertillon",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "B",
+      "correctText": "Alphonse Bertillon e à identificação antropométrica.",
+      "distractorReview": [
+        {
+          "text": "Juan Vucetich e à classificação datiloscópica.",
+          "reason": "A base descrita é antropométrica, não classificação de impressões."
+        },
+        {
+          "text": "Francis Galton e à análise de padrões papilares.",
+          "reason": "Os desenhos papilares foram expressamente distinguidos do arquivo."
+        },
+        {
+          "text": "Alec Jeffreys e à identificação por DNA.",
+          "reason": "Não se trata de perfis genéticos."
+        },
+        {
+          "text": "Edmond Locard e à demonstração de transferência material.",
+          "reason": "Princípio de troca não é o sistema de arquivo descrito."
+        }
+      ],
+      "reference": "HIST_FBI"
+    },
+    {
+      "id": "criminalistica-105",
+      "number": 105,
+      "action": "replace_entire_exercise",
+      "objective": "Histórico: contribuição de Juan Vucetich",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "B",
+      "correctText": "O desenvolvimento e a aplicação de um sistema de classificação de impressões digitais à identificação policial.",
+      "distractorReview": [
+        {
+          "text": "A criação do sistema antropométrico que classificava pessoas por medidas corporais padronizadas.",
+          "reason": "Essa contribuição é associada a Bertillon."
+        },
+        {
+          "text": "A introdução da identificação por perfil genético, apoiada em regiões variáveis do DNA.",
+          "reason": "Não corresponde à contribuição histórica de Vucetich."
+        },
+        {
+          "text": "A sistematização do exame de raiamento de projéteis como substituto da classificação papilar.",
+          "reason": "É objeto técnico diferente da contribuição pedida."
+        },
+        {
+          "text": "A classificação de indivíduos pela composição química de materiais transferidos entre superfícies.",
+          "reason": "Não descreve o sistema datiloscópico."
+        }
+      ],
+      "reference": "HIST_NIJ"
+    },
+    {
+      "id": "criminalistica-106",
+      "number": 106,
+      "action": "replace_entire_exercise",
+      "objective": "Histórico: Francis Galton e Finger Prints",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "A",
+      "correctText": "Francis Galton.",
+      "distractorReview": [
+        {
+          "text": "Alphonse Bertillon.",
+          "reason": "É associado ao sistema antropométrico, não à autoria indicada."
+        },
+        {
+          "text": "Hans Gross.",
+          "reason": "Sua contribuição de sistematização da investigação não corresponde a esse livro."
+        },
+        {
+          "text": "Edmond Locard.",
+          "reason": "A referência bibliográfica não é de Locard."
+        },
+        {
+          "text": "Alec Jeffreys.",
+          "reason": "A identificação genética é de outro período e não corresponde à obra."
+        }
+      ],
+      "reference": "HIST_NIJ"
+    },
+    {
+      "id": "criminalistica-108",
+      "number": 108,
+      "action": "replace_entire_exercise",
+      "objective": "Princípio da troca: assimetria e ausência de recuperação",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "E",
+      "correctText": "A recuperação pode ser assimétrica, dependendo de transferência, persistência, coleta e capacidade de detecção.",
+      "distractorReview": [
+        {
+          "text": "O contato deve ser excluído, pois qualquer contato produz quantidades iguais recuperáveis nos dois sentidos.",
+          "reason": "Troca não implica quantidade recuperável igual."
+        },
+        {
+          "text": "O achado em B é necessariamente contaminação, pois falta confirmação material no sentido inverso.",
+          "reason": "Ausência de recuperação recíproca não demonstra contaminação."
+        },
+        {
+          "text": "A ausência em A permite datar o contato, independentemente de propriedades e condições de coleta.",
+          "reason": "Não fornece datação automática."
+        },
+        {
+          "text": "O resultado demonstra que B tocou A sem que A tocasse B, distinguindo direção física do contato.",
+          "reason": "Confunde assimetria de recuperação com uma relação física unilateral."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-110",
+      "number": 110,
+      "action": "replace_entire_exercise",
+      "objective": "Hipótese científica: consequência observável",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "B",
+      "correctText": "A explicação não estabelece resultados observáveis que permitam confrontá-la criticamente com os dados.",
+      "distractorReview": [
+        {
+          "text": "O uso de linguagem descritiva, pois hipóteses só podem ser formuladas como equações numéricas.",
+          "reason": "Hipóteses qualitativas também podem ser testáveis."
+        },
+        {
+          "text": "A ausência de confissão, já que hipóteses materiais dependem desse reconhecimento para serem científicas.",
+          "reason": "Confissão não é condição de testabilidade."
+        },
+        {
+          "text": "A existência de uma ação proposta, porque o método científico deve limitar-se a listar objetos sem interpretar.",
+          "reason": "Interpretação é possível quando fundamentada e testável."
+        },
+        {
+          "text": "A impossibilidade de repetir o evento original, que torna inadequada qualquer reconstrução científica.",
+          "reason": "Pode-se testar consequências e modelos sem repetir integralmente o evento."
+        }
+      ],
+      "reference": "LOCAL; método científico"
+    },
+    {
+      "id": "criminalistica-111",
+      "number": 111,
+      "action": "replace_entire_exercise",
+      "objective": "Precisão e erro sistemático de medição",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "E",
+      "correctText": "Há boa repetição entre as leituras, mas uma discrepância sistemática em relação ao padrão que precisa ser investigada.",
+      "distractorReview": [
+        {
+          "text": "A baixa dispersão demonstra ausência de erro, tornando dispensável confrontar o padrão certificado.",
+          "reason": "Repetição não demonstra proximidade ao valor de referência."
+        },
+        {
+          "text": "A diferença de 0,80 mm mede apenas variação aleatória, pois um erro constante não afeta a exatidão.",
+          "reason": "A discrepância persistente pode representar componente sistemático."
+        },
+        {
+          "text": "O padrão deve ser corrigido para 10,80 mm, já que o instrumento reproduziu esse valor várias vezes.",
+          "reason": "Repetir leitura não autoriza alterar o valor certificado do padrão."
+        },
+        {
+          "text": "O instrumento tem necessariamente baixa repetibilidade, independentemente de suas leituras serem próximas.",
+          "reason": "Confunde repetibilidade com concordância com a referência."
+        }
+      ],
+      "reference": "Metrologia: dados e referência explicitados"
+    },
+    {
+      "id": "criminalistica-112",
+      "number": 112,
+      "action": "replace_entire_exercise",
+      "objective": "Repetibilidade e comparação entre laboratórios",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "B",
+      "correctText": "Repetibilidade no primeiro estudo e reprodutibilidade no segundo, conforme as condições definidas.",
+      "distractorReview": [
+        {
+          "text": "Reprodutibilidade no primeiro e repetibilidade no segundo.",
+          "reason": "Inverte as definições dadas."
+        },
+        {
+          "text": "Exclusivamente autenticidade da amostra e identidade de sua fonte.",
+          "reason": "Concordância de medição não responde a esses dois objetivos."
+        },
+        {
+          "text": "A mesma condição experimental, pois o nome do laboratório não tem relação com equipamentos e operadores.",
+          "reason": "A comparação explicitou condições modificadas e documentadas."
+        },
+        {
+          "text": "Validade jurídica no primeiro e autoria do fato no segundo.",
+          "reason": "Os estudos técnicos não determinam essas conclusões jurídicas."
+        }
+      ],
+      "reference": "Metrologia: definições operacionais fornecidas"
+    },
+    {
+      "id": "criminalistica-115",
+      "number": 115,
+      "action": "replace_entire_exercise",
+      "objective": "Validação: extensão a matriz diferente",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "E",
+      "correctText": "Verificar a adequação e o desempenho na matriz pertinente, incluindo interferências relevantes ao objetivo do exame.",
+      "distractorReview": [
+        {
+          "text": "Manter os indicadores obtidos em água como suficientes, porque a identidade do analito elimina efeito da matriz.",
+          "reason": "Identidade do analito não elimina interferência."
+        },
+        {
+          "text": "Aumentar o número de algarismos do resultado, compensando matematicamente a falta de avaliação da nova matriz.",
+          "reason": "Mais algarismos não validam método ou matriz."
+        },
+        {
+          "text": "Aplicar o método e considerar validada a extensão se o primeiro resultado coincidir com a hipótese investigativa.",
+          "reason": "Concordar com expectativa não demonstra desempenho."
+        },
+        {
+          "text": "Dispensar controles de interferência se o equipamento utilizado tiver certificado de manutenção atualizado.",
+          "reason": "Manutenção não substitui avaliação da aplicação analítica."
+        }
+      ],
+      "reference": "LOCAL; princípios de validação analítica"
+    },
+    {
+      "id": "criminalistica-117",
+      "number": 117,
+      "action": "replace_entire_exercise",
+      "objective": "Viés contextual e informação relevante à tarefa",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "A",
+      "correctText": "Controlar o acesso a informações irrelevantes à tarefa e registrar as observações técnicas antes de exposições adicionais pertinentes.",
+      "distractorReview": [
+        {
+          "text": "Fornecer todos os antecedentes antes do exame, usando a experiência do examinador como controle suficiente do viés.",
+          "reason": "Experiência não elimina automaticamente influência contextual."
+        },
+        {
+          "text": "Ocultar também origem, natureza do suporte e método de coleta, mesmo quando necessários à interpretação técnica.",
+          "reason": "Controle de viés não exige retirar informação relevante."
+        },
+        {
+          "text": "Pedir que a autoridade investigante escolha previamente quais características o examinador poderá aceitar como concordantes.",
+          "reason": "Interfere na avaliação técnica e não controla o viés de modo apropriado."
+        },
+        {
+          "text": "Modificar o registro inicial depois da comparação, eliminando as observações que não coincidam com o padrão conhecido.",
+          "reason": "Apaga a trajetória analítica e favorece confirmação seletiva."
+        }
+      ],
+      "reference": "BIAS"
+    },
+    {
+      "id": "criminalistica-118",
+      "number": 118,
+      "action": "replace_entire_exercise",
+      "objective": "Observação, inferência e conclusão",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "D",
+      "correctText": "I descreve um achado, II interpreta características e III acrescenta uma atribuição de atividade que requer suporte próprio.",
+      "distractorReview": [
+        {
+          "text": "I e II são observações diretas equivalentes, e III decorre necessariamente da compatibilidade de classe.",
+          "reason": "Compatibilidade é interpretação e não implica a atribuição de atividade."
+        },
+        {
+          "text": "I é inferência jurídica, II é autoria individual e III é descrição física sem necessidade de outros dados.",
+          "reason": "Troca os níveis e exagera o alcance de II."
+        },
+        {
+          "text": "As três afirmações têm o mesmo alcance, pois aparecem no mesmo documento assinado pelo perito.",
+          "reason": "Assinatura não torna equivalentes conteúdos distintos."
+        },
+        {
+          "text": "I elimina a necessidade de comparação, e II torna dispensável avaliar como a ferramenta chegou ao local.",
+          "reason": "Achado e compatibilidade não resolvem percurso e atividade."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-120",
+      "number": 120,
+      "action": "replace_entire_exercise",
+      "objective": "Valor da confissão e confronto com vestígios",
+      "area": "Prova e corpo de delito",
+      "answer": "C",
+      "correctText": "Confrontá-la com as demais provas e enfrentar a incompatibilidade, em vez de presumir que ela prevalece sobre os dados materiais.",
+      "distractorReview": [
+        {
+          "text": "Dar prevalência à confissão por conter descrição de uma ação pessoal, usando a perícia apenas para detalhes acessórios.",
+          "reason": "O dispositivo não estabelece prevalência automática."
+        },
+        {
+          "text": "Desconsiderar as medições se a pessoa repetir a versão, porque a repetição sana a incompatibilidade física.",
+          "reason": "Repetição não resolve incompatibilidade material."
+        },
+        {
+          "text": "Excluir a confissão dos autos sem apreciação, pois qualquer divergência técnica elimina todo o seu conteúdo.",
+          "reason": "Divergência demanda avaliação, não exclusão automática de todo conteúdo."
+        },
+        {
+          "text": "Ajustar as dimensões registradas para representar a passagem descrita, preservando a coerência do conjunto.",
+          "reason": "Não se alteram dados para adequá-los à narrativa."
+        }
+      ],
+      "reference": "CPP: art. 197"
+    },
+    {
+      "id": "criminalistica-122",
+      "number": 122,
+      "action": "replace_entire_exercise",
+      "objective": "Indício: circunstância conhecida e provada",
+      "area": "Prova e corpo de delito",
+      "answer": "D",
+      "correctText": "Fornece circunstância conhecida e provada, relacionada ao fato, da qual se pode inferir outra circunstância.",
+      "distractorReview": [
+        {
+          "text": "Apresenta uma suspeita sem necessidade de demonstrar sua base, desde que a hipótese seja plausível.",
+          "reason": "A base precisa ser conhecida e provada, não mera suspeita."
+        },
+        {
+          "text": "Dispensa examinar a relação entre equipamento e pessoa, convertendo o acesso em prova direta de autoria.",
+          "reason": "O alcance da inferência depende dessa relação e dos demais dados."
+        },
+        {
+          "text": "É um dado tecnológico, e essa natureza lhe confere certeza superior à de qualquer observação humana.",
+          "reason": "Origem tecnológica não implica certeza automática."
+        },
+        {
+          "text": "Torna o fato investigado dispensável, substituindo-o pela probabilidade abstrata de acessos semelhantes.",
+          "reason": "O indício deve ter relação com o fato concreto."
+        }
+      ],
+      "reference": "CPP: art. 239"
+    },
+    {
+      "id": "criminalistica-123",
+      "number": 123,
+      "action": "replace_entire_exercise",
+      "objective": "Divisibilidade da confissão",
+      "area": "Prova e corpo de delito",
+      "answer": "B",
+      "correctText": "Apreciar suas partes em conjunto com as demais provas, sem exigir acolhimento ou rejeição integral do relato.",
+      "distractorReview": [
+        {
+          "text": "Acolher integralmente o relato, pois admitir uma parte obriga a aceitar a circunstância justificante alegada.",
+          "reason": "Contraria a divisibilidade."
+        },
+        {
+          "text": "Rejeitar todas as provas materiais se uma parte da confissão for considerada confiável.",
+          "reason": "A apreciação continua fundada no conjunto."
+        },
+        {
+          "text": "Separar as frases por conveniência da acusação, dispensando fundamento para aceitar ou rejeitar cada trecho.",
+          "reason": "Divisibilidade não autoriza seleção arbitrária."
+        },
+        {
+          "text": "Dispensar a análise da circunstância justificante porque a admissão dos atos determina, por si, a responsabilidade penal.",
+          "reason": "A admissão não torna irrelevante examinar a justificante e os demais elementos."
+        }
+      ],
+      "reference": "CPP: art. 200"
+    },
+    {
+      "id": "criminalistica-125",
+      "number": 125,
+      "action": "replace_entire_exercise",
+      "objective": "Retratação e valor probatório da confissão",
+      "area": "Prova e corpo de delito",
+      "answer": "D",
+      "correctText": "É admitida, sem dispensar a apreciação fundamentada das versões e das demais provas em conjunto.",
+      "distractorReview": [
+        {
+          "text": "É juridicamente impossível depois de a confissão ter sido registrada por escrito.",
+          "reason": "O dispositivo admite retratabilidade."
+        },
+        {
+          "text": "Apaga necessariamente o valor da primeira versão, mesmo quando existam elementos externos compatíveis com ela.",
+          "reason": "A retratação não impõe descarte automático da versão anterior."
+        },
+        {
+          "text": "Faz prevalecer obrigatoriamente a versão mais recente, por ser posterior ao conhecimento da prova técnica.",
+          "reason": "Posterioridade não estabelece prevalência automática."
+        },
+        {
+          "text": "Torna dispensável o exame de vestígios disponíveis, pois a divergência passa a ser apenas narrativa.",
+          "reason": "Não afasta a disciplina do exame de corpo de delito."
+        }
+      ],
+      "reference": "CPP: arts. 158 e 200"
+    },
+    {
+      "id": "criminalistica-127",
+      "number": 127,
+      "action": "replace_entire_exercise",
+      "objective": "Elementos investigativos e depoimento repetível",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "A decisão não pode fundamentar-se exclusivamente nesse elemento informativo investigativo, fora das ressalvas indicadas.",
+      "distractorReview": [
+        {
+          "text": "O relato do inquérito é inexistente e deve ser ignorado em qualquer finalidade, ainda que outras provas sejam produzidas.",
+          "reason": "O dispositivo limita fundamentação exclusiva, não determina inexistência do elemento."
+        },
+        {
+          "text": "A redução do relato a termo o transforma em prova pericial, dispensando produção judicial.",
+          "reason": "Forma documental não converte testemunho em perícia."
+        },
+        {
+          "text": "A assinatura da autoridade torna o depoimento automaticamente uma prova antecipada.",
+          "reason": "Assinatura não caracteriza produção antecipada."
+        },
+        {
+          "text": "O impedimento só existiria se o relato fosse favorável à defesa, pois informações acusatórias possuem tratamento distinto.",
+          "reason": "Não há a distinção assimétrica proposta."
+        }
+      ],
+      "reference": "CPP: art. 155"
+    },
+    {
+      "id": "criminalistica-128",
+      "number": 128,
+      "action": "replace_entire_exercise",
+      "objective": "Assistente técnico: acesso ao material para exame",
+      "area": "Prova e corpo de delito",
+      "answer": "C",
+      "correctText": "Disponibilizar o material, a requerimento das partes, no ambiente do órgão oficial e sob sua guarda, salvo impossibilidade de conservação.",
+      "distractorReview": [
+        {
+          "text": "Entregar definitivamente o material à parte que o requerer, encerrando a responsabilidade de guarda do órgão oficial.",
+          "reason": "Não corresponde ao ambiente e à guarda previstos."
+        },
+        {
+          "text": "Substituir obrigatoriamente o acesso por cópia do laudo, pois o assistente não pode examinar o material.",
+          "reason": "A lei prevê exame do material nas condições indicadas."
+        },
+        {
+          "text": "Condicionar o acesso à concordância com as conclusões oficiais, evitando repetição de análise já encerrada.",
+          "reason": "Concordância prévia não é a condição legal."
+        },
+        {
+          "text": "Transferir a responsabilidade pelo vestígio ao perito particular antes de qualquer autorização, por sua habilitação técnica.",
+          "reason": "Habilitação não altera automaticamente guarda e condições de acesso."
+        }
+      ],
+      "reference": "CPP: art. 159, §6º"
+    },
+    {
+      "id": "criminalistica-130",
+      "number": 130,
+      "action": "replace_entire_exercise",
+      "objective": "Divergência entre peritos e terceiro exame",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "Determinar novo exame por outros peritos.",
+      "distractorReview": [
+        {
+          "text": "Adotar necessariamente a primeira conclusão, porque o terceiro perito perdeu função ao divergir dos dois.",
+          "reason": "A ordem das conclusões não estabelece essa preferência."
+        },
+        {
+          "text": "Calcular a média das conclusões e registrá-la como consenso técnico dos três peritos.",
+          "reason": "Média não substitui fundamentação nem produz consenso inexistente."
+        },
+        {
+          "text": "Desconsiderar a divergência e declarar encerrada a possibilidade de qualquer novo exame.",
+          "reason": "A lei prevê a possibilidade de novo exame por outros."
+        },
+        {
+          "text": "Impor ao terceiro que escolha uma das duas respostas, mesmo que seu exame não a sustente.",
+          "reason": "Não se deve forçar concordância contra o suporte técnico."
+        }
+      ],
+      "reference": "CPP: art. 180"
+    },
+    {
+      "id": "criminalistica-131",
+      "number": 131,
+      "action": "replace_entire_exercise",
+      "objective": "Fotografia autenticada e propriedades do original",
+      "area": "Prova e corpo de delito",
+      "answer": "C",
+      "correctText": "O valor documental atribuído à fotografia autenticada não garante que ela preserve todas as propriedades físicas necessárias ao exame do original.",
+      "distractorReview": [
+        {
+          "text": "A autenticação reproduz as propriedades químicas da tinta e torna desnecessário o original em qualquer perícia.",
+          "reason": "Autenticação não transfere propriedades físicas à imagem."
+        },
+        {
+          "text": "A fotografia não pode ter valor documental, pois somente o suporte físico original é documento para o CPP.",
+          "reason": "Contraria a previsão sobre fotografia autenticada."
+        },
+        {
+          "text": "A autenticação demonstra a verdade de todos os fatos narrados no texto fotografado.",
+          "reason": "Autenticidade da reprodução não comprova todo conteúdo narrado."
+        },
+        {
+          "text": "O exame da tinta deve ser feito sobre a fotografia como se ela fosse o próprio depósito material.",
+          "reason": "Imagem não equivale ao material químico do original."
+        }
+      ],
+      "reference": "CPP: art. 232, parágrafo único; LOCAL"
+    },
+    {
+      "id": "criminalistica-133",
+      "number": 133,
+      "action": "replace_entire_exercise",
+      "objective": "Autoria de assinatura e veracidade do conteúdo",
+      "area": "Prova e corpo de delito",
+      "answer": "E",
+      "correctText": "Tomar a autoria da assinatura como demonstração suficiente de que a entrega narrada efetivamente ocorreu.",
+      "distractorReview": [
+        {
+          "text": "Distinguir autoria gráfica e conteúdo factual na resposta aos quesitos.",
+          "reason": "É distinção necessária e não o erro pedido."
+        },
+        {
+          "text": "Descrever os padrões e as características usados no confronto da assinatura.",
+          "reason": "É documentação pertinente ao exame."
+        },
+        {
+          "text": "Indicar o alcance da conclusão sobre a assinatura, sem resolver fato não examinado.",
+          "reason": "Respeita os limites do objetivo técnico."
+        },
+        {
+          "text": "Preservar o documento para eventuais exames de outros elementos materiais.",
+          "reason": "É medida compatível com preservação, não extrapolação."
+        }
+      ],
+      "reference": "CPP: arts. 160 e 232; LOCAL"
+    },
+    {
+      "id": "criminalistica-135",
+      "number": 135,
+      "action": "replace_entire_exercise",
+      "objective": "Autenticidade da cópia e origem do arquivo",
+      "area": "Prova e corpo de delito",
+      "answer": "C",
+      "correctText": "Ela apoia a identidade dos conteúdos comparados, sem estabelecer por si a origem ou a veracidade das informações do arquivo inicial.",
+      "distractorReview": [
+        {
+          "text": "Ela demonstra quem criou o arquivo inicial, porque o hash é uma assinatura pessoal de seu produtor.",
+          "reason": "Hash de conteúdo não identifica automaticamente o produtor."
+        },
+        {
+          "text": "Ela comprova que o arquivo descreve um evento real, independentemente da fonte de obtenção.",
+          "reason": "Integridade não equivale à veracidade de conteúdo."
+        },
+        {
+          "text": "Ela dispensa documentação da aquisição, pois a igualdade recupera o histórico que não foi registrado.",
+          "reason": "Igualdade não recompõe histórico ausente."
+        },
+        {
+          "text": "Ela demonstra que os arquivos foram produzidos ao mesmo tempo e no mesmo equipamento.",
+          "reason": "Conteúdos iguais podem ter histórias diferentes."
+        }
+      ],
+      "reference": "LOCAL; princípios de integridade de prova digital"
+    },
+    {
+      "id": "criminalistica-137",
+      "number": 137,
+      "action": "replace_entire_exercise",
+      "objective": "Padrões gráficos e representatividade temporal",
+      "area": "Prova e corpo de delito",
+      "answer": "E",
+      "correctText": "Considerar padrões autênticos representativos do período e das condições relevantes, avaliando variações naturais e a alteração documentada.",
+      "distractorReview": [
+        {
+          "text": "Usar apenas os padrões mais antigos, pois a escrita de uma pessoa é necessariamente invariável ao longo da vida.",
+          "reason": "Pressupõe invariabilidade que não foi demonstrada."
+        },
+        {
+          "text": "Excluir os padrões contemporâneos porque qualquer alteração motora torna impossível todo confronto.",
+          "reason": "A limitação deve ser avaliada, não convertida em impossibilidade geral."
+        },
+        {
+          "text": "Tratar qualquer diferença como demonstração de autoria por outra pessoa, sem analisar sua origem.",
+          "reason": "Diferenças podem resultar de condições e variações pertinentes."
+        },
+        {
+          "text": "Combinar os escritos em uma forma média ideal, usando-a como padrão real atribuído à pessoa.",
+          "reason": "Uma média inventada não substitui o conjunto autêntico e sua variação."
+        }
+      ],
+      "reference": "CPP: art. 174, II; LOCAL"
+    },
+    {
+      "id": "criminalistica-138",
+      "number": 138,
+      "action": "replace_entire_exercise",
+      "objective": "Rompimento de obstáculo: objeto do exame",
+      "area": "Prova e corpo de delito",
+      "answer": "D",
+      "correctText": "Os instrumentos, os meios e a época presumida da prática, conforme o suporte técnico disponível.",
+      "distractorReview": [
+        {
+          "text": "A identidade jurídica do autor e a pena a aplicar, a partir da aparência do dano.",
+          "reason": "Não é objeto decisório da perícia nem decorre da aparência."
+        },
+        {
+          "text": "A confissão mais compatível com a notícia inicial, dispensando análise dos instrumentos e da dinâmica.",
+          "reason": "Substitui o exame material por preferência narrativa."
+        },
+        {
+          "text": "A titularidade dos bens subtraídos, tomando o dano como prova suficiente da propriedade.",
+          "reason": "Dano não demonstra titularidade nem substitui o objeto do art. 171."
+        },
+        {
+          "text": "O valor integral dos bens alegados, mesmo sem informação sobre sua existência no local.",
+          "reason": "A disposição não autoriza esse salto sobre o conteúdo anterior."
+        }
+      ],
+      "reference": "CPP: art. 171"
+    },
+    {
+      "id": "criminalistica-140",
+      "number": 140,
+      "action": "replace_entire_exercise",
+      "objective": "Avaliação indireta de coisa indisponível",
+      "area": "Prova e corpo de delito",
+      "answer": "D",
+      "correctText": "Utilizar elementos existentes nos autos e os obtidos em diligências, com fundamentação e limites compatíveis com esses dados.",
+      "distractorReview": [
+        {
+          "text": "Adotar automaticamente o maior valor declarado, porque a indisponibilidade impede qualquer controle técnico.",
+          "reason": "Indisponibilidade não autoriza escolha automática do maior valor."
+        },
+        {
+          "text": "Ser substituída pela assinatura de duas testemunhas sob o preço indicado pela parte.",
+          "reason": "Não é a disciplina de avaliação prevista."
+        },
+        {
+          "text": "Ser considerada necessariamente impossível, ainda que os elementos permitam avaliação fundamentada.",
+          "reason": "O dispositivo contempla avaliação sem exame direto da coisa."
+        },
+        {
+          "text": "Tratar fotografias como se preservassem todas as propriedades materiais e o estado atual do objeto.",
+          "reason": "Os registros possuem limites e não repõem integralmente o objeto."
+        }
+      ],
+      "reference": "CPP: art. 172, parágrafo único"
+    },
+    {
+      "id": "criminalistica-142",
+      "number": 142,
+      "action": "replace_entire_exercise",
+      "objective": "Prova direta e indireta: fato e suporte inferencial",
+      "area": "Prova e corpo de delito",
+      "answer": "D",
+      "correctText": "Direto e indireto, sem que essa classificação determine sozinha a confiabilidade de cada um.",
+      "distractorReview": [
+        {
+          "text": "Indireto e direto, porque o registro tecnológico sempre tem objeto mais imediato que um relato humano.",
+          "reason": "Natureza tecnológica não inverte a relação com o fato."
+        },
+        {
+          "text": "Ambos diretos, pois qualquer dado produzido sobre o mesmo local demonstra a ação de rompimento.",
+          "reason": "Acesso do veículo não demonstra diretamente a ação."
+        },
+        {
+          "text": "Ambos indiretos, pois só uma filmagem poderia constituir prova direta de qualquer evento.",
+          "reason": "Contraria a definição operacional fornecida."
+        },
+        {
+          "text": "Direto e indireto, significando que o primeiro deve prevalecer independentemente de sua qualidade.",
+          "reason": "A classificação não impõe hierarquia automática de confiabilidade."
+        }
+      ],
+      "reference": "CPP: arts. 155 e 239; distinção operacional explicitada"
+    },
+    {
+      "id": "criminalistica-143",
+      "number": 143,
+      "action": "replace_entire_exercise",
+      "objective": "Fotografia do cadáver: estado encontrado",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "Fotografá-lo na posição em que foi encontrado e, na medida do possível, registrar lesões externas e vestígios do local.",
+      "distractorReview": [
+        {
+          "text": "Movê-lo primeiro para uma posição padronizada, descrevendo essa posição como a encontrada.",
+          "reason": "Apaga a distinção entre estado encontrado e estado produzido."
+        },
+        {
+          "text": "Fotografar apenas após o exame interno, pois a posição inicial não integra a documentação legalmente prevista.",
+          "reason": "Contraria a documentação expressamente prevista."
+        },
+        {
+          "text": "Substituir a posição por relato de terceiros, mesmo quando é possível registrá-la diretamente.",
+          "reason": "Despreza o registro direto disponível."
+        },
+        {
+          "text": "Registrar somente o rosto, dispensando relação com a posição corporal e o ambiente.",
+          "reason": "Não atende ao conjunto previsto no dispositivo."
+        }
+      ],
+      "reference": "CPP: art. 164"
+    },
+    {
+      "id": "criminalistica-145",
+      "number": 145,
+      "action": "replace_entire_exercise",
+      "objective": "Reserva de material para eventual nova perícia",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "Guardar material suficiente para a eventualidade de nova perícia, preservando identificação e condições adequadas.",
+      "distractorReview": [
+        {
+          "text": "Consumir a totalidade no primeiro ensaio, mesmo sem necessidade técnica, porque o laudo encerra a possibilidade de nova perícia.",
+          "reason": "Ignora a reserva prevista e a possibilidade de novo exame."
+        },
+        {
+          "text": "Substituir a reserva por cópia da requisição, pois ela conserva as características materiais para exame posterior.",
+          "reason": "Requisição não substitui o material analítico."
+        },
+        {
+          "text": "Misturar a reserva de diferentes itens, mantendo apenas um número de ocorrência para facilitar a guarda.",
+          "reason": "Mistura compromete individualização e futuras interpretações."
+        },
+        {
+          "text": "Entregar o remanescente sem registro a qualquer interessado que pretenda produzir parecer.",
+          "reason": "Não preserva guarda, identificação e condições de exame."
+        }
+      ],
+      "reference": "CPP: art. 170"
+    },
+    {
+      "id": "criminalistica-147",
+      "number": 147,
+      "action": "replace_entire_exercise",
+      "objective": "Incêndio: extensão do objeto pericial",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "Causa e local de início, perigo para vida ou patrimônio, extensão e valor do dano e outras circunstâncias elucidativas.",
+      "distractorReview": [
+        {
+          "text": "Somente a identidade civil de quem estava mais próximo do início, tomada como determinação de autoria.",
+          "reason": "Não substitui o objeto técnico previsto."
+        },
+        {
+          "text": "Somente o custo total de reconstrução, sem necessidade de examinar origem e perigo produzido.",
+          "reason": "Reduz indevidamente o objeto à avaliação econômica."
+        },
+        {
+          "text": "A escolha da classificação penal e da pena, independentemente de características materiais do incêndio.",
+          "reason": "A perícia não substitui essas decisões jurídicas."
+        },
+        {
+          "text": "A confirmação do relato inicial, desde que ele descreva chamas e fumaça de forma coerente.",
+          "reason": "Coerência narrativa não supre o exame dos aspectos legais e técnicos."
+        }
+      ],
+      "reference": "CPP: art. 173"
+    },
+    {
+      "id": "criminalistica-148",
+      "number": 148,
+      "action": "replace_entire_exercise",
+      "objective": "Causa de incêndio indeterminada e alternativas",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "Ela transforma falta de demonstração de uma hipótese em comprovação de outra, sem suporte discriminante suficiente.",
+      "distractorReview": [
+        {
+          "text": "Ela impede relatar qualquer dano constatado, porque uma causa indeterminada torna todo o exame inútil.",
+          "reason": "Danos e outros aspectos podem continuar demonstrados."
+        },
+        {
+          "text": "Ela deveria ser substituída por causa intencional, pois dúvida sobre causa acidental demonstra intervenção humana deliberada.",
+          "reason": "Repete a inferência indevida no sentido oposto."
+        },
+        {
+          "text": "Ela decorre corretamente do número de causas consideradas, pois duas hipóteses tornam a de menor gravidade tecnicamente verdadeira.",
+          "reason": "Número ou consequência jurídica não demonstra uma causa técnica."
+        },
+        {
+          "text": "Ela exige modificar os registros materiais para que a hipótese acidental permaneça compatível com todas as observações.",
+          "reason": "Dados não devem ser alterados para proteger uma hipótese."
+        }
+      ],
+      "reference": "CPP: art. 173; LOCAL"
+    },
+    {
+      "id": "criminalistica-150",
+      "number": 150,
+      "action": "replace_entire_exercise",
+      "objective": "Inconclusão e exclusão no confronto",
+      "area": "Prova e corpo de delito",
+      "answer": "D",
+      "correctText": "Inconclusão quanto à associação dessa fonte, distinguindo insuficiência de informação de uma exclusão demonstrada.",
+      "distractorReview": [
+        {
+          "text": "Exclusão da fonte, pois toda impossibilidade de associação significa demonstração de origem diversa.",
+          "reason": "Falta de informação não demonstra origem diversa."
+        },
+        {
+          "text": "Identificação da fonte, pois não foi encontrada incompatibilidade capaz de excluí-la.",
+          "reason": "Ausência de exclusão não demonstra identificação."
+        },
+        {
+          "text": "Associação de maior força que uma compatibilidade, porque a degradação eliminou diferenças potenciais.",
+          "reason": "Perda de dados não aumenta automaticamente força da associação."
+        },
+        {
+          "text": "Confirmação de que a marca foi alterada deliberadamente, pois a baixa qualidade impede o confronto.",
+          "reason": "Degradação não demonstra causa ou intenção."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-152",
+      "number": 152,
+      "action": "replace_entire_exercise",
+      "objective": "Parecer de assistente e laudo oficial",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "O parecer pode contribuir ao contraditório técnico; sua fundamentação e a do laudo devem ser avaliadas, sem confundir os papéis dos autores.",
+      "distractorReview": [
+        {
+          "text": "O assistente torna-se perito oficial ao assinar o parecer, substituindo a designação exigida para essa função.",
+          "reason": "A indicação pela parte não transforma a função."
+        },
+        {
+          "text": "A origem do parecer na defesa torna suas observações tecnicamente falsas, dispensando confronto dos argumentos.",
+          "reason": "Vínculo funcional não demonstra falsidade dos argumentos."
+        },
+        {
+          "text": "O parecer prevalece automaticamente por ser posterior e ter conhecido as conclusões do laudo.",
+          "reason": "Posterioridade não impõe prevalência."
+        },
+        {
+          "text": "A existência de parecer impede o juiz de valorar o laudo, obrigando a aceitar a conclusão comum mais favorável à parte.",
+          "reason": "Não há esse impedimento ou critério automático."
+        }
+      ],
+      "reference": "CPP: art. 159, §§3º–6º"
+    },
+    {
+      "id": "criminalistica-153",
+      "number": 153,
+      "action": "replace_entire_exercise",
+      "objective": "Dependência entre relatórios baseados na mesma fonte",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "A multiplicidade de documentos não cria independência das observações, pois todos dependem da mesma fonte e de suas limitações.",
+      "distractorReview": [
+        {
+          "text": "Três assinaturas tornam a resolução da fotografia equivalente à soma de três imagens diferentes.",
+          "reason": "Número de assinaturas não aumenta informação da imagem."
+        },
+        {
+          "text": "Os relatórios devem ser descartados por tratarem do mesmo assunto, ainda que apresentem raciocínios verificáveis.",
+          "reason": "Dependência não torna automaticamente inúteis todos os argumentos."
+        },
+        {
+          "text": "A independência decorre de os arquivos terem nomes diferentes, mesmo que representem os mesmos pixels.",
+          "reason": "Nome de arquivo não muda a fonte informacional."
+        },
+        {
+          "text": "O relatório mais longo deve ser contado como confirmação adicional por conter maior volume textual.",
+          "reason": "Extensão não fornece observação material independente."
+        }
+      ],
+      "reference": "NIST; princípios de integração de evidências"
+    },
+    {
+      "id": "criminalistica-155",
+      "number": 155,
+      "action": "replace_entire_exercise",
+      "objective": "Razão de verossimilhanças e interpretação",
+      "area": "Prova e corpo de delito",
+      "answer": "C",
+      "correctText": "LR = 30: o resultado E é trinta vezes mais provável sob H1 que sob H2 nesse modelo, sem equivaler à probabilidade de H1.",
+      "distractorReview": [
+        {
+          "text": "LR = 30: a probabilidade de H1 ser verdadeira é necessariamente trinta vezes a de H2, independentemente de outras informações.",
+          "reason": "Transpõe peso da evidência para probabilidades das hipóteses sem os demais elementos."
+        },
+        {
+          "text": "LR = 0,58: subtraem-se as probabilidades para obter a razão de verossimilhanças.",
+          "reason": "Subtração não é a razão definida."
+        },
+        {
+          "text": "LR = 0,012: a multiplicação fornece a probabilidade de culpa da pessoa associada ao resultado.",
+          "reason": "Produto não é LR e não fornece culpa."
+        },
+        {
+          "text": "LR = 30%: a razão corresponde diretamente ao percentual de pessoas que praticaram o fato.",
+          "reason": "Razão de probabilidades de E não é esse percentual."
+        }
+      ],
+      "reference": "LR; NIST; cálculo sob modelo explícito"
+    },
+    {
+      "id": "criminalistica-157",
+      "number": 157,
+      "action": "replace_entire_exercise",
+      "objective": "Combinação de resultados: probabilidades conjuntas",
+      "area": "Prova e corpo de delito",
+      "answer": "D",
+      "correctText": "4.",
+      "distractorReview": [
+        {
+          "text": "200.",
+          "reason": "Multiplica razões marginais sem a condição de independência pertinente."
+        },
+        {
+          "text": "30.",
+          "reason": "Soma razões marginais sem base para o resultado conjunto."
+        },
+        {
+          "text": "0,25.",
+          "reason": "Inverte o numerador e o denominador especificados."
+        },
+        {
+          "text": "0,09.",
+          "reason": "Subtrai as probabilidades em vez de calcular sua razão."
+        }
+      ],
+      "reference": "LR; NIST; probabilidade condicional"
+    },
+    {
+      "id": "criminalistica-158",
+      "number": 158,
+      "action": "replace_entire_exercise",
+      "objective": "Triagem positiva e composição dos selecionados",
+      "area": "Prova e corpo de delito",
+      "answer": "D",
+      "correctText": "10%.",
+      "distractorReview": [
+        {
+          "text": "90%.",
+          "reason": "É a proporção de seleções falsas no conjunto."
+        },
+        {
+          "text": "1%.",
+          "reason": "Usa denominador diferente dos dez selecionados fornecidos."
+        },
+        {
+          "text": "50%.",
+          "reason": "Duas categorias não implicam quantidades iguais."
+        },
+        {
+          "text": "100%.",
+          "reason": "Confunde seleção pela triagem com confirmação da fonte."
+        }
+      ],
+      "reference": "Modelo de frequências explicitado; NIST"
+    },
+    {
+      "id": "criminalistica-160",
+      "number": 160,
+      "action": "replace_entire_exercise",
+      "objective": "Intervalos de medição e igualdade de fonte",
+      "area": "Prova e corpo de delito",
+      "answer": "C",
+      "correctText": "Os intervalos se sobrepõem de 10,1 a 10,2 mm; a sobreposição não demonstra, por si, origem comum dos objetos.",
+      "distractorReview": [
+        {
+          "text": "Não há sobreposição, porque os valores centrais são diferentes.",
+          "reason": "Ignora a amplitude dos intervalos."
+        },
+        {
+          "text": "Os intervalos são idênticos, pois ambos têm a mesma largura total.",
+          "reason": "Largura igual não implica mesmos limites."
+        },
+        {
+          "text": "A sobreposição vai de 9,8 a 10,5 mm, demonstrando que as medidas são de uma única fonte.",
+          "reason": "Essa faixa é a união, não a interseção; e não prova fonte."
+        },
+        {
+          "text": "A diferença de 0,3 mm entre os centros deve ser somada aos limites para tornar as medidas comparáveis.",
+          "reason": "Essa operação não é a comparação de intervalos definida."
+        }
+      ],
+      "reference": "Metrologia: intervalos definidos no enunciado"
+    },
+    {
+      "id": "criminalistica-162",
+      "number": 162,
+      "action": "replace_entire_exercise",
+      "objective": "Controle positivo e resultado negativo da amostra",
+      "area": "Prova e corpo de delito",
+      "answer": "C",
+      "correctText": "Investigar a falha do controle e a validade da corrida, pois o negativo da amostra pode não ser interpretável nas condições observadas.",
+      "distractorReview": [
+        {
+          "text": "Confirmar a ausência do alvo, pois amostra e controle produziram respostas concordantes.",
+          "reason": "Concordância com controle que falhou não valida ausência."
+        },
+        {
+          "text": "Converter a amostra em positiva, porque falha do controle demonstra que o alvo estava presente nela.",
+          "reason": "Falha do controle não demonstra presença na amostra."
+        },
+        {
+          "text": "Dispensar repetição ou investigação se o instrumento estava ligado durante todo o procedimento.",
+          "reason": "Funcionamento aparente não resolve falha do sistema analítico."
+        },
+        {
+          "text": "Usar o resultado negativo como identificação da fonte, mesmo sem comprovar capacidade de detecção.",
+          "reason": "Resultado e controle não fornecem essa identificação."
+        }
+      ],
+      "reference": "LOCAL; princípios de controle analítico"
+    },
+    {
+      "id": "criminalistica-163",
+      "number": 163,
+      "action": "replace_entire_exercise",
+      "objective": "Amostragem e heterogeneidade do material",
+      "area": "Prova e corpo de delito",
+      "answer": "E",
+      "correctText": "A amostragem não representa necessariamente as camadas não examinadas; a conclusão deve limitar seu alcance ou obter dados pertinentes delas.",
+      "distractorReview": [
+        {
+          "text": "A camada externa representa todas as demais por definição, pois é a parte visível da mesma peça.",
+          "reason": "Visibilidade não estabelece homogeneidade."
+        },
+        {
+          "text": "A presença de três camadas torna impossível qualquer análise útil, inclusive da camada externa.",
+          "reason": "A limitação de extrapolação não elimina o resultado da região examinada."
+        },
+        {
+          "text": "O número de medições da camada externa substitui a necessidade de avaliar diferenças entre camadas.",
+          "reason": "Repetir a mesma população não amostra camadas diferentes."
+        },
+        {
+          "text": "A composição das camadas internas deve ser calculada como média da externa, sem novos dados.",
+          "reason": "Não há base para essa estimativa."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-165",
+      "number": 165,
+      "action": "replace_entire_exercise",
+      "objective": "Planejamento de consumo e reserva de amostra",
+      "area": "Prova e corpo de delito",
+      "answer": "C",
+      "correctText": "Separar 2 mg para A, 3 mg para B e manter os 3 mg restantes como reserva identificada.",
+      "distractorReview": [
+        {
+          "text": "Destinar 4 mg a A e 4 mg a B, considerando as descrições dos resultados como reserva material.",
+          "reason": "Consome tudo e não deixa reserva física."
+        },
+        {
+          "text": "Destinar 2 mg a A e 5 mg a B, deixando 1 mg como reserva mínima.",
+          "reason": "Não atende à reserva mínima de 2 mg."
+        },
+        {
+          "text": "Realizar A com 2 mg e eliminar B, pois reservar 6 mg é a única forma de preservar material.",
+          "reason": "B também é necessário e ambos cabem com reserva."
+        },
+        {
+          "text": "Usar os mesmos 2 mg em A e B, embora as duas técnicas consumam integralmente suas alíquotas.",
+          "reason": "Contraria o consumo e a necessidade de 3 mg em B."
+        }
+      ],
+      "reference": "CPP: art. 170; balanço de massa sob premissas explícitas"
+    },
+    {
+      "id": "criminalistica-167",
+      "number": 167,
+      "action": "replace_entire_exercise",
+      "objective": "Incompatibilidade material e exclusão delimitada",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "A diferença permite excluir a referência examinada como origem do material questionado, dentro das premissas descritas.",
+      "distractorReview": [
+        {
+          "text": "A diferença identifica automaticamente a verdadeira fonte do questionado entre todas as demais possíveis.",
+          "reason": "Excluir uma fonte não identifica outra."
+        },
+        {
+          "text": "A exclusão da referência demonstra que seu proprietário não esteve no local em nenhum momento.",
+          "reason": "Origem de material e presença pessoal são questões distintas."
+        },
+        {
+          "text": "O resultado deve ser convertido em compatibilidade porque dois materiais podem ter aparência semelhante.",
+          "reason": "Aparência não elimina a incompatibilidade demonstrada."
+        },
+        {
+          "text": "A incompatibilidade é irrelevante, pois somente concordâncias podem ser usadas em confronto.",
+          "reason": "Diferenças pertinentes também informam o confronto."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-168",
+      "number": 168,
+      "action": "replace_entire_exercise",
+      "objective": "Retificação de erro material e preservação do registro",
+      "area": "Prova e corpo de delito",
+      "answer": "B",
+      "correctText": "Emitir retificação identificável, indicando o erro, seu fundamento e eventual impacto nas conclusões, preservando o histórico do documento.",
+      "distractorReview": [
+        {
+          "text": "Substituir silenciosamente o arquivo publicado, mantendo a mesma versão para evitar dúvidas.",
+          "reason": "Apaga a rastreabilidade da correção."
+        },
+        {
+          "text": "Apresentar o valor correto como resultado de novo exame, embora apenas a transcrição tenha sido corrigida.",
+          "reason": "Atribui origem inexistente ao dado."
+        },
+        {
+          "text": "Excluir os apontamentos antigos porque a retificação torna desnecessário explicar a divergência.",
+          "reason": "Elimina evidência da origem e do motivo da correção."
+        },
+        {
+          "text": "Declarar que o erro nunca afeta conclusões, sem verificar como a dimensão foi usada no raciocínio.",
+          "reason": "O impacto depende do uso efetivo da informação."
+        }
+      ],
+      "reference": "LOCAL; rastreabilidade documental"
+    },
+    {
+      "id": "criminalistica-170",
+      "number": 170,
+      "action": "replace_entire_exercise",
+      "objective": "Exame de corpo de delito: dia e hora",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "C",
+      "correctText": "O exame de corpo de delito pode ser realizado em qualquer dia e a qualquer hora.",
+      "distractorReview": [
+        {
+          "text": "Só pode ocorrer de dia, mesmo que o vestígio desapareça antes do início do expediente.",
+          "reason": "Contraria a regra expressa do art. 161."
+        },
+        {
+          "text": "Exige aguardar seis horas em todos os tipos de vestígio, por aplicação geral da regra de autópsia.",
+          "reason": "Confunde regra de autópsia com todos os exames."
+        },
+        {
+          "text": "Só pode ser feito à noite se houver confissão que confirme a natureza do material.",
+          "reason": "Confissão não é a condição estabelecida."
+        },
+        {
+          "text": "Depende da concordância das partes com a mudança do horário administrativo da repartição.",
+          "reason": "A regra legal não contém essa condição geral."
+        }
+      ],
+      "reference": "CPP: art. 161"
+    },
+    {
+      "id": "criminalistica-172",
+      "number": 172,
+      "action": "replace_entire_exercise",
+      "objective": "Autópsia: prazo e exceção fundamentada",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "C",
+      "correctText": "A autópsia pode ocorrer antes de seis horas do óbito nessa hipótese, devendo os peritos declarar a razão no auto.",
+      "distractorReview": [
+        {
+          "text": "O intervalo de seis horas não admite exceção, ainda que os sinais sejam evidentes para os peritos.",
+          "reason": "O dispositivo prevê exceção."
+        },
+        {
+          "text": "A decisão dispensa registro dos motivos, bastando que o exame tenha sido realizado por perito oficial.",
+          "reason": "A declaração no auto é exigida na exceção."
+        },
+        {
+          "text": "O intervalo é contado da chegada da equipe, independentemente do momento do óbito.",
+          "reason": "Troca o marco temporal legal."
+        },
+        {
+          "text": "A autorização de um familiar substitui a avaliação dos peritos sobre a evidência dos sinais.",
+          "reason": "Não é o critério da exceção descrita."
+        }
+      ],
+      "reference": "CPP: art. 162"
+    },
+    {
+      "id": "criminalistica-173",
+      "number": 173,
+      "action": "replace_entire_exercise",
+      "objective": "Exumação: organização e documentação da diligência",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "A",
+      "correctText": "A autoridade providencia a diligência em dia e hora previamente marcados, com lavratura de auto circunstanciado.",
+      "distractorReview": [
+        {
+          "text": "A marcação fica exclusivamente a critério de quem requer o exame, dispensada documentação da diligência.",
+          "reason": "Não atende à organização e ao auto previstos."
+        },
+        {
+          "text": "A exumação deve ocorrer sem indicação do local da sepultura, para evitar interferência do administrador do cemitério.",
+          "reason": "O dispositivo prevê atuação do administrador na indicação do local."
+        },
+        {
+          "text": "A retirada torna dispensável registrar condições e objetos, pois o exame seguinte substitui toda informação da diligência.",
+          "reason": "A documentação da exumação não é substituída dessa forma."
+        },
+        {
+          "text": "O auto deve ser substituído por uma nova certidão de óbito, sem descrição circunstanciada.",
+          "reason": "Documento e finalidade não se confundem."
+        }
+      ],
+      "reference": "CPP: art. 163"
+    },
+    {
+      "id": "criminalistica-177",
+      "number": 177,
+      "action": "replace_entire_exercise",
+      "objective": "Perícia por precatória: nomeação dos peritos",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "E",
+      "correctText": "No juízo deprecado.",
+      "distractorReview": [
+        {
+          "text": "Exclusivamente pelo juízo deprecante, em qualquer espécie de ação e sem exceção.",
+          "reason": "Inverte a regra geral e ignora a delimitação apresentada."
+        },
+        {
+          "text": "Pela parte que apresentou o primeiro quesito, independentemente do juízo competente.",
+          "reason": "Formulação de quesito não atribui poder de nomeação."
+        },
+        {
+          "text": "Pelo assistente técnico indicado por ambas as partes, dispensada atuação judicial.",
+          "reason": "Assistente não substitui o juízo na nomeação."
+        },
+        {
+          "text": "Pela testemunha que acompanhou a apreensão, por conhecer a origem do material.",
+          "reason": "Conhecimento da apreensão não atribui competência de nomeação."
+        }
+      ],
+      "reference": "CPP: art. 177"
+    },
+    {
+      "id": "criminalistica-178",
+      "number": 178,
+      "action": "replace_entire_exercise",
+      "objective": "Escritos de comparação: autenticidade do padrão",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "A",
+      "correctText": "O documento reconhecido como de seu punho, sem que isso dispense avaliar suficiência e adequação técnica dos padrões.",
+      "distractorReview": [
+        {
+          "text": "O documento controvertido, porque maior semelhança visual torna desnecessária demonstrar autoria.",
+          "reason": "Semelhança não estabelece origem autêntica."
+        },
+        {
+          "text": "Qualquer documento escolhido pela autoridade, ainda que não haja informação segura sobre quem o produziu.",
+          "reason": "Escolha não supre autenticidade."
+        },
+        {
+          "text": "Somente um escrito produzido após o fato, pois documentos anteriores são legalmente excluídos da comparação.",
+          "reason": "A lei não limita padrões dessa forma."
+        },
+        {
+          "text": "Nenhum documento pode servir de padrão sem confissão da autoria do escrito questionado.",
+          "reason": "Confunde reconhecimento do padrão com confissão de autoria do questionado."
+        }
+      ],
+      "reference": "CPP: art. 174, II"
+    },
+    {
+      "id": "criminalistica-180",
+      "number": 180,
+      "action": "replace_entire_exercise",
+      "objective": "Peritos não oficiais: auto do exame",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "C",
+      "correctText": "O escrivão o lavra, com assinatura dos peritos e, se presente ao exame, também da autoridade.",
+      "distractorReview": [
+        {
+          "text": "A parte interessada o lavra e assina sozinha, porque a ausência de perito oficial dispensa os demais registros.",
+          "reason": "Ausência de oficial não dispensa essa documentação."
+        },
+        {
+          "text": "O escrivão assina no lugar dos peritos, sendo facultativa a identificação destes.",
+          "reason": "A assinatura dos peritos integra a previsão."
+        },
+        {
+          "text": "O auto é substituído pela requisição, mesmo sem registro dos exames e respostas.",
+          "reason": "Requisição e documentação do exame têm funções diferentes."
+        },
+        {
+          "text": "A autoridade deve assiná-lo como se tivesse presenciado o exame, ainda que tenha estado ausente.",
+          "reason": "A lei distingue a hipótese em que esteve presente."
+        }
+      ],
+      "reference": "CPP: arts. 159, §1º, e 179"
+    },
+    {
+      "id": "criminalistica-182",
+      "number": 182,
+      "action": "replace_entire_exercise",
+      "objective": "Indeferimento de perícia desnecessária e ressalva legal",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "E",
+      "correctText": "O juiz ou a autoridade policial negará a perícia requerida nessa condição, observada a ressalva legal quanto ao exame de corpo de delito.",
+      "distractorReview": [
+        {
+          "text": "Todo pedido da parte deve ser realizado, mesmo que sua desnecessidade esteja demonstrada.",
+          "reason": "Não corresponde à regra apresentada."
+        },
+        {
+          "text": "A regra permite negar indistintamente qualquer exame de corpo de delito porque há outros relatos sobre o fato.",
+          "reason": "Ignora a ressalva e a disciplina dos vestígios."
+        },
+        {
+          "text": "Somente o assistente técnico pode decidir sobre a realização, substituindo o juiz e a autoridade policial.",
+          "reason": "Não é a competência prevista."
+        },
+        {
+          "text": "O indeferimento transforma a questão técnica em fato automaticamente provado a favor de quem a requereu.",
+          "reason": "Indeferir exame não cria essa presunção de resultado."
+        }
+      ],
+      "reference": "CPP: art. 184"
+    },
+    {
+      "id": "criminalistica-183",
+      "number": 183,
+      "action": "replace_entire_exercise",
+      "objective": "Instrumentos da infração: natureza e eficiência",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "A",
+      "correctText": "Sua natureza e eficiência, com avaliação técnica correspondente ao problema investigado.",
+      "distractorReview": [
+        {
+          "text": "A propriedade civil do objeto e a pena cabível, dispensando examinar suas características materiais.",
+          "reason": "Não é o objeto técnico previsto."
+        },
+        {
+          "text": "A autoria do crime pela posse atual, sem avaliar condição ou capacidade do instrumento.",
+          "reason": "Posse e autoria não são equivalentes; ignora o exame."
+        },
+        {
+          "text": "A validade jurídica da confissão, substituindo o confronto com outros elementos.",
+          "reason": "Não é essa a finalidade do art. 175."
+        },
+        {
+          "text": "O valor de mercado como único critério, tratando qualquer funcionalidade como questão irrelevante.",
+          "reason": "Valor não substitui natureza e eficiência."
+        }
+      ],
+      "reference": "CPP: art. 175"
+    },
+    {
+      "id": "criminalistica-185",
+      "number": 185,
+      "action": "replace_entire_exercise",
+      "objective": "Exame complementar: relação com o primeiro exame",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "A",
+      "correctText": "Tendo presente o auto de corpo de delito, para suprir deficiência ou retificar o primeiro exame, conforme o necessário.",
+      "distractorReview": [
+        {
+          "text": "Sem consultar o primeiro exame em qualquer situação, porque complementação exige desconhecer todos os registros anteriores.",
+          "reason": "Contraria o procedimento legal de complementação."
+        },
+        {
+          "text": "Com destruição do primeiro auto, pois a nova manifestação deve apagar o registro incompleto.",
+          "reason": "Complementar ou retificar não exige apagar o histórico."
+        },
+        {
+          "text": "Somente depois de trinta dias em todos os casos, independentemente da deficiência a esclarecer.",
+          "reason": "Generaliza a regra específica de outra finalidade do art. 168."
+        },
+        {
+          "text": "Limitando-se a repetir a conclusão anterior, mesmo quando os novos achados exigirem correção.",
+          "reason": "Não cumpre a finalidade de suprimento ou retificação."
+        }
+      ],
+      "reference": "CPP: art. 168, §1º"
+    },
+    {
+      "id": "criminalistica-187",
+      "number": 187,
+      "action": "replace_entire_exercise",
+      "objective": "Perícia complexa e assistentes de mais de uma área",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "C",
+      "correctText": "É permitido nessa hipótese de perícia complexa com mais de uma área de conhecimento especializado.",
+      "distractorReview": [
+        {
+          "text": "É vedado porque a parte só pode ter um assistente, mesmo quando o trabalho oficial reúne especialidades diferentes.",
+          "reason": "Contraria a possibilidade expressa do §7º."
+        },
+        {
+          "text": "Só é permitido se os assistentes substituírem os peritos oficiais na assinatura do laudo.",
+          "reason": "Funções e autoria do laudo oficial não se confundem."
+        },
+        {
+          "text": "Dispensa a admissão e as condições de atuação aplicáveis aos assistentes, por se tratar de trabalho complexo.",
+          "reason": "Complexidade não elimina os demais requisitos pertinentes."
+        },
+        {
+          "text": "Torna as conclusões dos assistentes vinculantes para o juiz quando eles concordam entre si.",
+          "reason": "Concordância entre assistentes não cria vinculação automática."
+        }
+      ],
+      "reference": "CPP: art. 159, §7º"
+    }
+  ],
+  "limits": [
+    "Automated checks do not independently certify scientific/legal content; per-item editorial reasons are recorded.",
+    "No interactive browser test in this execution.",
+    "Four planned batches remain; the whole subject is not declared complete."
+  ]
+}

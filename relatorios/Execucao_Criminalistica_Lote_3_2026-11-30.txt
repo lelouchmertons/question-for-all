@@ -1,0 +1,93 @@
+CRIMINALÍSTICA — EXECUÇÃO DO LOTE 3
+30/11/2026 | Base anterior: 783b868 | Manifesto: Plano_Criminalistica_2026-11-30.json
+
+ENTREGA
+Cinquenta substituições completas nos IDs do lote 3, sem alteração das questões
+dos dois lotes anteriores. Dez de fundamentos/histórico, trinta de prova e corpo
+de delito e dez de requisição/modalidades de perícia, conforme as áreas do plano.
+
+Acumulado: 150 intervenções, sendo 122 substituições e 28 correções localizadas.
+Restam 158 substituições em quatro lotes: cinquenta, cinquenta, cinquenta e oito.
+O último inclui o fechamento da matéria. O manifesto não foi ampliado nem renumerado.
+Mantidas 500 questões de Criminalística e 5.250 no banco completo.
+
+REVISÃO EDITORIAL
+Cada exercício tem objetivo próprio, premissas, cinco opções, gabarito, explicação
+e referência. Foram documentados os cinquenta objetivos e duzentos motivos de
+rejeição dos distratores no JSON de execução. São evidência editorial interna;
+não foi reintroduzido o bloco visual de revisão de alternativas erradas.
+
+O lote acrescenta cobrança de história da identificação, metodologia, confissão,
+indícios, prova documental, contraditório técnico, avaliação indireta, limites de
+confrontos e procedimentos previstos no CPP. Casos não dependem das questões
+vizinhas. Não se confunde prova direta/indireta com exame pericial direto/indireto:
+a questão 142 delimita a classificação probatória que solicita.
+
+Na revisão de 123, o caso foi delimitado como confissão qualificada, com admissão
+da conduta e alegação de justificante; não se tratou mera admissão de presença
+ou contato como confissão de infração. Essa revisão ocorreu antes da publicação.
+A questão 133 tem comando negativo deliberado e correto: a resposta marcada é
+a extrapolação a evitar, e as demais descrevem procedimentos compatíveis.
+
+O conjunto inclui itens fundamentais e de aplicação/análise. Não se atribui
+dificuldade superior a uma pergunta só por sua extensão. Dificuldade efetiva
+e poder de discriminação não foram medidos com respostas de candidatos.
+
+FONTES
+CPP compilado: dispositivos expressamente associados a cada objetivo.
+POPs de Local de Crime/SENASP 2024: documentação, preservação e interpretação.
+FBI e Fingerprint Sourcebook/NIJ: contribuições históricas identificadas.
+Guia do Forensic Science Regulator: controle de informação e viés contextual.
+NIJ e revisão científica NISTIR 8351/2024: razões de verossimilhanças e limites.
+Links completos e relação por questão no módulo e no JSON de execução.
+Guias estrangeiros são referências técnicas, não normas brasileiras.
+
+As perguntas são autorais. Modelos numéricos têm parâmetros e definições no
+enunciado; suas taxas não são apresentadas como desempenho empírico de técnicas.
+
+VERIFICAÇÕES DOS MODELOS
+155: 0,60/0,02 = 30; a leitura é probabilidade do resultado sob hipóteses, não
+     probabilidade posterior da hipótese ou de culpa.
+157: 0,12/0,03 = 4 para o conjunto; não 10 x 20 sem independência pertinente.
+158: um correspondente entre dez selecionados = 10% na simulação fornecida.
+160: [9,8;10,2] e [10,1;10,5] se interceptam em [10,1;10,2] mm.
+165: 2+3 mg de consumo deixam 3 mg entre 8 mg, atendendo reserva mínima de 2 mg.
+As verificações foram calculadas a partir das premissas, além da revisão das
+interpretações e dos distratores. A 155 possui alternativas com o mesmo número
+e significados distintos: acertar apenas a conta não basta para a resposta.
+
+TESTES DO BANCO FINAL
+node scripts/verify-criminalistica-lote3.mjs — aprovado.
+- Exatamente cinquenta IDs modificados em relação a 783b868.
+- As outras 5.200 questões permanecem idênticas, incluindo os lotes 1 e 2 e Matemática.
+- Exatamente os 150 IDs dos três primeiros lotes diferem da base inicial daf4c64.
+- 5.250 IDs únicos, contagens coerentes e numeração contínua por matéria.
+- Cinco opções distintas, resposta existente e texto correto vinculado à letra.
+- Áreas correspondentes ao manifesto, cinquenta objetivos e duzentos motivos.
+- Enunciados e conjuntos completos de opções sem cópia exata no banco final.
+- Cinco modelos numéricos conferidos; comando negativo de 133 conferido.
+- As setenta inversões históricas continuam removidas pelos lotes anteriores.
+- Progresso identifica a versão nova, mantém entradas antigas e demais matérias.
+- Imports e lista de pré-cache offline incluem o novo módulo.
+
+Gabaritos: A=15, B=6, C=12, D=9, E=8, sem quota forçada ou ciclo de cinco letras.
+Concordância a cinco posições: 20%. Nenhuma correta excede 1,65 vez o comprimento
+do maior distrator. Esses indicadores são triagem, não prova de validade científica.
+node --check: banco, módulo, aplicativo e service worker aprovados.
+git diff --check: aprovado.
+
+INTEGRAÇÃO
+Fonte explícita em dist/assets/criminalistica-reforma-lote3.js, aplicada após
+os módulos legados. Conteúdo não pode ser sobrescrito por seus moldes antigos.
+contentVersion: criminalistica-reforma-20261130-l3. As respostas à versão anterior
+não são contabilizadas como respostas à substituta, mas continuam armazenadas.
+Os resumos históricos de simulados não foram alterados.
+Aplicativo v269, banco v260, cache caderno330-v284; sem mudança de desenho da interface.
+
+LIMITES E CONTINUIDADE
+Controles automáticos não certificam sozinhos o conteúdo jurídico ou científico.
+A revisão semântica e os motivos por alternativa estão documentados como evidência.
+Não houve teste interativo de navegador. A publicação é conferida separadamente
+por HTTP, MIME e hashes de todos os arquivos e imports, com relatório próprio.
+Não se declara Criminalística encerrada: faltam os quatro lotes do manifesto.
+Próximo: lote 4, cinquenta substituições, preservando os 150 IDs já concluídos.

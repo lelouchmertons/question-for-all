@@ -1,0 +1,1500 @@
+{
+  "date": "2026-11-30",
+  "lot": 5,
+  "status": "passed",
+  "total": 5250,
+  "criminalistica": 500,
+  "replaced": 50,
+  "otherQuestionsUnchangedSinceLot4": 5200,
+  "accumulatedInterventions": 250,
+  "accumulatedReplacements": 222,
+  "accumulatedRepairs": 28,
+  "remainingPlannedInterventions": 58,
+  "remainingLots": 2,
+  "knownRemainingPolarityErrors": [],
+  "areas": {
+    "Locais contra a pessoa e a vida": 14,
+    "Locais contra o patrimônio": 15,
+    "Locais contra a dignidade sexual": 15,
+    "Vestígios de interesse forense e classificações": 6
+  },
+  "correctLetterCounts": {
+    "A": 12,
+    "B": 16,
+    "C": 9,
+    "D": 7,
+    "E": 6
+  },
+  "periodicMatch": 0.13333333333333333,
+  "longCorrect": [],
+  "independentModels": [
+    {
+      "number": 322,
+      "start": 560,
+      "end": 640
+    },
+    {
+      "number": 332,
+      "horizontal": 4,
+      "spatial": 5
+    },
+    {
+      "number": 352,
+      "depreciation": 2000
+    },
+    {
+      "number": 362,
+      "seconds": 2,
+      "speed": 3
+    },
+    {
+      "number": 367,
+      "distinct": 2,
+      "valuation": 5000
+    },
+    {
+      "number": 397,
+      "recovery": 0.1
+    },
+    {
+      "number": 347,
+      "earlier": "Y"
+    },
+    {
+      "number": 348,
+      "questioned": [
+        "cinza",
+        "branca",
+        "azul"
+      ],
+      "paintA": [
+        "cinza",
+        "branca",
+        "azul"
+      ],
+      "paintB": [
+        "branca",
+        "cinza",
+        "azul"
+      ]
+    }
+  ],
+  "offlineModules": 27,
+  "sources": {
+    "LOCAL": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/analise-e-pesquisa/pop/pops-pericia-criminal-2024-local-de-crime-vol-6-pdf.pdf/@@download/file",
+    "BPA": "https://www.nist.gov/system/files/documents/2017/11/21/bpa_terms_and_definitions.pdf",
+    "METODO": "https://www.nist.gov/system/files/documents/2023/07/03/OSAC%202022-S-0030%20Standard%20Methodology%20in%20Bloodstain%20Pattern%20Analysis.pdf",
+    "CALCADO": "https://www.nist.gov/glossary-term/26956",
+    "COMPARACAO": "https://www.nist.gov/system/files/documents/2023/06/03/2023-S-0017-Standard%20for%20the%20Articulation%20of%20FWT%20Interpretations.pdf",
+    "SEXUAL": "https://www.mpm.mp.br/wp-content/uploads/sites/5/2026/10/34-VIOLE%CC%82NCIA-SEXUAL-E-PROVA-PERICIAL.pdf",
+    "CPP": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "CONTAMINACAO": "https://www.gov.uk/government/publications/crime-scene-dna-anti-contamination-guidance/contamination-controls-scene-of-crime-accessible"
+  },
+  "editorialDecisions": [
+    {
+      "id": "criminalistica-322",
+      "number": 322,
+      "action": "replace_entire_exercise",
+      "objective": "Interseção de restrições temporais independentes",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "B",
+      "correctText": "Entre 9h20 e 10h40.",
+      "distractorReview": [
+        {
+          "text": "Entre 8h e 9h20.",
+          "reason": "Contraria o registro de vida às 9h20."
+        },
+        {
+          "text": "Entre 10h40 e 11h.",
+          "reason": "Contraria a morte já constatada às 10h40."
+        },
+        {
+          "text": "Entre 8h e 11h, sem redução.",
+          "reason": "Ignora as duas restrições adicionais."
+        },
+        {
+          "text": "Entre 9h20 e 11h.",
+          "reason": "Usa apenas a restrição de vida."
+        }
+      ],
+      "reference": "LOCAL; modelo temporal explicitado"
+    },
+    {
+      "id": "criminalistica-323",
+      "number": 323,
+      "action": "replace_entire_exercise",
+      "objective": "Transferência móvel e alteração de mancha preexistente",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "C",
+      "correctText": "Swipe no primeiro ponto e wipe no segundo.",
+      "distractorReview": [
+        {
+          "text": "Wipe no primeiro ponto e swipe no segundo.",
+          "reason": "Inverte deposição por superfície ensanguentada e alteração de sangue preexistente."
+        },
+        {
+          "text": "Swipe em ambos, porque basta haver movimento relativo.",
+          "reason": "Movimento relativo não elimina a distinção de mecanismo."
+        },
+        {
+          "text": "Wipe em ambos, porque ambas as faixas são alongadas.",
+          "reason": "Alongamento não define os dois mecanismos como wipe."
+        },
+        {
+          "text": "Gotejamento no primeiro e projeção no segundo.",
+          "reason": "Nenhum dos fatos descreve queda livre ou projeção de gotas."
+        }
+      ],
+      "reference": "BPA: swipe e wipe"
+    },
+    {
+      "id": "criminalistica-325",
+      "number": 325,
+      "action": "replace_entire_exercise",
+      "objective": "Convergência bidimensional e origem espacial",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "D",
+      "correctText": "Uma região de convergência no plano, sem determinação da altura de origem.",
+      "distractorReview": [
+        {
+          "text": "Uma região de origem espacial, com altura igual à média das manchas medidas.",
+          "reason": "A média das alturas das manchas não fornece a origem."
+        },
+        {
+          "text": "O ponto tridimensional exato, pois a projeção preserva a coordenada vertical.",
+          "reason": "A projeção em planta não preserva essa coordenada."
+        },
+        {
+          "text": "A posição corporal de quem sangrou, independentemente da dinâmica das gotas.",
+          "reason": "Convergência não determina por si a posição corporal."
+        },
+        {
+          "text": "O ângulo de impacto de cada gota, obtido pela interseção dos eixos.",
+          "reason": "Ângulo de impacto é outra grandeza."
+        }
+      ],
+      "reference": "BPA: area of convergence e area of origin"
+    },
+    {
+      "id": "criminalistica-327",
+      "number": 327,
+      "action": "replace_entire_exercise",
+      "objective": "Efeito do suporte na morfologia de manchas",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "A",
+      "correctText": "As propriedades do suporte e sua influência na forma observada.",
+      "distractorReview": [
+        {
+          "text": "A rugosidade como indicador suficiente de maior velocidade de impacto.",
+          "reason": "Confunde efeito do suporte com velocidade."
+        },
+        {
+          "text": "A irregularidade como medida direta da altura de queda em qualquer material.",
+          "reason": "Não existe essa conversão universal dada."
+        },
+        {
+          "text": "A área da mancha como substituta do exame das superfícies atingidas.",
+          "reason": "Área não elimina a influência do suporte."
+        },
+        {
+          "text": "O número de bordas salientes como contagem dos eventos que produziram as gotas.",
+          "reason": "Salientes não correspondem necessariamente a eventos distintos."
+        }
+      ],
+      "reference": "METODO: características do suporte; experimento hipotético"
+    },
+    {
+      "id": "criminalistica-328",
+      "number": 328,
+      "action": "replace_entire_exercise",
+      "objective": "Zona sem manchas e hipóteses de formação",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "B",
+      "correctText": "Confrontar limites da área, faces do móvel e sinais de alteração do revestimento.",
+      "distractorReview": [
+        {
+          "text": "Usar apenas a largura da área vazia para identificar o móvel que a teria ocupado.",
+          "reason": "Uma dimensão não discrimina as outras causas."
+        },
+        {
+          "text": "Tratar toda área vazia como prova de limpeza, sem examinar o possível anteparo.",
+          "reason": "Ausência de gotas admite outras explicações."
+        },
+        {
+          "text": "Estimar o volume de sangue que faltaria e convertê-lo em tempo de permanência do móvel.",
+          "reason": "Não há relação temporal quantitativa estabelecida."
+        },
+        {
+          "text": "Comparar somente a cor atual do móvel com a cor das manchas adjacentes.",
+          "reason": "Cor isolada não testa o mecanismo da interrupção."
+        }
+      ],
+      "reference": "BPA: void; METODO: hipóteses e contexto"
+    },
+    {
+      "id": "criminalistica-330",
+      "number": 330,
+      "action": "replace_entire_exercise",
+      "objective": "Direção gravitacional e posição do suporte",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "E",
+      "correctText": "A posição encontrada pode diferir da posição da peça durante o escoamento.",
+      "distractorReview": [
+        {
+          "text": "A gravidade atuou no sentido oposto durante a formação dessas manchas.",
+          "reason": "Não é necessário nem sustentado inverter a gravidade."
+        },
+        {
+          "text": "A peça permaneceu na posição atual e o sangue necessariamente foi projetado para cima.",
+          "reason": "O mecanismo dado é escoamento, não projeção."
+        },
+        {
+          "text": "A rotação demonstra que uma pessoa específica manipulou a peça.",
+          "reason": "A inferência de posição não identifica manipulador."
+        },
+        {
+          "text": "A orientação informa a hora da rotação, ainda que não haja registro temporal.",
+          "reason": "Direção não fornece esse horário."
+        }
+      ],
+      "reference": "BPA: flow pattern; modelo gravitacional informado"
+    },
+    {
+      "id": "criminalistica-332",
+      "number": 332,
+      "action": "replace_entire_exercise",
+      "objective": "Distância espacial entre vestígios em alturas diferentes",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "B",
+      "correctText": "4 m e 5 m.",
+      "distractorReview": [
+        {
+          "text": "3 m e 4 m.",
+          "reason": "Usa a altura como distância em planta e ignora uma componente."
+        },
+        {
+          "text": "4 m e 7 m.",
+          "reason": "Soma componentes ortogonais em vez de calcular a distância."
+        },
+        {
+          "text": "5 m e 4 m.",
+          "reason": "Inverte a distância espacial e a projeção."
+        },
+        {
+          "text": "7 m e 5 m.",
+          "reason": "A distância em planta não é a soma da altura com o deslocamento horizontal."
+        }
+      ],
+      "reference": "LOCAL; geometria do modelo explícito"
+    },
+    {
+      "id": "criminalistica-333",
+      "number": 333,
+      "action": "replace_entire_exercise",
+      "objective": "Estado da arma encontrado e estado no momento do fato",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "B",
+      "correctText": "Documentar a condição examinada e confrontá-la com o histórico de possíveis alterações.",
+      "distractorReview": [
+        {
+          "text": "Restituir diretamente a posição dos comandos no momento do disparo investigado.",
+          "reason": "A condição posterior pode ter sido alterada."
+        },
+        {
+          "text": "Calcular o total de disparos pela diferença entre a capacidade nominal e a carga encontrada.",
+          "reason": "Não se conhece a carga inicial nem alterações intermediárias."
+        },
+        {
+          "text": "Demonstrar a intenção do último usuário pela posição atual dos comandos.",
+          "reason": "Estado mecânico posterior não demonstra intenção."
+        },
+        {
+          "text": "Identificar o atirador mediante a quantidade de munição remanescente.",
+          "reason": "Quantidade de munição não individualiza usuário."
+        }
+      ],
+      "reference": "LOCAL: arma e condições do local"
+    },
+    {
+      "id": "criminalistica-335",
+      "number": 335,
+      "action": "replace_entire_exercise",
+      "objective": "Identificação preliminar e identificação do cadáver",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "B",
+      "correctText": "Usar os documentos como indicação preliminar e realizar o confronto identificador apropriado.",
+      "distractorReview": [
+        {
+          "text": "Usar a carteira como identificação conclusiva e os registros odontológicos apenas para datar a morte.",
+          "reason": "Posse documental não confirma a identidade; registros odontológicos têm função identificadora."
+        },
+        {
+          "text": "Desconsiderar os documentos por não serem estruturas corporais e restringir a busca à aparência.",
+          "reason": "Documentos orientam diligências, embora não bastem para confirmação."
+        },
+        {
+          "text": "Exigir coincidência de roupas antes de admitir confronto odontológico ou papiloscópico.",
+          "reason": "Roupa não é requisito lógico desses confrontos."
+        },
+        {
+          "text": "Substituir a identificação por estimativa de idade, desde que compatível com o documento.",
+          "reason": "Compatibilidade etária não individualiza a pessoa."
+        }
+      ],
+      "reference": "LOCAL: identificação e pertences do cadáver"
+    },
+    {
+      "id": "criminalistica-337",
+      "number": 337,
+      "action": "replace_entire_exercise",
+      "objective": "Reconstrução sob versões incompatíveis do local",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "A",
+      "correctText": "Atribuir a abertura ao socorro e manter sem causa esclarecida a mudança da cadeira.",
+      "distractorReview": [
+        {
+          "text": "Atribuir as duas alterações ao socorro, porque foram percebidas no mesmo intervalo.",
+          "reason": "Contemporaneidade de constatação não prova agente comum."
+        },
+        {
+          "text": "Atribuir a cadeira ao autor do crime e a porta ao socorrista, por exclusão.",
+          "reason": "Há outras possibilidades para a cadeira."
+        },
+        {
+          "text": "Considerar inválida a fotografia porque diverge da condição encontrada pela polícia.",
+          "reason": "Divergência pode documentar mudança real."
+        },
+        {
+          "text": "Usar a condição da chegada como representação de todos os momentos anteriores.",
+          "reason": "Apaga uma mudança demonstrada por registro anterior."
+        }
+      ],
+      "reference": "LOCAL: alterações e registro do local; caso hipotético"
+    },
+    {
+      "id": "criminalistica-338",
+      "number": 338,
+      "action": "replace_entire_exercise",
+      "objective": "Contagem de estojos e número de armas",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "B",
+      "correctText": "Comparação das marcas produzidas nos estojos, avaliando correspondências, diferenças e limitações.",
+      "distractorReview": [
+        {
+          "text": "Comparação apenas do calibre nominal, considerando a concordância como atribuição ao mesmo exemplar.",
+          "reason": "Calibre é característica de classe compartilhada."
+        },
+        {
+          "text": "Contagem dos estojos agrupados por proximidade, atribuindo uma arma a cada agrupamento espacial.",
+          "reason": "Agrupamento espacial não identifica a arma produtora."
+        },
+        {
+          "text": "Comparação do estado de conservação externo, usando corrosão semelhante como marca individual da arma.",
+          "reason": "Conservação pode depender do ambiente e não individualiza a arma."
+        },
+        {
+          "text": "Comparação das inscrições industriais de base, atribuindo cada fabricante de munição a uma arma distinta.",
+          "reason": "Fabricante de munição não corresponde a exemplar de arma."
+        }
+      ],
+      "reference": "LOCAL: vestígios de disparo e confronto balístico"
+    },
+    {
+      "id": "criminalistica-340",
+      "number": 340,
+      "action": "replace_entire_exercise",
+      "objective": "Trajetória observada e postura corporal",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "D",
+      "correctText": "Confrontar a geometria com posturas compatíveis e com os achados do exame corporal.",
+      "distractorReview": [
+        {
+          "text": "Adotar a postura em pé como referência obrigatória para qualquer trajetória no ambiente.",
+          "reason": "A postura precisa de suporte, não pode ser universalmente presumida."
+        },
+        {
+          "text": "Transportar a posição final do corpo para o instante do fato sem avaliar movimentação.",
+          "reason": "A posição final pode não ser a posição do evento."
+        },
+        {
+          "text": "Usar a altura atual do corpo deitado como altura do ponto de entrada durante o evento.",
+          "reason": "Confunde configurações corporais distintas."
+        },
+        {
+          "text": "Converter a inclinação da trajetória em identificação do autor pela estatura média.",
+          "reason": "Inclinação não identifica pessoa por estatura média."
+        }
+      ],
+      "reference": "LOCAL: integração do exame de local e do corpo"
+    },
+    {
+      "id": "criminalistica-342",
+      "number": 342,
+      "action": "replace_entire_exercise",
+      "objective": "Orientação de fotografia e interpretação de lateralidade",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "A",
+      "correctText": "Verificar a orientação das imagens e restabelecer a referência anatômica de lateralidade.",
+      "distractorReview": [
+        {
+          "text": "Escolher como correta a imagem em que a lesão aparece mais nítida.",
+          "reason": "Nitidez não resolve espelhamento."
+        },
+        {
+          "text": "Usar o lado esquerdo da tela como lado esquerdo anatômico em ambas as imagens.",
+          "reason": "Coordenada de tela não é lateralidade anatômica."
+        },
+        {
+          "text": "Concluir que houve duas lesões porque a posição na tela mudou.",
+          "reason": "O espelhamento pode explicar a mudança aparente."
+        },
+        {
+          "text": "Atribuir a diferença ao intervalo entre fotografias, sem examinar a transformação digital.",
+          "reason": "Há transformação conhecida que precisa ser considerada."
+        }
+      ],
+      "reference": "LOCAL: documentação e reconstrução; transformação geométrica informada"
+    },
+    {
+      "id": "criminalistica-343",
+      "number": 343,
+      "action": "replace_entire_exercise",
+      "objective": "Ausência de efeito esperado sob hipóteses rivais",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "C",
+      "correctText": "É menos esperado sob H1 que sob H2, sem demonstrar sozinho que H2 é verdadeira.",
+      "distractorReview": [
+        {
+          "text": "Confirma H1 porque ausência de fragmentos equivale a dispersão completa.",
+          "reason": "Introduz uma explicação não prevista para salvar H1."
+        },
+        {
+          "text": "É igualmente esperado sob H1 e H2 apenas por ser um achado negativo.",
+          "reason": "A sensibilidade e as previsões distintas tornam a ausência informativa."
+        },
+        {
+          "text": "Prova H2 independentemente da existência de outras hipóteses possíveis.",
+          "reason": "Favorecimento relativo não é prova lógica exclusiva."
+        },
+        {
+          "text": "Não pode ser considerado, pois apenas vestígios presentes integram a reconstrução.",
+          "reason": "Ausências podem ser informativas quando a busca e a expectativa são fundamentadas."
+        }
+      ],
+      "reference": "METODO: avaliação de hipóteses; modelo qualitativo definido"
+    },
+    {
+      "id": "criminalistica-345",
+      "number": 345,
+      "action": "replace_entire_exercise",
+      "objective": "Face de contato e vestígios de rompimento",
+      "area": "Locais contra o patrimônio",
+      "answer": "B",
+      "correctText": "A orientação original da porta e a morfologia dos danos, e não sua posição após a remoção.",
+      "distractorReview": [
+        {
+          "text": "A face atualmente voltada para a rua, pois ela conserva necessariamente a orientação original.",
+          "reason": "A remoção e o reposicionamento alteraram a orientação."
+        },
+        {
+          "text": "O lado de onde o perito fotografa a peça, tomado como lado externo do imóvel.",
+          "reason": "Referência do observador não reconstrói a instalação."
+        },
+        {
+          "text": "A posição atual da fechadura, sem reconstruir como a porta estava instalada.",
+          "reason": "A posição da peça removida não basta para fixar o sentido anterior."
+        },
+        {
+          "text": "A direção do deslocamento durante o transporte, considerada como direção de rompimento.",
+          "reason": "Transporte e esforço produtor do dano são eventos diferentes."
+        }
+      ],
+      "reference": "LOCAL: exame de dano e arrombamento"
+    },
+    {
+      "id": "criminalistica-347",
+      "number": 347,
+      "action": "replace_entire_exercise",
+      "objective": "Sequência de fraturas sob regra de interseção delimitada",
+      "area": "Locais contra o patrimônio",
+      "answer": "E",
+      "correctText": "Y se formou antes de X.",
+      "distractorReview": [
+        {
+          "text": "X se formou antes de Y.",
+          "reason": "Inverte a regra explicitada no caso."
+        },
+        {
+          "text": "X e Y foram necessariamente simultâneas.",
+          "reason": "A premissa estabelece sucessão."
+        },
+        {
+          "text": "Y indica o lado de onde veio o impacto, sem outros dados.",
+          "reason": "A regra dada trata de sequência, não de lado de impacto."
+        },
+        {
+          "text": "A junção permite calcular o intervalo em segundos entre X e Y.",
+          "reason": "A regra estabelece ordem, não duração."
+        }
+      ],
+      "reference": "LOCAL; regra de interpretação fornecida no enunciado"
+    },
+    {
+      "id": "criminalistica-348",
+      "number": 348,
+      "action": "replace_entire_exercise",
+      "objective": "Sequência estratigráfica de tinta em comparação",
+      "area": "Locais contra o patrimônio",
+      "answer": "A",
+      "correctText": "Distinguir as duas referências pela sequência, mantendo A como candidata ao confronto adicional.",
+      "distractorReview": [
+        {
+          "text": "Equiparar A e B porque o conjunto de cores é o mesmo.",
+          "reason": "Desconsidera a informação de ordem das camadas."
+        },
+        {
+          "text": "Individualizar A como origem apenas pela coincidência das três cores em sequência.",
+          "reason": "Coincidência estratigráfica isolada não individualiza a origem."
+        },
+        {
+          "text": "Excluir A porque a camada azul é a mais superficial nos dois materiais.",
+          "reason": "Essa concordância não é motivo de exclusão."
+        },
+        {
+          "text": "Concluir que B foi aplicada mais recentemente porque a primeira camada é branca.",
+          "reason": "Cor e ordem não fornecem essa datação."
+        }
+      ],
+      "reference": "LOCAL: vestígios materiais; comparação estratigráfica do caso"
+    },
+    {
+      "id": "criminalistica-350",
+      "number": 350,
+      "action": "replace_entire_exercise",
+      "objective": "Variabilidade das marcas em padrões experimentais",
+      "area": "Locais contra o patrimônio",
+      "answer": "B",
+      "correctText": "Padrões controlados em condições pertinentes, com registro dos parâmetros e da variação produzida.",
+      "distractorReview": [
+        {
+          "text": "Um padrão escolhido apenas por ser o visualmente mais semelhante, sem registrar as demais tentativas.",
+          "reason": "A seleção oculta variabilidade e pode favorecer coincidência."
+        },
+        {
+          "text": "A média de medidas de ferramentas do mesmo modelo, dispensando o exemplar apreendido.",
+          "reason": "Média de classe não caracteriza a variação daquele exemplar."
+        },
+        {
+          "text": "Uma impressão única em suporte arbitrário, tratada como representação de qualquer condição de contato.",
+          "reason": "Não contempla a variabilidade relevante descrita."
+        },
+        {
+          "text": "Fotografias do fabricante, usadas para substituir marcas experimentais de contato.",
+          "reason": "Mostram características gerais, não a produção de marcas pelo exemplar."
+        }
+      ],
+      "reference": "LOCAL: confronto de instrumentos e marcas; desenho experimental"
+    },
+    {
+      "id": "criminalistica-352",
+      "number": 352,
+      "action": "replace_entire_exercise",
+      "objective": "Critério explícito de avaliação de dano patrimonial",
+      "area": "Locais contra o patrimônio",
+      "answer": "E",
+      "correctText": "R$ 2.000.",
+      "distractorReview": [
+        {
+          "text": "R$ 3.000.",
+          "reason": "É o orçamento, não a depreciação definida."
+        },
+        {
+          "text": "R$ 5.000.",
+          "reason": "Soma depreciação e reparo contra o critério informado."
+        },
+        {
+          "text": "R$ 6.000.",
+          "reason": "É o valor remanescente, não a perda."
+        },
+        {
+          "text": "R$ 8.000.",
+          "reason": "É o valor anterior, como se houvesse perda integral."
+        }
+      ],
+      "reference": "LOCAL: avaliação patrimonial; critério numérico definido"
+    },
+    {
+      "id": "criminalistica-353",
+      "number": 353,
+      "action": "replace_entire_exercise",
+      "objective": "Vinculação de bem por identificadores concordantes",
+      "area": "Locais contra o patrimônio",
+      "answer": "A",
+      "correctText": "Verificar a autenticidade dos identificadores e confrontar S2 com registros de fabricação e propriedade.",
+      "distractorReview": [
+        {
+          "text": "Atribuir a origem pela etiqueta externa S1, pois é a informação mais acessível.",
+          "reason": "Desconsidera a substituição demonstrada."
+        },
+        {
+          "text": "Atribuir a origem pelo modelo comum, dispensando os identificadores divergentes.",
+          "reason": "Modelo compartilhado não individualiza o bem."
+        },
+        {
+          "text": "Usar o preço de compra para escolher qual número de série deve prevalecer.",
+          "reason": "Preço não autentica identificador."
+        },
+        {
+          "text": "Tratar S1 e S2 como dois nomes igualmente válidos do mesmo identificador original.",
+          "reason": "A divergência exige esclarecimento, não equivalência presumida."
+        }
+      ],
+      "reference": "LOCAL: identificação de objetos e exame de adulteração"
+    },
+    {
+      "id": "criminalistica-355",
+      "number": 355,
+      "action": "replace_entire_exercise",
+      "objective": "Continuidade temporal de vídeo usado na reconstrução",
+      "area": "Locais contra o patrimônio",
+      "answer": "E",
+      "correctText": "A cobertura temporal efetiva e a existência de lacunas entre os segmentos exportados.",
+      "distractorReview": [
+        {
+          "text": "A resolução nominal de cada quadro, tomada como comprovação da continuidade temporal.",
+          "reason": "Resolução não demonstra ausência de lacunas."
+        },
+        {
+          "text": "A duração indicada pelo reprodutor, presumida igual ao tempo real integral do evento.",
+          "reason": "Cortes podem reduzir duração sem preservar cobertura."
+        },
+        {
+          "text": "A nitidez do primeiro quadro, usada para inferir o conteúdo dos trechos omitidos.",
+          "reason": "Nitidez não restitui informação ausente."
+        },
+        {
+          "text": "A sequência dos nomes dos arquivos, considerada suficiente para garantir ausência de cortes.",
+          "reason": "Ordenação de nomes não prova cobertura temporal."
+        }
+      ],
+      "reference": "LOCAL: reconstrução e registros; condições digitais do caso"
+    },
+    {
+      "id": "criminalistica-357",
+      "number": 357,
+      "action": "replace_entire_exercise",
+      "objective": "Distorção de impressão e diferença excludente",
+      "area": "Locais contra o patrimônio",
+      "answer": "A",
+      "correctText": "Se a formação e a recuperação da impressão podem explicar a distorção observada.",
+      "distractorReview": [
+        {
+          "text": "Se qualquer diferença dimensional parcial exige exclusão, independentemente do suporte.",
+          "reason": "Diferença explicável pelo processo não é automaticamente excludente."
+        },
+        {
+          "text": "Se o tamanho comercial do calçado substitui a comparação da região questionada.",
+          "reason": "Numeração nominal não resolve a distorção local."
+        },
+        {
+          "text": "Se a semelhança do desenho permite dispensar toda avaliação de diferenças.",
+          "reason": "Correspondências não autorizam ignorar divergências."
+        },
+        {
+          "text": "Se o contorno parcial permite identificar o usuário, mesmo sem atribuir a impressão ao calçado.",
+          "reason": "Comparação da marca não individualiza o usuário."
+        }
+      ],
+      "reference": "COMPARACAO: dissimilaridade e limitações"
+    },
+    {
+      "id": "criminalistica-358",
+      "number": 358,
+      "action": "replace_entire_exercise",
+      "objective": "Amostragem de resíduo heterogêneo de rompimento",
+      "area": "Locais contra o patrimônio",
+      "answer": "C",
+      "correctText": "Coletar separadamente por região e componente, com referências correspondentes do painel.",
+      "distractorReview": [
+        {
+          "text": "Misturar todos os resíduos num único recipiente e atribuir a composição resultante a cada região.",
+          "reason": "A mistura perde a distribuição espacial que o quesito exige."
+        },
+        {
+          "text": "Coletar apenas o revestimento mais visível e extrapolar o resultado ao núcleo.",
+          "reason": "Componentes diferentes não são intercambiáveis."
+        },
+        {
+          "text": "Usar uma referência do fabricante como substituta de qualquer amostra do painel examinado.",
+          "reason": "Composição declarada não caracteriza necessariamente o objeto concreto."
+        },
+        {
+          "text": "Comparar somente a massa total recolhida com a massa nominal do painel.",
+          "reason": "Massa total não identifica componentes por ponto."
+        }
+      ],
+      "reference": "LOCAL: coleta e confronto de materiais; caso de painel composto"
+    },
+    {
+      "id": "criminalistica-360",
+      "number": 360,
+      "action": "replace_entire_exercise",
+      "objective": "Defeito de fabricação compartilhado entre solados",
+      "area": "Locais contra o patrimônio",
+      "answer": "C",
+      "correctText": "Reduz a capacidade de distinguir aquele exemplar das demais unidades que compartilham o defeito.",
+      "distractorReview": [
+        {
+          "text": "Transforma a saliência em característica adquirida exclusivamente pelo uso do exemplar apreendido.",
+          "reason": "A ocorrência em unidades novas contradiz essa exclusividade."
+        },
+        {
+          "text": "Exclui o calçado apreendido porque características compartilhadas não podem produzir marcas semelhantes.",
+          "reason": "Compartilhamento reduz discriminação, não implica exclusão."
+        },
+        {
+          "text": "Individualiza o exemplar porque todo defeito industrial é necessariamente único.",
+          "reason": "O próprio levantamento mostra repetição."
+        },
+        {
+          "text": "Permite identificar o usuário habitual por indicar o lote de fabricação.",
+          "reason": "Lote de fabricação não identifica usuário."
+        }
+      ],
+      "reference": "CALCADO: manufacturing defect; COMPARACAO: discriminabilidade"
+    },
+    {
+      "id": "criminalistica-362",
+      "number": 362,
+      "action": "replace_entire_exercise",
+      "objective": "Velocidade em registro com escala e tempo conhecidos",
+      "area": "Locais contra o patrimônio",
+      "answer": "D",
+      "correctText": "3 m/s.",
+      "distractorReview": [
+        {
+          "text": "0,5 m/s.",
+          "reason": "Divide distância pela taxa de quadros, sem calcular o tempo."
+        },
+        {
+          "text": "2 m/s.",
+          "reason": "Confunde o tempo de 2 s com a velocidade."
+        },
+        {
+          "text": "6 m/s.",
+          "reason": "Trata os 24 intervalos de quadro como um segundo."
+        },
+        {
+          "text": "12 m/s.",
+          "reason": "Multiplica a distância pelo tempo em vez de dividir."
+        }
+      ],
+      "reference": "LOCAL; modelo de movimento e aquisição explicitado"
+    },
+    {
+      "id": "criminalistica-363",
+      "number": 363,
+      "action": "replace_entire_exercise",
+      "objective": "Variação intrafonte e diferenças entre fragmentos",
+      "area": "Locais contra o patrimônio",
+      "answer": "D",
+      "correctText": "Considerar a heterogeneidade da chapa ao avaliar a diferença e ampliar o confronto pertinente.",
+      "distractorReview": [
+        {
+          "text": "Excluir toda a chapa pela diferença com a primeira amostra, embora a heterogeneidade esteja demonstrada.",
+          "reason": "Uma referência não representativa não sustenta exclusão de toda a peça."
+        },
+        {
+          "text": "Individualizar a chapa pela coincidência parcial com a área reparada, sem outras comparações.",
+          "reason": "Compatibilidade parcial não demonstra origem exclusiva."
+        },
+        {
+          "text": "Calcular a composição média das duas áreas e exigir que cada fragmento a reproduza.",
+          "reason": "Uma média pode não representar nenhuma camada real do fragmento."
+        },
+        {
+          "text": "Desconsiderar o reparo porque características de uma única peça não podem variar espacialmente.",
+          "reason": "A premissa descreve variação real e documentada."
+        }
+      ],
+      "reference": "LOCAL: comparação de materiais; heterogeneidade demonstrada"
+    },
+    {
+      "id": "criminalistica-365",
+      "number": 365,
+      "action": "replace_entire_exercise",
+      "objective": "Limite temporal por registro anterior autenticado",
+      "area": "Locais contra o patrimônio",
+      "answer": "B",
+      "correctText": "A deformação documentada já existia na quarta-feira.",
+      "distractorReview": [
+        {
+          "text": "A deformação foi necessariamente produzida durante a inspeção de quarta-feira.",
+          "reason": "Registro estabelece existência, não instante de produção."
+        },
+        {
+          "text": "A deformação só pode ter surgido na sexta-feira por ser a data declarada na ocorrência.",
+          "reason": "Contraria a documentação anterior."
+        },
+        {
+          "text": "A fotografia permite calcular a idade da deformação em horas pela sua aparência.",
+          "reason": "Não foi fornecido método de datação pela aparência."
+        },
+        {
+          "text": "A existência anterior exclui qualquer novo dano no imóvel na sexta-feira.",
+          "reason": "O dado se refere àquela deformação, não a todo dano possível."
+        }
+      ],
+      "reference": "LOCAL: danos e documentação; cronologia do caso"
+    },
+    {
+      "id": "criminalistica-367",
+      "number": 367,
+      "action": "replace_entire_exercise",
+      "objective": "Evitar dupla contagem na individualização de bens",
+      "area": "Locais contra o patrimônio",
+      "answer": "D",
+      "correctText": "Dois bens e R$ 5.000.",
+      "distractorReview": [
+        {
+          "text": "Três bens e R$ 7.500.",
+          "reason": "Conta a duplicidade documental como objeto adicional."
+        },
+        {
+          "text": "Um bem e R$ 2.500.",
+          "reason": "Confunde mesmo tipo de equipamento com mesmo exemplar."
+        },
+        {
+          "text": "Dois bens e R$ 7.500.",
+          "reason": "Corrige a quantidade, mas mantém o valor duplicado."
+        },
+        {
+          "text": "Três bens e R$ 5.000.",
+          "reason": "Mantém a duplicidade na quantidade."
+        }
+      ],
+      "reference": "LOCAL: identificação e avaliação de bens; modelo de inventário"
+    },
+    {
+      "id": "criminalistica-368",
+      "number": 368,
+      "action": "replace_entire_exercise",
+      "objective": "Escala fotográfica e plano de detalhe",
+      "area": "Locais contra o patrimônio",
+      "answer": "A",
+      "correctText": "Produzir documentação métrica com escala no plano pertinente e controle da geometria de aquisição.",
+      "distractorReview": [
+        {
+          "text": "Usar diretamente a escala fora do plano, pois qualquer régua visível corrige a perspectiva.",
+          "reason": "Escalas em planos diferentes não fornecem correção automática."
+        },
+        {
+          "text": "Ampliar a imagem até a marca ocupar toda a tela e medir sem referência.",
+          "reason": "Ampliação não cria escala confiável."
+        },
+        {
+          "text": "Adotar a largura nominal da ferramenta como medida da marca para depois compará-las.",
+          "reason": "Usa a hipótese como dado métrico, criando circularidade."
+        },
+        {
+          "text": "Dividir todos os comprimentos por dois, independentemente do ângulo de tomada.",
+          "reason": "Não existe tal correção universal."
+        }
+      ],
+      "reference": "LOCAL: fotografia e exame de marcas"
+    },
+    {
+      "id": "criminalistica-370",
+      "number": 370,
+      "action": "replace_entire_exercise",
+      "objective": "Consentimento específico para procedimento invasivo",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "D",
+      "correctText": "Abrange os atos aceitos, sem se estender automaticamente ao procedimento recusado.",
+      "distractorReview": [
+        {
+          "text": "Abrange qualquer exame relacionado ao fato, porque a entrega de roupa torna o consentimento indivisível.",
+          "reason": "Consentimento para um ato não autoriza todos os demais."
+        },
+        {
+          "text": "Perde integralmente a validade, impedindo até o exame da roupa voluntariamente entregue.",
+          "reason": "A recusa de outro procedimento não anula necessariamente a autorização específica."
+        },
+        {
+          "text": "Pode ser ampliada pelo perito em razão da utilidade investigativa, dispensando nova manifestação.",
+          "reason": "Utilidade não substitui consentimento informado para o procedimento invasivo."
+        },
+        {
+          "text": "Deve ser interpretada como autorização tácita se a pessoa permanecer no serviço após a entrevista.",
+          "reason": "Permanência no serviço não supera recusa expressa."
+        }
+      ],
+      "reference": "SEXUAL: consentimento e controle sobre o exame"
+    },
+    {
+      "id": "criminalistica-372",
+      "number": 372,
+      "action": "replace_entire_exercise",
+      "objective": "Pertinência de exame após decurso temporal",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "A",
+      "correctText": "Avaliar a utilidade de cada exame e fonte disponível, considerando persistência, conservação e tempo decorrido.",
+      "distractorReview": [
+        {
+          "text": "Aplicar um prazo único para descartar conjuntamente vestes, registros e exames, independentemente de sua natureza.",
+          "reason": "Fontes distintas têm condições de persistência diferentes."
+        },
+        {
+          "text": "Tratar o exame tardio como equivalente ao imediato, sem discutir possíveis perdas de informação.",
+          "reason": "O tempo pode afetar recuperação e interpretação."
+        },
+        {
+          "text": "Substituir a avaliação das vestes por estimativa de resultado fundada apenas no tempo transcorrido.",
+          "reason": "Tempo isolado não informa o resultado do objeto preservado."
+        },
+        {
+          "text": "Restringir a investigação ao exame corporal porque registros e vestes não têm relação com o evento.",
+          "reason": "Essas fontes podem fornecer informação pertinente."
+        }
+      ],
+      "reference": "SEXUAL: oportunidade e ausência de prazo rígido"
+    },
+    {
+      "id": "criminalistica-373",
+      "number": 373,
+      "action": "replace_entire_exercise",
+      "objective": "Resultado negativo e universo analítico pesquisado",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "C",
+      "correctText": "X e Y não foram detectadas nas condições do ensaio; outras substâncias não foram avaliadas por esse resultado.",
+      "distractorReview": [
+        {
+          "text": "Nenhuma substância externa esteve na bebida, pois dois resultados negativos cobrem qualquer composto.",
+          "reason": "Amplia indevidamente o universo pesquisado."
+        },
+        {
+          "text": "X e Y estavam presentes abaixo de qualquer concentração possível, embora o resultado seja negativo.",
+          "reason": "Não detecção não demonstra presença nem concentração."
+        },
+        {
+          "text": "Uma terceira substância necessariamente foi utilizada, por exclusão de X e Y.",
+          "reason": "As hipóteses não se limitam às duas pesquisadas e uma terceira não é demonstrada."
+        },
+        {
+          "text": "A bebida foi consumida sem alteração, porque resultado analítico e histórico de preparo são equivalentes.",
+          "reason": "O teste não reconstitui sozinho o histórico de preparo."
+        }
+      ],
+      "reference": "LOCAL: quesitos e limites do exame; escopo analítico explicitado"
+    },
+    {
+      "id": "criminalistica-375",
+      "number": 375,
+      "action": "replace_entire_exercise",
+      "objective": "Referência genética e posição da pessoa na investigação",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "C",
+      "correctText": "Identificar a origem da referência e interpretar eventual correspondência conforme o contexto de acesso ao local.",
+      "distractorReview": [
+        {
+          "text": "Classificar a pessoa como autora a partir do ato de fornecer referência, antes do confronto.",
+          "reason": "Fornecimento de referência não demonstra autoria."
+        },
+        {
+          "text": "Considerar qualquer correspondência prova de participação no evento, mesmo com acesso anterior conhecido.",
+          "reason": "Fonte e atividade são questões distintas."
+        },
+        {
+          "text": "Tratar o perfil de referência como material questionado de origem desconhecida, suprimindo sua função comparativa.",
+          "reason": "A referência tem origem conhecida e finalidade própria."
+        },
+        {
+          "text": "Excluir previamente a pessoa de qualquer vestígio por não ocupar a posição de suspeita inicial.",
+          "reason": "Papel processual inicial não determina resultado analítico."
+        }
+      ],
+      "reference": "CONTAMINACAO: perfis de referência e eliminação; modelo de acesso conhecido"
+    },
+    {
+      "id": "criminalistica-377",
+      "number": 377,
+      "action": "replace_entire_exercise",
+      "objective": "Compatibilização de análises concorrentes num mesmo objeto",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "B",
+      "correctText": "Coordenar as análises e a sequência de amostragem para preservar, quando viável, os alvos de ambos os exames.",
+      "distractorReview": [
+        {
+          "text": "Aplicar primeiro o método disponível à totalidade do copo e decidir os demais exames após o consumo do material.",
+          "reason": "A disponibilidade não justifica perder alvos sem planejamento."
+        },
+        {
+          "text": "Misturar borda e líquido para garantir que os dois exames representem necessariamente a mesma informação.",
+          "reason": "A mistura elimina distinções de origem e pode prejudicar métodos."
+        },
+        {
+          "text": "Eleger o exame genético como substituto automático da pesquisa química no líquido.",
+          "reason": "Os métodos respondem a quesitos distintos."
+        },
+        {
+          "text": "Usar apenas o resultado químico para identificar quem teve contato com a borda.",
+          "reason": "Composição química não identifica por si o doador de material biológico."
+        }
+      ],
+      "reference": "LOCAL: exames complementares; CONTAMINACAO: prevenção de transferência entre amostras"
+    },
+    {
+      "id": "criminalistica-378",
+      "number": 378,
+      "action": "replace_entire_exercise",
+      "objective": "Mistura de coletas e perda de localização do vestígio",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "E",
+      "correctText": "Afirmar detecção no conjunto amostrado, sem atribuir o resultado a uma região determinada.",
+      "distractorReview": [
+        {
+          "text": "Atribuir o resultado às três regiões, porque todas entraram no mesmo coletor.",
+          "reason": "Positivo conjunto não demonstra positividade de cada parte."
+        },
+        {
+          "text": "Atribuir o resultado à região central, por ser a intermediária entre as outras duas.",
+          "reason": "Posição geométrica não resolve a origem analítica."
+        },
+        {
+          "text": "Localizar o material pela ordem em que as regiões foram tocadas, mesmo após mistura do extrato.",
+          "reason": "A mistura sem separação não conserva essa correspondência."
+        },
+        {
+          "text": "Concluir que nenhuma região era positiva individualmente porque o resultado só apareceu no conjunto.",
+          "reason": "O resultado conjunto não sustenta essa negação."
+        }
+      ],
+      "reference": "LOCAL: amostragem e contexto; modelo de coleta conjunta"
+    },
+    {
+      "id": "criminalistica-380",
+      "number": 380,
+      "action": "replace_entire_exercise",
+      "objective": "Número de contribuintes e número de participantes do evento",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "A",
+      "correctText": "Que três pessoas participaram da violência investigada.",
+      "distractorReview": [
+        {
+          "text": "Que o exame descreve mistura no material analisado.",
+          "reason": "Essa é a natureza do resultado informado."
+        },
+        {
+          "text": "Que o resultado foi interpretado como compatível com três contribuições.",
+          "reason": "Reproduz o alcance explicitamente dado, sem atribuir atividade."
+        },
+        {
+          "text": "Que a origem e o contexto das contribuições exigem avaliação.",
+          "reason": "É consequência adequada da falta de vínculo temporal."
+        },
+        {
+          "text": "Que a mistura não fornece, sozinha, o momento de cada deposição.",
+          "reason": "É limite compatível com os dados."
+        }
+      ],
+      "reference": "CONTAMINACAO: transferência e interpretação contextual; premissa analítica dada"
+    },
+    {
+      "id": "criminalistica-382",
+      "number": 382,
+      "action": "replace_entire_exercise",
+      "objective": "Seleção de informação pertinente sem estereótipos",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "C",
+      "correctText": "Relacionar busca e interpretação aos contatos, alterações e acessos pertinentes, sem usar juízo moral como evidência material.",
+      "distractorReview": [
+        {
+          "text": "Priorizar o juízo sobre a vida afetiva para decidir se vale a pena procurar vestígios no local indicado.",
+          "reason": "Estereótipo não substitui pertinência técnica da busca."
+        },
+        {
+          "text": "Usar circulação anterior de terceiros para rejeitar antecipadamente qualquer material que venha a ser encontrado.",
+          "reason": "Acesso exige contextualização, não descarte indiscriminado."
+        },
+        {
+          "text": "Tratar o ambiente alterado como réplica fiel do momento relatado e buscar somente confirmação da narrativa.",
+          "reason": "Alteração demanda análise crítica, não equivalência presumida."
+        },
+        {
+          "text": "Restringir o exame à reputação do informante, deixando contatos e alterações fora dos quesitos materiais.",
+          "reason": "Credibilidade pessoal não substitui exame das condições do local."
+        }
+      ],
+      "reference": "SEXUAL: investigação sem estereótipos; LOCAL: planejamento de exame"
+    },
+    {
+      "id": "criminalistica-383",
+      "number": 383,
+      "action": "replace_entire_exercise",
+      "objective": "Registro sensível com finalidade técnica e acesso controlado",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "B",
+      "correctText": "Registrar o necessário ao quesito, com identificação rastreável do arquivo e acesso institucional controlado.",
+      "distractorReview": [
+        {
+          "text": "Incluir exposição adicional sem pertinência, porque maior quantidade de imagem aumenta necessariamente o valor da prova.",
+          "reason": "Exposição desnecessária não aumenta necessariamente a informação útil."
+        },
+        {
+          "text": "Substituir todo registro técnico por descrição vaga para eliminar qualquer possibilidade de identificação.",
+          "reason": "Proteção de privacidade não exige perda injustificada da informação pericial necessária."
+        },
+        {
+          "text": "Enviar a imagem a grupo informal para receber opiniões, dispensando controle sobre cópias.",
+          "reason": "Circulação informal expõe a pessoa e prejudica controle documental."
+        },
+        {
+          "text": "Cortar o achado principal para preservar privacidade, mantendo apenas fundo sem informação do exame.",
+          "reason": "Elimina justamente a informação pertinente que deveria ser registrada."
+        }
+      ],
+      "reference": "SEXUAL: dignidade e privacidade; LOCAL: documentação técnica"
+    },
+    {
+      "id": "criminalistica-385",
+      "number": 385,
+      "action": "replace_entire_exercise",
+      "objective": "Contexto de comunicação e seleção de trecho digital",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "B",
+      "correctText": "Buscar a sequência relevante e avaliar integridade, contexto e cronologia das comunicações.",
+      "distractorReview": [
+        {
+          "text": "Usar a autenticidade do convite para concluir que mensagens posteriores de ameaça não podem existir.",
+          "reason": "Autenticidade de um trecho não determina conteúdo posterior."
+        },
+        {
+          "text": "Tratar o convite como autorização permanente de qualquer conduta ocorrida depois.",
+          "reason": "Convite não estabelece consentimento permanente."
+        },
+        {
+          "text": "Presumir falsa a conversa completa porque o primeiro recorte é incompleto.",
+          "reason": "Incompletude não demonstra falsidade integral."
+        },
+        {
+          "text": "Tomar a ordem visual de imagens recortadas como cronologia suficiente, sem examinar origem ou sequência.",
+          "reason": "Apresentação pode não conservar a cronologia original."
+        }
+      ],
+      "reference": "LOCAL: integração de registros na reconstrução; cenário digital delimitado"
+    },
+    {
+      "id": "criminalistica-387",
+      "number": 387,
+      "action": "replace_entire_exercise",
+      "objective": "Associação entre objeto descartado e evento investigado",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "C",
+      "correctText": "Contexto de descarte, acesso à lixeira e resultados de exames capazes de confrontar as hipóteses de origem.",
+      "distractorReview": [
+        {
+          "text": "Proximidade com a sala indicada, tratada como prova suficiente de descarte no momento do fato.",
+          "reason": "Proximidade não data nem vincula exclusivamente o objeto."
+        },
+        {
+          "text": "Ausência de etiqueta pessoal, considerada demonstração de que pertence ao autor investigado.",
+          "reason": "Falta de etiqueta não identifica origem."
+        },
+        {
+          "text": "Aparência de uso, tomada como medida exata do tempo desde o descarte.",
+          "reason": "Aparência isolada não fornece essa datação."
+        },
+        {
+          "text": "Uso comum da lixeira, entendido como impedimento de qualquer exame do objeto.",
+          "reason": "Acesso comum limita atribuição, mas não torna todo exame inútil."
+        }
+      ],
+      "reference": "LOCAL: vinculação de vestígios ao fato; contexto hipotético"
+    },
+    {
+      "id": "criminalistica-388",
+      "number": 388,
+      "action": "replace_entire_exercise",
+      "objective": "Detecção de material e identificação do doador",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "C",
+      "correctText": "O fluido foi identificado quanto ao tipo; a correspondência com S refere-se à fração epitelial examinada.",
+      "distractorReview": [
+        {
+          "text": "O fluido e as células foram atribuídos a S, pois estavam no mesmo objeto antes da separação.",
+          "reason": "Coexistência no suporte não estabelece doador comum."
+        },
+        {
+          "text": "A correspondência epitelial identifica o tipo de fluido e torna dispensável o ensaio específico.",
+          "reason": "Perfil individual e identificação do tipo de fluido têm objetivos diferentes."
+        },
+        {
+          "text": "O resultado do fluido exclui S como origem das células porque os materiais têm naturezas distintas.",
+          "reason": "Naturezas diferentes não contradizem a correspondência informada."
+        },
+        {
+          "text": "A identificação do fluido determina o perfil individual que faltou naquela fração.",
+          "reason": "Identificação do tipo não produz perfil individual."
+        }
+      ],
+      "reference": "LOCAL: quesitos e exames complementares; separação e resultados fornecidos"
+    },
+    {
+      "id": "criminalistica-390",
+      "number": 390,
+      "action": "replace_entire_exercise",
+      "objective": "Matrizes diferentes e resultados não diretamente equivalentes",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "D",
+      "correctText": "Avaliar matriz, momento de coleta, alcance dos métodos e hipóteses de contato antes de integrar os resultados.",
+      "distractorReview": [
+        {
+          "text": "Declarar erro do segundo exame porque matrizes distintas devem apresentar resultados idênticos.",
+          "reason": "Resultados não precisam coincidir entre matrizes e condições diferentes."
+        },
+        {
+          "text": "Concluir ingestão pela pessoa apenas pela presença do composto no copo.",
+          "reason": "Presença no recipiente não demonstra consumo por aquela pessoa."
+        },
+        {
+          "text": "Usar o negativo corporal para afirmar que o copo nunca conteve o composto.",
+          "reason": "O exame corporal não nega retroativamente a composição do copo."
+        },
+        {
+          "text": "Somar positivo e negativo para obter concentração média igual a zero.",
+          "reason": "Resultados qualitativos em matrizes distintas não admitem essa operação."
+        }
+      ],
+      "reference": "LOCAL: interpretação de exames complementares; condições analíticas explicitadas"
+    },
+    {
+      "id": "criminalistica-392",
+      "number": 392,
+      "action": "replace_entire_exercise",
+      "objective": "Entrevista técnica e repetição desnecessária do relato",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "A",
+      "correctText": "Consultar o registro e esclarecer os pontos técnicos faltantes, evitando repetição desnecessária do relato completo.",
+      "distractorReview": [
+        {
+          "text": "Repetir integralmente a entrevista com cada profissional, mesmo sem lacuna técnica, para testar resistência emocional.",
+          "reason": "Repetição desnecessária pode revitimizar e não é teste técnico de veracidade."
+        },
+        {
+          "text": "Dispensar todo esclarecimento adicional porque a existência de entrevista anterior supre qualquer detalhe espacial.",
+          "reason": "Pontos técnicos ainda ausentes podem precisar de esclarecimento."
+        },
+        {
+          "text": "Substituir os dados de posição por impressão pessoal do entrevistador sobre o comportamento da pessoa.",
+          "reason": "Comportamento observado não fornece a configuração espacial."
+        },
+        {
+          "text": "Condicionar o exame material à repetição literal das mesmas palavras usadas no primeiro relato.",
+          "reason": "Literalidade não é requisito de pertinência do exame."
+        }
+      ],
+      "reference": "SEXUAL: evitar revitimização; LOCAL: informações para exame"
+    },
+    {
+      "id": "criminalistica-393",
+      "number": 393,
+      "action": "replace_entire_exercise",
+      "objective": "Conteúdo clínico e conclusão de exame de local",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "A",
+      "correctText": "Como fonte documental contextual, distinguindo achados clínicos, relato registrado e observações próprias do local.",
+      "distractorReview": [
+        {
+          "text": "Como substituto integral do exame do ambiente, porque qualquer registro clínico reproduz sua configuração.",
+          "reason": "O prontuário não contém necessariamente informação espacial suficiente."
+        },
+        {
+          "text": "Como demonstração de que todo conteúdo narrado foi observado diretamente pelo profissional de saúde.",
+          "reason": "Relato registrado e observação clínica não são equivalentes."
+        },
+        {
+          "text": "Como registro sem utilidade por ter finalidade assistencial, ainda que contenha horários pertinentes.",
+          "reason": "Finalidade clínica não elimina possível pertinência documental."
+        },
+        {
+          "text": "Como autorização para atribuir ao exame de local achados corporais que o perito de local não examinou.",
+          "reason": "É preciso atribuir a informação à fonte que a produziu."
+        }
+      ],
+      "reference": "LOCAL: integração de fontes; CPP: art. 160"
+    },
+    {
+      "id": "criminalistica-395",
+      "number": 395,
+      "action": "replace_entire_exercise",
+      "objective": "Classificações simultâneas de vestígio e suporte",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "A",
+      "correctText": "Distinguir suporte e material aderido, reconhecendo objetivos físicos e biológicos que podem coexistir.",
+      "distractorReview": [
+        {
+          "text": "Classificar o conjunto apenas como metálico e afastar exame biológico por incompatibilidade de categorias.",
+          "reason": "Suporte inorgânico não impede material biológico aderido."
+        },
+        {
+          "text": "Classificar todo o fragmento como tecido biológico porque contém material dessa natureza.",
+          "reason": "Adesão não transforma a natureza do suporte."
+        },
+        {
+          "text": "Escolher uma única categoria e tratar os dois objetivos como necessariamente excludentes.",
+          "reason": "Classificações e objetivos podem coexistir, com planejamento."
+        },
+        {
+          "text": "Substituir o confronto físico pelo biológico, porque ambos identificam necessariamente a mesma fonte.",
+          "reason": "Respondem a fontes e relações diferentes."
+        }
+      ],
+      "reference": "LOCAL: vestígios e exames complementares"
+    },
+    {
+      "id": "criminalistica-397",
+      "number": 397,
+      "action": "replace_entire_exercise",
+      "objective": "Probabilidade de recuperação sob cadeia de etapas",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "B",
+      "correctText": "0,10, ou 10%.",
+      "distractorReview": [
+        {
+          "text": "0,70, ou 70%.",
+          "reason": "Soma probabilidades de etapas sucessivas em vez de compô-las."
+        },
+        {
+          "text": "0,30, ou 30%.",
+          "reason": "Subtrai as probabilidades sem base no modelo."
+        },
+        {
+          "text": "0,20, ou 20%.",
+          "reason": "É a persistência condicionada, não a recuperação desde o início."
+        },
+        {
+          "text": "0,50, ou 50%.",
+          "reason": "Considera transferência, mas ignora perda posterior."
+        }
+      ],
+      "reference": "Modelo probabilístico explícito de transferência e persistência"
+    },
+    {
+      "id": "criminalistica-398",
+      "number": 398,
+      "action": "replace_entire_exercise",
+      "objective": "Amostra questionada, referência e controle do suporte",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "B",
+      "correctText": "Amostra questionada, referência e controle do suporte.",
+      "distractorReview": [
+        {
+          "text": "Referência, controle do suporte e amostra questionada.",
+          "reason": "Troca as três funções."
+        },
+        {
+          "text": "Controle do suporte, referência e amostra questionada.",
+          "reason": "Inverte mancha investigada e controle adjacente."
+        },
+        {
+          "text": "Amostra questionada, controle do suporte e referência.",
+          "reason": "Inverte origem conhecida para confronto e controle do tecido."
+        },
+        {
+          "text": "Referência, amostra questionada e controle do suporte.",
+          "reason": "Inverte o material investigado e a referência conhecida."
+        }
+      ],
+      "reference": "LOCAL: coleta comparativa; CONTAMINACAO: controles"
+    },
+    {
+      "id": "criminalistica-400",
+      "number": 400,
+      "action": "replace_entire_exercise",
+      "objective": "Registro por adição e por remoção de material",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "B",
+      "correctText": "Na primeira houve adição de material; na segunda, retirada de material do suporte.",
+      "distractorReview": [
+        {
+          "text": "Na primeira houve necessariamente maior pressão, pois qualquer depósito exige mais força que remoção.",
+          "reason": "Não há relação universal de pressão fornecida."
+        },
+        {
+          "text": "Na segunda há necessariamente calçado diferente, porque um exemplar não pode produzir mecanismos distintos.",
+          "reason": "Mesmo calçado pode produzir marcas por mecanismos diferentes."
+        },
+        {
+          "text": "Na primeira o usuário estava entrando e na segunda saindo, independentemente da orientação das marcas.",
+          "reason": "Mecanismo não fixa entrada ou saída."
+        },
+        {
+          "text": "Na segunda a marca é obrigatoriamente mais antiga, porque a remoção precede qualquer depósito.",
+          "reason": "Não há cronologia entre eventos demonstrada por esse mecanismo."
+        }
+      ],
+      "reference": "LOCAL: marcas de contato; mecanismos descritos no caso"
+    },
+    {
+      "id": "criminalistica-402",
+      "number": 402,
+      "action": "replace_entire_exercise",
+      "objective": "Diferença composicional sob modelo de exclusão delimitado",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "B",
+      "correctText": "B é excluída como fonte nesse modelo; A permanece compatível, sem atribuição exclusiva.",
+      "distractorReview": [
+        {
+          "text": "A e B permanecem equivalentes porque maioria das camadas de B coincide.",
+          "reason": "O critério exige concordância de todas as camadas."
+        },
+        {
+          "text": "A fica individualizada porque três coincidências eliminam todas as outras fontes possíveis.",
+          "reason": "Não foram examinadas todas as fontes alternativas."
+        },
+        {
+          "text": "B deve prevalecer porque uma divergência torna a comparação mais específica.",
+          "reason": "Divergência excludente não favorece a atribuição a B."
+        },
+        {
+          "text": "A deve ser excluída por não apresentar nenhuma diferença nas camadas examinadas.",
+          "reason": "Concordância não é motivo de exclusão no modelo dado."
+        }
+      ],
+      "reference": "LOCAL: confronto de materiais; modelo de exclusão explicitado"
+    },
+    {
+      "id": "criminalistica-403",
+      "number": 403,
+      "action": "replace_entire_exercise",
+      "objective": "Representatividade e abrangência de conclusão analítica",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "E",
+      "correctText": "Ao item efetivamente examinado, sem atribuir automaticamente sua composição aos demais grupos.",
+      "distractorReview": [
+        {
+          "text": "À caixa inteira, porque acondicionamento comum demonstra composição uniforme.",
+          "reason": "Recipiente comum não demonstra homogeneidade."
+        },
+        {
+          "text": "Aos três grupos, desde que a conclusão seja expressa por média das cores observadas.",
+          "reason": "Média visual não valida extrapolação composicional."
+        },
+        {
+          "text": "Aos itens não examinados, mas não ao analisado, para evitar uso circular do resultado.",
+          "reason": "Inverte o alcance direto da observação."
+        },
+        {
+          "text": "Ao grupo de maior quantidade, independentemente de qual item foi analisado.",
+          "reason": "Predominância numérica não cria correspondência analítica."
+        }
+      ],
+      "reference": "LOCAL: coleta e limitações; desenho de amostragem do caso"
+    }
+  ],
+  "limits": [
+    "Structural checks do not independently certify scientific/legal validity; reasons and source references record the editorial review.",
+    "No interactive browser test in this execution.",
+    "Two planned batches remain; this is not closure of the whole subject."
+  ]
+}

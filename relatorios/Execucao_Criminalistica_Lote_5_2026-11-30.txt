@@ -1,0 +1,73 @@
+CRIMINALÍSTICA — EXECUÇÃO DO LOTE 5
+Data: 30/11/2026
+
+ESCOPO EFETIVAMENTE APLICADO
+50 substituições integrais nos IDs do lote 5 do manifesto de 30/11/2026.
+Vida/pessoa: 322, 323, 325, 327, 328, 330, 332, 333, 335, 337, 338, 340, 342, 343.
+Patrimônio: 345, 347, 348, 350, 352, 353, 355, 357, 358, 360, 362, 363, 365, 367, 368.
+Dignidade sexual: 370, 372, 373, 375, 377, 378, 380, 382, 383, 385, 387, 388, 390, 392, 393.
+Vestígios: 395, 397, 398, 400, 402, 403.
+Enunciados, alternativas, respostas e explicações foram substituídos, mantendo IDs
+e números. A organização final por assuntos permanece prevista para o lote 7.
+Banco mantido em 5.250 questões, sendo 500 de Criminalística.
+
+REVISÃO EDITORIAL
+50 objetivos declarados e 200 razões de rejeição de alternativas no arquivo JSON.
+Revisão de correspondência entre pergunta, resposta, explicação e escopo da fonte.
+Casos independentes: não exigem ler outra questão nem conhecer uma série anterior.
+Objetivos incluem mecanismos de manchas, reconstrução geométrica e temporal,
+marcas de ferramentas, referências heterogêneas, comparação de solados, avaliação
+patrimonial, interpretação de resultados e atribuição de material a uma fonte.
+Há questões de fundamentos e de aplicação; não se afirma dificuldade idêntica.
+
+Ajustes realizados antes da integração final:
+- 338: substituído formato com resposta obtida por simples repetição das premissas
+  por seleção do confronto pertinente à hipótese de arma comum.
+- 388: substituída pergunta literal sobre alcance do ensaio por integração de
+  resultados de frações distintas; coexistência não demonstra doador comum.
+- Removida referência ao art. 166 do CPP na 335, para não estender o recorte legal
+  sobre cadáver exumado a uma situação geral de identificação.
+- Link técnico de comparação corrigido para a versão 1.0 efetivamente acessível.
+
+FONTES E DELIMITAÇÃO
+URLs exatas no módulo de autoria e no relatório JSON.
+POPs/Senasp de local de crime de 2024 e CPP para o contexto nacional pertinente.
+ASB TR 033/2017 para terminologia de manchas; documentos OSAC/NIST de metodologia
+e comparação como referências técnicas, sem apresentá-los como legislação brasileira
+ou como normas finais obrigatórias. A referência de comparação é proposta v1.0/2023.
+MPSP, caderno 34/2026, para consentimento, pertinência, privacidade e revitimização.
+Orientação oficial britânica para controles de contaminação e referências; não é
+apresentada como lei nacional. Nenhuma questão fixa janela rígida de coleta,
+medicação ou dose clínica. Modelos quantitativos trazem suas premissas expressas.
+
+VALIDAÇÃO REPRODUZÍVEL
+node scripts/verify-criminalistica-lote5.mjs
+- Exatamente os 50 IDs planejados mudaram contra o commit 36ad491.
+- As outras 5.200 questões, incluindo os 200 itens dos lotes 1–4, são idênticas.
+- Acumulado de 250 intervenções contra daf4c64: 222 substituições e 28 reparos.
+- Permanecem removidas as 70 inversões históricas já corrigidas.
+- IDs únicos, quantidades, numeração, campos, cinco opções distintas e gabaritos.
+- Enunciados e conjuntos completos de alternativas sem cópia exata no banco.
+- Seis cálculos refeitos: intervalo temporal, distância espacial, depreciação,
+  velocidade, inventário e probabilidade condicional; dois modelos de ordem e
+  sequência também confrontados com as respostas.
+- Progresso antigo não conta como resposta às substitutas; registros são retidos.
+- Todos os 27 módulos recursivos estão no pré-cache offline.
+- Sintaxe dos cinco arquivos JavaScript relevantes e git diff --check aprovados.
+
+Gabaritos: A=12, B=16, C=9, D=7, E=6. Ordenação determinística com texto e letra
+vinculados; sem ciclo quinário (concordância a cinco posições: 13,3%). Nenhuma
+correta ultrapassa 1,65 vez o maior distrator. São controles de pista, não prova
+automática de dificuldade, originalidade semântica ou validade científica.
+
+INTEGRAÇÃO
+Novo módulo criminalistica-reforma-lote5.js, aplicado após as reformas legadas.
+contentVersion: criminalistica-reforma-20261130-l5.
+Aplicativo v271; banco v262; cache caderno330-v286.
+Sem alteração do desenho do site ou dos resumos históricos de simulados.
+
+LIMITES E CONTINUIDADE
+Não houve teste interativo de navegador nesta execução. Testes estruturais não
+substituem a revisão editorial nem oferecem garantia de erro zero.
+Restam 58 intervenções nos lotes 6 e 7. Este lote não encerra a matéria inteira.
+Publicação e conferência remota serão registradas abaixo após sua execução.

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "baseline": "a974d4f",
-  "status": "proposed_not_applied",
+  "status": "in_progress",
   "subject": "farmacia",
   "questionCount": 1000,
   "closedSubjects": {
@@ -600,7 +600,8 @@
           "action": "replace_entire_exercise",
           "reason": "Substituir reiterações de consultar a norma/conferir cadastro por aplicação de requisitos sanitários específicos, mantendo a cobertura temática."
         }
-      ]
+      ],
+      "executionStatus": "integrated_locally_pending_publication"
     },
     {
       "lot": 2,
@@ -8280,6 +8281,87 @@
     "The complete original pharmacist syllabus was not located in repository; the plan uses the current bank and recorded scope, not a new literal certification of that missing original.",
     "All 1000 records were structurally screened; all stems of the 350 large-block targets and the 80 calculation explanations were read in this diagnosis, with directed option review. This is not a fresh independent solution of all 1000 questions.",
     "389 is the proposed editorial scope, not a claim of 389 scientifically wrong answers. 611 preserve decisions do not certify absence of errors.",
-    "No website question, UI, asset or cache changed while generating this plan."
+    "At plan creation, no website question, UI, asset or cache was changed; the execution log below records subsequent authorized application."
+  ],
+  "execution": [
+    {
+      "lot": 1,
+      "date": "2026-11-30",
+      "status": "integrated_locally_pending_publication",
+      "displayNumbers": [
+        85,
+        134
+      ],
+      "ids": [
+        "farmacia-181",
+        "farmacia-182",
+        "farmacia-183",
+        "farmacia-184",
+        "farmacia-185",
+        "farmacia-186",
+        "farmacia-187",
+        "farmacia-188",
+        "farmacia-189",
+        "farmacia-190",
+        "farmacia-191",
+        "farmacia-192",
+        "farmacia-193",
+        "farmacia-194",
+        "farmacia-195",
+        "farmacia-196",
+        "farmacia-197",
+        "farmacia-198",
+        "farmacia-199",
+        "farmacia-200",
+        "farmacia-201",
+        "farmacia-202",
+        "farmacia-203",
+        "farmacia-204",
+        "farmacia-205",
+        "farmacia-206",
+        "farmacia-207",
+        "farmacia-208",
+        "farmacia-209",
+        "farmacia-210",
+        "farmacia-211",
+        "farmacia-212",
+        "farmacia-213",
+        "farmacia-214",
+        "farmacia-215",
+        "farmacia-216",
+        "farmacia-217",
+        "farmacia-218",
+        "farmacia-219",
+        "farmacia-220",
+        "farmacia-221",
+        "farmacia-222",
+        "farmacia-223",
+        "farmacia-224",
+        "farmacia-225",
+        "farmacia-226",
+        "farmacia-227",
+        "farmacia-228",
+        "farmacia-229",
+        "farmacia-230"
+      ],
+      "checks": {
+        "runtimeImport": true,
+        "questionCount": 5250,
+        "pharmacyCount": 1000,
+        "exactTargetChanges": 50,
+        "unintendedChanges": 0,
+        "duplicateStemsWithinPharmacy": 0,
+        "allItemsHaveFiveDistinctOptionsAndAnswer": true,
+        "allItemsHaveSourceAndClause": true,
+        "answerDistribution": {
+          "A": 9,
+          "B": 8,
+          "C": 8,
+          "D": 11,
+          "E": 14
+        }
+      },
+      "publication": "pending"
+    }
   ]
 }

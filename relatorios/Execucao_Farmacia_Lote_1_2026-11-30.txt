@@ -1,0 +1,23 @@
+FARMÁCIA — EXECUÇÃO DO LOTE 1
+30/11/2026 | Questões de exibição 85–134 | IDs farmacia-181–farmacia-230
+
+ESCOPO E RESULTADO
+Foram substituídas integralmente 50 questões do bloco de controlados. O lote foi integrado ao banco e preserva os 1.000 registros da matéria. As posições permanecem ordenadas e os IDs originais foram preservados para manter o histórico local de respostas.
+
+COBERTURA
+- Notificações A: duração e limite ordinário, limite em ampolas, prazo de apresentação, A3, internação, dados do prescritor, medicamento único, destino da via, remessa mensal e abrangência nacional.
+- B1/B2: validade versus duração, emissão/numeração física, dose e quantidade de sibutramina, termo, manipulação, associações proibidas, distinção entre listas e identificação veterinária.
+- C1/C5: limite de itens, validade e tratamento, exceção para anticonvulsivantes, emergência, distinção entre meio eletrônico e papel, equivalência base/sal, registro de dispensação, retenção de anabolizantes e dados legais, internação.
+- C2/C3 e SNCR: validade, quantidades, modelo físico, advertência, Talidomida, responsáveis e termos, registro eletrônico, numeração e cronologia de transição 2026–2027, layout de RCE e QR code.
+
+REVISÃO E VERIFICAÇÕES
+As 50 questões têm cinco alternativas distintas, resposta correspondente a uma opção, explicação e fonte normativa/administrativa identificada com dispositivo ou trecho e data de referência 30/11/2026. As alternativas foram randomizadas em ordem fixa por questão.
+
+Checagens executadas contra o banco-base: 5.250 questões antes e depois; 1.000 em Farmácia; exatamente 50 IDs previstos alterados; nenhuma mudança não planejada nos demais itens; nenhuma duplicação exata de enunciado no conjunto de Farmácia. Distribuição das respostas: A=9, B=8, C=8, D=11, E=14.
+
+As regras de 2026 foram tratadas por tipo de documento e meio de emissão. A extensão até 03/03/2027 diz respeito a RCE/RET eletrônicas sem número SNCR; não foi generalizada para todas as Notificações.
+
+FONTES PRINCIPAIS
+Portaria SVS/MS 344/1998 consolidada (arts. 35–60); RDC 50/2014 com alterações; Lei 9.965/2000; RDC 11/2011; RDC 873/2024; RDC 1.000/2025; RDC 1.028/2026; RDC 1.046/2026; páginas oficiais da Anvisa sobre receituários físicos e eletrônicos. Os URLs e dispositivos de cada questão constam no módulo de autoria farmacia-reforma-lote1.js.
+
+Publicação remota ainda pendente nesta versão do relatório.

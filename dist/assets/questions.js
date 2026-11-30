@@ -15,6 +15,7 @@ import {matematica751a800} from './matematica-751-800.js?v=1';
 import {matematica801a850} from './matematica-801-850.js?v=1';
 import {matematica851a900} from './matematica-851-900.js?v=1';
 import {matematica901a950} from './matematica-901-950.js?v=1';
+import {matematica951a1000} from './matematica-951-1000.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23691,6 +23692,15 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,topic,area:i<10?'Fundamentos numéricos':i<20?'Raciocínio aplicado':'Álgebra e modelagem',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica901a950Integral={numbers:Array.from({length:50},(_,i)=>901+i),date:'2026-11-29',status:'substituicao integral'};
+const letrasRevisao951='CBAEDADBCEEBACDDCEABABEDCACDBEABEDCACEBDACBDACEBDAECB';
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<951||q.number>1000)return q;
+  const i=q.number-951,[stem,correct,wrong,explanation]=matematica951a1000[i],answer=letrasRevisao951[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  const topic=i<20?'Números complexos':i<30?'Operações e números reais':i<40?'Orientação espacial e temporal':'Grandezas e conversões';
+  return {...q,topic,area:i<30?'Fundamentos numéricos':'Raciocínio e medidas',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica951a1000Integral={numbers:Array.from({length:50},(_,i)=>951+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

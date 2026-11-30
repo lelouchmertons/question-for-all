@@ -84,6 +84,14 @@ não se tornam acertos/erros das substitutas; continuam armazenadas sob a identi
 anterior. Resumos históricos de simulados não foram reescritos.
 Aplicativo v270, banco v261 e cache caderno330-v285; sem alteração do desenho do site.
 
+PUBLICAÇÃO CONFIRMADA
+Commit de conteúdo: b945df1, enviado a origin/main.
+https://question-for-all.vercel.app/ — 28 arquivos conferidos por HTTP 200,
+MIME JavaScript e SHA-256 normalizado, correspondentes à versão local testada.
+Inclui banco, aplicativo, quatro módulos de Criminalística, progresso e cache.
+Evidência: Publicacao_Criminalistica_Lote_4_2026-11-30.json.
+Reprodução: node scripts/verify-live-bank.mjs https://question-for-all.vercel.app/ 4
+
 LIMITES E CONTINUIDADE
 Os testes estruturais não substituem a revisão de sentido ou conferência de fontes.
 As razões por alternativa registram essa revisão, sem garantia de erro zero.

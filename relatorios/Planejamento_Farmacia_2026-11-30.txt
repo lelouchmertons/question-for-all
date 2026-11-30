@@ -1,0 +1,200 @@
+FARMÁCIA — PLANEJAMENTO POR DIAGNÓSTICO
+30/11/2026 | Base: a974d4f | Proposta; nenhuma alteração do site
+
+CONFIRMAÇÃO DE MATEMÁTICA
+O plano de fechamento está concluído, com 1.000 questões. O relatório de aceite
+registra 39 itens/desdobramentos do recorte de Perito e complementos preservados,
+inclusive juros. Nesta rodada, os 1.000 objetos do banco atual foram comparados
+integralmente à base posterior ao aceite (daf4c64): nenhum mudou.
+Isso confirma preservação do fechamento documentado; não equivale a refazer
+agora todas as resoluções ou a oferecer garantia absoluta de ausência de erro.
+O relatório de Matemática explica também a limitação relativa ao edital integral
+original de farmacêutico não localizado no repositório.
+Evidência: Auditoria_Final_Matematica_2026-11-30.txt.
+
+CONFIRMAÇÃO DE CRIMINALÍSTICA
+O plano está encerrado, com 500 questões: 280 substituições, 28 ajustes e 192
+preservações de conteúdo. Os dois últimos grupos foram reunidos na entrega final
+de 58, a pedido do usuário. Não restam intervenções do manifesto.
+Os 500 objetos atuais são iguais à base de fechamento a974d4f. O verificador
+final cumulativo passou novamente, incluindo cobertura por IDs, numeração,
+preservações, duplicações literais, imports e versões de progresso.
+Não se anuncia outra reescrita genérica da matéria.
+Evidência: Execucao_Criminalistica_Final_2026-11-30.txt e respectivo JSON.
+
+DECISÃO PARA FARMÁCIA
+O banco permanece com 1.000 questões. Proponho oito lotes de execução:
+sete de cinquenta intervenções e um de trinta e nove, que inclui o fechamento.
+Escopo editorial proposto: 382 substituições completas + 7 reparos = 389 posições.
+As outras 611 são preservadas em conteúdo neste diagnóstico; ordem de opções,
+classificação e numeração podem ser tratadas mecanicamente no fechamento.
+Não são 389 gabaritos comprovadamente errados: a maioria das intervenções visa
+profundidade, competição entre alternativas e utilidade das explicações.
+O manifesto registra os IDs exatos; número de exibição e sufixo do ID NÃO são
+intercambiáveis em Farmácia. Por exemplo, nº 163 é farmacia-259.
+
+O QUE FOI EXAMINADO
+- Estrutura e indicadores nas 1.000 questões carregadas pelo aplicativo.
+- Leitura dos enunciados dos 350 alvos dos blocos maiores, das 80 explicações
+  do núcleo de cálculos e de exemplos dirigidos de opções/explicações.
+- Os sete reparos pontuais e os dois desencontros de comando em controlados.
+- Consulta dirigida às fontes oficiais atuais de SNCR/modelos/listas.
+Não se declara nova resolução independente das 1.000 ou certificação clínica e
+normativa individual de todas as afirmações. A revisão completa dos alvos é
+feita ANTES da integração de cada lote, com evidência por alternativa.
+
+ACHADOS QUE JUSTIFICAM O ESCOPO
+1. Nenhuma falha estrutural encontrada: contagem, campos, opções distintas e
+   resposta marcada estão formalmente presentes. Não há enunciado exato repetido.
+2. Padrão de gabarito: 81,2% de coincidência com a letra cinco posições antes;
+   78,3% a dez posições e 69,6% a cinquenta. É uma pista objetiva a remover.
+3. Das 269 explicações com menos de dez palavras, 65 estão em cálculos de
+   505–584 e frequentemente mostram a operação suficiente. Não serão ampliadas
+   só para aumentar texto. As demais distribuem-se em 5 de 585–654, 149 de
+   655–804 e 50 de 805–904.
+4. As questões 855–904 têm cinquenta explicações iniciadas por 'A alternativa
+   correta é:' que reproduzem a resposta, sem desenvolver o raciocínio.
+5. Em 655–804 e 805–904 predominam perguntas definicionais e distratores como
+   negar qualquer influência de interações ou dispensar monitoramento. O problema
+   é a baixa competição entre opções, não simplesmente a frase curta.
+6. Em controlados, uma parcela grande de 85–184 repete consultar fonte oficial,
+   conferir cadastro ou manter rastreabilidade. Essas condutas são importantes,
+   mas não substituem questões sobre regras por lista e exceções específicas.
+7. Nº 163/farmacia-259 e nº 168/farmacia-264 têm respostas que não completam
+   o comando; os dois entram nas substituições do lote 2, sem dupla contagem.
+8. Nº 440/farmacia-536 também tem desencontro: pede como construir a lista na
+   transição de cuidado, mas a correta descreve a comparação com nova prescrição.
+9. Quinze corretas foram sinalizadas por extensão relativa. Sete ficam fora dos
+   blocos maiores e entram no lote 8; as outras oito já estão nos lotes 5–7.
+   O indicador orienta a revisão, mas não exige tamanho idêntico das opções.
+
+ALERTA DESCARTADO
+Nº 56/farmacia-056 e nº 76/farmacia-172 compartilham as cinco cores nas opções,
+mas perguntam Notificação A e B, respectivamente, com respostas diferentes.
+Não são duplicação do mesmo exercício nem erro de gabarito por esse motivo.
+O manifesto preserva essa distinção para não transformar alerta em falso defeito.
+
+LOTES — UM POR COMANDO
+1 | 50 substituições | números atuais 85–134
+Portaria 344 aplicada: dez questões de cada eixo — listas A, B1/B2, C1/C5,
+C2/C3 e SNCR/recortes de transição. Cobrar requisitos concretos, sem inventar
+limites numéricos ou generalizar regras de uma lista para outra.
+
+2 | 50 substituições | números atuais 135–184
+Controlados: C4/demais grupos e insumos; adendos/exceções; retenção/escrituração
+e divergências; SNCR/RCE/RET; comparação explicitamente datada entre texto de
+1998 e norma atual. Reduzir as sínteses repetidas e integrar os reparos 163/168.
+Os vinte itens 65–84 podem manter seus fundamentos, mas passam pela conferência
+normativa do bloco; erro concreto encontrado deve ser corrigido e registrado.
+
+3 | 50 substituições | números atuais 655–704
+Farmacotécnica/qualidade I: pós, granulados, liberação modificada, embalagens,
+assepsia, microbiologia, qualificação, água, reologia, compatibilidade e transporte.
+Usar dados de formulação, resultados e escolhas de processo em casos independentes.
+
+4 | 50 substituições | números atuais 705–754
+Farmacotécnica/qualidade II: solubilidade, tampões, conservantes, tonicidade,
+filtração, liofilização, blísteres, limpeza, desvios e CAPA. Distinguir mecanismos,
+parâmetros e decisões concorrentes; não apenas perguntar definições em outro cenário.
+
+5 | 50 substituições | números atuais 755–804
+Farmacotécnica/qualidade III: desintegração, dissolução, uniformidade, identificação,
+amostragem, metrologia, reclamações, recolhimento, risco e auditoria.
+Preservar a cobertura dos subtemas ao transformar as habilidades cobradas.
+
+6 | 50 substituições | números atuais 805–854
+Clínica/farmacologia I: eventos adversos, interações, função renal/hepática,
+adesão, antimicrobianos, analgésicos, insulinoterapia, inaladores e conciliação.
+Casos com fármacos e condições identificáveis, dados suficientes e referências
+pertinentes. Não usar 'encaminhar/consultar' como correta universal sem análise.
+
+7 | 50 substituições | números atuais 855–904
+Clínica/farmacologia II: anticoagulantes, anti-hipertensivos, antidiabéticos,
+corticosteroides, asma, pediatria, pessoa idosa, gestação/lactação, vacinas e
+uso racional. Retirar as cinquenta explicações-eco e justificar a decisão clínica.
+
+8 | 39 intervenções de conteúdo + integração e fechamento
+- 32 substituições de cálculos: duas posições de cada família de cinco em
+  505–584. Preservam-se três aplicações fundamentais por família e amplia-se
+  integração, conversão, dose por administração versus diária e múltiplas etapas.
+  Alvos: 508,509,513,514,518,519,523,524,528,529,533,534,538,539,543,544,
+  548,549,553,554,558,559,563,564,568,569,573,574,578,579,583,584.
+- Sete reparos em opções/comando/explicação: 311,317,322,323,334,348,440.
+- Remover o ciclo de gabaritos das questões preservadas sem alterar resposta
+  semântica, preservar ordenação numérica útil e tratar seleção histórica por letra.
+- Agrupar assuntos próximos, mantendo IDs; conciliar filtros, simulado, revisão
+  de erros, estatísticas, versões de conteúdo, numeração e cache.
+- Conferir todas as decisões já revisadas, matriz de cobertura e publicação.
+O fechamento integra os lotes; não inicia outra leitura/reforma indiscriminada.
+
+REVISÃO NORMATIVA TRANSVERSAL
+Data de referência deste diagnóstico: 30/11/2026. Reconfirmar na execução.
+Preservar a diferença entre texto histórico de 1998, estrutura ainda aplicável,
+anexo/listas vigentes, normas posteriores e funcionamento atual dos sistemas.
+
+Pontos concretos já identificados para os dois primeiros lotes:
+- Modelos físicos: os antigos anexos só podiam ser impressos até 12/02/2026;
+  versão 1 dos novos modelos, de 13/02 a 17/05; versão 2 para novas impressões
+  desde 18/05/2026. Estoque impresso regularmente e validade da receita são
+  questões separadas. Não confundir anexos antigos com a versão 1 dos novos.
+- RDC 1.046/2026: a transição específica de RCE/RET eletrônicas permite emissão
+  sem numeração SNCR até 03/03/2027; a exigência nesse recorte começa em 04/03.
+  Não generalizar essa disposição a todos os documentos ou aos formulários físicos.
+- Disponibilização das funções em setembro, requisitos de numeração e prazo de
+  transição de cada espécie de receita são afirmações distintas.
+- Conferir lista/adendo, apresentação, documento, validade, quantidade, exceções,
+  abrangência e escrituração a partir do ato que efetivamente rege cada caso.
+
+Isso não significa que todas as questões de 2026 estejam erradas: cenários de
+junho podem cobrar corretamente uma regra daquele momento. O enunciado deve
+declarar a data quando o resultado depende dela e não vender prazo antigo como atual.
+Nenhuma das 1.000 questões possui hoje campo individual reference. A revisão
+deve registrar fonte, dispositivo, data e escopo por ID, no conteúdo ou na evidência
+editorial correspondente, sem apresentar mera flag de revisão como conferência.
+
+PADRÃO DE ACEITAÇÃO DE CADA LOTE
+1. Conjunto completo: enunciado, cinco alternativas, gabarito, explicação e fonte.
+2. Objetivo próprio e independente; maioria de aplicação/análise de nível superior,
+   com fundamentos necessários. Não criar dificuldade por extensão artificial.
+3. Quatro distratores que concorram à mesma decisão técnica. Registrar internamente
+   por que cada um não atende ao comando; evitar absurdos e negações como pista única.
+4. Uma correta defensável; conferir concordância gramatical e condições omitidas.
+5. Cálculos resolvidos independentemente, com unidades, arredondamento e alcance.
+6. Regras clínicas/normativas verificadas em fonte primária pertinente, incluindo
+   bulário, PCDT e normas técnicas conforme o caso. Não inventar limiar clínico.
+7. Explicação que desenvolva a resolução, sem repetir a alternativa. Equação curta
+   suficiente pode ser mantida. Não restaurar o bloco visual de distratores.
+8. Comparação contra o banco, inclusive de objetivo e raciocínio, não só palavras.
+9. Substitutas com versão nova; histórico antigo retido sem contar como resposta
+   ao exercício novo. Ordem isolada não deve apagar progresso do mesmo exercício.
+10. Testes do banco carregado, contagens, filtros, simulado, estatísticas e cache;
+    verificar a publicação ao entregar lote executado, não apenas o repositório.
+
+ESCOPO E LIMITES
+Os 389 IDs são o escopo editorial proposto, não uma alegação de 389 respostas
+cientificamente erradas. As 611 preservações não certificam erro zero.
+Se surgir erro concreto fora do escopo, corrigi-lo e registrar ID, evidência e
+alteração na entrega correspondente. Não inflar lotes por indicadores genéricos.
+O edital integral original de Farmácia não foi localizado no repositório. A matriz
+deve usar o escopo registrado e os assuntos atuais; não se declara aqui nova
+comparação literal integral com um documento ausente.
+Não houve alteração de pergunta, aplicativo, interface ou cache nesta etapa.
+
+ARQUIVOS E REPRODUÇÃO
+Manifesto com IDs, ações, distribuição e exemplos: Plano_Farmacia_2026-11-30.json.
+node scripts/plan-farmacia-remediation.mjs
+O script trava a base do diagnóstico e confere preservação de Matemática e
+Criminalística. Não executar para sobrescrever o plano depois de iniciar mudanças;
+usar o manifesto original para conferir cada lote.
+
+FONTES OFICIAIS CONSULTADAS PARA DELIMITAR A REVISÃO
+RDC 1.046/2026, art. 18 da RDC 1.000/2025 com redação atual:
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9428&cod_modulo=310&link=S&numeroAto=00001046&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2026
+Modelos e transição física:
+https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/sncr/receituario-fisico
+Receituário eletrônico, orientações atualizadas em 19/11/2026:
+https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/sncr/receituario-eletronico
+Listas e alterações da Portaria 344:
+https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/lista-substancias
+Etapa operacional do SNCR:
+https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/inicio-de-nova-etapa-do-sncr-o-que-muda-a-partir-de-30-de-setembro

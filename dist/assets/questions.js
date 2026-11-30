@@ -10,6 +10,7 @@ import {matematica501a550} from './matematica-501-550.js?v=1';
 import {matematica551a600} from './matematica-551-600.js?v=1';
 import {matematica601a650} from './matematica-601-650.js?v=1';
 import {matematica651a700} from './matematica-651-700.js?v=1';
+import {matematica701a750} from './matematica-701-750.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23641,6 +23642,15 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,topic,area:'Trigonometria e triângulos',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica651a700Integral={numbers:Array.from({length:50},(_,i)=>651+i),date:'2026-11-29',status:'substituicao integral'};
+const letrasRevisao701='DEACBBACEDCEBDABEDACBACEDACBEDACEDBABCAEDBAEDCACBEADB';
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<701||q.number>750)return q;
+  const i=q.number-701,[stem,correct,wrong,explanation]=matematica701a750[i],answer=letrasRevisao701[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  const topic=i>=40?'Quantificadores e argumentação': [10,11,12,28,29,38].includes(i)?'Tabela-verdade':[3,14,33].includes(i)?'Negação lógica': [6,7,20].includes(i)?'Condições necessárias e suficientes':'Equivalência e argumentação lógica';
+  return {...q,topic,area:'Lógica proposicional e predicados',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica701a750Integral={numbers:Array.from({length:50},(_,i)=>701+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

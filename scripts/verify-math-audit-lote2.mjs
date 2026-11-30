@@ -10,12 +10,19 @@ const baselineSource=headFile('questions.js').replace(/from\s+'\.\/(matematica-[
 const {questionBank:before}=await import(dataModule(baselineSource));
 const previous=new Map(before.questions.map(q=>[q.id,q]));
 const changed=questionBank.questions.filter(q=>JSON.stringify(q)!==JSON.stringify(previous.get(q.id)));
-assert.deepEqual(changed.map(q=>q.number).sort((a,b)=>a-b),target);
-assert(changed.every(q=>q.subjectId==='matematica'));
-for(const q of changed) {
-  const old=previous.get(q.id);
-  assert.equal(q.topic,old.topic,q.id);
-  assert.equal(q.area,old.area,q.id);
+if(process.argv.includes('--allow-later-lots')) {
+  for(const n of target) {
+    const q=questionBank.questions.find(q=>q.subjectId==='matematica'&&q.number===n);
+    assert.notEqual(q.stem,previous.get(q.id).stem,q.id);
+  }
+} else {
+  assert.deepEqual(changed.map(q=>q.number).sort((a,b)=>a-b),target);
+  assert(changed.every(q=>q.subjectId==='matematica'));
+  for(const q of changed) {
+    const old=previous.get(q.id);
+    assert.equal(q.topic,old.topic,q.id);
+    assert.equal(q.area,old.area,q.id);
+  }
 }
 assert.equal(questionBank.questions.length,5250);
 const math=questionBank.questions.filter(q=>q.subjectId==='matematica');
@@ -277,7 +284,7 @@ one(954,s=>s.endsWith('i')?eq(w[0],0)&&eq(scalar(s.slice(0,-1)),w[1]):eq(scalar(
 
 assert.deepEqual(verified.sort((a,b)=>a-b),target);
 let numericalChecks=0;
-for(const file of fs.readdirSync('dist/assets').filter(f=>/^matematica-.*\.js$/.test(f))) {
+for(const file of fs.readdirSync('dist/assets').filter(f=>/^matematica-\d+-\d+\.js$/.test(f))) {
   const m=await import(`../dist/assets/${file}`);
   for(const rows of Object.values(m))for(const row of rows)if(typeof row[4]==='function') {
     assert(eq(row[4](),row[5]),file+': '+row[0]);numericalChecks++;
@@ -288,7 +295,7 @@ for(const [,url]of source.matchAll(/from '\.\/(matematica-[^']+)'/g)) {
   assert(fs.existsSync(`dist/assets/${url.split('?')[0]}`));assert(sw.includes(`"assets/${url}"`),url);
 }
 const app=fs.readFileSync('dist/assets/app.js','utf8'),html=fs.readFileSync('dist/index.html','utf8');
-assert(app.includes('./questions.js?v=255')&&sw.includes('assets/questions.js?v=255'));
-assert(html.includes('assets/app.js?v=264')&&sw.includes('assets/app.js?v=264'));
-assert(sw.includes('caderno330-v279'));
-console.log(JSON.stringify({status:'passed',changed:changed.length,verified:verified.length,mathematics:math.length,total:questionBank.questions.length,numericalChecks},null,2));
+const questionsUrl=app.match(/from "\.\/(questions\.js\?v=\d+)"/)[1];
+const appUrl=html.match(/src="(assets\/app\.js\?v=\d+)"/)[1];
+assert(sw.includes(`assets/${questionsUrl}`));assert(sw.includes(appUrl));
+console.log(JSON.stringify({status:'passed',changedSinceBaseline:changed.length,verified:verified.length,mathematics:math.length,total:questionBank.questions.length,numericalChecks},null,2));

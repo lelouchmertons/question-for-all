@@ -1,10 +1,11 @@
 AUDITORIA EDITORIAL — MATEMÁTICA E RACIOCÍNIO LÓGICO
 Data: 30/11/2026 | Base: commit 42f7969
 Escopo: as 1.000 questões de Matemática. Este documento não certifica as outras matérias.
-Situação atual: lotes 1 e 2 aplicados e validados em 30/11/2026. Lotes 3 e 4 pendentes.
+Situação atual: lotes 1, 2 e 3 aplicados e validados em 30/11/2026. Lote 4 pendente.
 O diagnóstico abaixo descreve a base anterior às alterações. A execução está
-documentada nos relatórios Execucao_Matematica_Auditoria_Lote_1_2026-11-30.txt
-e Execucao_Matematica_Auditoria_Lote_2_2026-11-30.txt.
+documentada nos relatórios Execucao_Matematica_Auditoria_Lote_1_2026-11-30.txt,
+Execucao_Matematica_Auditoria_Lote_2_2026-11-30.txt
+e Execucao_Matematica_Auditoria_Lote_3_2026-11-30.txt.
 
 1. CONCLUSÃO
 

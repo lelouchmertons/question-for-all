@@ -1,0 +1,126 @@
+MATEMÁTICA — AUDITORIA, LOTE 3 EXECUTADO
+Data: 30/11/2026 | Base de comparação: commit c9a6374
+
+ESCOPO CONCLUÍDO
+Verificada e aplicada uma ordem fixa de alternativas às 1.000 questões.
+Corrigidas 12 classificações e esclarecida uma expressão na explicação de Q870.
+Nenhum enunciado ou texto de alternativa foi reescrito neste lote.
+O conteúdo da resposta correta foi preservado em todas as 1.000 questões.
+As outras 4.250 questões permanecem integralmente iguais à versão anterior.
+O total permanece em 5.250 questões, sendo 1.000 de Matemática.
+
+COMO A ORDEM FOI DEFINIDA
+O artefato matematica-ordem-alternativas.js contém a ordem estática por questão.
+Ele é gerado fora do navegador e incluído no cache offline. Não há sorteio a
+cada acesso, e o resultado é estável entre recarregamentos e aparelhos.
+
+As 132 listas numéricas já estritamente crescentes ou decrescentes, com unidades
+compatíveis, foram preservadas. Outras listas foram reorganizadas: não se afirmou
+que todas as alternativas numéricas do banco estão em ordem crescente.
+
+As listas preservadas concentravam 77 respostas corretas em C. Por isso, um
+sorteio uniforme apenas nos outros itens manteria uma concentração global em C.
+O gerador usa probabilidades compensadas para as posições restantes, sem cotas
+exatas, sem repetir ciclos e sem distribuir uma quantidade fixa de cada letra
+por bloco de 50. Os distratores têm uma ordenação independente da posição correta.
+As escolhas são reprodutíveis por SHA-256 com semente registrada no gerador.
+Isso remove o padrão editorial anterior; não constitui sigilo criptográfico.
+
+Reprodução: node scripts/build-math-answer-order.mjs --module
+Resumo: node scripts/build-math-answer-order.mjs --summary
+Base imutável: c9a6374. Semente: QuestionForAll|auditoria-matematica|2026-11-30|v1.
+O teste confere o arquivo gerado byte a byte e as 1.000 permutações válidas.
+
+MUDANÇAS EFETIVAS
+- 864 questões tiveram a ordem dos textos das alternativas modificada.
+- Em 685 questões, a letra da resposta correta mudou com o respectivo texto.
+- 132 listas numéricas ordenadas foram mantidas; outras quatro permutações
+  coincidiram com a ordem anterior. Assim, 136 listas ficaram iguais.
+- IDs e numeração foram preservados. A resposta não foi transferida por letra
+  isolada: o carregamento encontra o texto correto antes de aplicar a nova ordem.
+- Nenhum registro local de progresso ou histórico foi apagado ou recalculado.
+  O aplicativo conserva os resultados salvos e os simulados usam as questões
+  carregadas na própria sessão. A lógica de armazenamento não foi alterada.
+
+DISTRIBUIÇÃO FINAL
+A: 200 | B: 207 | C: 226 | D: 189 | E: 178.
+Não foi imposta igualdade exata entre as letras.
+
+Os 20 blocos contíguos de 50 questões têm sequências diferentes.
+Também são diferentes todas as 951 janelas deslizantes de 50 gabaritos.
+A maior sequência de uma mesma letra tem cinco questões. Repetições locais
+podem ocorrer naturalmente; eliminá-las por regra criaria outra pista artificial.
+
+Taxa de coincidência entre gabaritos separados por uma distância fixa:
+5 posições: 19,90%; 10: 20,91%; 25: 17,95%;
+50: 21,68%; 100: 20,11%; 150: 23,65%.
+Esses indicadores não demonstram imprevisibilidade absoluta; conferem que não
+foi mantida a repetição periódica das antigas três sequências de 50 letras.
+
+CLASSIFICAÇÕES CORRIGIDAS
+562 — Aritmética modular / Números inteiros e divisibilidade.
+      A exigência é combinar múltiplos de 7 com resto na divisão por 3, e não
+      identificar propriedades de uma PA explicitamente dada.
+596 — Conjuntos - inclusão e exclusão / Teoria de conjuntos.
+      O item trabalha união, interseção e exatamente um conjunto; não divisibilidade.
+597 — Conjuntos - divisibilidade / Teoria de conjuntos.
+      Contagem de múltiplos na diferença simétrica de dois conjuntos numéricos.
+600 — Mínimo múltiplo comum / Números inteiros e divisibilidade.
+      A próxima coincidência de alarmes é determinada pelo MMC dos intervalos.
+638 — Sistemas lineares / Matrizes e sistemas.
+      O item reformulado pede compatibilidade e a família de infinitas soluções.
+654 — Semelhança de triângulos / Geometria plana.
+      Compara alturas e sombras; não exige razão trigonométrica fornecida.
+663 — Trigonometria - áreas e perímetros / Trigonometria e triângulos.
+      O resultado pedido é o perímetro do triângulo, não uma altura de observação.
+668 — Relações trigonométricas / Trigonometria e triângulos.
+      O item pede o seno de um ângulo da base do triângulo isósceles.
+674 — Relações trigonométricas / Trigonometria e triângulos.
+      Área e cateto permitem determinar os lados e o cosseno solicitado.
+692 — Trigonometria - cordas e circunferências / Trigonometria e triângulos.
+      O conteúdo específico é a corda associada a um ângulo central.
+696 — Trigonometria - áreas e perímetros / Trigonometria e triângulos.
+      O resultado pedido é o perímetro obtido pela razão trigonométrica e hipotenusa.
+830 — Divisibilidade e divisores / Números inteiros e divisibilidade.
+      O item reformulado exige os critérios de divisibilidade por 4 e por 9.
+
+As classificações foram atualizadas nos campos topic e area usados pelo estudo,
+pelos filtros e pelas estatísticas por assunto. Não houve fusão global dos filtros
+nem renumeração das questões. Uma reorganização global de categorias não integra
+este lote.
+
+REFERÊNCIAS NAS EXPLICAÇÕES
+Em Q870, “a alternativa C é excluída” referia-se ao conjunto/predicado C, mas
+poderia ser confundida com a letra de uma opção. O trecho passou a “o pertencimento
+ao conjunto C é excluído”, mantendo o argumento e a conclusão Todo A é B.
+As outras explicações permaneceram iguais. A triagem de referências a letras
+não identificou outra explicação dependente da posição anterior de uma opção.
+
+VERIFICAÇÕES
+node scripts/verify-math-audit-lote3.mjs
+  Compara as 5.250 questões com a base e confirma: nenhum enunciado alterado;
+  mesmos cinco textos de alternativas e mesma resposta correta em cada questão;
+  somente as 12 classificações e a explicação de Q870 têm alterações permitidas
+  além da ordem; demais matérias integralmente preservadas; estabilidade entre
+  carregamentos; listas numéricas ordenadas preservadas; permutações e distribuição.
+
+node scripts/verify-math-audit-lote1.mjs --allow-later-lots
+node scripts/verify-math-audit-lote2.mjs --allow-later-lots
+  Os 43 itens de conteúdo dos lotes anteriores continuam passando pelas respectivas
+  conferências de resolução e alternativas, independentemente das letras novas.
+  As 617 verificações numéricas embutidas remanescentes também passaram.
+  Os modos allow-later-lots permitem mudanças autorizadas dos lotes seguintes;
+  o teste do lote 3 faz a comparação completa e restrita do escopo atual.
+
+Conferidas as contagens, os IDs únicos, as cinco letras válidas, os imports locais
+e o precache. A lógica do app só muda na versão de importação do banco; não houve
+mudança nos fluxos ou nas chaves do armazenamento local.
+
+CACHE
+questions.js v256; app.js v265; cache caderno330-v280.
+Novo artefato matematica-ordem-alternativas.js v1.
+Módulo 851–900 v3, por causa da explicação esclarecida em Q870.
+
+PENDÊNCIA RESTANTE
+Somente o lote 4, auditoria final de aceitação, permanece no plano.
+Não se declara o banco inteiro editorialmente aprovado antes desse fechamento.

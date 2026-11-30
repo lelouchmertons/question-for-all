@@ -158,7 +158,7 @@ assert.equal(new Set(normalized).size,1000);
 
 // Surviving embedded numerical checks and versioned offline module references.
 let numericalChecks=0;
-for(const file of fs.readdirSync('dist/assets').filter(f=>/^matematica-.*\.js$/.test(f))) {
+for(const file of fs.readdirSync('dist/assets').filter(f=>/^matematica-\d+-\d+\.js$/.test(f))) {
   const module=await import(`../dist/assets/${file}`);
   for(const rows of Object.values(module)) for(const row of rows) if(typeof row[4]==='function') {
     const result=row[4]();

@@ -13,9 +13,10 @@ import {matematica651a700} from './matematica-651-700.js?v=1';
 import {matematica701a750} from './matematica-701-750.js?v=2';
 import {matematica751a800} from './matematica-751-800.js?v=2';
 import {matematica801a850} from './matematica-801-850.js?v=3';
-import {matematica851a900} from './matematica-851-900.js?v=2';
+import {matematica851a900} from './matematica-851-900.js?v=3';
 import {matematica901a950} from './matematica-901-950.js?v=2';
 import {matematica951a1000} from './matematica-951-1000.js?v=2';
+import {orderMathAlternatives} from './matematica-ordem-alternativas.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23701,20 +23702,32 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,topic,area:i<30?'Fundamentos numéricos':'Raciocínio e medidas',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica951a1000Integral={numbers:Array.from({length:50},(_,i)=>951+i),date:'2026-11-29',status:'substituicao integral'};
-// Classificação das oito substituições do lote 1 da auditoria de 30/11/2026.
+// Classificações pontuais conferidas nos lotes 1 e 3 da auditoria de 30/11/2026.
 // O filtro e o simulado usam area; topic identifica o conteúdo específico no estudo.
-const assuntosAuditoriaMatematicaLote1 = new Map([
+const classificacoesAuditoriaMatematica = new Map([
   [322, ['Sentenças abertas - variável livre e conjunto-verdade', 'Sentenças abertas e fechadas']],
   [338, ['Sentenças abertas - quantificação parcial', 'Sentenças abertas e fechadas']],
   [341, ['Sentenças fechadas - quantificadores e valor lógico', 'Sentenças abertas e fechadas']],
   [356, ['Sentenças fechadas - implicação e contraexemplo', 'Sentenças abertas e fechadas']],
   [400, ['Formação de conceitos - critérios de classificação', 'Formação de conceitos']],
   [433, ['Formação de conceitos - condições necessárias e suficientes', 'Formação de conceitos']],
+  [562, ['Aritmética modular', 'Números inteiros e divisibilidade']],
+  [596, ['Conjuntos - inclusão e exclusão', 'Teoria de conjuntos']],
+  [597, ['Conjuntos - divisibilidade', 'Teoria de conjuntos']],
+  [600, ['Mínimo múltiplo comum', 'Números inteiros e divisibilidade']],
+  [638, ['Sistemas lineares', 'Matrizes e sistemas']],
+  [654, ['Semelhança de triângulos', 'Geometria plana']],
+  [663, ['Trigonometria - áreas e perímetros', 'Trigonometria e triângulos']],
+  [668, ['Relações trigonométricas', 'Trigonometria e triângulos']],
+  [674, ['Relações trigonométricas', 'Trigonometria e triângulos']],
+  [692, ['Trigonometria - cordas e circunferências', 'Trigonometria e triângulos']],
+  [696, ['Trigonometria - áreas e perímetros', 'Trigonometria e triângulos']],
   [711, ['Discriminação de elementos - critérios numéricos simultâneos', 'Discriminação de elementos']],
+  [830, ['Divisibilidade e divisores', 'Números inteiros e divisibilidade']],
   [849, ['Discriminação de elementos - equivalência de expressões', 'Discriminação de elementos']]
 ]);
 questionBank.questions=questionBank.questions.map(q=>{
-  const classificacao=q.subjectId==='matematica' && assuntosAuditoriaMatematicaLote1.get(q.number);
+  const classificacao=q.subjectId==='matematica' && classificacoesAuditoriaMatematica.get(q.number);
   return classificacao ? {...q,topic:classificacao[0],area:classificacao[1]} : q;
 });
 questionBank.review.matematicaAuditoria20261130Lote1={
@@ -23724,6 +23737,14 @@ questionBank.review.matematicaAuditoria20261130Lote1={
 questionBank.review.matematicaAuditoria20261130Lote2={
   numbers:[35,44,46,50,313,323,328,334,350,518,565,609,636,638,646,754,764,767,772,785,827,830,846,908,909,923,928,946,950,954],
   date:'2026-11-30',status:'reescrita de 30 questoes com revisao de raciocinio e distratores'
+};
+// Apply only after all content substitutions: move the correct text together with
+// its new letter, using fixed offline-generated orders rather than runtime draws.
+questionBank.questions=questionBank.questions.map(orderMathAlternatives);
+questionBank.review.matematicaAuditoria20261130Lote3={
+  date:'2026-11-30',status:'ordem fixa das alternativas e classificacoes conferidas',
+  orderVersion:1,numbersReviewed:1000,
+  metadataNumbers:[562,596,597,600,638,654,663,668,674,692,696,830]
 };
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);

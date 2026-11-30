@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 const base=new URL(process.argv[2]||'https://question-for-all.vercel.app/');
+const lot=Number(process.argv[3]||1);
+assert(Number.isInteger(lot)&&lot>=1&&lot<=7,'valid Criminalistica lot');
 const hash=s=>createHash('sha256').update(s.replace(/^\uFEFF/,'').replaceAll('\r\n','\n')).digest('hex');
 const html=fs.readFileSync('dist/index.html','utf8');
 const paths=new Set(['index.html','sw.js']);
@@ -21,6 +23,6 @@ for(let start=0;start<files.length;start+=4){
     assert.equal(hash(await response.text()),hash(fs.readFileSync('dist/'+path.split('?')[0],'utf8')),`${path}: remote/local mismatch`);
   }));
 }
-const result={date:'2026-11-30',status:'passed',origin:base.href,files,checks:'HTTP 200, JS MIME and normalized SHA-256; recursive imports; not an interactive browser test'};
-fs.writeFileSync('relatorios/Publicacao_Criminalistica_Lote_1_2026-11-30.json',JSON.stringify(result,null,2)+'\n');
+const result={date:'2026-11-30',lot,status:'passed',origin:base.href,files,checks:'HTTP 200, JS MIME and normalized SHA-256; recursive imports; not an interactive browser test'};
+fs.writeFileSync(`relatorios/Publicacao_Criminalistica_Lote_${lot}_2026-11-30.json`,JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify(result,null,2));

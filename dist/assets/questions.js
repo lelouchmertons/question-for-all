@@ -18,6 +18,7 @@ import {matematica901a950} from './matematica-901-950.js?v=3';
 import {matematica951a1000} from './matematica-951-1000.js?v=2';
 import {orderMathAlternatives} from './matematica-ordem-alternativas.js?v=1';
 import {criminalisticaReformaLote1} from './criminalistica-reforma-lote1.js?v=1';
+import {criminalisticaReformaLote2} from './criminalistica-reforma-lote2.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23771,6 +23772,21 @@ questionBank.questions=questionBank.questions.map(q=>{
   return replacement?{...replacement,area:criminalisticaReformaLote1Area(replacement.number)}:q;
 });
 questionBank.review.criminalisticaReforma20261130Lote1={date:'2026-11-30',replacedIds:[...criminalisticaReformaLote1PorId.keys()],contentVersion:'criminalistica-reforma-20261130-l1'};
+const criminalisticaReformaLote2PorId=new Map(criminalisticaReformaLote2.map(q=>[q.id,q]));
+const criminalisticaReformaLote2Area=number=>{
+  if(number===101)return 'Fundamentos, histórico e doutrina';
+  if(number===175)return 'Requisição, modalidades e prazos de perícia';
+  if(number>=404&&number<=424)return 'Vestígios de interesse forense e classificações';
+  if(number>=429&&number<=449)return 'Balística interna';
+  if(number>=454&&number<=474)return 'Balística externa';
+  if(number>=479&&number<=499)return 'Balística terminal';
+  return null;
+};
+questionBank.questions=questionBank.questions.map(q=>{
+  const replacement=criminalisticaReformaLote2PorId.get(q.id);
+  return replacement?{...replacement,area:criminalisticaReformaLote2Area(replacement.number)||q.area}:q;
+});
+questionBank.review.criminalisticaReforma20261130Lote2={date:'2026-11-30',changedIds:[...criminalisticaReformaLote2PorId.keys()],replacements:22,localizedRepairs:28,contentVersion:'criminalistica-reforma-20261130-l2'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

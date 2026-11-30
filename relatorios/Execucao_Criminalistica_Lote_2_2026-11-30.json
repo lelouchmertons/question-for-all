@@ -1,0 +1,1472 @@
+{
+  "date": "2026-11-30",
+  "lot": 2,
+  "status": "passed",
+  "total": 5250,
+  "criminalistica": 500,
+  "replaced": 22,
+  "localizedRepairs": 28,
+  "changed": 50,
+  "otherQuestionsUnchangedSinceLot1": 5200,
+  "accumulatedChanged": 100,
+  "accumulatedReplacements": 72,
+  "accumulatedRepairs": 28,
+  "historicalPolarityErrorsRemoved": 70,
+  "knownRemainingPolarityErrors": [],
+  "remainingPlannedInterventions": 208,
+  "remainingLots": 5,
+  "correctLetterCounts": {
+    "A": 9,
+    "B": 10,
+    "C": 12,
+    "D": 13,
+    "E": 6
+  },
+  "periodicMatch": 0.15555555555555556,
+  "longCorrect": [],
+  "independentCalculations": [
+    {
+      "number": 454,
+      "expected": 0.3125,
+      "answer": "D"
+    },
+    {
+      "number": 459,
+      "expected": 30.000000000000004,
+      "answer": "C"
+    },
+    {
+      "number": 469,
+      "expected": 360,
+      "answer": "A"
+    },
+    {
+      "number": 479,
+      "expected": 400,
+      "answer": "A"
+    },
+    {
+      "number": 181,
+      "correctedMinute": 1085,
+      "cameraMinute": 1086,
+      "answer": "B"
+    }
+  ],
+  "offlineModules": 24,
+  "progress": "Current versions only; old answers retained; other subjects unchanged",
+  "sources": {
+    "CPP": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "LOCAL": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/analise-e-pesquisa/pop/pops-pericia-criminal-2024-local-de-crime-vol-6-pdf.pdf/@@download/file",
+    "BAL": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/analise-e-pesquisa/pop/pops-pericia-criminal-2024-balistica-forense-vol-3-pdf.pdf/@@download/file",
+    "NIJ": "https://nij.ojp.gov/nij-hosted-online-training-courses/firearms-examiner-training/glossary",
+    "GSR": "https://www.nist.gov/system/files/documents/2024/08/30/SWGGSR-Guide-for-Primer-GSR-Analysis-by-SEM-Xray.pdf",
+    "DIGITAL": "https://csrc.nist.gov/pubs/sp/800/86/final"
+  },
+  "editorialDecisions": [
+    {
+      "id": "criminalistica-051",
+      "number": 51,
+      "action": "repair_command_answer_fit",
+      "objective": "Fotografia panorâmica: função do enquadramento geral",
+      "area": "Vestígios físicos e balística",
+      "answer": "A",
+      "correctText": "Uma vista que situe o conjunto e as relações entre os principais elementos do ambiente.",
+      "distractorReview": [
+        {
+          "text": "Uma aproximação que preencha a imagem com a textura do vestígio, sem mostrar o ambiente.",
+          "reason": "É detalhe, não a função panorâmica pedida."
+        },
+        {
+          "text": "Uma imagem restrita à etiqueta de cada item, sem relação visual com os pontos em que foram encontrados.",
+          "reason": "Identificação não oferece contexto espacial do conjunto."
+        },
+        {
+          "text": "Uma montagem de detalhes de salas diferentes apresentada como vista contínua do local.",
+          "reason": "Montagem não documenta uma vista geral real da cena."
+        },
+        {
+          "text": "Um registro exclusivo do instrumento de medida usado na coleta, acompanhado de seu número de série.",
+          "reason": "Documenta equipamento, não o conjunto do ambiente."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-054",
+      "number": 54,
+      "action": "repair_command_answer_fit",
+      "objective": "Vídeo: continuidade e complementaridade documental",
+      "area": "Vestígios físicos e balística",
+      "answer": "A",
+      "correctText": "Mostrar continuidade do percurso e relações entre ambientes, com identificação das condições e limitações do registro.",
+      "distractorReview": [
+        {
+          "text": "Fornecer medidas métricas exatas entre todos os objetos, independentemente de calibração.",
+          "reason": "Continuidade visual não garante medição exata."
+        },
+        {
+          "text": "Preservar a posição original de objetos que já tinham sido movidos antes de a gravação começar.",
+          "reason": "O registro posterior não recupera automaticamente o estado anterior."
+        },
+        {
+          "text": "Transformar a narrativa falada durante o percurso em resultado pericial sobre pontos ainda não examinados.",
+          "reason": "Narrativa gravada não substitui exame e fundamentação."
+        },
+        {
+          "text": "Tornar dispensável vincular os detalhes aos respectivos cômodos, pois a duração do vídeo identifica cada origem.",
+          "reason": "Tempo de vídeo não resolve sozinho a localização de cada detalhe."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-055",
+      "number": 55,
+      "action": "repair_command_answer_fit",
+      "objective": "Mancha aparente: observação e identificação do material",
+      "area": "Vestígios físicos e balística",
+      "answer": "C",
+      "correctText": "Documentar a aparência, preservar a origem da amostra e empregar exames capazes de avaliar a natureza e a origem biológica pretendidas.",
+      "distractorReview": [
+        {
+          "text": "Identificar a substância como sangue humano pela cor, deixando a análise para estabelecer de quem provém.",
+          "reason": "Cor não demonstra natureza nem espécie."
+        },
+        {
+          "text": "Concluir que é sangue recente se a superfície ainda estiver brilhante, usando isso como identificação do material.",
+          "reason": "Aparência não estabelece essa identificação ou cronologia."
+        },
+        {
+          "text": "Tratar qualquer teste indicativo como identificação da pessoa, sem distinguir seus alvos analíticos.",
+          "reason": "Triagem e identificação individual respondem a perguntas distintas."
+        },
+        {
+          "text": "Comparar a mancha apenas com fotografias de outros casos, dispensando exame do material disponível.",
+          "reason": "Semelhança fotográfica não substitui exame pertinente disponível."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-057",
+      "number": 57,
+      "action": "repair_command_answer_fit",
+      "objective": "Vestígio capilar: alcance do confronto morfológico",
+      "area": "Vestígios físicos e balística",
+      "answer": "D",
+      "correctText": "Há semelhanças morfológicas a interpretar com suas limitações, sem atribuição individual exclusiva por esse resultado.",
+      "distractorReview": [
+        {
+          "text": "A pessoa é identificada como fonte porque a concordância morfológica equivale a identificação genética.",
+          "reason": "Morfologia e associação genética não são equivalentes."
+        },
+        {
+          "text": "O fio pode ser datado pelo momento em que o padrão foi coletado, desde que as características coincidam.",
+          "reason": "Data de coleta do padrão não data deposição do fio."
+        },
+        {
+          "text": "O confronto demonstra o contato direto entre a pessoa e o local, ainda que não individualize sua identidade.",
+          "reason": "Mesmo uma associação de fonte não resolve necessariamente o mecanismo de transferência."
+        },
+        {
+          "text": "A existência de semelhanças exclui qualquer necessidade de considerar variação entre fios da mesma pessoa.",
+          "reason": "A variação é relevante para interpretar a comparação."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-059",
+      "number": 59,
+      "action": "repair_command_answer_fit",
+      "objective": "Solo: representatividade dos padrões",
+      "area": "Vestígios físicos e balística",
+      "answer": "B",
+      "correctText": "Obter referências representativas dos setores pertinentes, com origem e condições de coleta documentadas.",
+      "distractorReview": [
+        {
+          "text": "Escolher um único ponto de aparência mais parecida, tratando-o como representação uniforme de toda a área.",
+          "reason": "Seleção visual única pode ocultar heterogeneidade."
+        },
+        {
+          "text": "Misturar solos de todos os setores em uma amostra, eliminando a necessidade de identificar cada origem.",
+          "reason": "A mistura apaga diferenças e limita a atribuição espacial."
+        },
+        {
+          "text": "Usar apenas a cor como critério, pois características de solos não variam dentro de áreas próximas.",
+          "reason": "Cor é insuficiente e a uniformidade não foi demonstrada."
+        },
+        {
+          "text": "Selecionar o setor depois de conhecer o resultado questionado, descartando os demais sem registro.",
+          "reason": "Seleção dirigida sem documentação favorece viés e perde contexto."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-060",
+      "number": 60,
+      "action": "repair_command_answer_fit",
+      "objective": "Vidro: preservação da origem na coleta",
+      "area": "Vestígios físicos e balística",
+      "answer": "E",
+      "correctText": "Individualizar as origens e acondicionar os conjuntos de forma a evitar intercâmbio e danos nas superfícies úteis.",
+      "distractorReview": [
+        {
+          "text": "Reunir todos os fragmentos para selecionar os que parecem pertencer à mesma janela e registrar só os selecionados.",
+          "reason": "A mistura e seleção precoce perdem origem e podem criar contato."
+        },
+        {
+          "text": "Fazer encaixes por tentativa dentro de uma embalagem comum, usando o ajuste para definir a origem inicial.",
+          "reason": "Ajuste posterior não recompõe a origem de coleta apagada."
+        },
+        {
+          "text": "Limpar os fragmentos para uniformizar suas superfícies antes de decidir quais serão preservados.",
+          "reason": "Limpeza pode eliminar depósitos e outras características relevantes."
+        },
+        {
+          "text": "Identificar apenas a ocorrência, dispensando distinção entre roupa e janelas por estarem no mesmo caso.",
+          "reason": "Mesma ocorrência não elimina a necessidade de individualizar fontes."
+        }
+      ],
+      "reference": "LOCAL; CPP: art. 158-D"
+    },
+    {
+      "id": "criminalistica-064",
+      "number": 64,
+      "action": "repair_command_answer_fit",
+      "objective": "Balística forense: objeto técnico",
+      "area": "Vestígios físicos e balística",
+      "answer": "C",
+      "correctText": "Balística forense.",
+      "distractorReview": [
+        {
+          "text": "Grafoscopia forense.",
+          "reason": "Examina características gráficas de escrita, não esse conjunto de objetos."
+        },
+        {
+          "text": "Papiloscopia forense.",
+          "reason": "Impressões papilares não constituem o objeto técnico descrito."
+        },
+        {
+          "text": "Toxicologia forense.",
+          "reason": "Substâncias tóxicas não são o problema delimitado."
+        },
+        {
+          "text": "Entomologia forense.",
+          "reason": "O uso pericial de insetos não corresponde ao exame solicitado."
+        }
+      ],
+      "reference": "BAL; NIJ"
+    },
+    {
+      "id": "criminalistica-065",
+      "number": 65,
+      "action": "repair_command_answer_fit",
+      "objective": "Balística interna: identificação do ramo",
+      "area": "Vestígios físicos e balística",
+      "answer": "C",
+      "correctText": "Balística interna.",
+      "distractorReview": [
+        {
+          "text": "Balística externa.",
+          "reason": "O projétil ainda permanece no interior do cano."
+        },
+        {
+          "text": "Balística terminal.",
+          "reason": "Não se examina a interação com o alvo."
+        },
+        {
+          "text": "Grafoscopia.",
+          "reason": "Não há confronto de escrita."
+        },
+        {
+          "text": "Fotogrametria de local.",
+          "reason": "O objeto não é a medição espacial por imagens."
+        }
+      ],
+      "reference": "NIJ"
+    },
+    {
+      "id": "criminalistica-066",
+      "number": 66,
+      "action": "repair_command_answer_fit",
+      "objective": "Balística externa: identificação do ramo",
+      "area": "Vestígios físicos e balística",
+      "answer": "C",
+      "correctText": "Balística externa.",
+      "distractorReview": [
+        {
+          "text": "Balística interna.",
+          "reason": "Não se trata da fase dentro da arma."
+        },
+        {
+          "text": "Balística terminal.",
+          "reason": "O recorte não é o efeito de interação com o alvo."
+        },
+        {
+          "text": "Mecânica da espoleta.",
+          "reason": "A iniciação do cartucho não corresponde ao voo descrito."
+        },
+        {
+          "text": "Metalografia do estojo.",
+          "reason": "Exame do material do estojo não é o problema solicitado."
+        }
+      ],
+      "reference": "NIJ; física do voo"
+    },
+    {
+      "id": "criminalistica-067",
+      "number": 67,
+      "action": "repair_command_answer_fit",
+      "objective": "Balística terminal: identificação do ramo",
+      "area": "Vestígios físicos e balística",
+      "answer": "B",
+      "correctText": "Balística terminal.",
+      "distractorReview": [
+        {
+          "text": "Balística interna.",
+          "reason": "A fase examinada não é a ação dentro do cano."
+        },
+        {
+          "text": "Balística externa.",
+          "reason": "O foco é interação com o alvo, não o voo livre."
+        },
+        {
+          "text": "Análise da percussão.",
+          "reason": "Percussão da espoleta é fenômeno de outra fase."
+        },
+        {
+          "text": "Identificação do calibre nominal.",
+          "reason": "Uma classificação de calibre não abrange os efeitos delimitados."
+        }
+      ],
+      "reference": "NIJ"
+    },
+    {
+      "id": "criminalistica-068",
+      "number": 68,
+      "action": "repair_command_answer_fit",
+      "objective": "Projétil recuperado: preservação de superfícies",
+      "area": "Vestígios físicos e balística",
+      "answer": "C",
+      "correctText": "Identificá-lo e acondicioná-lo individualmente com proteção contra atrito e marcas adicionais.",
+      "distractorReview": [
+        {
+          "text": "Gravar a identificação diretamente sobre a superfície estriada para impedir troca entre recipientes.",
+          "reason": "A gravação pode alterar região de interesse comparativo."
+        },
+        {
+          "text": "Reunir os projéteis do mesmo caso sem separação, usando a posição de cada um na embalagem como identificação.",
+          "reason": "Contato e deslocamento podem criar marcas e perder individualização."
+        },
+        {
+          "text": "Polir as áreas opacas antes da remessa para melhorar o contraste das estrias.",
+          "reason": "Polimento altera características que se pretende examinar."
+        },
+        {
+          "text": "Testar o encaixe no cano suspeito antes de embalar, para confirmar se o projétil pertence à arma.",
+          "reason": "A manipulação proposta pode introduzir alterações e não substitui confronto apropriado."
+        }
+      ],
+      "reference": "BAL"
+    },
+    {
+      "id": "criminalistica-073",
+      "number": 73,
+      "action": "repair_command_answer_fit",
+      "objective": "Resíduo de disparo positivo: hipóteses de deposição",
+      "area": "Vestígios físicos e balística",
+      "answer": "E",
+      "correctText": "Disparo, proximidade de disparo e transferência por contato, conforme as circunstâncias e o alcance analítico.",
+      "distractorReview": [
+        {
+          "text": "Apenas disparo pela própria pessoa, pois controles adequados excluem qualquer transferência anterior à coleta.",
+          "reason": "Controle do exame não elimina todas as histórias de deposição."
+        },
+        {
+          "text": "A quantidade de partículas como indicação direta do número de disparos efetuados pela pessoa.",
+          "reason": "Não existe essa correspondência direta geral."
+        },
+        {
+          "text": "O horário exato do disparo, determinado pelo simples reconhecimento da composição das partículas.",
+          "reason": "Composição não fornece esse horário exato."
+        },
+        {
+          "text": "A identidade da arma como estabelecida, mesmo sem confronto com outros vestígios ou fontes.",
+          "reason": "Resíduos na mão não identificam automaticamente uma arma específica."
+        }
+      ],
+      "reference": "GSR; BAL"
+    },
+    {
+      "id": "criminalistica-074",
+      "number": 74,
+      "action": "repair_command_answer_fit",
+      "objective": "Remessa de arma: segurança e preservação",
+      "area": "Vestígios físicos e balística",
+      "answer": "E",
+      "correctText": "Aplicar procedimentos de segurança por pessoal habilitado, documentar condições e intervenções e proteger as áreas relevantes ao exame.",
+      "distractorReview": [
+        {
+          "text": "Realizar demonstração informal de funcionamento na cena para decidir se vale a pena requisitar a perícia.",
+          "reason": "Teste informal cria risco e pode alterar vestígios sem controle."
+        },
+        {
+          "text": "Limpar as superfícies e mecanismos antes da remessa, priorizando a apresentação do objeto ao examinador.",
+          "reason": "Limpeza pode eliminar resíduos e marcas relevantes."
+        },
+        {
+          "text": "Preservar qualquer condição de risco sem avaliação, pois uma intervenção de segurança sempre invalida o exame.",
+          "reason": "Segurança e documentação de intervenção não se confundem com invalidação automática."
+        },
+        {
+          "text": "Tratar a identificação externa do pacote como suficiente, dispensando registro do estado e das intervenções anteriores.",
+          "reason": "Rótulo não documenta todas as condições pertinentes."
+        }
+      ],
+      "reference": "BAL; LOCAL"
+    },
+    {
+      "id": "criminalistica-076",
+      "number": 76,
+      "action": "repair_command_answer_fit",
+      "objective": "Confronto de vidro: propriedades e origem",
+      "area": "Vestígios físicos e balística",
+      "answer": "D",
+      "correctText": "A concordância pode apoiar compatibilidade de origem, sem demonstrar sozinha que aquela janela é a única fonte possível.",
+      "distractorReview": [
+        {
+          "text": "A concordância individualiza a janela, pois qualquer igualdade de propriedade física identifica uma peça única.",
+          "reason": "Propriedades compartilhadas não individualizam necessariamente."
+        },
+        {
+          "text": "A comparação determina quem quebrou a janela, mesmo sem dados sobre o percurso do calçado.",
+          "reason": "Associação material não resolve autoria de atividade."
+        },
+        {
+          "text": "A concordância comprova que o fragmento foi depositado no momento do fato, pois antes dele a janela estava inteira.",
+          "reason": "Não foram estabelecidos exclusividade nem percurso e momento de transferência."
+        },
+        {
+          "text": "A falta de exclusividade torna o resultado analítico incorreto e exige reportar divergência entre os materiais.",
+          "reason": "Resultado compatível e identificação exclusiva são conclusões distintas."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-077",
+      "number": 77,
+      "action": "repair_command_answer_fit",
+      "objective": "Documento questionado: original e substituição de folha",
+      "area": "Vestígios físicos e balística",
+      "answer": "C",
+      "correctText": "Documentar o conjunto e examinar características pertinentes de suporte, impressão e montagem antes de intervenções que as alterem.",
+      "distractorReview": [
+        {
+          "text": "Desmontar e remarcar as folhas antes do registro, usando a nova organização como referência da sequência recebida.",
+          "reason": "Altera relações antes de documentá-las."
+        },
+        {
+          "text": "Comparar apenas o conteúdo textual, pois coincidência de redação demonstra continuidade física das folhas.",
+          "reason": "Conteúdo igual não estabelece unidade material."
+        },
+        {
+          "text": "Anotar observações diretamente nas regiões suspeitas, para manter as marcações ligadas ao ponto examinado.",
+          "reason": "Anotações podem alterar superfícies e interferir no exame."
+        },
+        {
+          "text": "Descartar o original após produzir cópia, pois a imagem conserva todas as propriedades de suporte e montagem.",
+          "reason": "Cópia não preserva integralmente propriedades físicas do original."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-079",
+      "number": 79,
+      "action": "repair_command_answer_fit",
+      "objective": "Resíduo de disparo negativo: inferência limitada",
+      "area": "Vestígios físicos e balística",
+      "answer": "C",
+      "correctText": "Não houve detecção nas condições examinadas; isso não exclui, por si, que a pessoa tenha efetuado disparo.",
+      "distractorReview": [
+        {
+          "text": "A pessoa não disparou, pois partículas produzidas no disparo permanecem necessariamente até a coleta.",
+          "reason": "Persistência não é assegurada."
+        },
+        {
+          "text": "O resultado comprova remoção deliberada das partículas, distinguindo-a das atividades comuns.",
+          "reason": "Negatividade não demonstra essa intenção ou mecanismo."
+        },
+        {
+          "text": "O exame deve ser convertido em positivo presumido porque houve intervalo entre evento e coleta.",
+          "reason": "O intervalo limita interpretação, mas não altera o resultado analítico observado."
+        },
+        {
+          "text": "A negatividade exclui contato com qualquer objeto relacionado ao disparo, embora não exclua proximidade da arma.",
+          "reason": "Ausência de detecção não permite essa exclusão ampla."
+        }
+      ],
+      "reference": "GSR; BAL"
+    },
+    {
+      "id": "criminalistica-080",
+      "number": 80,
+      "action": "repair_command_answer_fit",
+      "objective": "Marca de ferramenta: documentação e confronto",
+      "area": "Vestígios físicos e balística",
+      "answer": "A",
+      "correctText": "Documentar e proteger a superfície marcada, evitando novos contatos com a ferramenta suspeita sobre a região de interesse.",
+      "distractorReview": [
+        {
+          "text": "Aplicar a ferramenta suspeita sobre a marca para verificar imediatamente se ela se ajusta ao desenho.",
+          "reason": "Pode criar ou alterar marcas e prejudicar a comparação."
+        },
+        {
+          "text": "Aprofundar o sulco antes da fotografia para tornar visíveis suas características microscópicas.",
+          "reason": "Modifica o vestígio que deve ser examinado."
+        },
+        {
+          "text": "Limar as bordas irregulares, conservando apenas o centro da marca como região representativa.",
+          "reason": "Remove características sem demonstrar que sejam dispensáveis."
+        },
+        {
+          "text": "Concluir a associação pela dimensão geral da marca, reservando a documentação para eventual divergência.",
+          "reason": "Dimensão de classe não dispensa documentação e confronto."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-085",
+      "number": 85,
+      "action": "repair_command_answer_fit",
+      "objective": "Fotografia geral, média e detalhe: encadeamento",
+      "area": "Vestígios físicos e balística",
+      "answer": "D",
+      "correctText": "Porque permite ligar sua característica específica à posição e ao contexto em que foi encontrado.",
+      "distractorReview": [
+        {
+          "text": "Porque cada nível de aproximação substitui o anterior, tornando desnecessária sua conservação.",
+          "reason": "A utilidade é integrar os níveis, não descartar os registros."
+        },
+        {
+          "text": "Porque a sequência fornece escala métrica automaticamente, mesmo sem referências dimensionais.",
+          "reason": "Encadeamento de vistas não garante escala."
+        },
+        {
+          "text": "Porque a ampliação sucessiva demonstra a identidade da pessoa que deixou qualquer marca.",
+          "reason": "Documentação visual não implica identificação individual."
+        },
+        {
+          "text": "Porque o conjunto elimina a necessidade de registrar limitações de iluminação e perspectiva.",
+          "reason": "Condições e limitações continuam pertinentes."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-086",
+      "number": 86,
+      "action": "repair_command_answer_fit",
+      "objective": "Escala fotográfica: plano e interferência",
+      "area": "Vestígios físicos e balística",
+      "answer": "E",
+      "correctText": "Próximo ao plano da marca, sem encobrir características úteis e com geometria de captura compatível com a medição.",
+      "distractorReview": [
+        {
+          "text": "Em plano muito à frente da marca, usando a ampliação visual para corrigir a diferença de perspectiva.",
+          "reason": "Ampliação simples não corrige diferença de plano."
+        },
+        {
+          "text": "Sobre a região mais discriminante da marca, para demonstrar contato direto entre escala e vestígio.",
+          "reason": "Encobrimento elimina informação útil."
+        },
+        {
+          "text": "Em qualquer ponto da imagem, pois conhecer o comprimento da escala dispensa avaliar perspectiva.",
+          "reason": "Plano e geometria interferem na relação dimensional."
+        },
+        {
+          "text": "Apenas em fotografia separada da escala, adotando essa imagem como medida do detalhe obtido sem referência.",
+          "reason": "Fotografia separada não estabelece a escala da imagem do vestígio."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-088",
+      "number": 88,
+      "action": "repair_command_answer_fit",
+      "objective": "Fita adesiva: preservação de faces e material aderido",
+      "area": "Vestígios físicos e balística",
+      "answer": "B",
+      "correctText": "Evitar contatos e dobras que modifiquem as faces ou transfiram material, mantendo identificação e acondicionamento compatíveis.",
+      "distractorReview": [
+        {
+          "text": "Dobrar as faces adesivas entre si, para que qualquer partícula permaneça necessariamente na posição original.",
+          "reason": "Dobras e contato entre faces podem alterar localização e acessibilidade."
+        },
+        {
+          "text": "Lavar a fita para remover partículas soltas, preservando apenas o que resistir à limpeza.",
+          "reason": "Elimina material potencialmente relevante antes de avaliá-lo."
+        },
+        {
+          "text": "Usar a face adesiva como superfície da etiqueta de identificação, impedindo perda do número do item.",
+          "reason": "Etiqueta pode interferir na região de exame e transferir material."
+        },
+        {
+          "text": "Comprimir a fita contra outro suporte para obter uma cópia integral antes de registrar seu estado.",
+          "reason": "Contato sem planejamento pode modificar ou transferir vestígios."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-089",
+      "number": 89,
+      "action": "repair_command_answer_fit",
+      "objective": "Impressão de calçado: classe, desgaste e suporte",
+      "area": "Vestígios físicos e balística",
+      "answer": "D",
+      "correctText": "Confrontar dimensões, desenho e características examináveis, considerando qualidade da impressão, deformação do suporte e variação entre calçados.",
+      "distractorReview": [
+        {
+          "text": "Usar o número comercial como identificação individual, pois calçados do mesmo tamanho deixam marcas diferentes por definição.",
+          "reason": "Tamanho comercial não individualiza a fonte."
+        },
+        {
+          "text": "Tratar a coincidência de desenho como demonstração de que aquele exemplar esteve no local durante o fato.",
+          "reason": "Desenhos de classe podem ser compartilhados e não datam a impressão."
+        },
+        {
+          "text": "Descartar a impressão parcial, pois só uma impressão completa pode fornecer qualquer informação comparativa.",
+          "reason": "Impressão parcial pode ter informação útil com alcance limitado."
+        },
+        {
+          "text": "Atribuir todas as diferenças ao solo, sem avaliar se algumas são incompatibilidades relevantes do calçado.",
+          "reason": "Efeito do suporte não permite ignorar divergências automaticamente."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-093",
+      "number": 93,
+      "action": "repair_command_answer_fit",
+      "objective": "Objeto metálico e depósitos aderidos",
+      "area": "Vestígios físicos e balística",
+      "answer": "D",
+      "correctText": "Documentar o estado, proteger as regiões relevantes e planejar os exames para evitar remoção ou alteração de informação por limpeza e atrito.",
+      "distractorReview": [
+        {
+          "text": "Polir primeiro o metal, pois a exposição do substrato conserva necessariamente a informação dos depósitos.",
+          "reason": "Polimento remove ou altera vestígios."
+        },
+        {
+          "text": "Retirar todos os depósitos em uma única mistura, dispensando registro de sua localização no objeto.",
+          "reason": "Mistura perde relações espaciais e pode inviabilizar interpretações."
+        },
+        {
+          "text": "Fixar a etiqueta sobre as marcas mais evidentes, pois elas já podem ser reconhecidas nas fotografias.",
+          "reason": "Fotografia não torna dispensável preservar as superfícies."
+        },
+        {
+          "text": "Escolher primeiro o exame que consome mais material, sem avaliar a compatibilidade com os demais alvos.",
+          "reason": "Sequência deve considerar interferências e irrepetibilidade."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-101",
+      "number": 101,
+      "action": "replace_entire_exercise",
+      "objective": "Objeto da Criminalística e limites da conclusão",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "D",
+      "correctText": "O exame técnico dos vestígios para esclarecer a dinâmica material da ruptura no evento investigado.",
+      "distractorReview": [
+        {
+          "text": "A explicação estatística da frequência social, usada como substituto da análise material da peça específica.",
+          "reason": "Uma análise de frequência não responde por si à dinâmica material particular."
+        },
+        {
+          "text": "A definição da responsabilidade penal com base no grau de reprovação social do comportamento.",
+          "reason": "Decisão jurídica de responsabilidade não é conclusão técnico-material do exame."
+        },
+        {
+          "text": "A seleção da pena segundo o mecanismo de ruptura, independentemente da avaliação jurisdicional.",
+          "reason": "Dosimetria não é o objeto pericial delimitado."
+        },
+        {
+          "text": "A escolha da narrativa mais difundida na comunidade, convertendo consenso social em demonstração do mecanismo.",
+          "reason": "Popularidade de narrativa não demonstra a dinâmica técnica."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-141",
+      "number": 141,
+      "action": "repair_representative_command",
+      "objective": "Banco de perfis: indicação e confirmação",
+      "area": "Papiloscopia, genética e documentos",
+      "answer": "D",
+      "correctText": "Verificar qualidade e critérios da busca e realizar os procedimentos de confirmação e interpretação adequados ao perfil e ao caso.",
+      "distractorReview": [
+        {
+          "text": "Adotar o primeiro candidato como identificação concluída, pois a ordenação do sistema substitui o confronto técnico.",
+          "reason": "Ordenação automatizada não equivale a confirmação pericial."
+        },
+        {
+          "text": "Usar o número de candidatos como probabilidade direta de autoria do fato.",
+          "reason": "Lista de candidatos não fornece essa probabilidade."
+        },
+        {
+          "text": "Dispensar a verificação da origem das amostras se a pontuação da busca superar as demais.",
+          "reason": "Pontuação não recupera origem nem cadeia de custódia."
+        },
+        {
+          "text": "Tratar a correspondência como determinação do momento e da atividade em que o material foi depositado.",
+          "reason": "Uma associação de perfis não resolve automaticamente atividade ou cronologia."
+        }
+      ],
+      "reference": "LOCAL; critérios técnicos do banco aplicável"
+    },
+    {
+      "id": "criminalistica-161",
+      "number": 161,
+      "action": "repair_representative_command",
+      "objective": "Metadados: datas e eventos distintos",
+      "area": "Perícias de local e informática forense",
+      "answer": "C",
+      "correctText": "Possível registro de eventos diferentes, exigindo verificar campos, sistemas e histórico antes de concluir manipulação do conteúdo.",
+      "distractorReview": [
+        {
+          "text": "Prova suficiente de edição da imagem, porque criação do arquivo e captura são necessariamente o mesmo evento.",
+          "reason": "Campos podem representar eventos distintos."
+        },
+        {
+          "text": "Demonstração de que o relógio da câmera estava correto e o do destino estava errado.",
+          "reason": "A diferença não identifica sozinha qual relógio estava correto."
+        },
+        {
+          "text": "Indicação de que o conteúdo foi produzido no destino, independentemente das propriedades registradas no dispositivo de origem.",
+          "reason": "Criação no destino pode decorrer de cópia."
+        },
+        {
+          "text": "Motivo para descartar todos os metadados, pois divergência entre campos impede qualquer interpretação contextual.",
+          "reason": "Diferenças exigem interpretação, não descarte automático."
+        }
+      ],
+      "reference": "DIGITAL"
+    },
+    {
+      "id": "criminalistica-166",
+      "number": 166,
+      "action": "repair_representative_command",
+      "objective": "Registro de acesso: conta, equipamento e pessoa",
+      "area": "Perícias de local e informática forense",
+      "answer": "D",
+      "correctText": "Correlacionar origem e significado dos registros, horários e outros dados que permitam distinguir usuários e equipamentos.",
+      "distractorReview": [
+        {
+          "text": "Atribuir a atividade ao responsável cadastral da conta, tratando compartilhamento como questão administrativa sem efeito técnico.",
+          "reason": "Cadastro não identifica necessariamente o usuário naquela atividade."
+        },
+        {
+          "text": "Identificar a pessoa pelo endereço de rede, pois o compartilhamento de equipamentos não altera a relação entre endereço e autor.",
+          "reason": "Endereço pode não identificar diretamente pessoa ou equipamento único."
+        },
+        {
+          "text": "Escolher quem teve o acesso mais recente à conta, sem verificar o intervalo do evento investigado.",
+          "reason": "Acesso recente não determina autoria de um evento em outro momento."
+        },
+        {
+          "text": "Converter cada linha do log em um usuário distinto, usando o número de eventos como medida de participantes.",
+          "reason": "Eventos não equivalem a pessoas distintas."
+        }
+      ],
+      "reference": "DIGITAL"
+    },
+    {
+      "id": "criminalistica-175",
+      "number": 175,
+      "action": "replace_entire_exercise",
+      "objective": "Esclarecimentos periciais: antecedência dos quesitos",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "A",
+      "correctText": "Dez dias, podendo as respostas ser apresentadas em laudo complementar.",
+      "distractorReview": [
+        {
+          "text": "Cinco dias, com obrigatoriedade de responder somente de forma oral na audiência.",
+          "reason": "Troca a antecedência e exclui a possibilidade de laudo complementar."
+        },
+        {
+          "text": "Trinta dias, sem possibilidade de manifestação escrita depois da entrega do primeiro laudo.",
+          "reason": "Não corresponde à regra do dispositivo."
+        },
+        {
+          "text": "Dez dias, contados da apreensão do material e não da data da oitiva a que se refere a intimação.",
+          "reason": "Troca a relação temporal da antecedência."
+        },
+        {
+          "text": "Quarenta e oito horas, aplicando-se o prazo de comunicação da apreensão aos esclarecimentos periciais.",
+          "reason": "Não existe essa equiparação no dispositivo cobrado."
+        }
+      ],
+      "reference": "CPP: art. 159, §5º, I"
+    },
+    {
+      "id": "criminalistica-181",
+      "number": 181,
+      "action": "repair_representative_command",
+      "objective": "Cronologia: correção de relógio documentada",
+      "area": "Perícias de local e informática forense",
+      "answer": "B",
+      "correctText": "O acesso ocorreu às 18h05 da referência, um minuto antes do evento da câmera.",
+      "distractorReview": [
+        {
+          "text": "O acesso ocorreu às 18h09 da referência, três minutos depois do evento da câmera.",
+          "reason": "Soma o desvio quando deveria subtraí-lo."
+        },
+        {
+          "text": "O acesso ocorreu às 18h07 da referência, um minuto depois do evento da câmera.",
+          "reason": "Não corrige o relógio adiantado."
+        },
+        {
+          "text": "Os eventos foram simultâneos às 18h06, pois a correção deve igualar os dois registros.",
+          "reason": "Sincronizar referências não obriga simultaneidade de eventos distintos."
+        },
+        {
+          "text": "O evento da câmera deve ser corrigido para 18h04, dois minutos antes do acesso às 18h06.",
+          "reason": "Aplica o desvio ao relógio errado e altera o acesso sem a correção pertinente."
+        }
+      ],
+      "reference": "DIGITAL; cálculo temporal sob premissas explícitas"
+    },
+    {
+      "id": "criminalistica-186",
+      "number": 186,
+      "action": "repair_representative_command",
+      "objective": "Geolocalização: precisão estimada e identificação",
+      "area": "Perícias de local e informática forense",
+      "answer": "D",
+      "correctText": "A estimativa espacial e o vínculo com o aparelho não bastam para determinar a sala nem a presença pessoal do proprietário.",
+      "distractorReview": [
+        {
+          "text": "As coordenadas são exatas porque há valor numérico de precisão, restando apenas confirmar o nome do proprietário.",
+          "reason": "Precisão estimada não transforma a coordenada em posição exata."
+        },
+        {
+          "text": "O ponto central identifica a sala, enquanto os 100 m servem apenas para descrever a distância até a antena.",
+          "reason": "Não há essa interpretação geral do parâmetro informado."
+        },
+        {
+          "text": "A titularidade do aparelho demonstra a presença da pessoa em qualquer local registrado, mesmo sem dados de uso no intervalo.",
+          "reason": "Titularidade não prova posse ou uso naquele momento."
+        },
+        {
+          "text": "O dado deve ser convertido em área de certeza absoluta com raio de 100 m, sem verificar o significado do parâmetro no sistema.",
+          "reason": "Estimativa não é limite rígido universal nem garantia de presença."
+        }
+      ],
+      "reference": "DIGITAL"
+    },
+    {
+      "id": "criminalistica-196",
+      "number": 196,
+      "action": "repair_representative_command",
+      "objective": "Laudo digital: método e possibilidade de conferência",
+      "area": "Perícias de local e informática forense",
+      "answer": "B",
+      "correctText": "Identificar fonte e integridade dos dados, ferramenta e procedimentos relevantes, resultados obtidos e limitações da análise.",
+      "distractorReview": [
+        {
+          "text": "Acrescentar apenas o nome comercial da ferramenta, tomando sua utilização como demonstração completa do método.",
+          "reason": "Nome comercial não documenta dados e procedimentos."
+        },
+        {
+          "text": "Substituir os arquivos por uma lista de nomes, descartando a fonte após a impressão do relatório.",
+          "reason": "Lista não preserva conteúdo, origem e condições para conferência."
+        },
+        {
+          "text": "Registrar que o resultado foi produzido automaticamente, dispensando descrição dos parâmetros que afetam a busca.",
+          "reason": "Automação não elimina influência dos parâmetros."
+        },
+        {
+          "text": "Reproduzir a hipótese investigativa como conclusão, usando os nomes dos arquivos para identificar seu autor.",
+          "reason": "Nome e localização de arquivo não determinam autoria pessoal."
+        }
+      ],
+      "reference": "DIGITAL"
+    },
+    {
+      "id": "criminalistica-404",
+      "number": 404,
+      "action": "replace_entire_exercise",
+      "objective": "Ausência de vestígio e capacidade de detecção",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "B",
+      "correctText": "Se as condições de produção, preservação e busca permitiriam encontrar as partículas caso tivessem sido produzidas.",
+      "distractorReview": [
+        {
+          "text": "Se outras cenas do mesmo tipo costumam apresentar partículas, adotando essa frequência como substituto da avaliação local.",
+          "reason": "Frequência em outros casos não demonstra detectabilidade no caso concreto."
+        },
+        {
+          "text": "Se a hipótese foi apresentada antes da busca, pois a ordem de apresentação define o valor da ausência.",
+          "reason": "Anterioridade da hipótese não resolve capacidade de detecção."
+        },
+        {
+          "text": "Se o exame de outra espécie de vestígio foi positivo, dispensando a avaliação do método usado na busca das partículas.",
+          "reason": "Resultado de outro alvo não valida automaticamente esta busca."
+        },
+        {
+          "text": "Se a primeira equipe descreveu o ponto como limpo, tomando a aparência visual como demonstração de ausência de partículas.",
+          "reason": "Ausência visual não equivale à ausência de alvos que exigem método apropriado."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-409",
+      "number": 409,
+      "action": "replace_entire_exercise",
+      "objective": "Características de classe e associação de fibras",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "C",
+      "correctText": "Os dados indicam compatibilidade nessas características, sem distinguir entre os dois tecidos como fonte.",
+      "distractorReview": [
+        {
+          "text": "O tecido de cor mais próxima deve ser indicado como fonte, pois a classe de polímero já elimina a variação industrial.",
+          "reason": "Variação industrial não é eliminada por uma classificação ampla."
+        },
+        {
+          "text": "As três amostras têm origem comum demonstrada, porque duas propriedades concordantes bastam para individualização.",
+          "reason": "Concordâncias de classe não estabelecem fonte única."
+        },
+        {
+          "text": "Os dois tecidos podem ser excluídos, pois a presença de duas fontes possíveis invalida a comparação.",
+          "reason": "Multiplicidade de fontes não produz exclusão."
+        },
+        {
+          "text": "A fibra deve ser atribuída ao tecido que ficou mais próximo do local, reservando o exame adicional para confirmar essa escolha.",
+          "reason": "Proximidade não substitui discriminação analítica entre fontes."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-414",
+      "number": 414,
+      "action": "replace_entire_exercise",
+      "objective": "Vestígios transitórios e prioridades de registro",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "D",
+      "correctText": "O odor pode perder-se rapidamente, exigindo registro e procedimentos compatíveis com sua transitoriedade.",
+      "distractorReview": [
+        {
+          "text": "A deformação deve ter prioridade por ser permanente, pois elementos transitórios permanecem disponíveis na memória da equipe.",
+          "reason": "Memória não preserva o alvo material nem suas condições."
+        },
+        {
+          "text": "O odor deve ser tratado como informação sem interesse pericial, porque não pode ser fixado do mesmo modo que uma dimensão.",
+          "reason": "Diferença de método não elimina interesse potencial."
+        },
+        {
+          "text": "Os dois elementos têm a mesma estabilidade, desde que a sala permaneça formalmente isolada.",
+          "reason": "Isolamento não impede dissipação física."
+        },
+        {
+          "text": "A transitoriedade do odor permite concluir sua causa a partir da intensidade percebida no primeiro ingresso.",
+          "reason": "Intensidade subjetiva não determina sozinha a origem."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-419",
+      "number": 419,
+      "action": "replace_entire_exercise",
+      "objective": "Vestígio latente e resultado de revelação",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "C",
+      "correctText": "Trata-se de vestígio inicialmente latente; a revelação permite examiná-lo, mas não demonstra por si a identidade de quem o produziu.",
+      "distractorReview": [
+        {
+          "text": "Trata-se de vestígio forjado, pois sua aparência visível resultou da aplicação de uma técnica pela equipe.",
+          "reason": "Revelar não significa fabricar deliberadamente uma indicação falsa."
+        },
+        {
+          "text": "Trata-se de padrão de referência, pois a revelação transforma a impressão em material de origem conhecida.",
+          "reason": "A origem não foi estabelecida pela revelação."
+        },
+        {
+          "text": "Trata-se de identificação individual concluída, porque o método tornou os desenhos papilares observáveis.",
+          "reason": "Visibilidade e confronto suficiente são etapas distintas."
+        },
+        {
+          "text": "Trata-se de vestígio negativo, porque não havia impressão visível no primeiro exame da superfície.",
+          "reason": "Latência não equivale a ausência nem à classificação sugerida."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-424",
+      "number": 424,
+      "action": "replace_entire_exercise",
+      "objective": "Deposição acidental e relação com o fato",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "A",
+      "correctText": "A etiqueta tem origem posterior explicada e não deve ser vinculada ao furto apenas por ter sido encontrada na sala.",
+      "distractorReview": [
+        {
+          "text": "A etiqueta constitui vestígio forjado, pois qualquer introdução posterior produz necessariamente simulação.",
+          "reason": "A premissa exclui propósito de simulação."
+        },
+        {
+          "text": "A etiqueta demonstra acesso dos autores à empresa de manutenção, porque sua origem foi identificada.",
+          "reason": "Origem do objeto não estabelece vínculo com autores do furto."
+        },
+        {
+          "text": "A etiqueta deve ser classificada como padrão do autor, usando a manutenção como fonte indireta de identificação.",
+          "reason": "Material de manutenção não é padrão autêntico de autor."
+        },
+        {
+          "text": "A posição na sala prevalece sobre a cronologia, permitindo usar a etiqueta para reconstruir o evento principal.",
+          "reason": "A cronologia demonstrada limita a associação ao evento anterior."
+        }
+      ],
+      "reference": "LOCAL"
+    },
+    {
+      "id": "criminalistica-429",
+      "number": 429,
+      "action": "replace_entire_exercise",
+      "objective": "Balística interna: pressão e movimento no cano",
+      "area": "Balística interna",
+      "answer": "E",
+      "correctText": "Balística interna, que examina os fenômenos do disparo no interior da arma.",
+      "distractorReview": [
+        {
+          "text": "Balística externa, porque o projétil já se move em relação à posição inicial do cartucho.",
+          "reason": "Movimento dentro do cano permanece no domínio interno."
+        },
+        {
+          "text": "Balística terminal, porque a pressão transmite energia ao projétil antes do impacto.",
+          "reason": "Transmissão de energia não torna esta fase interação com o alvo."
+        },
+        {
+          "text": "Balística externa, porque a referência espacial é o eixo longitudinal do cano.",
+          "reason": "Sistema de referência não redefine a fase física examinada."
+        },
+        {
+          "text": "Balística terminal, porque a combustão encerra a etapa de iniciação da munição.",
+          "reason": "Terminal se refere aos efeitos da interação com o alvo, não ao fim da iniciação."
+        }
+      ],
+      "reference": "NIJ; física do disparo"
+    },
+    {
+      "id": "criminalistica-434",
+      "number": 434,
+      "action": "replace_entire_exercise",
+      "objective": "Raiamento: características de classe",
+      "area": "Balística interna",
+      "answer": "B",
+      "correctText": "Há concordância de características de classe, insuficiente para atribuir os projéteis a uma arma específica.",
+      "distractorReview": [
+        {
+          "text": "Há identificação da mesma arma, restando apenas confirmar se as munições foram produzidas pelo mesmo fabricante.",
+          "reason": "Características de classe podem ocorrer em armas diferentes."
+        },
+        {
+          "text": "Há exclusão de armas do mesmo modelo, pois elas deveriam produzir quantidades diferentes de raias.",
+          "reason": "Armas do mesmo modelo podem compartilhar esses parâmetros."
+        },
+        {
+          "text": "Há prova de disparos sucessivos, porque número de raias e giro registram a ordem de utilização do cano.",
+          "reason": "Esses parâmetros não fornecem cronologia dos disparos."
+        },
+        {
+          "text": "Há determinação do proprietário da arma, desde que o calibre nominal também seja compatível.",
+          "reason": "Compatibilidade técnica não identifica o proprietário."
+        }
+      ],
+      "reference": "BAL; NIJ"
+    },
+    {
+      "id": "criminalistica-439",
+      "number": 439,
+      "action": "replace_entire_exercise",
+      "objective": "Marcas em estojos e fonte mecânica",
+      "area": "Balística interna",
+      "answer": "B",
+      "correctText": "Estojos-padrão de origem controlada obtidos da arma examinada, com impressões correspondentes na espoleta.",
+      "distractorReview": [
+        {
+          "text": "Projéteis-padrão, usando as impressões do raiamento como equivalentes da impressão na espoleta.",
+          "reason": "São superfícies e mecanismos de formação diferentes."
+        },
+        {
+          "text": "Estojos sem disparo do mesmo fabricante, considerados padrões das marcas individuais do percutor da arma.",
+          "reason": "Estojo não disparado não contém a impressão produzida pelo percutor investigado."
+        },
+        {
+          "text": "Fotografias do carregador, usando a geometria externa como substituto do contato com a espoleta.",
+          "reason": "Geometria do carregador não reproduz a marca em questão."
+        },
+        {
+          "text": "Inscrições de calibre no culote, tomadas como padrão de comparação da impressão produzida durante o disparo.",
+          "reason": "Inscrição de fabricação não é impressão do percutor."
+        }
+      ],
+      "reference": "BAL; NIJ"
+    },
+    {
+      "id": "criminalistica-444",
+      "number": 444,
+      "action": "replace_entire_exercise",
+      "objective": "Obturação do estojo e interpretação do fenômeno",
+      "area": "Balística interna",
+      "answer": "B",
+      "correctText": "Na balística interna, pois envolve o comportamento do estojo sob as condições do disparo dentro da arma.",
+      "distractorReview": [
+        {
+          "text": "Na balística externa, pois a função da vedação é orientar o projétil durante o voo.",
+          "reason": "A vedação descrita ocorre na câmara, não no voo."
+        },
+        {
+          "text": "Na balística terminal, pois a expansão corresponde à deformação do projétil ao penetrar o alvo.",
+          "reason": "O enunciado trata do estojo, não do projétil no alvo."
+        },
+        {
+          "text": "Na determinação da trajetória externa, pois a expansão mede a direção do disparo no local.",
+          "reason": "Não fornece direção espacial do disparo na cena."
+        },
+        {
+          "text": "Na classificação dos efeitos no alvo, pois o estojo atua como componente que o atinge.",
+          "reason": "No cenário descrito, a função do estojo é interna."
+        }
+      ],
+      "reference": "NIJ"
+    },
+    {
+      "id": "criminalistica-449",
+      "number": 449,
+      "action": "replace_entire_exercise",
+      "objective": "Marcas de cano e marcas de impacto",
+      "area": "Balística interna",
+      "answer": "A",
+      "correctText": "Distinguir marcas produzidas na passagem pelo cano das alterações decorrentes do impacto e avaliar a qualidade comparativa remanescente.",
+      "distractorReview": [
+        {
+          "text": "Priorizar a região mais deformada, pois a deformação amplia necessariamente as marcas individuais do cano.",
+          "reason": "Impacto pode destruir ou acrescentar características, sem ampliar fielmente as originais."
+        },
+        {
+          "text": "Classificar todas as marcas como internas, já que o projétil teve origem em um disparo.",
+          "reason": "A origem do projétil não torna internas as alterações posteriores."
+        },
+        {
+          "text": "Excluir as áreas preservadas de raiamento, porque apenas a região de impacto comprova contato com uma superfície.",
+          "reason": "O confronto com cano depende justamente de marcas pertinentes preservadas."
+        },
+        {
+          "text": "Usar a massa remanescente como substituto do exame de superfícies quando houver deformação visível.",
+          "reason": "Massa não substitui comparação das microcaracterísticas."
+        }
+      ],
+      "reference": "BAL; NIJ"
+    },
+    {
+      "id": "criminalistica-454",
+      "number": 454,
+      "action": "replace_entire_exercise",
+      "objective": "Queda gravitacional em modelo de voo",
+      "area": "Balística externa",
+      "answer": "D",
+      "correctText": "0,3125 m.",
+      "distractorReview": [
+        {
+          "text": "0,6250 m.",
+          "reason": "Omite o fator 1/2 da expressão da queda."
+        },
+        {
+          "text": "1,2500 m.",
+          "reason": "Não aplica corretamente tempo ao quadrado e fator 1/2."
+        },
+        {
+          "text": "2,5000 m.",
+          "reason": "Confunde g vezes tempo com deslocamento."
+        },
+        {
+          "text": "0,03125 m.",
+          "reason": "Introduz um fator dez indevido."
+        }
+      ],
+      "reference": "Física: movimento sob gravidade com premissas explícitas"
+    },
+    {
+      "id": "criminalistica-459",
+      "number": 459,
+      "action": "replace_entire_exercise",
+      "objective": "Ângulo estimado por marca elíptica idealizada",
+      "area": "Balística externa",
+      "answer": "C",
+      "correctText": "30° em relação ao plano da placa.",
+      "distractorReview": [
+        {
+          "text": "60° em relação ao plano da placa.",
+          "reason": "É o complementar de 30°, confundindo referência ao plano e à normal."
+        },
+        {
+          "text": "45° em relação ao plano da placa.",
+          "reason": "Seno de 45° não é 0,5."
+        },
+        {
+          "text": "90° em relação ao plano da placa.",
+          "reason": "No modelo, corresponderia a eixos iguais."
+        },
+        {
+          "text": "15° em relação ao plano da placa.",
+          "reason": "Divide indevidamente o ângulo obtido por dois."
+        }
+      ],
+      "reference": "Geometria do modelo explicitado; balística externa"
+    },
+    {
+      "id": "criminalistica-464",
+      "number": 464,
+      "action": "replace_entire_exercise",
+      "objective": "Alinhamento de danos e sentido do deslocamento",
+      "area": "Balística externa",
+      "answer": "C",
+      "correctText": "Uma relação geométrica entre os pontos, que não define sozinha o sentido do percurso nem a posição exata de origem.",
+      "distractorReview": [
+        {
+          "text": "A ordem dos impactos, começando pelo suporte situado mais próximo da entrada do ambiente.",
+          "reason": "Proximidade da entrada não estabelece ordem."
+        },
+        {
+          "text": "A posição exata de origem, prolongando a reta até a primeira parede encontrada.",
+          "reason": "Uma reta geométrica não identifica o ponto em que o projétil se originou."
+        },
+        {
+          "text": "O sentido do percurso, orientado do dano mais alto para o mais baixo.",
+          "reason": "Gravidade não basta para escolher sentido sem as demais condições."
+        },
+        {
+          "text": "A ausência de desvios entre os suportes, pois qualquer impacto anterior eliminaria o alinhamento observado.",
+          "reason": "Alinhamento não exclui todas as histórias possíveis de desvio."
+        }
+      ],
+      "reference": "LOCAL; balística externa"
+    },
+    {
+      "id": "criminalistica-469",
+      "number": 469,
+      "action": "replace_entire_exercise",
+      "objective": "Energia cinética durante o voo",
+      "area": "Balística externa",
+      "answer": "A",
+      "correctText": "360 J.",
+      "distractorReview": [
+        {
+          "text": "36 J.",
+          "reason": "Conversão ou fator decimal incorreto."
+        },
+        {
+          "text": "2.400 J.",
+          "reason": "Não aplica corretamente a massa em quilogramas e a fórmula."
+        },
+        {
+          "text": "720 J.",
+          "reason": "Omite a divisão por dois."
+        },
+        {
+          "text": "360.000 J.",
+          "reason": "Usa 8 gramas como se fossem 8 quilogramas."
+        }
+      ],
+      "reference": "Física: energia cinética com unidades SI"
+    },
+    {
+      "id": "criminalistica-474",
+      "number": 474,
+      "action": "replace_entire_exercise",
+      "objective": "Componentes do movimento sem resistência do ar",
+      "area": "Balística externa",
+      "answer": "D",
+      "correctText": "A componente horizontal permanece constante, e a componente vertical varia pela aceleração gravitacional.",
+      "distractorReview": [
+        {
+          "text": "As duas componentes permanecem constantes, porque a massa do projétil não varia durante o voo.",
+          "reason": "Massa constante não implica aceleração nula."
+        },
+        {
+          "text": "A componente horizontal diminui por ação do peso, enquanto a vertical permanece constante.",
+          "reason": "O peso vertical não produz essa aceleração horizontal."
+        },
+        {
+          "text": "As duas componentes diminuem na mesma proporção, conservando a direção da velocidade.",
+          "reason": "Não há essa proporcionalidade sob força exclusivamente vertical."
+        },
+        {
+          "text": "A componente horizontal cresce para compensar a variação da vertical e conservar a energia cinética.",
+          "reason": "Energia cinética não permanece necessariamente constante sob gravidade."
+        }
+      ],
+      "reference": "Física: dinâmica do voo idealizado"
+    },
+    {
+      "id": "criminalistica-479",
+      "number": 479,
+      "action": "replace_entire_exercise",
+      "objective": "Perda de energia do projétil na travessia",
+      "area": "Balística terminal",
+      "answer": "A",
+      "correctText": "400 J, sem que o cálculo determine sozinho como essa energia se distribuiu entre os diferentes efeitos.",
+      "distractorReview": [
+        {
+          "text": "450 J, correspondentes a toda energia de entrada, porque a passagem pelo alvo elimina a energia residual.",
+          "reason": "Há energia cinética residual de 50 J."
+        },
+        {
+          "text": "500 J, obtidos somando as energias de entrada e saída para representar o trabalho do alvo.",
+          "reason": "A redução é diferença, não soma."
+        },
+        {
+          "text": "200 J, porque a redução da velocidade para um terço reduz a energia na mesma proporção linear.",
+          "reason": "Energia cinética depende do quadrado da velocidade."
+        },
+        {
+          "text": "50 J, correspondentes à energia residual, que é a quantidade perdida durante a passagem.",
+          "reason": "Energia residual não é a perda de energia."
+        }
+      ],
+      "reference": "Física: balanço de energia; balística terminal"
+    },
+    {
+      "id": "criminalistica-484",
+      "number": 484,
+      "action": "replace_entire_exercise",
+      "objective": "Ricochete e mudança de trajetória",
+      "area": "Balística terminal",
+      "answer": "E",
+      "correctText": "Relacionar características do impacto, depósitos, deformações e geometria dos pontos, avaliando percursos compatíveis.",
+      "distractorReview": [
+        {
+          "text": "Prolongar uma reta da posição final até o ponto de origem presumido, tratando o primeiro suporte como obstáculo sem influência.",
+          "reason": "Exclui do modelo a interação que se pretende investigar."
+        },
+        {
+          "text": "Usar apenas a distância entre os pontos, adotando a menor rota como trajetória demonstrada.",
+          "reason": "Menor distância não demonstra o percurso físico."
+        },
+        {
+          "text": "Atribuir toda deformação ao primeiro suporte, dispensando examinar efeitos do segundo impacto.",
+          "reason": "O projétil pode incorporar alterações de mais de uma interação."
+        },
+        {
+          "text": "Considerar a massa remanescente como indicação suficiente do ângulo de reflexão no primeiro suporte.",
+          "reason": "Massa não determina sozinha ângulo de desvio."
+        }
+      ],
+      "reference": "LOCAL; BAL"
+    },
+    {
+      "id": "criminalistica-489",
+      "number": 489,
+      "action": "replace_entire_exercise",
+      "objective": "Orifícios de ingresso e saída: limite de critério isolado",
+      "area": "Balística terminal",
+      "answer": "A",
+      "correctText": "O tamanho isolado não basta; devem ser examinadas as características do suporte, das bordas e da possível continuidade do trajeto.",
+      "distractorReview": [
+        {
+          "text": "A classificação é suficiente se a diferença de diâmetro for visível sem ampliação, pois isso elimina o efeito do suporte.",
+          "reason": "Visibilidade não elimina influência material e deformações."
+        },
+        {
+          "text": "O menor deve ser classificado como saída, porque o projétil sempre perde diâmetro na travessia.",
+          "reason": "Não existe essa regra universal de diâmetro."
+        },
+        {
+          "text": "Os dois devem ser considerados ingressos, já que dimensões diferentes impedem pertencer ao mesmo percurso.",
+          "reason": "Dimensões diferentes não excluem um mesmo trajeto."
+        },
+        {
+          "text": "O calibre nominal determina qual é a saída, permitindo dispensar o exame das bordas.",
+          "reason": "Calibre não substitui análise da interação com o suporte."
+        }
+      ],
+      "reference": "LOCAL; balística terminal"
+    },
+    {
+      "id": "criminalistica-494",
+      "number": 494,
+      "action": "replace_entire_exercise",
+      "objective": "Penetração e perfuração em alvo delimitado",
+      "area": "Balística terminal",
+      "answer": "D",
+      "correctText": "Houve penetração, mas não perfuração completa da placa.",
+      "distractorReview": [
+        {
+          "text": "Houve perfuração completa, pois qualquer ingresso além da superfície caracteriza saída do alvo.",
+          "reason": "Confunde ingresso com atravessamento completo."
+        },
+        {
+          "text": "Não houve penetração, pois o projétil não foi encontrado atrás da placa.",
+          "reason": "Projétil alojado pode ter penetrado sem sair."
+        },
+        {
+          "text": "Houve apenas ricochete, porque a retenção no material exclui ingresso no alvo.",
+          "reason": "A premissa afirma ingresso e retenção."
+        },
+        {
+          "text": "Houve perfuração completa e retenção simultânea, usando a face interna como ponto de saída.",
+          "reason": "Contraria a definição de saída da placa explicitada no enunciado."
+        }
+      ],
+      "reference": "NIJ; definições delimitadas no enunciado"
+    },
+    {
+      "id": "criminalistica-499",
+      "number": 499,
+      "action": "replace_entire_exercise",
+      "objective": "Alvo intermediário e estado final do projétil",
+      "area": "Balística terminal",
+      "answer": "B",
+      "correctText": "Examinar o projétil e os dois alvos, distinguindo alterações que podem decorrer de cada interação e seus limites de atribuição.",
+      "distractorReview": [
+        {
+          "text": "Atribuir todos os depósitos ao último alvo, pois o contato mais recente substitui os materiais de contatos anteriores.",
+          "reason": "Contato posterior não apaga necessariamente depósitos anteriores."
+        },
+        {
+          "text": "Reconstruir a forma anterior à barreira apenas pela massa final, desconsiderando a morfologia dos impactos.",
+          "reason": "Massa final não recompõe a forma e a sequência das interações."
+        },
+        {
+          "text": "Tomar a deformação final como medida direta da resistência da primeira barreira, independentemente do segundo alvo.",
+          "reason": "O segundo alvo também pode produzir deformação."
+        },
+        {
+          "text": "Excluir a barreira da reconstrução se o projétil chegou ao segundo alvo, pois a passagem demonstra ausência de efeito relevante.",
+          "reason": "Atravessar não implica ausência de modificação."
+        }
+      ],
+      "reference": "LOCAL; BAL"
+    }
+  ],
+  "limits": [
+    "Semantic/scientific correctness requires the documented editorial review; structural tests do not certify it alone.",
+    "No claim that Criminalistica is complete: five planned batches remain.",
+    "No interactive browser test in this execution."
+  ]
+}

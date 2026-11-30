@@ -1,0 +1,96 @@
+CRIMINALÍSTICA — EXECUÇÃO DO LOTE 2
+30/11/2026 | Base anterior: 953568c | Manifesto: Plano_Criminalistica_2026-11-30.json
+
+ENTREGA
+22 substituições completas e 28 correções de objetivos já existentes: cinquenta
+IDs, exatamente os previstos no lote 2, sem sobreposição com o lote 1.
+As vinte inversões históricas restantes foram substituídas; a questão 175 recebeu
+pergunta e alternativas sobre esclarecimentos periciais, em vez de perguntar sobre
+redação de conclusão e responder com procedimento de cópia de disco.
+
+Acumulado dos lotes 1 e 2: 72 substituições e 28 ajustes, cem questões modificadas.
+Todas as setenta inversões inventariadas foram removidas. Isso não é declaração
+de ausência de qualquer outro erro no banco: a reforma continua pelo manifesto.
+Restam 208 substituições em cinco lotes: cinquenta, cinquenta, cinquenta, cinquenta
+e oito, com fechamento no último. O plano não foi ampliado.
+
+CONTEÚDO
+Novas posições: cinco de vestígios/classificações, quinze de balística (cinco por
+ramo), uma de fundamentos e uma de modalidades/prazos de perícia.
+Os 28 ajustes conservaram seus objetivos de fotografia, vídeo, coleta e comparação
+de materiais, nomes dos ramos balísticos, resíduos, preservação e dados digitais.
+Foram revistas as cinco opções e a explicação, não apenas a primeira frase.
+Houve melhoria de distratores onde os antigos eram fragmentos gramaticais ou
+ações desconectadas da pergunta; os 28 ajustes não foram contados como 28 novas
+vagas de cobertura além das 280 substituições planejadas.
+
+Foram documentados cinquenta objetivos e duzentos motivos de rejeição de
+distratores no JSON da execução. O formato visual do site continua a mostrar
+a explicação da correta, a alternativa e o assunto, sem bloco de distratores.
+Os casos e números são autorais, com premissas expressas e conteúdo suficiente
+na própria pergunta. Mantêm-se itens fundamentais e itens de aplicação/análise;
+não foi medida dificuldade psicométrica em uma população de candidatos.
+
+FONTES CONFERIDAS
+- CPP compilado, art. 159, §5º, I: antecedência e forma dos esclarecimentos.
+- POPs SENASP de Local de Crime e de Balística Forense, edição 2024.
+- Glossário técnico NIJ: conceitos internos e obturação do estojo.
+- Guia SWGGSR/NIST: interpretação de detecção e não detecção de resíduos.
+- NIST SP 800-86: origem de dados, registros, tempo e análise forense digital.
+Referências completas e associações por item no módulo e no JSON da execução.
+Guias técnicos não foram apresentados como normas legais brasileiras.
+
+Os problemas físicos 454,459,469,474,479 usam modelos explicitamente delimitados.
+Não se afirma que eles reproduzam integralmente o voo ou o impacto de um caso real.
+A geometria idealizada de 459 tem relação e referência angular fornecidas; não
+se presume aplicação universal a orifícios deformados ou suportes desconhecidos.
+
+VERIFICAÇÕES INDEPENDENTES DE RESULTADO
+454: t=25/100=0,25 s; queda=10 x 0,25²/2=0,3125 m.
+459: arcsen(10/20)=30 graus em relação ao plano definido na pergunta.
+469: E=(0,008 x 300²)/2=360 J.
+479: redução de energia=(0,010 x (300²-100²))/2=400 J.
+181: 18h07 em relógio dois minutos adiantado corresponde a 18h05, antes de 18h06.
+As opções foram conferidas com esses resultados, com solução única entre as cinco.
+O teste foi ajustado para distinguir a notação brasileira 360.000 de 360, evitando
+um falso alerta numérico; os dados da questão não precisaram ser alterados.
+
+CONTROLE DO BANCO FINAL
+node scripts/verify-criminalistica-lote2.mjs — aprovado.
+O teste carrega o banco que o aplicativo importa e compara com as bases Git:
+- exatamente cinquenta questões diferentes em relação ao fechamento do lote 1;
+- as outras 5.200 questões idênticas, incluindo todo o lote 1 e Matemática;
+- exatamente cem IDs diferentes em relação à base inicial daf4c64;
+- 5.250 IDs únicos e 500 questões de Criminalística, com contagens e numeração;
+- cinco opções distintas por questão e vínculo correto entre texto e letra;
+- áreas novas conforme manifesto e áreas dos ajustes preservadas nesta fase;
+- cinquenta enunciados e conjuntos completos de alternativas sem cópia exata;
+- confirmação por ID de remoção das setenta inversões históricas;
+- solução independente dos quatro cálculos quantitativos e do problema de horário;
+- isolamento do progresso por versão e preservação das entradas antigas;
+- importação e pré-cache de todos os módulos locais.
+
+Gabaritos das cinquenta intervenções: A=9, B=10, C=12, D=13, E=6.
+Concordância a cinco posições: 15,6%; não há ciclo fixo A-B-C-D-E.
+Nenhuma correta supera 1,65 vez o maior distrator em extensão. Esse indicador
+é triagem de pista, não certificado de correção ou de dificuldade.
+node --check: módulos, aplicativo e service worker aprovados.
+git diff --check: aprovado.
+
+VERSÃO E INTEGRAÇÃO
+As cinquenta questões receberam contentVersion criminalistica-reforma-20261130-l2.
+O mecanismo do lote 1 mantém respostas anteriores armazenadas, mas não as conta
+como respostas às versões novas; os resumos históricos de simulados não foram
+reescritos. Contagens, IDs e demais matérias foram preservados.
+Módulo explícito aplicado após as reformas legadas; arquivo incluído no cache.
+Aplicativo v268, banco v259, cache caderno330-v283.
+
+LIMITES
+Os controles automáticos não provam sozinhos a validade científica das opções;
+a revisão editorial e as rejeições documentadas constituem a evidência adicional.
+Não houve teste interativo de navegador nesta execução. A conferência da publicação
+usa HTTP, MIME e hashes de todos os arquivos e imports, registrada separadamente.
+O fechamento integral da matéria permanece previsto para o lote 7.
+
+PRÓXIMO PASSO
+Lote 3 do manifesto: cinquenta substituições, sem reabrir os cem IDs concluídos.

@@ -144,4 +144,12 @@ que problemas de análise sem que isso obrigue outra reescrita integral.
 Não houve teste visual/interativo de navegador; testes de funções e conferência
 remota de arquivos têm limites distintos e suas evidências ficam registradas.
 Planejamento de Criminalística encerrado, com zero intervenções pendentes.
-Publicação remota será registrada após sua conferência.
+Publicação remota confirmada conforme registro abaixo.
+
+PUBLICAÇÃO CONFIRMADA
+Commit de conteúdo: 9c8c0ed, enviado a origin/main.
+https://question-for-all.vercel.app/ — 31 arquivos verificados por HTTP 200,
+MIME JavaScript e SHA-256 normalizado, incluindo imports recursivos, banco,
+organização final, aplicativo e service worker. Correspondem aos arquivos locais
+validados. Evidência: Publicacao_Criminalistica_Final_2026-11-30.json.
+Reprodução: node scripts/verify-live-bank.mjs https://question-for-all.vercel.app/ final

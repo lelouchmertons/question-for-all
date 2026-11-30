@@ -92,5 +92,13 @@ Não houve teste interativo de navegador nesta execução. A conferência da pub
 usa HTTP, MIME e hashes de todos os arquivos e imports, registrada separadamente.
 O fechamento integral da matéria permanece previsto para o lote 7.
 
+PUBLICAÇÃO CONFIRMADA
+Commit de conteúdo: 4152ce7, enviado a origin/main.
+https://question-for-all.vercel.app/ — conferência de 26 arquivos aprovada por
+HTTP 200, MIME e SHA-256 normalizado. Inclui os dois módulos de Criminalística,
+progresso versionado, banco, aplicativo e service worker. Evidência reproduzível:
+node scripts/verify-live-bank.mjs https://question-for-all.vercel.app/ 2
+Resultado: Publicacao_Criminalistica_Lote_2_2026-11-30.json.
+
 PRÓXIMO PASSO
 Lote 3 do manifesto: cinquenta substituições, sem reabrir os cem IDs concluídos.

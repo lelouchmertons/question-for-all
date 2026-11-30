@@ -12,6 +12,7 @@ import {matematica601a650} from './matematica-601-650.js?v=1';
 import {matematica651a700} from './matematica-651-700.js?v=1';
 import {matematica701a750} from './matematica-701-750.js?v=1';
 import {matematica751a800} from './matematica-751-800.js?v=1';
+import {matematica801a850} from './matematica-801-850.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23661,6 +23662,15 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,topic,area:i<45?'Álgebra e modelagem':'Escalas e medidas',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica751a800Integral={numbers:Array.from({length:50},(_,i)=>751+i),date:'2026-11-29',status:'substituicao integral'};
+const letrasRevisao801='BEACDDAEBCCDBAEACBEDADCEBACEDBACBEDACBDEADACEBCADBEC';
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<801||q.number>850)return q;
+  const i=q.number-801,[stem,correct,wrong,explanation]=matematica801a850[i],answer=letrasRevisao801[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  const topic=i<10?'Máximo divisor comum':i<20?'Mínimo múltiplo comum':i<30?'Resto da divisão':i<40?'Aritmética modular':'Divisibilidade e divisores';
+  return {...q,topic,area:'Números inteiros e divisibilidade',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica801a850Integral={numbers:Array.from({length:50},(_,i)=>801+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

@@ -1,0 +1,79 @@
+CRIMINALÍSTICA — LOTE 1 EXECUTADO
+30/11/2026 | Manifesto: Plano_Criminalistica_2026-11-30.json | Lote 1 de 7
+
+ENTREGA
+50 questões integralmente substituídas, nos cinquenta IDs do lote 1.
+Todas eram inversões confirmadas na base daf4c64. Remover o exercício defeituoso
+também elimina sua contribuição à repetição de cinco versões por família.
+Restam vinte inversões conhecidas, previstas para o lote 2, não omitidas do relatório.
+Banco: 500 de Criminalística e 5.250 no total, sem aumento de quantidade.
+As outras 5.200 questões, incluindo as mil de Matemática, permaneceram idênticas.
+
+CONTEÚDO E CONFERÊNCIA EDITORIAL
+Quatro objetivos de fundamentos/histórico, dez de prova/corpo de delito, oito
+de requisição/modalidades/prazos, sete de locais, cinco de cadeia de custódia,
+quinze de cenários de crimes e um de classificação de vestígios.
+As áreas e os IDs correspondem ao manifesto. O agrupamento final da numeração
+de exibição fica para o fechamento, conservando os IDs durante a execução.
+
+Cada exercício tem objetivo específico, cinco opções, gabarito e explicação.
+Foram redigidos e conferidos os quatro motivos de rejeição dos distratores de
+cada item: 200 registros no JSON de execução. Esses motivos são documentação
+editorial; não foi restaurado o bloco visual de distratores no site.
+
+A revisão examinou correspondência gramatical, premissas, resposta única,
+exceções indicadas, independência e diferenças entre objetivos. Casos com efeitos
+de transferência, limpeza, socorro, origem e atividade delimitam o que os dados
+sustentam. Itens legais discriminam sujeitos, prazos, marcos e procedimentos.
+Há itens fundamentais e outros de aplicação/análise; não se afirma dificuldade
+uniforme ou poder de discriminação medido em candidatos.
+
+Referências: CPP compilado, POP de Local de Crime/SENASP 2024, guia técnico
+de investigação de local/NIST e referência histórica disponível na OJP.
+Links e normas aplicáveis estão no módulo e no JSON, associados aos objetivos.
+Os enunciados são autorais, não transcrições de provas ou reprodução de manuais.
+Normas pontuais foram cotejadas; não se afirma auditoria normativa integral das
+outras 450 questões de Criminalística por consequência desta execução.
+
+ALTERNATIVAS
+Ordenação determinística por ID e identificador interno da opção; o texto correto
+acompanha a letra. Não se usa ciclo A-B-C-D-E nem sorteio a cada acesso.
+Distribuição: A=12, B=7, C=10, D=8, E=13.
+Concordância entre letras a cinco posições de distância: 24,4%, sem ciclo integral.
+Nenhuma das cinquenta corretas supera 1,65 vez o maior distrator em extensão.
+Extensão equilibrada é controle de pista, não prova de validade ou dificuldade.
+
+INTEGRAÇÃO E PROGRESSO LOCAL
+Fonte autoral explícita em dist/assets/criminalistica-reforma-lote1.js, aplicada
+após os módulos legados. Eles não podem reaplicar comandos antigos às substitutas.
+Foi adicionada versão de conteúdo às cinquenta questões. A leitura/escrita do
+progresso usa ID+versão para elas, mantendo o comportamento anterior das demais.
+Respostas antigas continuam armazenadas sob suas chaves; não contam como respostas
+às questões novas. Registrar resposta nova não apaga a entrada histórica antiga.
+Os históricos de simulados, que guardam resumos de resultados passados, não foram
+reescritos. Não há transmissão de respostas para servidor nesta alteração.
+
+Imports, versão do aplicativo e service worker foram atualizados juntos, incluindo
+os módulos novos na lista de cache. Não foi alterado o desenho da interface.
+
+VERIFICAÇÃO REPRODUZÍVEL
+node scripts/verify-criminalistica-lote1.mjs
+Resultado: aprovado. Verifica o banco efetivamente carregado, comparação contra
+daf4c64, cinquenta IDs exatos, 5.200 questões inalteradas, contagens, numeração,
+opções distintas, vínculo do gabarito, objetivos, áreas, referências, motivos de
+rejeição, padrões de letras e progressão versionada. Também percorre imports e
+confere a presença dos módulos no cache offline.
+node --check: aplicativo, banco e service worker aprovados.
+git diff --check: aprovado.
+
+Os testes automatizados não julgam sozinhos a validade científica das alternativas.
+A justificativa e os motivos registrados constituem a evidência editorial, sem
+garantia de erro zero. Não houve teste interativo de navegador nesta execução.
+A publicação é verificada separadamente por scripts/verify-live-bank.mjs:
+HTTP, MIME e hashes dos arquivos e imports. Resultado no JSON de publicação
+quando concluído; esse teste não substitui interação visual com o navegador.
+
+PRÓXIMO LOTE
+Lote 2: 22 substituições, incluindo as vinte inversões restantes e a questão 175,
+mais 28 ajustes localizados. Não regenerar o plano a partir do banco já modificado;
+o gerador do planejamento agora lê sua base Git original para preservar os IDs.

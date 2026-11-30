@@ -1,0 +1,215 @@
+AUDITORIA GERAL — DEMAIS MATÉRIAS
+30/11/2026 | Banco local carregado em tempo de execução | Base Git: daf4c64
+
+CONCLUSÃO
+Matemática: o plano anterior está encerrado, nos limites documentados em
+Auditoria_Final_Matematica_2026-11-30.txt. É um banco aproveitável e consistente
+para preparação, com dificuldade variável; não uma certificação de erro zero.
+
+Demais matérias: não cabe ratificar aprovação geral pelo checklist. Existem
+erros concretos de coerência, ambiguidade de respostas e deficiências editoriais.
+Algumas reformas anteriores alteraram comandos mantendo alternativas antigas;
+a indicação de revisão no código não comprova a revisão do exercício resultante.
+Isso é especialmente grave em Criminalística. Não é necessário descartar tudo,
+mas também não basta embaralhar as alternativas para resolver os problemas.
+
+ESCOPO E LIMITES
+Foram executados controles estruturais e de padrões sobre as 4.250 questões
+das outras nove matérias. Banco completo: 5.250 questões, IDs únicos; campos
+essenciais presentes, cinco opções distintas, referência de gabarito válida,
+quantidades e numeração contínua nas nove matérias. Não se identificou lote
+ausente por contagem. Isso não demonstra correção de conteúdo.
+
+A leitura editorial foi dirigida aos grupos sinalizados, aos módulos de geração
+e aos núcleos do edital. Houve conferência pontual de fontes primárias jurídicas,
+gramaticais e sanitárias. Não houve nova resolução independente, linha a linha,
+de todas as 4.250 questões, nem validação normativa integral de todo o banco.
+Não foi auditada a versão remota nesta rodada. Nenhuma questão ou arquivo de
+publicação do site foi modificado nesta auditoria.
+
+MÉTRICAS — SINAIS DE TRIAGEM, NÃO CONTAGEM DE ERROS
+Matéria                 Quantidade  Correta muito longa*  Explicação <10 palavras
+Constitucional                 250                    48                       0
+Administrativo                 300                    18                       2
+Penal                          250                    23                       0
+Processual Penal               300                   185                       1
+Medicina Legal                 350                   310                      50
+Criminalística                 500                   238                       0
+Português                    1.000                    15                       7
+Farmácia                     1.000                    15                     269
+Inglês                         300                     1                       0
+* Texto correto com mais de 60 caracteres e mais de 1,65 vez o tamanho do
+maior distrator. Comprimento não prova erro, mas a concentração extrema dá
+pista ao candidato e exige examinar a plausibilidade das alternativas.
+
+Penal, Medicina Legal e Inglês repetem integralmente um ciclo de cinco letras
+de gabarito. Distribuição equilibrada entre A–E não equivale a randomização.
+Os demais bancos também têm segmentos periódicos, documentados no JSON.
+Criminalística não apresentou esse mesmo ciclo integral, mas tem problemas
+de conteúdo mais graves. A análise não considerou mera coincidência de letra
+ou repetição do nome de um assunto como duplicação de exercício.
+
+ACHADOS POR MATÉRIA
+
+1. CRIMINALÍSTICA — CORREÇÃO PRIORITÁRIA DE CONTEÚDO
+Foram conferidas 70 questões em que o comando pede erro/falha/conduta inadequada
+e o gabarito marca uma prática adequada de preservação, controle ou interpretação.
+São as posições 104,109,...149; 154,159,...199; 254,259,...299;
+304,309,...349; 354,359,...399; 404,409,...449; 454,459,...499.
+Inventário com textos e IDs: Pendencias_Confirmadas_Demais_Materias_2026-11-30.json.
+
+Exemplo 174: pede conduta metodologicamente inadequada, mas marca criar cópia
+verificável e preservar o original. Os distratores propõem alterar/apagar dados,
+analisar o original ou dispensar verificação; não basta trocar a letra correta.
+Exemplo 175: pergunta uma característica da redação conclusiva, enquanto todas
+as alternativas descrevem ações sobre o disco. É outro defeito, além das 70.
+
+A causa é verificável em dist/assets/questions.js: módulos de rework preservam
+respostas e distratores e substituem comandos por moldes, inclusive negativos.
+Revisar também a pertinência das demais perguntas desses mesmos módulos.
+Há cobertura de local, vestígios, cadeia de custódia, prova, perícia e balística,
+mas grandes sequências de preservação genérica/dados digitais não demonstram
+profundidade proporcional de todos os desdobramentos do edital. Não aprovada.
+
+2. INGLÊS — AMBIGUIDADE E EXIGÊNCIA COGNITIVA IRREGULAR
+Questões 221,222,223 e 225 tratam 'The committee have reached a decision' como
+errada sem delimitar inglês americano. A concordância plural de coletivo é
+admitida no inglês britânico; há mais de uma alternativa defensável. Na 223,
+as versões 'committee has' e 'committee have' aparecem na mesma questão.
+Referência: Cambridge, gramática de substantivos coletivos, fonte abaixo.
+
+O bloco 201–250 precisa de revisão conjunta de comando, alternativas e resolução:
+o código acrescenta contexto profissional e explicação genérica conservando
+opções antigas. Um contexto de laboratório não aumenta, sozinho, a dificuldade.
+Também há vocabulário elementar e distratores incompatíveis com textos curtos
+nos demais intervalos (exemplos 1,150,299,300), além de explicações repetidas.
+Não concluir que as 300 estejam erradas; não aprovar o conjunto como banco de
+nível superior consistente apenas pela contextualização. Corrigir o ciclo integral.
+
+3. MEDICINA LEGAL — DESEQUILÍBRIO DOS DISTRATORES
+310/350 respostas corretas superam muito todos os distratores em extensão.
+Na leitura dirigida, a correta frequentemente é uma conduta completa e cautelosa,
+enquanto as demais dispensam cuidados básicos ou fazem afirmações absolutas.
+O ciclo de gabaritos e a previsibilidade permitem acertar sem dominar a matéria.
+Há representação dos grandes eixos enviados: traumatologia, agentes físicos,
+toxicologia, asfixiologia, tanatologia e identificação. Representação não significa
+profundidade homogênea. Toxicologia ocupa mais espaço que alguns outros núcleos.
+Não foi confirmado erro clínico geral, nem foram revalidadas todas as afirmações
+médicas. O defeito confirmado é de construção avaliativa. Precisa de revisão
+dos distratores, casos e distribuição; não reescrever 350 só por esse indicador.
+
+4. DIREITO PROCESSUAL PENAL — COMPLEMENTAÇÃO JURÍDICA E DISTRATORES
+As questões 48 e 202 reproduzem o fluxo literal do art. 28 sem explicar a
+interpretação conforme do STF. A revisão deve distinguir texto legal e aplicação:
+o STF incluiu submissão da manifestação ao juiz e qualificou o encaminhamento
+ministerial como possibilidade nas condições do julgamento. A formulação atual
+não deve ser ensinada como descrição completa do procedimento aplicável.
+Referência: ADIs 6298,6299,6300 e 6305, Informativo 1106, itens xx e xxi.
+185/300 itens têm a pista de extensão; é necessário melhorar alternativas
+plausíveis e raciocínio jurídico, não apenas repetir condutas genericamente boas.
+Inquérito, exame, cadeia de custódia e peritos aparecem no banco; a revisão
+jurisprudencial e de profundidade continua necessária. Não aprovado sem ressalvas.
+
+5. DIREITO CONSTITUCIONAL — AJUSTES LOCALIZADOS
+Questão 188: omite a condição de estabilidade do eventual ocupante da vaga para
+as consequências descritas na alternativa correta. O art. 41, §2º, contém essa
+condição. Corrigir comando/alternativa e explicar os sujeitos envolvidos.
+Questão 187: explicitar que se cobra o art. 41, §1º; a expressão ampla 'só perderá'
+omite o regime excepcional do art. 169, §4º. É imprecisão de escopo, não uma
+afirmação de que a opção sobre avaliação periódica esteja errada.
+Princípios, direitos, nacionalidade, competências, administração/servidores e
+segurança pública têm presença identificável. Predomina cobrança literal, com
+segmentos de gabarito muito previsíveis. Ajustes dirigidos, não descarte integral.
+
+6. DIREITO ADMINISTRATIVO — QUALIDADE DESIGUAL DAS ALTERNATIVAS
+Há opções de preenchimento genéricas e desconectadas do problema: exemplos
+1,2,3,225,226,227. A 225 cobra cláusulas contratuais, mas uma alternativa apenas
+afirma ser possível afastar exigência legal sem motivação. Isso facilita eliminar
+opções sem conhecer a disposição cobrada. Rever os grupos que usam tais moldes.
+Os principais eixos do edital estão representados, inclusive organização, agentes,
+processo, poderes, atos, controle, responsabilidade, improbidade e licitações.
+Não foi confirmada nesta amostra uma falha disseminada de gabaritos jurídicos.
+Isso não equivale à validação normativa de todas as 300. Corrigir distratores
+e sequências previsíveis; preservar os exercícios substanciais já aproveitáveis.
+
+7. DIREITO PENAL — PADRÃO PREVISÍVEL E COBERTURA A APROFUNDAR
+Ciclo de cinco letras em todas as 250; definições isoladas e distratores frágeis
+em parte do núcleo de crimes contra a pessoa. Há teoria do crime e crimes dos
+grupos enviados, mas a punibilidade aparece sobretudo de modo incidental.
+Não se localizou menção a feminicídio no conteúdo final; merece exercício próprio
+no núcleo de crimes contra a pessoa, considerando a Lei 14.994/2024.
+Ausência de uma palavra-chave não prova ausência de toda habilidade correlata:
+o mapeamento de sujeito ativo/passivo e causas de extinção precisa ser feito por
+objetivo efetivamente exigido, não apenas pelo título do tópico. Sem erro geral
+de gabarito confirmado nesta amostra; não certificar cobertura integral por isso.
+
+8. LÍNGUA PORTUGUESA — REDUNDÂNCIA E DISTRATORES GENÉRICOS
+Questões 714 e 971 repetem o exercício de plural de cidadão com a mesma resposta.
+Substituir uma por habilidade menos representada. Já os comandos iguais de
+734,809,824 têm opções distintas e não foram classificados como exercício duplicado.
+Não confirmar suspeita de dupla resposta na 734: a grafia 'interveem' está errada;
+o presente de intervir no plural é 'intervêm'. Esse alerta foi descartado.
+Exemplos 125,375,500,625,998 mostram construções genéricas, pistas sobre o próprio
+assunto ou opções que não disputam adequadamente a mesma análise. Corrigir esses
+padrões sem inferir que todo o banco deva ser refeito. Há representação ampla
+dos núcleos de língua enviados, mas títulos presentes não garantem distribuição
+ideal nem dificuldade superior. Corrigir também os segmentos de gabarito cíclico.
+
+9. FARMÁCIA — AJUSTE EDITORIAL E PROFUNDIDADE EM CONTROLADOS
+Questões 163 e 168 têm desencontro gramatical entre pergunta e resposta correta.
+A 750 exemplifica cobrança definicional com explicação quase idêntica à resposta.
+269 explicações têm menos de dez palavras; parte pode ser suficiente, mas o
+conjunto requer triagem para eliminar comentários que apenas repetem o gabarito.
+Há muitos assuntos e conteúdo útil. As sequências de conceitos elementares não
+demonstram, por si, a profundidade prometida para concurso superior.
+
+O bloco da Portaria 344 apresenta listas e mudanças de modelos/SNCR, mas muitas
+perguntas cobram apenas consultar a norma ou manter registros. Conferir densidade
+de casos sobre validade, quantidades, exigências por lista, exceções, escrituração
+e operação eletrônica. Não afirmar que todo o material de 2026 esteja desatualizado:
+as datas de modelos e prorrogação citadas têm respaldo em comunicados da Anvisa.
+O banco deve incorporar a operação anunciada para após 30/09, distinguindo-a
+da antiga pergunta sobre prazo futuro. Conferência normativa transversal ainda
+é necessária; a auditoria atual não certifica todas as 1.000 regras sanitárias.
+
+ORDEM DE CORREÇÃO RECOMENDADA
+1) Reparar as 70 inversões e os comandos incompatíveis de Criminalística,
+   as quatro ambiguidades confirmadas de Inglês e os pontos jurídicos identificados.
+2) Eliminar padrões previsíveis de gabarito, mantendo IDs, correção e explicações;
+   testar referências a letras e ordenações numéricas antes de qualquer alteração.
+3) Revisar os grupos de distratores e casos com baixa exigência, começando por
+   Medicina Legal, Inglês e Processual; depois os grupos delimitados dos demais.
+4) Fechar mapa de cobertura por habilidade do edital, com IDs e evidências de
+   resolução. Não declarar assunto coberto só por aparecer em topic/area.
+5) Publicar somente alterações revisadas como conjunto enunciado/opções/gabarito/
+   explicação; executar o banco final, não apenas os arquivos de origem ou flags.
+
+Não se fixa aqui um total fechado de questões a reescrever: 70 inversões,
+quatro ambiguidades e os exemplos adicionais são pendências identificadas;
+os indicadores quantitativos restantes são filas de triagem, não lotes já validados.
+O trabalho deve ser pontual onde possível e reescrever o exercício inteiro quando
+o comando não admite resposta única. Não ampliar indefinidamente uma reforma
+com base apenas em tamanho de texto, preferência de estilo ou assunto repetido.
+
+FONTES PRIMÁRIAS CONSULTADAS
+Cambridge — coletivos e concordância singular/plural:
+https://dictionary.cambridge.org/grammar/british-grammar/collective-nouns
+Constituição — arts. 41 e 169:
+https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+STF — interpretação conforme ao art. 28 do CPP:
+https://www.stf.jus.br/arquivo/informativo/documento/informativo1106.htm
+Lei 14.994/2024 — feminicídio:
+https://planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14994.htm
+Anvisa — modelos de receituários:
+https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/sncr/modelos-de-receituarios
+Anvisa — prazos e regras de 2026:
+https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/receituarios-de-medicamentos-controlados-anvisa-esclarece-prazos-e-regras-em-vigor/
+Anvisa — nova etapa do SNCR a partir de 30/09:
+https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/inicio-de-nova-etapa-do-sncr-o-que-muda-a-partir-de-30-de-setembro
+
+REPRODUÇÃO E EVIDÊNCIAS
+node scripts/audit-general-subjects.mjs --summary --output relatorios/Auditoria_Demais_Materias_2026-11-30.json
+O JSON inclui números das questões sinalizadas, grupos, distribuições e temas.
+Pendencias_Confirmadas_Demais_Materias_2026-11-30.json preserva texto, ID, número
+de exibição, opções, gabarito e motivo dos casos confirmados/dirigidos. IDs e números
+não são intercambiáveis em Farmácia: a numeração de exibição foi reorganizada.

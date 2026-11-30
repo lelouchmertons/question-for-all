@@ -1,0 +1,4599 @@
+{
+  "date": "2026-11-30",
+  "baseline": "daf4c64",
+  "baselineFileSHA256": "7895779213bb1fd598432994fa7fdc468f004603701ba75b49cabcf55e604cf1",
+  "status": "proposed_not_applied",
+  "subject": "criminalistica",
+  "totalQuestions": 500,
+  "repeatedFamilies": [
+    {
+      "numbers": [
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "representative": 102
+    },
+    {
+      "numbers": [
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "representative": 107
+    },
+    {
+      "numbers": [
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "representative": 113
+    },
+    {
+      "numbers": [
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "representative": 116
+    },
+    {
+      "numbers": [
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "representative": 121
+    },
+    {
+      "numbers": [
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "representative": 126
+    },
+    {
+      "numbers": [
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "representative": 132
+    },
+    {
+      "numbers": [
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "representative": 136
+    },
+    {
+      "numbers": [
+        141,
+        142,
+        143,
+        144,
+        145
+      ],
+      "representative": 141
+    },
+    {
+      "numbers": [
+        146,
+        147,
+        148,
+        149,
+        150
+      ],
+      "representative": 146
+    },
+    {
+      "numbers": [
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "representative": 151
+    },
+    {
+      "numbers": [
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "representative": 156
+    },
+    {
+      "numbers": [
+        161,
+        162,
+        163,
+        164,
+        165
+      ],
+      "representative": 161
+    },
+    {
+      "numbers": [
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "representative": 166
+    },
+    {
+      "numbers": [
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "representative": 171
+    },
+    {
+      "numbers": [
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "representative": 176
+    },
+    {
+      "numbers": [
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "representative": 181
+    },
+    {
+      "numbers": [
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "representative": 186
+    },
+    {
+      "numbers": [
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "representative": 191
+    },
+    {
+      "numbers": [
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "representative": 196
+    },
+    {
+      "numbers": [
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "representative": 251
+    },
+    {
+      "numbers": [
+        256,
+        257,
+        258,
+        259,
+        260
+      ],
+      "representative": 256
+    },
+    {
+      "numbers": [
+        261,
+        262,
+        263,
+        264,
+        265
+      ],
+      "representative": 261
+    },
+    {
+      "numbers": [
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "representative": 266
+    },
+    {
+      "numbers": [
+        271,
+        272,
+        273,
+        274,
+        275
+      ],
+      "representative": 271
+    },
+    {
+      "numbers": [
+        276,
+        277,
+        278,
+        279,
+        280
+      ],
+      "representative": 276
+    },
+    {
+      "numbers": [
+        281,
+        282,
+        283,
+        284,
+        285
+      ],
+      "representative": 281
+    },
+    {
+      "numbers": [
+        286,
+        287,
+        288,
+        289,
+        290
+      ],
+      "representative": 286
+    },
+    {
+      "numbers": [
+        291,
+        292,
+        293,
+        294,
+        295
+      ],
+      "representative": 291
+    },
+    {
+      "numbers": [
+        296,
+        297,
+        298,
+        299,
+        300
+      ],
+      "representative": 296
+    },
+    {
+      "numbers": [
+        301,
+        302,
+        303,
+        304,
+        305
+      ],
+      "representative": 301
+    },
+    {
+      "numbers": [
+        306,
+        307,
+        308,
+        309,
+        310
+      ],
+      "representative": 306
+    },
+    {
+      "numbers": [
+        311,
+        312,
+        313,
+        314,
+        315
+      ],
+      "representative": 311
+    },
+    {
+      "numbers": [
+        316,
+        317,
+        318,
+        319,
+        320
+      ],
+      "representative": 316
+    },
+    {
+      "numbers": [
+        321,
+        322,
+        323,
+        324,
+        325
+      ],
+      "representative": 321
+    },
+    {
+      "numbers": [
+        326,
+        327,
+        328,
+        329,
+        330
+      ],
+      "representative": 326
+    },
+    {
+      "numbers": [
+        331,
+        332,
+        333,
+        334,
+        335
+      ],
+      "representative": 331
+    },
+    {
+      "numbers": [
+        336,
+        337,
+        338,
+        339,
+        340
+      ],
+      "representative": 336
+    },
+    {
+      "numbers": [
+        341,
+        342,
+        343,
+        344,
+        345
+      ],
+      "representative": 341
+    },
+    {
+      "numbers": [
+        346,
+        347,
+        348,
+        349,
+        350
+      ],
+      "representative": 346
+    },
+    {
+      "numbers": [
+        351,
+        352,
+        353,
+        354,
+        355
+      ],
+      "representative": 351
+    },
+    {
+      "numbers": [
+        356,
+        357,
+        358,
+        359,
+        360
+      ],
+      "representative": 356
+    },
+    {
+      "numbers": [
+        361,
+        362,
+        363,
+        364,
+        365
+      ],
+      "representative": 361
+    },
+    {
+      "numbers": [
+        366,
+        367,
+        368,
+        369,
+        370
+      ],
+      "representative": 366
+    },
+    {
+      "numbers": [
+        371,
+        372,
+        373,
+        374,
+        375
+      ],
+      "representative": 371
+    },
+    {
+      "numbers": [
+        376,
+        377,
+        378,
+        379,
+        380
+      ],
+      "representative": 376
+    },
+    {
+      "numbers": [
+        381,
+        382,
+        383,
+        384,
+        385
+      ],
+      "representative": 381
+    },
+    {
+      "numbers": [
+        386,
+        387,
+        388,
+        389,
+        390
+      ],
+      "representative": 386
+    },
+    {
+      "numbers": [
+        391,
+        392,
+        393,
+        394,
+        395
+      ],
+      "representative": 391
+    },
+    {
+      "numbers": [
+        396,
+        397,
+        398,
+        399,
+        400
+      ],
+      "representative": 396
+    },
+    {
+      "numbers": [
+        401,
+        402,
+        403,
+        404,
+        405
+      ],
+      "representative": 401
+    },
+    {
+      "numbers": [
+        406,
+        407,
+        408,
+        409,
+        410
+      ],
+      "representative": 406
+    },
+    {
+      "numbers": [
+        411,
+        412,
+        413,
+        414,
+        415
+      ],
+      "representative": 411
+    },
+    {
+      "numbers": [
+        416,
+        417,
+        418,
+        419,
+        420
+      ],
+      "representative": 416
+    },
+    {
+      "numbers": [
+        421,
+        422,
+        423,
+        424,
+        425
+      ],
+      "representative": 421
+    },
+    {
+      "numbers": [
+        426,
+        427,
+        428,
+        429,
+        430
+      ],
+      "representative": 426
+    },
+    {
+      "numbers": [
+        431,
+        432,
+        433,
+        434,
+        435
+      ],
+      "representative": 431
+    },
+    {
+      "numbers": [
+        436,
+        437,
+        438,
+        439,
+        440
+      ],
+      "representative": 436
+    },
+    {
+      "numbers": [
+        441,
+        442,
+        443,
+        444,
+        445
+      ],
+      "representative": 441
+    },
+    {
+      "numbers": [
+        446,
+        447,
+        448,
+        449,
+        450
+      ],
+      "representative": 446
+    },
+    {
+      "numbers": [
+        451,
+        452,
+        453,
+        454,
+        455
+      ],
+      "representative": 451
+    },
+    {
+      "numbers": [
+        456,
+        457,
+        458,
+        459,
+        460
+      ],
+      "representative": 456
+    },
+    {
+      "numbers": [
+        461,
+        462,
+        463,
+        464,
+        465
+      ],
+      "representative": 461
+    },
+    {
+      "numbers": [
+        466,
+        467,
+        468,
+        469,
+        470
+      ],
+      "representative": 466
+    },
+    {
+      "numbers": [
+        471,
+        472,
+        473,
+        474,
+        475
+      ],
+      "representative": 471
+    },
+    {
+      "numbers": [
+        476,
+        477,
+        478,
+        479,
+        480
+      ],
+      "representative": 476
+    },
+    {
+      "numbers": [
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "representative": 481
+    },
+    {
+      "numbers": [
+        486,
+        487,
+        488,
+        489,
+        490
+      ],
+      "representative": 486
+    },
+    {
+      "numbers": [
+        491,
+        492,
+        493,
+        494,
+        495
+      ],
+      "representative": 491
+    },
+    {
+      "numbers": [
+        496,
+        497,
+        498,
+        499,
+        500
+      ],
+      "representative": 496
+    }
+  ],
+  "normalization": "Remove somente cinco prefixos; compara todas as opções sem letras e a resposta correta, sem alterar o conteúdo técnico.",
+  "confirmedPolarityNumbers": [
+    104,
+    109,
+    114,
+    119,
+    124,
+    129,
+    134,
+    139,
+    144,
+    149,
+    154,
+    159,
+    164,
+    169,
+    174,
+    179,
+    184,
+    189,
+    194,
+    199,
+    254,
+    259,
+    264,
+    269,
+    274,
+    279,
+    284,
+    289,
+    294,
+    299,
+    304,
+    309,
+    314,
+    319,
+    324,
+    329,
+    334,
+    339,
+    344,
+    349,
+    354,
+    359,
+    364,
+    369,
+    374,
+    379,
+    384,
+    389,
+    394,
+    399,
+    404,
+    409,
+    414,
+    419,
+    424,
+    429,
+    434,
+    439,
+    444,
+    449,
+    454,
+    459,
+    464,
+    469,
+    474,
+    479,
+    484,
+    489,
+    494,
+    499
+  ],
+  "counts": {
+    "replace": 280,
+    "localizedRepairs": 28,
+    "preserve": 192,
+    "lots": 7
+  },
+  "newQuestionTargets": [
+    {
+      "theme": "Fundamentos, histórico e doutrina",
+      "count": 15,
+      "skills": [
+        "Objeto e limites da Criminalística",
+        "Desenvolvimento histórico e princípios, com fontes identificadas",
+        "Distinção entre método científico, hipótese e conclusão"
+      ]
+    },
+    {
+      "theme": "Prova e corpo de delito",
+      "count": 40,
+      "skills": [
+        "Conceito e objeto da prova",
+        "Prova confessional, testemunhal, documental e pericial",
+        "Corpo de delito e exame de corpo de delito",
+        "Indispensabilidade, confissão e desaparecimento dos vestígios"
+      ]
+    },
+    {
+      "theme": "Requisição, modalidades e prazos de perícia",
+      "count": 35,
+      "skills": [
+        "Requisição e delimitação do objeto",
+        "Exame direto e indireto",
+        "Prazos legais e exceções aplicáveis",
+        "Quesitos, exames complementares e limites da resposta"
+      ]
+    },
+    {
+      "theme": "Classificação, isolamento e exame de locais",
+      "count": 25,
+      "skills": [
+        "Classificação de locais",
+        "Delimitação e ampliação do isolamento",
+        "Busca, fixação e alterações por socorro",
+        "Reconstrução apoiada em dados concretos"
+      ]
+    },
+    {
+      "theme": "Cadeia de custódia",
+      "count": 20,
+      "skills": [
+        "Etapas e distinções operacionais",
+        "Acondicionamento, lacres e transferências",
+        "Recebimento e central de custódia",
+        "Não conformidades e limites de inferência, sem nulidade automática genérica"
+      ]
+    },
+    {
+      "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+      "count": 60,
+      "subquotas": [
+        {
+          "theme": "Vida e pessoa",
+          "count": 20
+        },
+        {
+          "theme": "Patrimônio",
+          "count": 20
+        },
+        {
+          "theme": "Dignidade sexual",
+          "count": 20
+        }
+      ],
+      "skills": [
+        "Finalidade e prioridades dos levantamentos",
+        "Integração espacial e contextual dos vestígios",
+        "Hipóteses concorrentes e limites",
+        "Procedimentos de preservação adequados ao cenário"
+      ]
+    },
+    {
+      "theme": "Vestígios de interesse forense e classificações",
+      "count": 25,
+      "skills": [
+        "Classificações e significado contextual",
+        "Origem conhecida, transferência e contaminação",
+        "Seleção e sequência de exames",
+        "Vestígio, associação e limites de individualização"
+      ]
+    },
+    {
+      "theme": "Balística forense",
+      "count": 60,
+      "subquotas": [
+        {
+          "theme": "Interna",
+          "count": 20
+        },
+        {
+          "theme": "Externa",
+          "count": 20
+        },
+        {
+          "theme": "Terminal",
+          "count": 20
+        }
+      ],
+      "skills": [
+        "Fenômenos e vestígios pertinentes a cada ramo",
+        "Confronto de projéteis e estojos, características e limites",
+        "Trajetória e distância com premissas explícitas",
+        "Efeitos no alvo e interpretação contextual, sem fórmulas universais"
+      ]
+    }
+  ],
+  "lots": [
+    {
+      "lot": 1,
+      "count": 50,
+      "items": [
+        {
+          "id": "criminalistica-104",
+          "baselineNumber": 104,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-109",
+          "baselineNumber": 109,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-114",
+          "baselineNumber": 114,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-119",
+          "baselineNumber": 119,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-124",
+          "baselineNumber": 124,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-129",
+          "baselineNumber": 129,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-134",
+          "baselineNumber": 134,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-139",
+          "baselineNumber": 139,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-144",
+          "baselineNumber": 144,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-149",
+          "baselineNumber": 149,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-154",
+          "baselineNumber": 154,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-159",
+          "baselineNumber": 159,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-164",
+          "baselineNumber": 164,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-169",
+          "baselineNumber": 169,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-174",
+          "baselineNumber": 174,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-179",
+          "baselineNumber": 179,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-184",
+          "baselineNumber": 184,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-189",
+          "baselineNumber": 189,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-194",
+          "baselineNumber": 194,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-199",
+          "baselineNumber": 199,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-254",
+          "baselineNumber": 254,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-259",
+          "baselineNumber": 259,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-264",
+          "baselineNumber": 264,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-269",
+          "baselineNumber": 269,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-274",
+          "baselineNumber": 274,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-279",
+          "baselineNumber": 279,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-284",
+          "baselineNumber": 284,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-289",
+          "baselineNumber": 289,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-294",
+          "baselineNumber": 294,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-299",
+          "baselineNumber": 299,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-304",
+          "baselineNumber": 304,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-309",
+          "baselineNumber": 309,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-314",
+          "baselineNumber": 314,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-319",
+          "baselineNumber": 319,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-324",
+          "baselineNumber": 324,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-329",
+          "baselineNumber": 329,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-334",
+          "baselineNumber": 334,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-339",
+          "baselineNumber": 339,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-344",
+          "baselineNumber": 344,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-349",
+          "baselineNumber": 349,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-354",
+          "baselineNumber": 354,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-359",
+          "baselineNumber": 359,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-364",
+          "baselineNumber": 364,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-369",
+          "baselineNumber": 369,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-374",
+          "baselineNumber": 374,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-379",
+          "baselineNumber": 379,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-384",
+          "baselineNumber": 384,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-389",
+          "baselineNumber": 389,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-394",
+          "baselineNumber": 394,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-399",
+          "baselineNumber": 399,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        }
+      ]
+    },
+    {
+      "lot": 2,
+      "count": 50,
+      "items": [
+        {
+          "id": "criminalistica-404",
+          "baselineNumber": 404,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-409",
+          "baselineNumber": 409,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-414",
+          "baselineNumber": 414,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-419",
+          "baselineNumber": 419,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-424",
+          "baselineNumber": 424,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-429",
+          "baselineNumber": 429,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-434",
+          "baselineNumber": 434,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-439",
+          "baselineNumber": 439,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-444",
+          "baselineNumber": 444,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-449",
+          "baselineNumber": 449,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-454",
+          "baselineNumber": 454,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-459",
+          "baselineNumber": 459,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-464",
+          "baselineNumber": 464,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-469",
+          "baselineNumber": 469,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-474",
+          "baselineNumber": 474,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-479",
+          "baselineNumber": 479,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-484",
+          "baselineNumber": 484,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-489",
+          "baselineNumber": 489,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-494",
+          "baselineNumber": 494,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-499",
+          "baselineNumber": 499,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": true,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-175",
+          "baselineNumber": 175,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-051",
+          "baselineNumber": 51,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-054",
+          "baselineNumber": 54,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-055",
+          "baselineNumber": 55,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-057",
+          "baselineNumber": 57,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-059",
+          "baselineNumber": 59,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-060",
+          "baselineNumber": 60,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-064",
+          "baselineNumber": 64,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-065",
+          "baselineNumber": 65,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-066",
+          "baselineNumber": 66,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-067",
+          "baselineNumber": 67,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-068",
+          "baselineNumber": 68,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-073",
+          "baselineNumber": 73,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-074",
+          "baselineNumber": 74,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-076",
+          "baselineNumber": 76,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-077",
+          "baselineNumber": 77,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-079",
+          "baselineNumber": 79,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-080",
+          "baselineNumber": 80,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-085",
+          "baselineNumber": 85,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-086",
+          "baselineNumber": 86,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-088",
+          "baselineNumber": 88,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-089",
+          "baselineNumber": 89,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-093",
+          "baselineNumber": 93,
+          "action": "repair_command_answer_fit",
+          "reason": "A resposta marcada não completa gramaticalmente o novo comando ou descreve fenômenos quando se pede o nome de um ramo; conferir as cinco opções juntas."
+        },
+        {
+          "id": "criminalistica-141",
+          "baselineNumber": 141,
+          "action": "repair_representative_command",
+          "reason": "Preservar objetivo técnico, mas alinhar comando à resposta; o molde atual pergunta providência inicial/ação com foco diferente da interpretação oferecida."
+        },
+        {
+          "id": "criminalistica-161",
+          "baselineNumber": 161,
+          "action": "repair_representative_command",
+          "reason": "Preservar objetivo técnico, mas alinhar comando à resposta; o molde atual pergunta providência inicial/ação com foco diferente da interpretação oferecida."
+        },
+        {
+          "id": "criminalistica-166",
+          "baselineNumber": 166,
+          "action": "repair_representative_command",
+          "reason": "Preservar objetivo técnico, mas alinhar comando à resposta; o molde atual pergunta providência inicial/ação com foco diferente da interpretação oferecida."
+        },
+        {
+          "id": "criminalistica-181",
+          "baselineNumber": 181,
+          "action": "repair_representative_command",
+          "reason": "Preservar objetivo técnico, mas alinhar comando à resposta; o molde atual pergunta providência inicial/ação com foco diferente da interpretação oferecida."
+        },
+        {
+          "id": "criminalistica-186",
+          "baselineNumber": 186,
+          "action": "repair_representative_command",
+          "reason": "Preservar objetivo técnico, mas alinhar comando à resposta; o molde atual pergunta providência inicial/ação com foco diferente da interpretação oferecida."
+        },
+        {
+          "id": "criminalistica-196",
+          "baselineNumber": 196,
+          "action": "repair_representative_command",
+          "reason": "Preservar objetivo técnico, mas alinhar comando à resposta; o molde atual pergunta providência inicial/ação com foco diferente da interpretação oferecida."
+        },
+        {
+          "id": "criminalistica-101",
+          "baselineNumber": 101,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        }
+      ]
+    },
+    {
+      "lot": 3,
+      "count": 50,
+      "items": [
+        {
+          "id": "criminalistica-103",
+          "baselineNumber": 103,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-105",
+          "baselineNumber": 105,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-106",
+          "baselineNumber": 106,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-108",
+          "baselineNumber": 108,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-110",
+          "baselineNumber": 110,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-111",
+          "baselineNumber": 111,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-112",
+          "baselineNumber": 112,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-115",
+          "baselineNumber": 115,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-117",
+          "baselineNumber": 117,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-118",
+          "baselineNumber": 118,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Fundamentos, histórico e doutrina",
+          "subtheme": "Fundamentos, histórico e doutrina"
+        },
+        {
+          "id": "criminalistica-120",
+          "baselineNumber": 120,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-122",
+          "baselineNumber": 122,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-123",
+          "baselineNumber": 123,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-125",
+          "baselineNumber": 125,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-127",
+          "baselineNumber": 127,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-128",
+          "baselineNumber": 128,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-130",
+          "baselineNumber": 130,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-131",
+          "baselineNumber": 131,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-133",
+          "baselineNumber": 133,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-135",
+          "baselineNumber": 135,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-137",
+          "baselineNumber": 137,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-138",
+          "baselineNumber": 138,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-140",
+          "baselineNumber": 140,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-142",
+          "baselineNumber": 142,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-143",
+          "baselineNumber": 143,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-145",
+          "baselineNumber": 145,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-147",
+          "baselineNumber": 147,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-148",
+          "baselineNumber": 148,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-150",
+          "baselineNumber": 150,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-152",
+          "baselineNumber": 152,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-153",
+          "baselineNumber": 153,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-155",
+          "baselineNumber": 155,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-157",
+          "baselineNumber": 157,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-158",
+          "baselineNumber": 158,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-160",
+          "baselineNumber": 160,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-162",
+          "baselineNumber": 162,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-163",
+          "baselineNumber": 163,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-165",
+          "baselineNumber": 165,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-167",
+          "baselineNumber": 167,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-168",
+          "baselineNumber": 168,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Prova e corpo de delito",
+          "subtheme": "Prova e corpo de delito"
+        },
+        {
+          "id": "criminalistica-170",
+          "baselineNumber": 170,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-172",
+          "baselineNumber": 172,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-173",
+          "baselineNumber": 173,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-177",
+          "baselineNumber": 177,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-178",
+          "baselineNumber": 178,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-180",
+          "baselineNumber": 180,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-182",
+          "baselineNumber": 182,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-183",
+          "baselineNumber": 183,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-185",
+          "baselineNumber": 185,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-187",
+          "baselineNumber": 187,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        }
+      ]
+    },
+    {
+      "lot": 4,
+      "count": 50,
+      "items": [
+        {
+          "id": "criminalistica-188",
+          "baselineNumber": 188,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-190",
+          "baselineNumber": 190,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-192",
+          "baselineNumber": 192,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-193",
+          "baselineNumber": 193,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-195",
+          "baselineNumber": 195,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-197",
+          "baselineNumber": 197,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-198",
+          "baselineNumber": 198,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-200",
+          "baselineNumber": 200,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-252",
+          "baselineNumber": 252,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-253",
+          "baselineNumber": 253,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-255",
+          "baselineNumber": 255,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-257",
+          "baselineNumber": 257,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-258",
+          "baselineNumber": 258,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-260",
+          "baselineNumber": 260,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-262",
+          "baselineNumber": 262,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-263",
+          "baselineNumber": 263,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Requisição, modalidades e prazos de perícia",
+          "subtheme": "Requisição, modalidades e prazos de perícia"
+        },
+        {
+          "id": "criminalistica-265",
+          "baselineNumber": 265,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-267",
+          "baselineNumber": 267,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-268",
+          "baselineNumber": 268,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-270",
+          "baselineNumber": 270,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-272",
+          "baselineNumber": 272,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-273",
+          "baselineNumber": 273,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-275",
+          "baselineNumber": 275,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-277",
+          "baselineNumber": 277,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-278",
+          "baselineNumber": 278,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-280",
+          "baselineNumber": 280,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-282",
+          "baselineNumber": 282,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-283",
+          "baselineNumber": 283,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-285",
+          "baselineNumber": 285,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-287",
+          "baselineNumber": 287,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-288",
+          "baselineNumber": 288,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-290",
+          "baselineNumber": 290,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-292",
+          "baselineNumber": 292,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-293",
+          "baselineNumber": 293,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Classificação, isolamento e exame de locais",
+          "subtheme": "Classificação, isolamento e exame de locais"
+        },
+        {
+          "id": "criminalistica-295",
+          "baselineNumber": 295,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-297",
+          "baselineNumber": 297,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-298",
+          "baselineNumber": 298,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-300",
+          "baselineNumber": 300,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-302",
+          "baselineNumber": 302,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-303",
+          "baselineNumber": 303,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-305",
+          "baselineNumber": 305,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-307",
+          "baselineNumber": 307,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-308",
+          "baselineNumber": 308,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-310",
+          "baselineNumber": 310,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-312",
+          "baselineNumber": 312,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-313",
+          "baselineNumber": 313,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-315",
+          "baselineNumber": 315,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-317",
+          "baselineNumber": 317,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-318",
+          "baselineNumber": 318,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Cadeia de custódia",
+          "subtheme": "Cadeia de custódia"
+        },
+        {
+          "id": "criminalistica-320",
+          "baselineNumber": 320,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        }
+      ]
+    },
+    {
+      "lot": 5,
+      "count": 50,
+      "items": [
+        {
+          "id": "criminalistica-322",
+          "baselineNumber": 322,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-323",
+          "baselineNumber": 323,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-325",
+          "baselineNumber": 325,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-327",
+          "baselineNumber": 327,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-328",
+          "baselineNumber": 328,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-330",
+          "baselineNumber": 330,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-332",
+          "baselineNumber": 332,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-333",
+          "baselineNumber": 333,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-335",
+          "baselineNumber": 335,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-337",
+          "baselineNumber": 337,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-338",
+          "baselineNumber": 338,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-340",
+          "baselineNumber": 340,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-342",
+          "baselineNumber": 342,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-343",
+          "baselineNumber": 343,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Vida e pessoa"
+        },
+        {
+          "id": "criminalistica-345",
+          "baselineNumber": 345,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-347",
+          "baselineNumber": 347,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-348",
+          "baselineNumber": 348,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-350",
+          "baselineNumber": 350,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-352",
+          "baselineNumber": 352,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-353",
+          "baselineNumber": 353,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-355",
+          "baselineNumber": 355,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-357",
+          "baselineNumber": 357,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-358",
+          "baselineNumber": 358,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-360",
+          "baselineNumber": 360,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-362",
+          "baselineNumber": 362,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-363",
+          "baselineNumber": 363,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-365",
+          "baselineNumber": 365,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-367",
+          "baselineNumber": 367,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-368",
+          "baselineNumber": 368,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Patrimônio"
+        },
+        {
+          "id": "criminalistica-370",
+          "baselineNumber": 370,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-372",
+          "baselineNumber": 372,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-373",
+          "baselineNumber": 373,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-375",
+          "baselineNumber": 375,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-377",
+          "baselineNumber": 377,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-378",
+          "baselineNumber": 378,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-380",
+          "baselineNumber": 380,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-382",
+          "baselineNumber": 382,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-383",
+          "baselineNumber": 383,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-385",
+          "baselineNumber": 385,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-387",
+          "baselineNumber": 387,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-388",
+          "baselineNumber": 388,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-390",
+          "baselineNumber": 390,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-392",
+          "baselineNumber": 392,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-393",
+          "baselineNumber": 393,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Locais contra a pessoa, patrimônio e dignidade sexual",
+          "subtheme": "Dignidade sexual"
+        },
+        {
+          "id": "criminalistica-395",
+          "baselineNumber": 395,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-397",
+          "baselineNumber": 397,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-398",
+          "baselineNumber": 398,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-400",
+          "baselineNumber": 400,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-402",
+          "baselineNumber": 402,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-403",
+          "baselineNumber": 403,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        }
+      ]
+    },
+    {
+      "lot": 6,
+      "count": 50,
+      "items": [
+        {
+          "id": "criminalistica-405",
+          "baselineNumber": 405,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-407",
+          "baselineNumber": 407,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-408",
+          "baselineNumber": 408,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-410",
+          "baselineNumber": 410,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-412",
+          "baselineNumber": 412,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-413",
+          "baselineNumber": 413,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-415",
+          "baselineNumber": 415,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-417",
+          "baselineNumber": 417,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-418",
+          "baselineNumber": 418,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-420",
+          "baselineNumber": 420,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-422",
+          "baselineNumber": 422,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-423",
+          "baselineNumber": 423,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-425",
+          "baselineNumber": 425,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Vestígios de interesse forense e classificações",
+          "subtheme": "Vestígios de interesse forense e classificações"
+        },
+        {
+          "id": "criminalistica-427",
+          "baselineNumber": 427,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-428",
+          "baselineNumber": 428,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-430",
+          "baselineNumber": 430,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-432",
+          "baselineNumber": 432,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-433",
+          "baselineNumber": 433,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-435",
+          "baselineNumber": 435,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-437",
+          "baselineNumber": 437,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-438",
+          "baselineNumber": 438,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-440",
+          "baselineNumber": 440,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-442",
+          "baselineNumber": 442,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-443",
+          "baselineNumber": 443,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-445",
+          "baselineNumber": 445,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-447",
+          "baselineNumber": 447,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-448",
+          "baselineNumber": 448,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-450",
+          "baselineNumber": 450,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Interna"
+        },
+        {
+          "id": "criminalistica-452",
+          "baselineNumber": 452,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-453",
+          "baselineNumber": 453,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-455",
+          "baselineNumber": 455,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-457",
+          "baselineNumber": 457,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-458",
+          "baselineNumber": 458,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-460",
+          "baselineNumber": 460,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-462",
+          "baselineNumber": 462,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-463",
+          "baselineNumber": 463,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-465",
+          "baselineNumber": 465,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-467",
+          "baselineNumber": 467,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-468",
+          "baselineNumber": 468,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-470",
+          "baselineNumber": 470,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-472",
+          "baselineNumber": 472,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-473",
+          "baselineNumber": 473,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-475",
+          "baselineNumber": 475,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Externa"
+        },
+        {
+          "id": "criminalistica-477",
+          "baselineNumber": 477,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-478",
+          "baselineNumber": 478,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-480",
+          "baselineNumber": 480,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-482",
+          "baselineNumber": 482,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-483",
+          "baselineNumber": 483,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-485",
+          "baselineNumber": 485,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-487",
+          "baselineNumber": 487,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        }
+      ]
+    },
+    {
+      "lot": 7,
+      "count": 8,
+      "items": [
+        {
+          "id": "criminalistica-488",
+          "baselineNumber": 488,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-490",
+          "baselineNumber": 490,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-492",
+          "baselineNumber": 492,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-493",
+          "baselineNumber": 493,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-495",
+          "baselineNumber": 495,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-497",
+          "baselineNumber": 497,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-498",
+          "baselineNumber": 498,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        },
+        {
+          "id": "criminalistica-500",
+          "baselineNumber": 500,
+          "action": "replace_entire_exercise",
+          "reason": "Mesmo conjunto de opções e mesma resposta do representante após remover apenas prefixos introdutórios; cobrar habilidade distinta.",
+          "confirmedPolarityError": false,
+          "theme": "Balística forense",
+          "subtheme": "Terminal"
+        }
+      ]
+    }
+  ],
+  "preserve": [
+    {
+      "id": "criminalistica-001",
+      "baselineNumber": 1,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-002",
+      "baselineNumber": 2,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-003",
+      "baselineNumber": 3,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-004",
+      "baselineNumber": 4,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-005",
+      "baselineNumber": 5,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-006",
+      "baselineNumber": 6,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-007",
+      "baselineNumber": 7,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-008",
+      "baselineNumber": 8,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-009",
+      "baselineNumber": 9,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-010",
+      "baselineNumber": 10,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-011",
+      "baselineNumber": 11,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-012",
+      "baselineNumber": 12,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-013",
+      "baselineNumber": 13,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-014",
+      "baselineNumber": 14,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-015",
+      "baselineNumber": 15,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-016",
+      "baselineNumber": 16,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-017",
+      "baselineNumber": 17,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-018",
+      "baselineNumber": 18,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-019",
+      "baselineNumber": 19,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-020",
+      "baselineNumber": 20,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-021",
+      "baselineNumber": 21,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-022",
+      "baselineNumber": 22,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-023",
+      "baselineNumber": 23,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-024",
+      "baselineNumber": 24,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-025",
+      "baselineNumber": 25,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-026",
+      "baselineNumber": 26,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-027",
+      "baselineNumber": 27,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-028",
+      "baselineNumber": 28,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-029",
+      "baselineNumber": 29,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-030",
+      "baselineNumber": 30,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-031",
+      "baselineNumber": 31,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-032",
+      "baselineNumber": 32,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-033",
+      "baselineNumber": 33,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-034",
+      "baselineNumber": 34,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-035",
+      "baselineNumber": 35,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-036",
+      "baselineNumber": 36,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-037",
+      "baselineNumber": 37,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-038",
+      "baselineNumber": 38,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-039",
+      "baselineNumber": 39,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-040",
+      "baselineNumber": 40,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-041",
+      "baselineNumber": 41,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-042",
+      "baselineNumber": 42,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-043",
+      "baselineNumber": 43,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-044",
+      "baselineNumber": 44,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-045",
+      "baselineNumber": 45,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-046",
+      "baselineNumber": 46,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-047",
+      "baselineNumber": 47,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-048",
+      "baselineNumber": 48,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-049",
+      "baselineNumber": 49,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-050",
+      "baselineNumber": 50,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-052",
+      "baselineNumber": 52,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-053",
+      "baselineNumber": 53,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-056",
+      "baselineNumber": 56,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-058",
+      "baselineNumber": 58,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-061",
+      "baselineNumber": 61,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-062",
+      "baselineNumber": 62,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-063",
+      "baselineNumber": 63,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-069",
+      "baselineNumber": 69,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-070",
+      "baselineNumber": 70,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-071",
+      "baselineNumber": 71,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-072",
+      "baselineNumber": 72,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-075",
+      "baselineNumber": 75,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-078",
+      "baselineNumber": 78,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-081",
+      "baselineNumber": 81,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-082",
+      "baselineNumber": 82,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-083",
+      "baselineNumber": 83,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-084",
+      "baselineNumber": 84,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-087",
+      "baselineNumber": 87,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-090",
+      "baselineNumber": 90,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-091",
+      "baselineNumber": 91,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-092",
+      "baselineNumber": 92,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-094",
+      "baselineNumber": 94,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-095",
+      "baselineNumber": 95,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-096",
+      "baselineNumber": 96,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-097",
+      "baselineNumber": 97,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-098",
+      "baselineNumber": 98,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-099",
+      "baselineNumber": 99,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-100",
+      "baselineNumber": 100,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-102",
+      "baselineNumber": 102,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-107",
+      "baselineNumber": 107,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-113",
+      "baselineNumber": 113,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-116",
+      "baselineNumber": 116,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-121",
+      "baselineNumber": 121,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-126",
+      "baselineNumber": 126,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-132",
+      "baselineNumber": 132,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-136",
+      "baselineNumber": 136,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-146",
+      "baselineNumber": 146,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-151",
+      "baselineNumber": 151,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-156",
+      "baselineNumber": 156,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-171",
+      "baselineNumber": 171,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-176",
+      "baselineNumber": 176,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-191",
+      "baselineNumber": 191,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-201",
+      "baselineNumber": 201,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-202",
+      "baselineNumber": 202,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-203",
+      "baselineNumber": 203,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-204",
+      "baselineNumber": 204,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-205",
+      "baselineNumber": 205,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-206",
+      "baselineNumber": 206,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-207",
+      "baselineNumber": 207,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-208",
+      "baselineNumber": 208,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-209",
+      "baselineNumber": 209,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-210",
+      "baselineNumber": 210,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-211",
+      "baselineNumber": 211,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-212",
+      "baselineNumber": 212,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-213",
+      "baselineNumber": 213,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-214",
+      "baselineNumber": 214,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-215",
+      "baselineNumber": 215,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-216",
+      "baselineNumber": 216,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-217",
+      "baselineNumber": 217,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-218",
+      "baselineNumber": 218,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-219",
+      "baselineNumber": 219,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-220",
+      "baselineNumber": 220,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-221",
+      "baselineNumber": 221,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-222",
+      "baselineNumber": 222,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-223",
+      "baselineNumber": 223,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-224",
+      "baselineNumber": 224,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-225",
+      "baselineNumber": 225,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-226",
+      "baselineNumber": 226,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-227",
+      "baselineNumber": 227,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-228",
+      "baselineNumber": 228,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-229",
+      "baselineNumber": 229,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-230",
+      "baselineNumber": 230,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-231",
+      "baselineNumber": 231,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-232",
+      "baselineNumber": 232,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-233",
+      "baselineNumber": 233,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-234",
+      "baselineNumber": 234,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-235",
+      "baselineNumber": 235,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-236",
+      "baselineNumber": 236,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-237",
+      "baselineNumber": 237,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-238",
+      "baselineNumber": 238,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-239",
+      "baselineNumber": 239,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-240",
+      "baselineNumber": 240,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-241",
+      "baselineNumber": 241,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-242",
+      "baselineNumber": 242,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-243",
+      "baselineNumber": 243,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-244",
+      "baselineNumber": 244,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-245",
+      "baselineNumber": 245,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-246",
+      "baselineNumber": 246,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-247",
+      "baselineNumber": 247,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-248",
+      "baselineNumber": 248,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-249",
+      "baselineNumber": 249,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-250",
+      "baselineNumber": 250,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-251",
+      "baselineNumber": 251,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-256",
+      "baselineNumber": 256,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-261",
+      "baselineNumber": 261,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-266",
+      "baselineNumber": 266,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-271",
+      "baselineNumber": 271,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-276",
+      "baselineNumber": 276,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-281",
+      "baselineNumber": 281,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-286",
+      "baselineNumber": 286,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-291",
+      "baselineNumber": 291,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-296",
+      "baselineNumber": 296,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-301",
+      "baselineNumber": 301,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-306",
+      "baselineNumber": 306,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-311",
+      "baselineNumber": 311,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-316",
+      "baselineNumber": 316,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-321",
+      "baselineNumber": 321,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-326",
+      "baselineNumber": 326,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-331",
+      "baselineNumber": 331,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-336",
+      "baselineNumber": 336,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-341",
+      "baselineNumber": 341,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-346",
+      "baselineNumber": 346,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-351",
+      "baselineNumber": 351,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-356",
+      "baselineNumber": 356,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-361",
+      "baselineNumber": 361,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-366",
+      "baselineNumber": 366,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-371",
+      "baselineNumber": 371,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-376",
+      "baselineNumber": 376,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-381",
+      "baselineNumber": 381,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-386",
+      "baselineNumber": 386,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-391",
+      "baselineNumber": 391,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-396",
+      "baselineNumber": 396,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-401",
+      "baselineNumber": 401,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-406",
+      "baselineNumber": 406,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-411",
+      "baselineNumber": 411,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-416",
+      "baselineNumber": 416,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-421",
+      "baselineNumber": 421,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-426",
+      "baselineNumber": 426,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-431",
+      "baselineNumber": 431,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-436",
+      "baselineNumber": 436,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-441",
+      "baselineNumber": 441,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-446",
+      "baselineNumber": 446,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-451",
+      "baselineNumber": 451,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-456",
+      "baselineNumber": 456,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-461",
+      "baselineNumber": 461,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-466",
+      "baselineNumber": 466,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-471",
+      "baselineNumber": 471,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-476",
+      "baselineNumber": 476,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-481",
+      "baselineNumber": 481,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-486",
+      "baselineNumber": 486,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-491",
+      "baselineNumber": 491,
+      "action": "preserve_content_in_this_plan"
+    },
+    {
+      "id": "criminalistica-496",
+      "baselineNumber": 496,
+      "action": "preserve_content_in_this_plan"
+    }
+  ],
+  "finalAcceptanceInLot": 7,
+  "limits": [
+    "Não é certificação normativa integral das 192 preservadas.",
+    "As quotas são das 280 substituições, não a distribuição final das 500.",
+    "O diagnóstico de repetição não afirma que todos os comandos de uma família sejam literalmente iguais.",
+    "Nenhum arquivo do site foi alterado por este script."
+  ]
+}

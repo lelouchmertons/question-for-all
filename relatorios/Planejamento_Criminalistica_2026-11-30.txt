@@ -1,0 +1,183 @@
+CRIMINALÍSTICA — PLANEJAMENTO DE CORREÇÕES POR DIAGNÓSTICO
+30/11/2026 | Base: daf4c64 | Proposta; sem alteração do site
+
+DECISÃO
+Sete lotes: seis de cinquenta intervenções e um de oito intervenções, incluindo
+o fechamento da matéria no último. O manifesto Plano_Criminalistica_2026-11-30.json
+define os IDs e números atuais. Ele substitui, para Criminalística, a proposta
+anterior de dez lotes de revisão indistinta das 500 questões.
+
+Escopo: 280 substituições completas + 28 correções localizadas = 308 questões.
+As outras 192 ficam preservadas em conteúdo neste plano. O banco continua com
+500 questões de Criminalística e 5.250 no total. Não adicionar 280 à quantidade.
+
+POR QUE NÃO APENAS DOIS LOTES
+As setenta inversões confirmadas cabem nos dois primeiros lotes. Entretanto,
+a comparação de todas as opções revela um problema distinto e mais abrangente:
+70 famílias de cinco questões têm a mesma resposta técnica e as mesmas quatro
+alternativas erradas, variando apenas os prefixos. São 350 questões envolvidas.
+Preservar uma representante de cada família deixa 4 x 70 = 280 posições para
+substituição. As setenta inversões e a questão 175 já estão nessas 280 posições;
+não são setenta ou setenta e uma substituições adicionais.
+
+As famílias estão em 101–200 e 251–500, em grupos consecutivos de cinco.
+Exemplo: 171–175 repete criar cópia verificável e preservar o original, enquanto
+o comando alterna providência inicial, auditabilidade, comunicação e erro.
+Exemplo: 451–455 repete documentar posição e condição antes de alterar a cena.
+Trocar apenas a ordem das opções ou acrescentar uma frase não cria habilidades
+distintas. Manter cinco versões assim continuaria descumprindo o checklist.
+
+A comparação remove SOMENTE os prefixos:
+'A providência indicada é', 'A orientação técnica consiste em',
+'A conduta a adotar é', 'A interpretação defendida é a de', 'A medida sugerida é'.
+Compara depois todas as opções, sem letras, e o texto da resposta marcada.
+Não remove palavras técnicas, números, negações ou diferenças entre procedimentos.
+Isso comprova identidade das opções, não identidade literal de todos os enunciados.
+O julgamento de redundância considera também os moldes e comandos examinados.
+
+As primeiras 100 e as questões 201–250 têm construção diferente. Parte é básica,
+mas isso não exige reescrita integral: preservam conceitos e casos aproveitáveis.
+Não se exige que toda pergunta seja longa, difícil ou contextualizada artificialmente.
+
+CORREÇÕES LOCALIZADAS: LISTA FECHADA DE 28
+22 comandos/respostas em 51,54,55,57,59,60,64,65,66,67,68,73,74,76,77,79,80,
+85,86,88,89,93. Exemplos:
+- 55 pede o que a equipe deve fazer, mas a correta começa por 'documentada'.
+- 64 pede o nome da área técnica, mas a correta enumera objetos de estudo.
+- 65–67 pedem o ramo da balística, mas as corretas descrevem fenômenos.
+- 79 pergunta o que não se pode concluir, mas a alternativa é um infinitivo
+  que não completa o comando. A negação precisa ser tratada no exercício inteiro.
+- 80 exige uma providência, mas a correta vem como 'fotografada, descrita...'.
+Não basta revisar o começo da frase: conferir as cinco opções e a explicação.
+
+Seis representantes preservadas em conceito, mas com comandos a ajustar:
+141,161,166,181,186,196. Nos cinco casos digitais, o molde genérico pede proteção
+inicial quando a resposta aborda interpretação de metadados, atribuição, cronologia,
+posição ou conclusão. Na 141, alinhar o tipo de resposta pedido ao resultado de
+pesquisa em banco de perfis, sem afirmar autoria ou coincidência definitiva.
+
+As representantes das famílias 101–150 são: 102,107,113,116,121,126,132,136,141,146.
+Nas demais famílias, preserva-se a primeira de cada grupo de cinco. Todas as
+representantes e os IDs das substituições estão discriminados no manifesto.
+
+LOTES DE EXECUÇÃO
+Lote 1 — 50 substituições: primeiras cinquenta inversões confirmadas.
+Lote 2 — 22 substituições + 28 ajustes: vinte inversões restantes, os ajustes
+         localizados e mais duas posições redundantes, incluindo a 175.
+Lote 3 — 50 substituições das famílias repetidas.
+Lote 4 — 50 substituições das famílias repetidas.
+Lote 5 — 50 substituições das famílias repetidas.
+Lote 6 — 50 substituições das famílias repetidas.
+Lote 7 — oito substituições restantes + aceite editorial e integração da matéria.
+
+Todos os setenta erros de polaridade são removidos até o fim do lote 2.
+Cada ID só aparece uma vez no manifesto. A ordem é por urgência de reparo,
+não uma promessa de que cada lote contenha uma única área do edital.
+Não publicar lote incompleto nem marcar correção apenas por editar uma flag.
+
+REDISTRIBUIÇÃO DAS 280 POSIÇÕES SUBSTITUÍDAS
+Fundamentos, histórico e doutrina.............................. 15
+Prova e corpo de delito....................................... 40
+Requisição, modalidades e prazos de perícia.................... 35
+Classificação, isolamento e exame de locais.................... 25
+Cadeia de custódia............................................ 20
+Locais contra pessoa/vida, patrimônio e dignidade sexual....... 60
+  Vinte de cada cenário principal.
+Vestígios de interesse forense e classificações................ 25
+Balística interna, externa e terminal......................... 60
+  Vinte de cada ramo; confronto, vestígios e limites integrados.
+TOTAL....................................................... 280
+
+Esses números são as NOVAS questões dentro das posições substituídas, não a
+distribuição final de todas as 500. A matéria já preserva muitos itens de local,
+documentação, cadeia de custódia, comparação e limitações. Por isso não se destina
+outro grande bloco a repetir genericamente 'documentar, preservar e não extrapolar'.
+
+As vagas são atribuídas a temas no manifesto, na ordem dos números originais,
+para permitir planejamento de cobertura antes da criação. A prioridade de execução
+pode antecipar IDs espalhados por esses temas. No fechamento, agrupar por assunto
+e atualizar apenas a numeração de exibição, mantendo os IDs e o vínculo dos dados.
+Não dar a uma questão nova o histórico de acerto da questão anterior substituída:
+definir versão de conteúdo e tratamento dos resultados antigos na implementação.
+
+COBERTURA DO EDITAL ENVIADO — O QUE SERÁ EXIGIDO
+1. Definição, histórico e doutrina: incluir perguntas que de fato cobrem os
+   fundamentos/histórico, e não menções a 'histórico de arquivos' digitais.
+2. Requisição: autoridade/objeto e limites da demanda; distinção entre delimitar
+   quesitos, realizar exame e decidir matéria jurídica.
+3. Principais perícias do CPP: vincular situações às modalidades relevantes,
+   sem transformar o capítulo em decoração de artigo nem invadir toda Medicina Legal.
+4. Locais: conceito, classificação, isolamento, preservação e busca em problemas
+   concretos; distinguir posição do vestígio, relação com a cena e alteração por socorro.
+5. Cadeia de custódia: etapas, responsáveis e ações; não reduzir tudo a lacração.
+6. Prova: conceito, objeto e finalidades; confissão, testemunho, documento e perícia,
+   incluindo limites de substituição do exame. O núcleo não está satisfatoriamente
+   demonstrado no banco atual por simples menção genérica a 'prova pericial'.
+7. Perícia direta e indireta: fornecer os fatos que permitem distingui-las, evitando
+   misturar exame indireto, prova testemunhal supletiva e ausência de material.
+8. Perícia: definição, requisição, prazos e exceções; laudo e quesitos. As perguntas
+   atuais não fornecem evidência suficiente de cobrança específica dos prazos.
+9. Corpo de delito: separar o conjunto de vestígios do exame que sobre ele incide;
+   não tratar como sinônimo obrigatório de cadáver.
+10. Levantamentos: finalidade nos locais contra pessoa, patrimônio e dignidade sexual;
+    escolher registros, exames e prioridades com base no cenário apresentado.
+11. Vestígios: classificações e significado técnico contextual; distinguir possibilidade
+    de transferência, contaminação, associação e identificação sem universalizar certeza.
+12. Balística: interna, externa e terminal com habilidades distintas. Hoje há pouca
+    cobrança direta dos ramos, inclusive comandos que precisam de correção em 65–67.
+
+Este é o recorte de Criminalística informado pelo usuário, não um novo edital
+genérico de perito. Informática, genética e documentoscopia podem permanecer como
+aplicações de vestígios, mas não ocupar as vagas em detrimento dos núcleos expressos.
+Não afirmar uma incidência estatística de banca que não foi medida: a distribuição
+é uma proposta editorial por amplitude e relevância do conteúdo fornecido.
+
+PADRÃO DE CADA SUBSTITUIÇÃO
+- Objetivo de aprendizagem próprio, com item/desdobramento do edital registrado.
+- Maioria de aplicação, confronto de hipóteses e análise; conceitos fundamentais
+  quando necessários. Nível superior não é medido pelo comprimento do texto.
+- Dados e premissas suficientes na própria questão, independentemente das vizinhas.
+- Uma correta defensável; justificar internamente por que cada distrator não atende
+  ao comando. Não aceitar quatro opções absurdas, ilegais ou gramaticalmente inválidas
+  como única fonte de dificuldade. Explicitação de negação quando ela for substantiva.
+- Distratores que disputem a mesma decisão técnica; evitar pistas de extensão,
+  certeza absoluta e diferença de categoria gramatical. Não impor tamanho idêntico.
+- Explicação com raciocínio e limites pertinentes. Não restaurar bloco visual de
+  distratores nem acrescentar comentário repetido apenas para aumentar o texto.
+- Conferência de fontes primárias normativas/técnicas cabíveis e data de referência;
+  citar norma e artigo somente se sustentarem exatamente a afirmação.
+- Alternativas sem ciclos predeterminados. Não desfazer ordenação numérica útil.
+- Comparação de similaridade contra as 500 finais: rejeitar versões cosméticas
+  da mesma decisão, ainda que mudem personagens, ordem das letras ou frase inicial.
+
+FECHAMENTO NO LOTE 7, SEM UMA NOVA SÉRIE DE REFORMAS
+Verificar 308 decisões/alterações, as 70 inversões eliminadas, a questão 175,
+as 70 famílias reduzidas a representantes com novas habilidades nas demais vagas,
+28 ajustes concluídos e cobertura por IDs. Reexecutar controles sobre as 500:
+estrutura, respostas válidas, opções distintas, independência, duplicações e padrões.
+Conferir progresso local, revisão de erros, filtros, simulado e contagens, incluindo
+versões de conteúdo, numeração e cache. Conferir o banco final que o site carrega.
+
+Não fazer outra resolução integral das 500 ao final: a conferência de cada lote
+ocorre durante sua execução. A revisão final integra registros e verifica regressões.
+Se houver novo erro concreto em item preservado, registrar ID e evidência; corrigi-lo
+como pendência explícita, sem anunciar outra reforma genérica de toda a matéria.
+
+LIMITES DO DIAGNÓSTICO
+Esta rodada comparou as 500 questões estruturalmente e todas as opções para
+identificar as famílias; houve leitura dirigida de comandos, representantes,
+primeiros blocos e padrões de construção. Não equivale à nova validação científica
+e normativa individual de cada uma das 192 preservadas. A proposta reduz o trabalho
+de intervenção por evidência, não certifica erro zero nas que não forem reescritas.
+As 280 substituições são uma decisão editorial para retirar quatro variantes por
+família, não uma alegação de que todas as 280 tenham gabarito errado.
+
+FONTES E REPRODUÇÃO
+Edital de Criminalística: transcrição das imagens fornecidas pelo usuário nesta conversa.
+CPP — texto compilado, especialmente arts. 158–184 e cadeia de custódia:
+https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm
+Fonte consultada para confirmar a pertinência dos núcleos legais do planejamento;
+conferir vigência e eventuais interpretações aplicáveis ao executar os itens.
+Banco examinado: dist/assets/questions.js (hash no manifesto).
+Reprodução do inventário: node scripts/plan-criminalistica-remediation.mjs
+Manifesto: relatorios/Plano_Criminalistica_2026-11-30.json

@@ -1,0 +1,125 @@
+PROPOSTA DE FECHAMENTO GERAL — QUESTION FOR ALL
+30/11/2026 | Base: daf4c64 | Proposta; nenhuma questão alterada nesta etapa
+
+OBJETIVO E CONTA REAL
+Fechar as pendências conhecidas e verificar integralmente as outras nove matérias
+uma vez, corrigindo os exercícios que falharem. Matemática permanece encerrada,
+com verificação de regressão técnica, sem nova reforma editorial integral.
+
+4.250 questões / 50 por lote = 85 lotes editoriais.
+Mais dois lotes técnicos de encerramento = 87 entregas propostas.
+O planejamento e o manifesto de IDs já são entregues aqui; não são um lote extra.
+Não são 85 lotes de reescrita: os exercícios aprovados serão preservados.
+
+Não existe evidência para prometer que apenas vinte, trinta ou cinquenta lotes
+de correção parcial certificarão o restante que não foi resolvido individualmente.
+Esta proposta escolhe uma única passagem integral, com intervenções necessárias,
+em vez de sucessivas auditorias por amostragem seguidas de novas reformas gerais.
+
+LOTES
+01–10 | Criminalística             | 500 questões | 10 lotes
+11–16 | Inglês                     | 300 questões |  6 lotes
+17–23 | Medicina Legal             | 350 questões |  7 lotes
+24–29 | Direito Processual Penal   | 300 questões |  6 lotes
+30–34 | Direito Constitucional     | 250 questões |  5 lotes
+35–40 | Direito Administrativo     | 300 questões |  6 lotes
+41–45 | Direito Penal              | 250 questões |  5 lotes
+46–65 | Língua Portuguesa        | 1.000 questões | 20 lotes
+66–85 | Farmácia                 | 1.000 questões | 20 lotes
+86    | Integração técnica do banco e fluxos do site
+87    | Aceite final, publicação e conferência da versão disponibilizada
+
+O arquivo Plano_Fechamento_Geral_2026-11-30.json define os 50 IDs de cada lote.
+Contém 4.250 IDs diferentes, sem sobreposição, com o número atual de exibição
+para referência. A ordem de trabalho não altera a ordem das questões no site.
+
+PRIORIDADE DENTRO DOS LOTES
+Criminalística: lote 1 reúne as primeiras 50 inversões confirmadas. O lote 2
+começa com as vinte restantes e a questão 175, completando cinquenta com itens
+ainda não verificados nesta passagem. Os oito seguintes cobrem o restante.
+Inglês: lote 11 cobre 201–250, incluindo as quatro ambiguidades confirmadas.
+Processual, Constitucional, Português e Farmácia: os casos já inventariados entram
+no primeiro lote da respectiva matéria. Os demais IDs preenchem os lotes uma vez.
+Essa seleção prioritária explica intervalos não contínuos no manifesto.
+
+O QUE CADA LOTE DE 50 DEVE ENTREGAR
+1. Ler e resolver os cinquenta exercícios finais carregados pelo site, não apenas
+   os módulos de origem. Determinar por que a correta é defensável e por que cada
+   distrator é incorreto no contexto. Delimitar variantes, exceções e premissas.
+2. Classificar cada ID: manter, corrigir ou substituir; registrar motivo concreto.
+   Questão simples não é eliminada só por ser curta. Contexto longo não basta
+   para justificar nível superior. Avaliar a operação intelectual exigida.
+3. Quando houver falha, revisar o conjunto enunciado/opções/gabarito/explicação.
+   Não trocar comandos positivos por negativos mantendo opções incompatíveis.
+   Não acrescentar cenários decorativos para disfarçar definições elementares.
+4. Garantir independência: texto, dados e premissas necessários no próprio item.
+   Evitar dependência de questão anterior e sequências de variações cosméticas.
+5. Produzir distratores plausíveis, coerentes com o tipo de resposta e baseados
+   em erros reais do conteúdo; eliminar pistas gramaticais e absolutismos usados
+   apenas para facilitar exclusão. Não impor igual número de caracteres às opções.
+6. Oferecer explicação suficiente da solução, sem repetir apenas o gabarito.
+   Preservar o formato solicitado: explicação da correta, alternativa e assunto;
+   não reintroduzir o bloco visual de revisão dos distratores.
+7. Conferir fontes primárias aplicáveis, vigência e interpretação quando necessárias.
+   Em Direito/Farmácia, registrar norma, artigo e data de referência. Em Inglês,
+   explicitar variante apenas quando isso for relevante para a resposta única.
+8. Atualizar mapa por habilidade do edital com os IDs que efetivamente a exigem.
+   Redistribuir itens redundantes para lacunas sem aumentar a quantidade total.
+9. Conferir duplicações contra o banco completo, integridade e ordem de opções.
+   Não trocar letras sem atualizar o vínculo da resposta correta. Não aceitar
+   ciclos fixos de cinco gabaritos nem quotas de letras como prova de qualidade.
+10. Conferir novamente apenas os itens modificados e suas dependências. Registrar
+    cinquenta decisões e o resultado dos testes; não marcar um lote concluído com
+    pendência substantiva nesses cinquenta itens.
+
+O lote de encerramento de cada matéria inclui o aceite do conjunto: cobertura,
+proporção, duplicações, gabaritos, referências e status de todos os seus IDs.
+Isso é parte dos 85 lotes, não nova série de lotes. A inspeção global automatizada
+acompanha cada alteração, mas não equivale a reler todo o banco em cada rodada.
+
+TRATAMENTO DAS QUESTÕES JÁ SINALIZADAS
+As 70 inversões de Criminalística são erros confirmados. As quatro ambiguidades
+de Inglês também exigem correção. Os demais registros dirigidos têm categorias
+próprias no inventário (escopo, condição omitida, complemento jurídico, redundância).
+Indicadores de extensão da correta ou explicação curta são somente triagem:
+não determinam automaticamente reescrita de 310 questões médicas ou de 269
+farmacêuticas. O julgamento será registrado no lote do ID, sem nova lista paralela.
+
+CONTROLE DE ESCOPO E CONCLUSÃO
+- Um comando de prosseguir corresponde a um lote completo do manifesto.
+- Quantidade de questões revistas e quantidade de questões alteradas serão
+  informadas separadamente. Não contar uma reordenação como reescrita editorial.
+- Preservar IDs sempre que possível, histórico local e agrupamento por assunto.
+  Se uma substituição mudar o conteúdo avaliado, definir tratamento do progresso
+  antigo para não atribuir um acerto anterior a um exercício materialmente novo.
+- Corrigir problemas encontrados dentro do lote; não encerrá-lo para transferir
+  trabalho obrigatório para uma suposta reforma futura.
+- Se for encontrado erro concreto em lote encerrado, registrar ID, evidência e
+  reparo. Isso não autoriza reabrir toda a matéria por preferência de estilo.
+- Não prometer quantidade fixa de reescritas: o fixo são os IDs examinados e os
+  85 lotes de revisão. Novas matérias e ampliação de banco ficam fora deste plano.
+- Não há garantia de erro zero. A conclusão exige pendências impeditivas resolvidas,
+  registro dos limites e evidência das verificações, não a palavra 'impecável'.
+
+LOTE 86 — INTEGRAÇÃO
+Conferir contagens derivadas do banco (5.250 totais), filtros e assuntos, seleção
+do simulado, distribuição por assunto, navegação e teclado, confirmação sem
+gabarito prematuro, conclusão, estatísticas e histórico. Verificar armazenamento
+local, compatibilidade dos dados anteriores e alterações de conteúdo. Conferir
+renderização, legibilidade e regressão de desempenho; evitar redesenho não pedido.
+Verificar que build/service worker não misturem versões do banco e da interface.
+Incluir Matemática nos testes técnicos de regressão, sem reforma do conteúdo.
+
+LOTE 87 — ACEITE E VERSÃO DISPONIBILIZADA
+Conferir registro de 4.250 decisões, cobertura do edital, pendências zeradas ou
+limitações expressas, testes e resolução das falhas do lote 86. Comparar artefatos
+locais e publicados após a atualização autorizada. Entregar relatório de fechamento
+com versão, data, contagens e testes. Não fazer outra auditoria editorial integral.
+
+CRITÉRIO DE SITE PRONTO DENTRO DO ESCOPO
+Todas as questões da passagem recebem decisão; os erros confirmados foram
+corrigidos; cada habilidade do edital tem evidência de cobrança; a dificuldade
+editorial é compatível com preparação superior, com variação legítima; não há
+ciclos artificiais nem ambiguidades conhecidas; funcionalidades verificadas e
+versão publicada correspondente. Alterações normativas posteriores são manutenção
+datada e pontual, não motivo para repetir esta reforma geral.

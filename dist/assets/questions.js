@@ -17,6 +17,7 @@ import {matematica851a900} from './matematica-851-900.js?v=3';
 import {matematica901a950} from './matematica-901-950.js?v=3';
 import {matematica951a1000} from './matematica-951-1000.js?v=2';
 import {orderMathAlternatives} from './matematica-ordem-alternativas.js?v=1';
+import {criminalisticaReformaLote1} from './criminalistica-reforma-lote1.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23751,6 +23752,25 @@ questionBank.review.matematicaAuditoria20261130Lote4={
   date:'2026-11-30',status:'auditoria de aceitacao com correcoes pontuais de fechamento',
   replacements:[714,741,901],explanationNumbers:[849],numbersReviewed:1000
 };
+// Apply explicit complete records after legacy reforms, so old command-only
+// templates cannot overwrite the reviewed question/answer combination.
+const criminalisticaReformaLote1PorId=new Map(criminalisticaReformaLote1.map(q=>[q.id,q]));
+const criminalisticaReformaLote1Area = number => {
+  if(number<=119)return 'Fundamentos, histórico e doutrina';
+  if(number<=169)return 'Prova e corpo de delito';
+  if(number<=259)return 'Requisição, modalidades e prazos de perícia';
+  if(number<=294)return 'Classificação, isolamento e exame de locais';
+  if(number<=319)return 'Cadeia de custódia';
+  if(number<=344)return 'Locais contra a pessoa e a vida';
+  if(number<=369)return 'Locais contra o patrimônio';
+  if(number<=394)return 'Locais contra a dignidade sexual';
+  return 'Vestígios de interesse forense e classificações';
+};
+questionBank.questions=questionBank.questions.map(q=>{
+  const replacement=criminalisticaReformaLote1PorId.get(q.id);
+  return replacement?{...replacement,area:criminalisticaReformaLote1Area(replacement.number)}:q;
+});
+questionBank.review.criminalisticaReforma20261130Lote1={date:'2026-11-30',replacedIds:[...criminalisticaReformaLote1PorId.keys()],contentVersion:'criminalistica-reforma-20261130-l1'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

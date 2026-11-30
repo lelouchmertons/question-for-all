@@ -1,4 +1,5 @@
-import { questionBank } from "./questions.js?v=257";
+import { questionBank } from "./questions.js?v=258";
+import { progressKey, progressRecord } from "./progress-identity.js?v=1";
 
 const STORAGE_KEY = "caderno330-progress-v1";
 const FOCUS_KEY = "caderno330-focus-mode";
@@ -58,7 +59,7 @@ function renderTopicOptions() {
 function filteredQuestions() {
   const subjectId = els["subject-filter"].value, topic = els["topic-filter"].value, order = els["order-filter"].value;
   let questions = questionBank.questions.filter(question => (subjectId === "all" || question.subjectId === subjectId) && (topic === "all" || question.area === topic));
-  if (order === "wrong") questions = questions.filter(question => progress[question.id]?.status === "wrong");
+  if (order === "wrong") questions = questions.filter(question => progressRecord(progress, question)?.status === "wrong");
   return order === "random" ? shuffled(questions) : questions;
 }
 function showStudy() { document.querySelector(".landing").hidden = true; document.querySelector(".dashboard").hidden = true; els.simulador.hidden = true; els.estudo.hidden = false; }
@@ -121,7 +122,7 @@ function buildSimulation() {
 
 function renderQuestionStrip() {
   els["question-strip"].innerHTML = session.map((question, index) => {
-    const status = studyMode === "simulation" ? (simulation.pending[question.id] ? "pending" : simulation.answers[question.id] ? "sim-answered" : "unanswered") : studyMode === "review" ? (simulation.answers[question.id] === question.answer ? "correct" : "wrong") : (progress[question.id]?.status || "unanswered");
+    const status = studyMode === "simulation" ? (simulation.pending[question.id] ? "pending" : simulation.answers[question.id] ? "sim-answered" : "unanswered") : studyMode === "review" ? (simulation.answers[question.id] === question.answer ? "correct" : "wrong") : (progressRecord(progress, question)?.status || "unanswered");
     return `<button class="${status}${index === cursor ? " current" : ""}" type="button" data-index="${index}" aria-label="Ir para a questão ${index + 1}">${index + 1}</button>`;
   }).join("");
 }
@@ -174,7 +175,7 @@ function renderReviewQuestion() {
 function renderQuestion() { if (studyMode === "simulation") renderSimulationQuestion(); else if (studyMode === "review") renderReviewQuestion(); else renderPracticeQuestion(); }
 function confirmPractice() {
   if (!selectedAnswer || revealed) return; const question = session[cursor], correct = selectedAnswer === question.answer; revealed = true;
-  progress[question.id] = { status: correct ? "correct" : "wrong", selected: selectedAnswer, answeredAt: new Date().toISOString() }; saveProgress();
+  progress[progressKey(question)] = { status: correct ? "correct" : "wrong", selected: selectedAnswer, answeredAt: new Date().toISOString() }; saveProgress();
   els.alternatives.querySelectorAll(".alternative").forEach(label => { const input = label.querySelector("input"); input.disabled = true; label.classList.add("locked"); if (input.value === question.answer) label.classList.add("correct-answer"); if (input.value === selectedAnswer && !correct) label.classList.add("wrong-answer"); });
   els["confirm-answer"].hidden = true; els["answer-hint"].textContent = "Resposta registrada neste aparelho."; showFeedback(question, selectedAnswer, correct); renderQuestionStrip();
 }
@@ -216,7 +217,7 @@ function renderSimulationHistory() {
 }
 function reviewSimulationErrors() { const errors = simulation.questions.filter(question => simulation.answers[question.id] !== question.answer); if (!errors.length) return; session = errors; cursor = 0; studyMode = "review"; showStudy(); renderQuestion(); }
 function renderProgress() {
-  const id = els["progress-subject-filter"].value || "all", available = questionBank.questions.filter(question => id === "all" || question.subjectId === id), availableIds = new Set(available.map(question => question.id));
+  const id = els["progress-subject-filter"].value || "all", available = questionBank.questions.filter(question => id === "all" || question.subjectId === id), availableIds = new Set(available.map(progressKey));
   const records = Object.entries(progress).filter(([id]) => availableIds.has(id)).map(([, record]) => record), correct = records.filter(record => record.status === "correct").length, wrong = records.filter(record => record.status === "wrong").length, answered = correct + wrong;
   els["answered-count"].textContent = answered; els["correct-count"].textContent = correct; els["wrong-count"].textContent = wrong; els["accuracy-rate"].textContent = `${answered ? Math.round(correct / answered * 100) : 0}% de aproveitamento`; els["progress-fill"].style.width = `${available.length ? answered / available.length * 100 : 0}%`; els["answered-total"].textContent = `de ${available.length} questões`;
 }

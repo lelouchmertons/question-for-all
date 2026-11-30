@@ -1,0 +1,1456 @@
+{
+  "date": "2026-11-30",
+  "lot": 1,
+  "status": "passed",
+  "total": 5250,
+  "criminalistica": 500,
+  "replaced": 50,
+  "otherQuestionsUnchanged": 5200,
+  "historicalPolarityErrorsRemoved": 50,
+  "knownRemainingPolarityErrors": [
+    404,
+    409,
+    414,
+    419,
+    424,
+    429,
+    434,
+    439,
+    444,
+    449,
+    454,
+    459,
+    464,
+    469,
+    474,
+    479,
+    484,
+    489,
+    494,
+    499
+  ],
+  "correctLetterCounts": {
+    "A": 12,
+    "B": 7,
+    "C": 10,
+    "D": 8,
+    "E": 13
+  },
+  "periodicMatch": 0.24444444444444444,
+  "longCorrect": [],
+  "offlineModuleImports": 22,
+  "progressVersioning": "legacy retained; revised starts unanswered; other subjects unchanged",
+  "sources": {
+    "CPP": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "POP": "https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/analise-e-pesquisa/pop/pops-pericia-criminal-2024-local-de-crime-vol-6-pdf.pdf/@@download/file",
+    "HIST": "https://www.ojp.gov/pdffiles1/Digitization/116594NCJRS.pdf",
+    "CSI": "https://www.nist.gov/system/files/documents/forensics/Crime-Scene-Investigation.pdf"
+  },
+  "editorialDecisions": [
+    {
+      "id": "criminalistica-104",
+      "number": 104,
+      "action": "replaced",
+      "objective": "Princípio da troca e transferência secundária",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "E",
+      "correctText": "A fibra pode ter chegado à cadeira por uma transferência intermediária, a ser confrontada com os demais dados.",
+      "distractorReview": [
+        {
+          "text": "A compatibilidade permite situar o usuário do casaco na sala, embora não esclareça sua participação no fato.",
+          "reason": "Confunde associação de material com presença da pessoa."
+        },
+        {
+          "text": "A localização na cadeira favorece o contato direto, pois a passagem pela bolsa descaracterizaria a fibra.",
+          "reason": "Não há perda necessária das características por transferência."
+        },
+        {
+          "text": "A bolsa constitui a fonte primária da fibra, porque foi o último objeto identificado antes da deposição.",
+          "reason": "Último intermediário não se torna a origem primária do material."
+        },
+        {
+          "text": "O exame deve comparar apenas o casaco e a cadeira, deixando a bolsa para avaliar depois de concluir a associação.",
+          "reason": "Excluir o intermediário prejudica o teste da hipótese apresentada."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-109",
+      "number": 109,
+      "action": "replaced",
+      "objective": "Histórico: sistematização de Hans Gross",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "E",
+      "correctText": "Articular observação da cena, conhecimentos especializados e reconstrução dos fatos a partir de elementos materiais.",
+      "distractorReview": [
+        {
+          "text": "Concentrar a investigação na identificação antropométrica, usando medidas corporais como seu eixo explicativo.",
+          "reason": "Desloca a contribuição para o sistema de identificação antropométrica."
+        },
+        {
+          "text": "Organizar a avaliação científica em torno da classificação de impressões digitais e de suas fórmulas de arquivo.",
+          "reason": "Reduz a sistematização ampla a um sistema específico de identificação."
+        },
+        {
+          "text": "Estruturar a reconstrução com base no relato mais consistente, usando os vestígios para ilustrar essa narrativa.",
+          "reason": "Inverte a função crítica e independente dos elementos materiais."
+        },
+        {
+          "text": "Separar a inspeção da cena da investigação, reservando à ciência a confirmação laboratorial de objetos selecionados.",
+          "reason": "Fragmenta a integração metodológica que caracteriza a contribuição."
+        }
+      ],
+      "reference": "HIST"
+    },
+    {
+      "id": "criminalistica-114",
+      "number": 114,
+      "action": "replaced",
+      "objective": "Método científico: previsão discriminante",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "B",
+      "correctText": "Identificar características esperadas em cada mecanismo e verificar quais delas estão presentes ou ausentes no suporte.",
+      "distractorReview": [
+        {
+          "text": "Repetir a descrição cromática com outro examinador, adotando a hipótese que receber maior concordância.",
+          "reason": "Concordância sobre cor não discrimina os mecanismos."
+        },
+        {
+          "text": "Selecionar a hipótese mais frequente em casos anteriores e aprofundar os exames que confirmem seu padrão.",
+          "reason": "Frequência prévia não dispensa confronto e favorece confirmação seletiva."
+        },
+        {
+          "text": "Confrontar o relato inicial com as fotografias e considerar a coerência narrativa como critério principal de escolha.",
+          "reason": "Uma narrativa coerente pode ser compatível com ambas as hipóteses."
+        },
+        {
+          "text": "Examinar a composição da mancha e encerrar a disputa se as duas hipóteses envolverem a mesma substância.",
+          "reason": "Identidade da substância não resolve o modo de deposição."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-119",
+      "number": 119,
+      "action": "replaced",
+      "objective": "Níveis de inferência: fonte e atividade",
+      "area": "Fundamentos, histórico e doutrina",
+      "answer": "E",
+      "correctText": "A atividade e o contexto de deposição, que não ficam resolvidos apenas pela associação da fonte.",
+      "distractorReview": [
+        {
+          "text": "A identidade da fonte, porque o questionamento do momento torna inconclusivo o resultado de comparação.",
+          "reason": "A objeção não invalida por si a associação de fonte."
+        },
+        {
+          "text": "A validade do método, pois a data do contato deveria ser obtida pelo mesmo procedimento que identifica a pessoa.",
+          "reason": "Identificação de fonte e datação são problemas distintos."
+        },
+        {
+          "text": "A autenticidade do padrão, já que a coincidência só pode ser interpretada após esclarecer quando ocorreu o fato.",
+          "reason": "Não foi apresentada falha de autenticidade do padrão."
+        },
+        {
+          "text": "A sensibilidade analítica, pois maior capacidade de detecção permite escolher entre contato anterior e contemporâneo.",
+          "reason": "Detectar menor quantidade não determina a atividade responsável."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-124",
+      "number": 124,
+      "action": "replaced",
+      "objective": "Valoração de indícios e explicação alternativa",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "Como elemento potencialmente contrário à hipótese, exigindo rever suas premissas e confrontá-la com alternativas.",
+      "distractorReview": [
+        {
+          "text": "Como resultado secundário, pois três observações concordantes têm maior peso que uma observação divergente.",
+          "reason": "Não se decide por contagem de observações sem avaliar seu significado."
+        },
+        {
+          "text": "Como exceção a ser descrita depois da conclusão, mantendo a hipótese mais apoiada pelos vestígios materiais.",
+          "reason": "A conclusão deve incorporar a divergência antes de ser formulada."
+        },
+        {
+          "text": "Como indicação de defeito do registro, a ser presumido enquanto não surgir um segundo dado contrário.",
+          "reason": "Origem e integridade verificadas não autorizam presumir defeito para proteger a hipótese."
+        },
+        {
+          "text": "Como motivo para concluir ingresso por outra via, mesmo sem examinar se a cronologia do registro coincide com o evento.",
+          "reason": "A contradição exige revisão, não demonstra automaticamente uma alternativa."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-129",
+      "number": 129,
+      "action": "replaced",
+      "objective": "Corpo de delito em infração patrimonial",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "O suporte material deixado pela infração, sobre o qual pode incidir o exame técnico.",
+      "distractorReview": [
+        {
+          "text": "O exame indireto, porque a constatação do dano utiliza mais de um vestígio relacionado ao fato.",
+          "reason": "Pluralidade de vestígios não torna o exame indireto."
+        },
+        {
+          "text": "O laudo pericial preliminar, já que a documentação antecede a comparação em laboratório.",
+          "reason": "Objetos e marcas não se confundem com o documento técnico."
+        },
+        {
+          "text": "Os quesitos materiais, cuja existência depende de terem sido individualizados pela autoridade requisitante.",
+          "reason": "Quesitos são perguntas, não os elementos materiais."
+        },
+        {
+          "text": "A prova testemunhal objetiva, pois os vestígios reproduzem a informação que uma testemunha poderia fornecer.",
+          "reason": "Materialidade e relato testemunhal são meios distintos."
+        }
+      ],
+      "reference": "CPP: art. 158"
+    },
+    {
+      "id": "criminalistica-134",
+      "number": 134,
+      "action": "replaced",
+      "objective": "Confissão e indispensabilidade do exame",
+      "area": "Prova e corpo de delito",
+      "answer": "A",
+      "correctText": "Não atende à regra aplicável: a confissão não supre o exame de corpo de delito quando a infração deixa vestígios.",
+      "distractorReview": [
+        {
+          "text": "É admissível se a confissão for detalhada, reservando-se o exame para os pontos em que houver divergência.",
+          "reason": "Detalhamento da confissão não afasta a regra do art. 158."
+        },
+        {
+          "text": "É admissível se houver fotografias do equipamento, independentemente de avaliação técnica dessas imagens.",
+          "reason": "Fotografias não dispensam automaticamente o exame exigido."
+        },
+        {
+          "text": "Depende da concordância da defesa, pois o exame passa a ser facultativo quando a materialidade é incontroversa.",
+          "reason": "Não há essa dispensa legal por acordo no caso apresentado."
+        },
+        {
+          "text": "Exige converter a confissão em exame indireto por meio de sua transcrição e assinatura pelo perito.",
+          "reason": "Transcrição de confissão não se transforma em exame pericial."
+        }
+      ],
+      "reference": "CPP: art. 158"
+    },
+    {
+      "id": "criminalistica-139",
+      "number": 139,
+      "action": "replaced",
+      "objective": "Desaparecimento dos vestígios e prova testemunhal",
+      "area": "Prova e corpo de delito",
+      "answer": "E",
+      "correctText": "Que a prova testemunhal supra a falta do exame de corpo de delito, diante do desaparecimento dos vestígios.",
+      "distractorReview": [
+        {
+          "text": "Que os depoimentos sejam apresentados como laudo indireto, desde que duas testemunhas confirmem o dano.",
+          "reason": "Testemunho supletivo não se torna laudo e não existe essa exigência de duas testemunhas no art. 167."
+        },
+        {
+          "text": "Que o perito certifique o dano pela descrição da autoridade, tratando-a como padrão material de comparação.",
+          "reason": "Descrição não é padrão material e não autoriza certificação técnica sem suporte."
+        },
+        {
+          "text": "Que a confissão substitua o exame com preferência sobre as testemunhas que presenciaram o evento.",
+          "reason": "A regra não estabelece essa substituição pela confissão."
+        },
+        {
+          "text": "Que a ausência de exame impeça demonstrar a materialidade, ainda que as testemunhas tenham visto os vestígios.",
+          "reason": "Ignora a possibilidade expressa no art. 167."
+        }
+      ],
+      "reference": "CPP: arts. 158 e 167"
+    },
+    {
+      "id": "criminalistica-144",
+      "number": 144,
+      "action": "replaced",
+      "objective": "Apreciação do laudo e fundamentação judicial",
+      "area": "Prova e corpo de delito",
+      "answer": "B",
+      "correctText": "É possível, pois o juiz pode aceitar ou rejeitar o laudo, total ou parcialmente, mediante apreciação fundamentada.",
+      "distractorReview": [
+        {
+          "text": "Exige um terceiro laudo que confirme a parte acolhida, pois divergência entre peritos impede valoração judicial direta.",
+          "reason": "Não há exigência geral de terceiro laudo para aplicar o art. 182."
+        },
+        {
+          "text": "É possível apenas se a conclusão escolhida favorecer o acusado, porque o laudo possui força vinculante na acusação.",
+          "reason": "Não existe essa vinculação assimétrica."
+        },
+        {
+          "text": "Depende de concordância dos peritos, pois a apreciação judicial alcança o resultado, mas não seus fundamentos.",
+          "reason": "O juiz não depende de anuência pericial para valorar a prova."
+        },
+        {
+          "text": "Exige acolher um dos laudos integralmente, preservando a unidade metodológica do documento técnico.",
+          "reason": "O dispositivo admite aceitação ou rejeição parcial."
+        }
+      ],
+      "reference": "CPP: art. 182; dever constitucional de fundamentação"
+    },
+    {
+      "id": "criminalistica-149",
+      "number": 149,
+      "action": "replaced",
+      "objective": "Documento como fonte de exame pericial",
+      "area": "Prova e corpo de delito",
+      "answer": "D",
+      "correctText": "A gravação fornece o registro documental; o laudo acrescenta avaliação especializada sobre características técnicas desse registro.",
+      "distractorReview": [
+        {
+          "text": "A gravação passa a constituir prova pericial desde a juntada, e o laudo apenas formaliza sua classificação.",
+          "reason": "A juntada do registro não equivale a exame especializado."
+        },
+        {
+          "text": "O laudo substitui a gravação como fonte de informação, tornando desnecessária sua preservação para conferência.",
+          "reason": "A fonte deve ser preservada; laudo não a substitui fisicamente."
+        },
+        {
+          "text": "A gravação é testemunhal por registrar falas, enquanto o laudo é documental por apresentar conclusão escrita.",
+          "reason": "Confunde conteúdo de fala com depoimento e suporte escrito com natureza do exame."
+        },
+        {
+          "text": "A gravação e o laudo são perícias indiretas, porque ambos representam uma conversa que já terminou.",
+          "reason": "A distância temporal do fato não basta para qualificar ambos como perícia."
+        }
+      ],
+      "reference": "CPP: arts. 159 e 160; CSI"
+    },
+    {
+      "id": "criminalistica-154",
+      "number": 154,
+      "action": "replaced",
+      "objective": "Objeto da prova e utilidade de quesito",
+      "area": "Prova e corpo de delito",
+      "answer": "E",
+      "correctText": "As características observadas permitem distinguir falha preexistente de dano produzido pela intervenção descrita?",
+      "distractorReview": [
+        {
+          "text": "A conduta atribuída ao investigado é juridicamente suficiente para reconhecer sua responsabilidade penal?",
+          "reason": "Pede decisão jurídica e não o esclarecimento técnico delimitado."
+        },
+        {
+          "text": "A versão do investigado deve ser considerada verdadeira diante das explicações apresentadas à autoridade?",
+          "reason": "Pede juízo global de credibilidade, sem objeto técnico específico."
+        },
+        {
+          "text": "O equipamento possui valor comercial compatível com o declarado no inventário patrimonial da empresa?",
+          "reason": "Avaliação de valor não resolve a anterioridade da falha discutida."
+        },
+        {
+          "text": "A investigação reuniu elementos suficientes para encerrar a apuração e oferecer acusação formal?",
+          "reason": "Trata de decisão persecutória, não da análise técnica da máquina."
+        }
+      ],
+      "reference": "CPP: arts. 160 e 176"
+    },
+    {
+      "id": "criminalistica-159",
+      "number": 159,
+      "action": "replaced",
+      "objective": "Observação testemunhal e conclusão especializada",
+      "area": "Prova e corpo de delito",
+      "answer": "E",
+      "correctText": "Na origem da afirmação: percepção pessoal do evento em um caso e inferência especializada sobre vestígios no outro.",
+      "distractorReview": [
+        {
+          "text": "Na certeza do conteúdo: a percepção direta é conclusiva, enquanto a inferência técnica permanece mera suspeita.",
+          "reason": "Nenhum dos meios tem certeza automática nessa comparação."
+        },
+        {
+          "text": "No momento da produção: informação anterior ao inquérito é testemunhal, e informação posterior é pericial.",
+          "reason": "O momento não define a natureza do meio."
+        },
+        {
+          "text": "No suporte de apresentação: relato oral é testemunhal, e qualquer conclusão escrita constitui perícia.",
+          "reason": "Forma oral ou escrita não basta para qualificar a prova."
+        },
+        {
+          "text": "Na relação com o evento: quem examina a peça torna-se testemunha do defeito, dispensando conhecimentos técnicos.",
+          "reason": "Observar a peça em exame não elimina a natureza especializada da inferência."
+        }
+      ],
+      "reference": "CPP: arts. 159 e 160; POP"
+    },
+    {
+      "id": "criminalistica-164",
+      "number": 164,
+      "action": "replaced",
+      "objective": "Exame indireto e limites dos registros",
+      "area": "Prova e corpo de delito",
+      "answer": "C",
+      "correctText": "Analisar os registros e materiais disponíveis, explicitando quais conclusões sobre a estrutura original eles sustentam e quais permanecem limitadas.",
+      "distractorReview": [
+        {
+          "text": "Reconstituir o exame como se a estrutura permanecesse disponível, pois as medições assinadas equivalem à inspeção integral.",
+          "reason": "Documentação não repõe automaticamente todas as condições do exame direto."
+        },
+        {
+          "text": "Desconsiderar as amostras porque a remoção da estrutura converte todos os dados remanescentes em testemunho.",
+          "reason": "A remoção não altera dessa forma a natureza de amostras e documentos."
+        },
+        {
+          "text": "Restringir o trabalho à autenticidade das fotografias, pois a análise técnica dos danos depende da estrutura intacta.",
+          "reason": "Os registros e amostras podem sustentar outras avaliações delimitadas."
+        },
+        {
+          "text": "Adotar as conclusões de quem realizou as medições, já que a assinatura dispensa nova avaliação de suas premissas.",
+          "reason": "Autoria documentada não dispensa exame crítico."
+        }
+      ],
+      "reference": "CPP: arts. 158 e 167; POP"
+    },
+    {
+      "id": "criminalistica-169",
+      "number": 169,
+      "action": "replaced",
+      "objective": "Elementos informativos e prova não repetível",
+      "area": "Prova e corpo de delito",
+      "answer": "C",
+      "correctText": "Permite considerar a prova na exceção legal, sem dispensar o exame crítico de sua origem, método e possibilidade de contestação.",
+      "distractorReview": [
+        {
+          "text": "Torna o laudo suficiente para a decisão, pois a exceção legal elimina a necessidade de examinar outras provas.",
+          "reason": "A exceção não impõe suficiência automática nem dispensa valoração."
+        },
+        {
+          "text": "Impede a utilização do resultado, pois a defesa não participou da análise antes da degradação do vestígio.",
+          "reason": "A falta de participação inicial não estabelece proibição geral de prova não repetível."
+        },
+        {
+          "text": "Converte o resultado em prova antecipada, independentemente de ter ocorrido produção judicial específica.",
+          "reason": "Não repetibilidade e produção antecipada são categorias distintas."
+        },
+        {
+          "text": "Faz depender a utilização do laudo da concordância defensiva com o método e com a identidade do material.",
+          "reason": "Contestação não equivale a poder de veto sobre a prova."
+        }
+      ],
+      "reference": "CPP: art. 155"
+    },
+    {
+      "id": "criminalistica-174",
+      "number": 174,
+      "action": "replaced",
+      "objective": "Prazo do laudo e prorrogação excepcional",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "E",
+      "correctText": "Prazo máximo ordinário de dez dias, com possibilidade de prorrogação excepcional a requerimento dos peritos.",
+      "distractorReview": [
+        {
+          "text": "Prazo ordinário de dez dias, prorrogável automaticamente por igual período quando houver exame laboratorial.",
+          "reason": "O dispositivo não prevê essa prorrogação automática."
+        },
+        {
+          "text": "Prazo ordinário de trinta dias, prorrogável por requerimento da autoridade responsável pela investigação.",
+          "reason": "Troca o prazo e o requerimento previstos no art. 160."
+        },
+        {
+          "text": "Prazo ordinário de cinco dias, prorrogável se a defesa concordar com o cronograma apresentado pelos peritos.",
+          "reason": "Não corresponde ao prazo nem à condição legal."
+        },
+        {
+          "text": "Prazo ordinário de dez dias, cuja extensão exige a substituição dos peritos por equipe que conclua o trabalho.",
+          "reason": "Substituição da equipe não é a solução necessária estabelecida na regra."
+        }
+      ],
+      "reference": "CPP: art. 160, parágrafo único"
+    },
+    {
+      "id": "criminalistica-179",
+      "number": 179,
+      "action": "replaced",
+      "objective": "Perito oficial e perícia complexa",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "E",
+      "correctText": "Designar mais de um perito oficial para a perícia complexa que abranja diferentes áreas de conhecimento.",
+      "distractorReview": [
+        {
+          "text": "Designar duas pessoas idôneas não oficiais, pois a pluralidade de áreas afasta a atuação dos peritos oficiais.",
+          "reason": "A complexidade não afasta a preferência legal por perito oficial."
+        },
+        {
+          "text": "Limitar o exame a um perito oficial, porque a atuação de vários especialistas só é admitida na perícia não oficial.",
+          "reason": "O §7º admite pluralidade de oficiais em perícia complexa."
+        },
+        {
+          "text": "Designar um oficial e um assistente da parte como coautores obrigatórios do laudo, para cobrir a segunda área.",
+          "reason": "Assistente técnico não se torna coautor oficial obrigatório."
+        },
+        {
+          "text": "Dividir o exame em dois laudos vinculantes, impedindo a apreciação conjunta dos resultados especializados.",
+          "reason": "Não há essa vinculação ou impedimento de integração."
+        }
+      ],
+      "reference": "CPP: art. 159, caput e §7º"
+    },
+    {
+      "id": "criminalistica-184",
+      "number": 184,
+      "action": "replaced",
+      "objective": "Ausência de perito oficial: requisitos cumulativos",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "A",
+      "correctText": "Duas pessoas idôneas, com diploma de curso superior e habilitação técnica relacionada à natureza do exame.",
+      "distractorReview": [
+        {
+          "text": "Uma pessoa idônea com diploma específico, desde que assine declaração de experiência na atividade examinada.",
+          "reason": "O dispositivo exige duas pessoas na falta de oficial."
+        },
+        {
+          "text": "Duas pessoas idôneas com experiência prática, dispensada formação superior se o exame não for complexo.",
+          "reason": "A formação superior não é dispensada por essa condição."
+        },
+        {
+          "text": "Dois servidores do órgão requisitante, bastando que um deles possua diploma superior na área do exame.",
+          "reason": "O requisito não se satisfaz com diploma de apenas um nem pelo vínculo funcional."
+        },
+        {
+          "text": "Um especialista graduado e uma testemunha da coleta, independentemente da habilitação técnica desta última.",
+          "reason": "Testemunhar a coleta não substitui os requisitos para atuar como perito nomeado."
+        }
+      ],
+      "reference": "CPP: art. 159, §1º"
+    },
+    {
+      "id": "criminalistica-189",
+      "number": 189,
+      "action": "replaced",
+      "objective": "Momento de formulação de quesitos",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "C",
+      "correctText": "Pela autoridade e pelas partes, até o ato da diligência.",
+      "distractorReview": [
+        {
+          "text": "Somente pela autoridade, até a entrega dos materiais ao laboratório.",
+          "reason": "Restringe indevidamente os legitimados e altera o marco legal."
+        },
+        {
+          "text": "Pelas partes, até o encerramento do inquérito, ainda que a diligência já tenha sido concluída.",
+          "reason": "Confunde o marco da regra geral com fases posteriores e esclarecimentos."
+        },
+        {
+          "text": "Pelo juiz e pelos peritos, até a abertura da audiência de instrução.",
+          "reason": "Troca os sujeitos e o momento previstos no art. 176."
+        },
+        {
+          "text": "Pela autoridade e pelas partes, exclusivamente no termo inicial de apreensão do objeto.",
+          "reason": "Não existe a limitação à apreensão indicada no enunciado."
+        }
+      ],
+      "reference": "CPP: art. 176"
+    },
+    {
+      "id": "criminalistica-194",
+      "number": 194,
+      "action": "replaced",
+      "objective": "Omissão em laudo e complementação",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "D",
+      "correctText": "Mandar suprir a formalidade ou complementar e esclarecer o laudo, sem excluir a possibilidade de novo exame por outros peritos.",
+      "distractorReview": [
+        {
+          "text": "Desconsiderar o laudo e refazer a perícia com a mesma equipe, pois omissão impede qualquer complementação.",
+          "reason": "A lei prevê suprimento e esclarecimento; não impõe essa única solução."
+        },
+        {
+          "text": "Considerar o quesito implicitamente respondido se a conclusão geral estiver assinada por perito oficial.",
+          "reason": "Assinatura não sana omissão de conteúdo."
+        },
+        {
+          "text": "Devolver a decisão sobre o quesito às partes, pois a autoridade não pode solicitar esclarecimentos técnicos.",
+          "reason": "Contraria a providência prevista no art. 181."
+        },
+        {
+          "text": "Substituir a passagem obscura pela interpretação mais compatível com a hipótese que motivou a requisição.",
+          "reason": "A autoridade não deve inventar resposta técnica para sanar a obscuridade."
+        }
+      ],
+      "reference": "CPP: art. 181"
+    },
+    {
+      "id": "criminalistica-199",
+      "number": 199,
+      "action": "replaced",
+      "objective": "Exame complementar de lesão: marco temporal",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "E",
+      "correctText": "Logo que decorra o prazo de trinta dias, contado da data do crime.",
+      "distractorReview": [
+        {
+          "text": "No trigésimo dia contado da emissão do primeiro laudo, pois ele constitui o marco inicial da avaliação.",
+          "reason": "O marco previsto é a data do crime."
+        },
+        {
+          "text": "Após trinta dias contados da requisição, prorrogáveis se o primeiro exame tiver ocorrido tardiamente.",
+          "reason": "Troca o marco e cria regra de prorrogação não prevista nesse dispositivo."
+        },
+        {
+          "text": "Dentro de dez dias do primeiro exame, utilizando prognóstico sobre o período provável de incapacidade.",
+          "reason": "Confunde prazo geral de laudo com a finalidade temporal do exame complementar."
+        },
+        {
+          "text": "Depois da recuperação completa, independentemente do tempo decorrido desde a infração.",
+          "reason": "A lei fixa o marco de trinta dias para a finalidade indicada."
+        }
+      ],
+      "reference": "CPP: art. 168, §2º"
+    },
+    {
+      "id": "criminalistica-254",
+      "number": 254,
+      "action": "replaced",
+      "objective": "Prioridade legal do exame de corpo de delito",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "E",
+      "correctText": "Dar prioridade ao exame relacionado à violência doméstica e familiar contra a mulher.",
+      "distractorReview": [
+        {
+          "text": "Atender primeiro ao dano patrimonial, porque o exame em pessoa pode ser substituído por atestado clínico.",
+          "reason": "A substituição proposta não fundamenta essa prioridade e ignora a regra legal."
+        },
+        {
+          "text": "Atender por ordem de protocolo, pois prioridades dependem exclusivamente de risco clínico no momento da requisição.",
+          "reason": "O dispositivo estabelece prioridade legal adicional."
+        },
+        {
+          "text": "Priorizar o exame em pessoa somente se houver indicação de incapacidade por mais de trinta dias.",
+          "reason": "A prioridade não depende dessa classificação de lesão."
+        },
+        {
+          "text": "Aguardar manifestação judicial para distinguir prioridades, porque a repartição não pode aplicar preferência legal.",
+          "reason": "A aplicação da previsão legal não exige essa condição geral."
+        }
+      ],
+      "reference": "CPP: art. 158, parágrafo único"
+    },
+    {
+      "id": "criminalistica-259",
+      "number": 259,
+      "action": "replaced",
+      "objective": "Requisição ao órgão pericial e definição do objeto",
+      "area": "Requisição, modalidades e prazos de perícia",
+      "answer": "D",
+      "correctText": "Ser dirigida ao diretor da repartição, com identificação do material e da questão técnica que se pretende esclarecer.",
+      "distractorReview": [
+        {
+          "text": "Ser dirigida ao assistente técnico da parte interessada, que selecionará o perito oficial responsável.",
+          "reason": "Assistente da parte não dirige a repartição nem nomeia o oficial nessa condição."
+        },
+        {
+          "text": "Indicar previamente a conclusão esperada, para que o diretor escolha o método mais eficaz para demonstrá-la.",
+          "reason": "Requisição delimita o problema, não predetermina o resultado."
+        },
+        {
+          "text": "Ser substituída pelo envio informal da peça ao laboratório, reservando a formulação de quesitos para depois do laudo.",
+          "reason": "O encaminhamento informal não atende à requisição e à delimitação apresentadas."
+        },
+        {
+          "text": "Ser dirigida a duas testemunhas da apreensão, responsáveis por decidir se o exame demanda conhecimento especializado.",
+          "reason": "Testemunhas não substituem a repartição oficial disponível."
+        }
+      ],
+      "reference": "CPP: arts. 160, 176 e 178"
+    },
+    {
+      "id": "criminalistica-264",
+      "number": 264,
+      "action": "replaced",
+      "objective": "Local imediato, mediato e relacionado: critério operacional",
+      "area": "Classificação, isolamento e exame de locais",
+      "answer": "A",
+      "correctText": "Quarto como imediato, corredor como mediato e terreno como relacionado, conforme o vínculo a ser investigado.",
+      "distractorReview": [
+        {
+          "text": "Quarto e corredor como imediatos, e terreno como mediato, porque todos contêm vestígios potencialmente relevantes.",
+          "reason": "Ignora o critério espacial e funcional explicitado."
+        },
+        {
+          "text": "Quarto como relacionado, corredor como imediato e terreno como mediato, tomando o acesso como centro do evento.",
+          "reason": "Desloca sem fundamento o evento principal para o corredor."
+        },
+        {
+          "text": "Quarto como imediato e os outros como relacionados, pois o entorno contíguo não integra o exame do evento principal.",
+          "reason": "Exclui indevidamente o entorno definido como mediato."
+        },
+        {
+          "text": "Os três como imediatos, já que a classificação depende da natureza do vestígio e não da relação entre os espaços.",
+          "reason": "Contraria os critérios fornecidos na questão."
+        }
+      ],
+      "reference": "POP; CPP: art. 158-B, II"
+    },
+    {
+      "id": "criminalistica-269",
+      "number": 269,
+      "action": "replaced",
+      "objective": "Ampliação do perímetro e gestão do acesso",
+      "area": "Classificação, isolamento e exame de locais",
+      "answer": "C",
+      "correctText": "Reavaliar e ampliar o perímetro para proteger o trajeto relevante, documentando o motivo e o controle de acesso.",
+      "distractorReview": [
+        {
+          "text": "Manter o perímetro e recolher rapidamente as gotas externas, pois sua retirada elimina o risco de perda.",
+          "reason": "A coleta precipitada perde contexto e não protege os demais vestígios do trajeto."
+        },
+        {
+          "text": "Abrir um corredor de circulação sobre o caminho, preservando apenas cada gota individualmente demarcada.",
+          "reason": "A circulação pode introduzir ou alterar vestígios no trajeto."
+        },
+        {
+          "text": "Classificar o trajeto como local autônomo e aguardar nova requisição antes de adotar qualquer proteção externa.",
+          "reason": "A necessidade de preservação identificada não deve aguardar essa formalidade."
+        },
+        {
+          "text": "Registrar a existência do caminho no laudo, mantendo a fita para não alterar a delimitação feita pela primeira equipe.",
+          "reason": "O perímetro inicial não deve impedir adequação fundada em novos achados."
+        }
+      ],
+      "reference": "POP; CPP: art. 158-B, II"
+    },
+    {
+      "id": "criminalistica-274",
+      "number": 274,
+      "action": "replaced",
+      "objective": "Método de busca conforme ambiente e cobertura",
+      "area": "Classificação, isolamento e exame de locais",
+      "answer": "B",
+      "correctText": "Dividir o ambiente em setores identificados, atribuir responsáveis e registrar as áreas examinadas e as pendências.",
+      "distractorReview": [
+        {
+          "text": "Iniciar uma varredura em linha contínua nas quatro salas, conservando o alinhamento mesmo quando os obstáculos interromperem a observação.",
+          "reason": "A imposição do alinhamento não resolve lacunas de cobertura em ambiente compartimentado."
+        },
+        {
+          "text": "Distribuir cada dupla por um tipo de vestígio, deixando que ambas percorram livremente o depósito.",
+          "reason": "A circulação livre não fornece controle espacial suficiente da cobertura."
+        },
+        {
+          "text": "Concentrar ambas as duplas na sala com maior número de objetos e extrapolar o padrão encontrado às demais.",
+          "reason": "A amostragem proposta não cobre os demais ambientes."
+        },
+        {
+          "text": "Percorrer uma espiral única a partir da entrada, considerando cobertas as áreas que estiverem dentro do percurso.",
+          "reason": "Estar dentro da espiral não equivale a exame efetivo atrás dos obstáculos."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-279",
+      "number": 279,
+      "action": "replaced",
+      "objective": "Fixação e medidas espaciais reproduzíveis",
+      "area": "Classificação, isolamento e exame de locais",
+      "answer": "B",
+      "correctText": "Registrar sua relação com referências fixas da sala por vistas de contexto e medidas identificadas.",
+      "distractorReview": [
+        {
+          "text": "Produzir nova fotografia de detalhe com maior resolução, mantendo a escala junto à superfície.",
+          "reason": "Melhora o detalhe, mas não localiza o vestígio na sala."
+        },
+        {
+          "text": "Descrever a cor e a textura com maior precisão, identificando o equipamento usado na fotografia.",
+          "reason": "Não supre a relação espacial ausente."
+        },
+        {
+          "text": "Informar no laudo a distância aproximada até o fotógrafo, sem identificar o ponto em que ele estava.",
+          "reason": "Referência móvel e não identificada não permite reconstruir a posição."
+        },
+        {
+          "text": "Comparar o vestígio a outro semelhante, usando a coincidência como referência de sua localização original.",
+          "reason": "Semelhança não determina localização na cena."
+        }
+      ],
+      "reference": "POP; CPP: art. 158-B, III"
+    },
+    {
+      "id": "criminalistica-284",
+      "number": 284,
+      "action": "replaced",
+      "objective": "Alterações por socorro e reconstrução do estado anterior",
+      "area": "Classificação, isolamento e exame de locais",
+      "answer": "C",
+      "correctText": "Distinguir a posição observada na perícia da posição anterior documentada, registrando a intervenção e a confiabilidade dos registros.",
+      "distractorReview": [
+        {
+          "text": "Reposicionar a mesa segundo a primeira fotografia e descrever essa posição como a encontrada pela equipe pericial.",
+          "reason": "Confunde reconstrução com observação direta e introduz alteração adicional."
+        },
+        {
+          "text": "Usar a posição atual como referência do evento, pois atos de socorro integram a cena e substituem os registros anteriores.",
+          "reason": "A intervenção posterior não redefine a posição no momento do fato."
+        },
+        {
+          "text": "Adotar a posição narrada pelo socorrista como medida exata, dispensando confronto com as fotografias.",
+          "reason": "Relato deve ser confrontado; não se presume exatidão métrica."
+        },
+        {
+          "text": "Excluir a mesa de qualquer interpretação, pois a movimentação retira todo valor dos registros anteriores.",
+          "reason": "A alteração não torna necessariamente inúteis os dados recuperáveis."
+        }
+      ],
+      "reference": "POP"
+    },
+    {
+      "id": "criminalistica-289",
+      "number": 289,
+      "action": "replaced",
+      "objective": "Prioridade de fixação diante de vestígio efêmero",
+      "area": "Classificação, isolamento e exame de locais",
+      "answer": "D",
+      "correctText": "Fixar prontamente a impressão e proteger sua condição, ajustando a sequência de trabalho ao risco de perda.",
+      "distractorReview": [
+        {
+          "text": "Coletar primeiro o objeto metálico, pois elementos transportáveis sempre antecedem marcas no suporte.",
+          "reason": "Transportabilidade não define prioridade universal."
+        },
+        {
+          "text": "Realizar todos os registros gerais antes de qualquer proteção, mantendo a sequência previamente planejada.",
+          "reason": "A sequência deve ser ajustada ao risco concreto de perda."
+        },
+        {
+          "text": "Retirar a poeira para impedir dispersão e reconstruir a forma da impressão com base na aparência lembrada.",
+          "reason": "A remoção proposta destrói informação antes de fixá-la."
+        },
+        {
+          "text": "Aguardar a redução do vento para registrar a impressão em condições mais favoráveis de fotografia.",
+          "reason": "Espera pode permitir perda irreversível de um vestígio já ameaçado."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-294",
+      "number": 294,
+      "action": "replaced",
+      "objective": "Reconstrução geométrica e limites das medidas",
+      "area": "Classificação, isolamento e exame de locais",
+      "answer": "C",
+      "correctText": "A perspectiva e a falta de referências métricas impedem tratar a distância na imagem como medida exata no espaço.",
+      "distractorReview": [
+        {
+          "text": "A resolução mais alta de uma fotografia permite usar seus pixels como unidade espacial absoluta.",
+          "reason": "Resolução não fornece escala física nem corrige perspectiva."
+        },
+        {
+          "text": "A presença dos mesmos danos nas duas imagens assegura que as distâncias aparentes sejam diretamente comparáveis.",
+          "reason": "Identidade do objeto não elimina diferentes projeções."
+        },
+        {
+          "text": "A média das duas distâncias em pixels compensa os ângulos e fornece a distância física entre os pontos.",
+          "reason": "Média de projeções não calibradas não produz medida física."
+        },
+        {
+          "text": "A nitidez das bordas torna desprezível a falta de escala, desde que os pontos sejam reconhecíveis.",
+          "reason": "Precisão de leitura na imagem não equivale à exatidão da medida espacial."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-299",
+      "number": 299,
+      "action": "replaced",
+      "objective": "Reconhecimento, fixação e coleta: distinção de etapas",
+      "area": "Cadeia de custódia",
+      "answer": "A",
+      "correctText": "Reconhecimento, fixação e coleta, respectivamente.",
+      "distractorReview": [
+        {
+          "text": "Isolamento, coleta e acondicionamento, respectivamente.",
+          "reason": "Fotografia e descrição da posição são fixação; retirada é coleta."
+        },
+        {
+          "text": "Reconhecimento, processamento e transporte, respectivamente.",
+          "reason": "Não foram descritos exame analítico nem transferência de um local a outro."
+        },
+        {
+          "text": "Fixação, reconhecimento e recebimento, respectivamente.",
+          "reason": "Inverte identificação e descrição e chama retirada de recebimento."
+        },
+        {
+          "text": "Triagem, acondicionamento e armazenamento, respectivamente.",
+          "reason": "A sequência não descreve as etapas de embalagem e guarda."
+        }
+      ],
+      "reference": "CPP: art. 158-B, I, III e IV"
+    },
+    {
+      "id": "criminalistica-304",
+      "number": 304,
+      "action": "replaced",
+      "objective": "Rompimento de lacre e continuidade da rastreabilidade",
+      "area": "Cadeia de custódia",
+      "answer": "A",
+      "correctText": "Registrar o novo lacre e acondicionar o lacre rompido no interior do novo recipiente.",
+      "distractorReview": [
+        {
+          "text": "Reutilizar o lacre rompido, anotando seu número para conservar a identidade externa do vestígio.",
+          "reason": "Lacre rompido não deve ser reutilizado como se preservasse inviolabilidade."
+        },
+        {
+          "text": "Descartar o lacre anterior após fotografá-lo, pois a imagem substitui sua guarda material no novo recipiente.",
+          "reason": "Contraria a guarda expressamente prevista no §5º."
+        },
+        {
+          "text": "Manter o recipiente aberto até a próxima análise, registrando a abertura única no histórico de custódia.",
+          "reason": "Não conserva o fechamento necessário após o procedimento."
+        },
+        {
+          "text": "Substituir o número de identificação do vestígio pelo número do novo lacre, encerrando o registro anterior.",
+          "reason": "Identidade do item e histórico dos lacres não devem ser confundidos."
+        }
+      ],
+      "reference": "CPP: art. 158-D, §§4º e 5º"
+    },
+    {
+      "id": "criminalistica-309",
+      "number": 309,
+      "action": "replaced",
+      "objective": "Embalagem orientada pela natureza do material",
+      "area": "Cadeia de custódia",
+      "answer": "E",
+      "correctText": "Recipientes separados, resistentes e identificados, com proteção que evite atrito e perda dos depósitos.",
+      "distractorReview": [
+        {
+          "text": "Um recipiente rígido compartilhado, para que a proximidade dos fragmentos conserve sua relação espacial.",
+          "reason": "Compartilhar embalagem pode transferir material e não documenta posição original."
+        },
+        {
+          "text": "Embalagem flexível comum, com as pontas voltadas para dentro e identificação apenas na requisição.",
+          "reason": "Não assegura resistência, individualização e identificação do recipiente."
+        },
+        {
+          "text": "Contato direto entre os fragmentos previamente alinhados, para manter o ajuste geométrico durante o transporte.",
+          "reason": "O alinhamento pode introduzir marcas e transferências antes do confronto."
+        },
+        {
+          "text": "Limpeza das superfícies antes de embalar, conservando em fotografia o aspecto do material aderido.",
+          "reason": "Limpeza remove possíveis vestígios que devem ser preservados para exame."
+        }
+      ],
+      "reference": "CPP: art. 158-D; POP"
+    },
+    {
+      "id": "criminalistica-314",
+      "number": 314,
+      "action": "replaced",
+      "objective": "Divergência de identificação no recebimento",
+      "area": "Cadeia de custódia",
+      "answer": "A",
+      "correctText": "Registrar a divergência e verificar a vinculação do material antes de processá-lo como pertencente ao item descrito.",
+      "distractorReview": [
+        {
+          "text": "Corrigir a etiqueta para item 21, pois a descrição do conteúdo permite resolver a diferença sem consulta.",
+          "reason": "Semelhança não comprova identidade e não justifica correção unilateral."
+        },
+        {
+          "text": "Abrir e analisar o conteúdo, usando o resultado para escolher qual identificação deve constar no laudo.",
+          "reason": "O resultado analítico não demonstra por si o vínculo de origem."
+        },
+        {
+          "text": "Recusar qualquer possibilidade de exame futuro, pois a divergência torna irrecuperável toda informação do material.",
+          "reason": "A conferência documentada pode esclarecer a situação."
+        },
+        {
+          "text": "Substituir as duas numerações por um novo código, dispensando o vínculo com os registros anteriores.",
+          "reason": "Novo código sem ligação histórica apaga a origem do problema."
+        }
+      ],
+      "reference": "CPP: arts. 158-A e 158-E; POP"
+    },
+    {
+      "id": "criminalistica-319",
+      "number": 319,
+      "action": "replaced",
+      "objective": "Acesso à central de custódia",
+      "area": "Cadeia de custódia",
+      "answer": "D",
+      "correctText": "Identificar quem teve acesso ao vestígio e registrar a data e a hora, mesmo sem saída do material.",
+      "distractorReview": [
+        {
+          "text": "Registrar somente os acessos que rompam lacres, mantendo os demais como circulação administrativa.",
+          "reason": "A exigência legal alcança todas as pessoas que têm acesso ao vestígio armazenado."
+        },
+        {
+          "text": "Anotar a consulta no laudo final, dispensando registro próprio se o analista integrar o quadro oficial.",
+          "reason": "Vínculo oficial não substitui identificação temporal do acesso."
+        },
+        {
+          "text": "Registrar apenas o setor do analista, pois a responsabilidade pela guarda é institucional.",
+          "reason": "A identificação pessoal exigida não se reduz ao setor."
+        },
+        {
+          "text": "Tratar a consulta como nova coleta, reiniciando a cadeia a partir da data em que o analista viu o material.",
+          "reason": "Consulta não reinicia a cadeia nem é nova coleta no local do fato."
+        }
+      ],
+      "reference": "CPP: art. 158-E, §3º"
+    },
+    {
+      "id": "criminalistica-324",
+      "number": 324,
+      "action": "replaced",
+      "objective": "Local contra a vida: possível deslocamento do corpo",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "A",
+      "correctText": "Documentar as relações entre corpo e manchas e confrontar a hipótese de deslocamento com registros e intervenções conhecidas.",
+      "distractorReview": [
+        {
+          "text": "Adotar a posição do encontro como posição original, pois o isolamento posterior autentica o estado da cena.",
+          "reason": "Isolamento não autentica retrospectivamente condições anteriores."
+        },
+        {
+          "text": "Concluir transporte do corpo por terceiros, já que a aparente incompatibilidade elimina a possibilidade de outras dinâmicas.",
+          "reason": "A discrepância é hipótese de trabalho, não prova única de transporte."
+        },
+        {
+          "text": "Reposicionar o corpo sobre as manchas para verificar se surge uma correspondência visual mais convincente.",
+          "reason": "Altera a cena antes de documentar e pode produzir associações artificiais."
+        },
+        {
+          "text": "Separar a análise das manchas da posição corporal, porque uma investigação diz respeito à substância e a outra à dinâmica.",
+          "reason": "A relação espacial é central para testar a reconstrução."
+        }
+      ],
+      "reference": "POP"
+    },
+    {
+      "id": "criminalistica-329",
+      "number": 329,
+      "action": "replaced",
+      "objective": "Sequência relativa: sobreposição e premissas",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "D",
+      "correctText": "Na área examinada, a deposição da mancha ocorreu depois da formação da impressão, sem definir por si o intervalo entre os eventos.",
+      "distractorReview": [
+        {
+          "text": "A pegada pertence ao autor do fato, pois foi produzida antes da mancha e integra a mesma sequência local.",
+          "reason": "Ordem relativa não identifica autor nem atividade delituosa."
+        },
+        {
+          "text": "A mancha foi depositada imediatamente após a pegada, pois a sobreposição conserva a forma do primeiro vestígio.",
+          "reason": "A relação não fornece intervalo temporal exato."
+        },
+        {
+          "text": "A impressão foi feita sobre a mancha, porque o vestígio com contorno interrompido é o mais recente.",
+          "reason": "Contraria a conclusão de recobrimento estabelecida no enunciado."
+        },
+        {
+          "text": "A mancha e a pegada foram produzidas pela mesma ação, já que se cruzam em um ponto da superfície.",
+          "reason": "Interseção espacial não demonstra simultaneidade ou ação única."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-334",
+      "number": 334,
+      "action": "replaced",
+      "objective": "Manchas e interpretação de trajeto",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "C",
+      "correctText": "A cronologia e o trajeto documentados do atendimento, confrontados com a distribuição e as características das manchas.",
+      "distractorReview": [
+        {
+          "text": "A coincidência de cor entre as manchas, suficiente para separar a movimentação espontânea do transporte por terceiros.",
+          "reason": "Cor não distingue as atividades de deposição."
+        },
+        {
+          "text": "O número total de gotas, usado como medida direta da distância percorrida sem auxílio.",
+          "reason": "Não existe essa correspondência direta geral."
+        },
+        {
+          "text": "A identidade de quem encontrou a vítima, tomada como referência para atribuir a produção das gotas.",
+          "reason": "Encontrar a vítima não identifica o responsável pela deposição."
+        },
+        {
+          "text": "A posição final da maca, adotada como ponto inicial da movimentação anterior ao atendimento.",
+          "reason": "Posição final da maca não demonstra o início do percurso anterior."
+        }
+      ],
+      "reference": "POP"
+    },
+    {
+      "id": "criminalistica-339",
+      "number": 339,
+      "action": "replaced",
+      "objective": "Arma próxima ao corpo e hipóteses concorrentes",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "D",
+      "correctText": "A proximidade é um dado espacial que deve ser integrado aos demais exames antes de avaliar a dinâmica.",
+      "distractorReview": [
+        {
+          "text": "A posição da arma favorece definitivamente disparo pela própria vítima, mesmo que outros exames indiquem intervenção.",
+          "reason": "Dado isolado não determina essa dinâmica e não prevalece automaticamente."
+        },
+        {
+          "text": "A proximidade demonstra que a arma esteve na mão da vítima, restando aos exames definir o momento do contato.",
+          "reason": "Proximidade não demonstra contato prévio específico."
+        },
+        {
+          "text": "A posição permite estimar a distância do tiro, usando o comprimento do braço como referência principal.",
+          "reason": "Posição de arma junto ao corpo não estabelece distância de disparo."
+        },
+        {
+          "text": "A hipótese de intervenção de terceiro depende de afastar previamente a arma, evitando que sua posição influencie o exame.",
+          "reason": "Mover antes de documentar elimina informação relevante em vez de controlar viés."
+        }
+      ],
+      "reference": "POP"
+    },
+    {
+      "id": "criminalistica-344",
+      "number": 344,
+      "action": "replaced",
+      "objective": "Teste de reconstruções em local contra a vida",
+      "area": "Locais contra a pessoa e a vida",
+      "answer": "A",
+      "correctText": "Examinar danos, marcas e registros que informem o estado da porta no intervalo relevante.",
+      "distractorReview": [
+        {
+          "text": "Repetir a medição da posição do corpo, adotando a reconstrução que reproduza melhor o mesmo dado já compartilhado.",
+          "reason": "Reexaminar apenas a premissa comum pouco discrimina o ponto divergente."
+        },
+        {
+          "text": "Escolher a reconstrução mais simples de desenhar, para reduzir fontes de erro no laudo.",
+          "reason": "Facilidade de representação não é critério probatório da dinâmica."
+        },
+        {
+          "text": "Verificar qual narrativa foi apresentada primeiro e dar-lhe preferência como hipótese original de trabalho.",
+          "reason": "Anterioridade da narrativa não demonstra sua correção."
+        },
+        {
+          "text": "Usar a existência da abertura como prova de passagem, mesmo sem dados sobre seu estado durante o evento.",
+          "reason": "Possibilidade geométrica não comprova efetiva passagem."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-349",
+      "number": 349,
+      "action": "replaced",
+      "objective": "Marcas de arrombamento e possível simulação",
+      "area": "Locais contra o patrimônio",
+      "answer": "A",
+      "correctText": "Distinguir características e relações temporais dos danos, confrontando a hipótese de arrombamento recente com outras origens possíveis.",
+      "distractorReview": [
+        {
+          "text": "Confirmar o relato de arrombamento pela presença de qualquer marca compatível com ferramenta na fechadura.",
+          "reason": "Compatibilidade de mecanismo não demonstra a data nem o vínculo com o fato."
+        },
+        {
+          "text": "Atribuir as marcas antigas a tentativas frustradas e as recentes ao ingresso consumado, sem necessidade de outras relações.",
+          "reason": "As duas interpretações são premissas não demonstradas."
+        },
+        {
+          "text": "Excluir arrombamento se houver marcas de épocas diferentes, pois um único evento produz superfícies uniformes.",
+          "reason": "Marcas anteriores podem coexistir com um evento recente."
+        },
+        {
+          "text": "Limpar a fechadura para igualar o aspecto das superfícies e facilitar a comparação do desenho das marcas.",
+          "reason": "Limpeza pode remover informação temporal e depósitos relevantes."
+        }
+      ],
+      "reference": "POP"
+    },
+    {
+      "id": "criminalistica-354",
+      "number": 354,
+      "action": "replaced",
+      "objective": "Fragmentos de vidro: contexto de distribuição",
+      "area": "Locais contra o patrimônio",
+      "answer": "E",
+      "correctText": "A remoção diferencial de fragmentos alterou a distribuição, exigindo considerar essa intervenção e outros sinais da fratura.",
+      "distractorReview": [
+        {
+          "text": "A distribuição permite a direção se a maior quantidade estiver no lado mais limpo, compensando o efeito da varrição.",
+          "reason": "Não existe compensação automática dessa forma."
+        },
+        {
+          "text": "A direção deve ser definida pelo lado com o maior fragmento, porque seu tamanho não sofre efeito da limpeza.",
+          "reason": "Tamanho isolado não determina direção e pode haver remoção seletiva."
+        },
+        {
+          "text": "A varrição afeta somente a quantidade, preservando toda informação necessária à inferência direcional por contagem.",
+          "reason": "A contagem é justamente a informação comprometida pela intervenção."
+        },
+        {
+          "text": "A presença de vidro nos dois lados demonstra dois impactos em sentidos opostos, dispensando exame das bordas.",
+          "reason": "A distribuição bilateral não demonstra necessariamente dois impactos."
+        }
+      ],
+      "reference": "POP"
+    },
+    {
+      "id": "criminalistica-359",
+      "number": 359,
+      "action": "replaced",
+      "objective": "Ajuste físico e associação material",
+      "area": "Locais contra o patrimônio",
+      "answer": "C",
+      "correctText": "O ajuste sustenta associação material entre os fragmentos, mas a atividade que levou um deles à roupa exige interpretação contextual.",
+      "distractorReview": [
+        {
+          "text": "O ajuste identifica quem quebrou o objeto, porque a associação material determina a autoria da ação.",
+          "reason": "Associação entre peças não demonstra a atividade de uma pessoa."
+        },
+        {
+          "text": "O ajuste informa apenas a classe do material, tendo o mesmo alcance de uma coincidência de cor.",
+          "reason": "Um ajuste complexo pode oferecer suporte diferente de mera característica de classe."
+        },
+        {
+          "text": "O ajuste determina o horário da fratura, desde que as bordas estejam preservadas e sem abrasão.",
+          "reason": "A preservação não fornece datação automática."
+        },
+        {
+          "text": "O ajuste dispensa avaliar a cadeia de custódia, pois as bordas funcionam como registro completo do percurso das peças.",
+          "reason": "Compatibilidade física não substitui documentação de origem e manuseio."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-364",
+      "number": 364,
+      "action": "replaced",
+      "objective": "Coleta em locais patrimoniais e transferência cruzada",
+      "area": "Locais contra o patrimônio",
+      "answer": "C",
+      "correctText": "A possibilidade de transferência após a apreensão, que limita a atribuição dos depósitos ao contato durante o fato.",
+      "distractorReview": [
+        {
+          "text": "A certeza de que os depósitos foram produzidos na embalagem, tornando desnecessário examinar as superfícies.",
+          "reason": "Possibilidade de transferência não demonstra que toda deposição ocorreu depois."
+        },
+        {
+          "text": "A equivalência entre contato de transporte e contato no fato, pois a composição da tinta permanece a mesma.",
+          "reason": "Mesma composição não resolve o momento ou o mecanismo de transferência."
+        },
+        {
+          "text": "A eliminação do problema pelo uso de lacre intacto, que assegura a origem de cada depósito presente no recipiente.",
+          "reason": "Lacre não impede transferência entre itens já acondicionados juntos."
+        },
+        {
+          "text": "A possibilidade de recuperar o estado anterior apenas separando os objetos e registrando nova numeração de lacres.",
+          "reason": "Separação posterior não desfaz as transferências já possíveis."
+        }
+      ],
+      "reference": "POP; CPP: art. 158-D"
+    },
+    {
+      "id": "criminalistica-369",
+      "number": 369,
+      "action": "replaced",
+      "objective": "Materialidade do dano e limites sobre subtração",
+      "area": "Locais contra o patrimônio",
+      "answer": "B",
+      "correctText": "Relatar os danos constatados e explicitar que eles não demonstram, por si, a presença anterior e a retirada dos equipamentos indicados.",
+      "distractorReview": [
+        {
+          "text": "Concluir a subtração dos itens listados, pois dano recente no acesso demonstra a retirada do conteúdo alegado.",
+          "reason": "Dano no acesso não comprova o conteúdo anterior nem sua retirada."
+        },
+        {
+          "text": "Concluir inexistência de subtração, porque a ausência de inventário equivale à ausência dos bens no armário.",
+          "reason": "Falta de registro não demonstra inexistência dos bens."
+        },
+        {
+          "text": "Usar o valor declarado dos equipamentos como confirmação indireta de que estavam no local.",
+          "reason": "Declaração de valor não estabelece localização anterior."
+        },
+        {
+          "text": "Omitir a ruptura do laudo, pois sua constatação não permite responder afirmativamente ao quesito sobre os bens.",
+          "reason": "A limitação de um quesito não elimina o achado técnico relevante."
+        }
+      ],
+      "reference": "CPP: art. 160; POP"
+    },
+    {
+      "id": "criminalistica-374",
+      "number": 374,
+      "action": "replaced",
+      "objective": "Resultado biológico negativo e alcance da conclusão",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "B",
+      "correctText": "O resultado informa a não detecção nas condições do exame, sem excluir por si o evento investigado.",
+      "distractorReview": [
+        {
+          "text": "O resultado exclui contato corporal, embora não permita esclarecer se houve consentimento.",
+          "reason": "Um marcador não detectado não exclui todas as formas de contato."
+        },
+        {
+          "text": "A ausência do marcador demonstra que a roupa não participou do evento, ainda que outras áreas não tenham sido examinadas.",
+          "reason": "Extrapola a área e as condições da amostragem."
+        },
+        {
+          "text": "O resultado exige atribuir o relato a erro de percepção, pois as limitações deveriam produzir resultado inconclusivo, não negativo.",
+          "reason": "Resultado analítico e avaliação do relato não se confundem."
+        },
+        {
+          "text": "A negatividade confirma remoção intencional do material, pois conservação inadequada explicaria apenas redução da quantidade.",
+          "reason": "Não detecção não demonstra remoção deliberada."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-379",
+      "number": 379,
+      "action": "replaced",
+      "objective": "Associação biológica e consentimento",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "E",
+      "correctText": "Ele pode informar a origem do material, mas não determina isoladamente o consentimento no contato.",
+      "distractorReview": [
+        {
+          "text": "A associação favorece consentimento se a peça pertencer à pessoa que apresentou a notícia do fato.",
+          "reason": "Propriedade da peça não determina consentimento."
+        },
+        {
+          "text": "A compatibilidade demonstra ausência de consentimento quando o material está em área íntima da peça.",
+          "reason": "Localização não resolve por si a condição de consentimento."
+        },
+        {
+          "text": "O consentimento pode ser inferido da qualidade do perfil, pois material bem preservado indica contato sem resistência.",
+          "reason": "Qualidade analítica não mede resistência ou consentimento."
+        },
+        {
+          "text": "O laudo deve escolher uma das versões sobre consentimento para dar utilidade processual à identificação da fonte.",
+          "reason": "Utilidade da associação não autoriza extrapolar sua capacidade."
+        }
+      ],
+      "reference": "POP"
+    },
+    {
+      "id": "criminalistica-384",
+      "number": 384,
+      "action": "replaced",
+      "objective": "Roupas e preservação de vestígios concorrentes",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "D",
+      "correctText": "Manter as peças separadas e identificadas, com registro de origem e manuseio compatível com os exames pretendidos.",
+      "distractorReview": [
+        {
+          "text": "Colocar as peças em contato para verificar se há transferência visível antes de selecionar os pontos de coleta.",
+          "reason": "Produz justamente transferência que pode confundir o evento investigado."
+        },
+        {
+          "text": "Usar embalagem compartilhada com divisões não vedadas, identificando o conjunto pelo número da ocorrência.",
+          "reason": "Não protege adequadamente contra intercâmbio nem individualiza as peças."
+        },
+        {
+          "text": "Sacudir as peças sobre a mesma superfície de triagem, reunindo o material desprendido para aumentar a chance de detecção.",
+          "reason": "Mistura origens e permite transferência cruzada."
+        },
+        {
+          "text": "Separá-las somente no laboratório, desde que o lacre externo permaneça íntegro durante todo o transporte.",
+          "reason": "Integridade do lacre externo não impede contato entre as peças."
+        }
+      ],
+      "reference": "CPP: art. 158-D; POP"
+    },
+    {
+      "id": "criminalistica-389",
+      "number": 389,
+      "action": "replaced",
+      "objective": "Ambiente compartilhado e explicações alternativas",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "C",
+      "correctText": "O histórico de uso e limpeza da área e as possibilidades de deposição anterior ou transferência intermediária.",
+      "distractorReview": [
+        {
+          "text": "A condição de frequentador, suficiente para descartar o pelo de qualquer exame relacionado ao caso.",
+          "reason": "Uso habitual não torna todo vestígio irrelevante automaticamente."
+        },
+        {
+          "text": "A coincidência visual de cor, suficiente para situar o frequentador no local no momento do evento.",
+          "reason": "Cor não determina identidade nem momento."
+        },
+        {
+          "text": "A coleta após a notícia do fato, suficiente para vincular a deposição ao intervalo investigado.",
+          "reason": "Momento da coleta não demonstra momento de deposição."
+        },
+        {
+          "text": "A localização em área comum, suficiente para atribuir o pelo à pessoa que permaneceu mais tempo no ambiente.",
+          "reason": "Tempo de permanência isolado não identifica a origem de um vestígio."
+        }
+      ],
+      "reference": "POP; CSI"
+    },
+    {
+      "id": "criminalistica-394",
+      "number": 394,
+      "action": "replaced",
+      "objective": "Limpeza posterior e alcance da busca",
+      "area": "Locais contra a dignidade sexual",
+      "answer": "A",
+      "correctText": "Documentar a intervenção, examinar os pontos preservados e os resíduos pertinentes e delimitar o efeito da limpeza nas conclusões.",
+      "distractorReview": [
+        {
+          "text": "Tratar a limpeza como confirmação do evento noticiado e usar os resíduos apenas para identificar seu responsável.",
+          "reason": "Limpeza não prova por si o evento nem seu autor."
+        },
+        {
+          "text": "Restringir a perícia às superfícies visualmente intactas, presumindo que nenhum vestígio possa permanecer nos pontos limpos.",
+          "reason": "Limpeza não demonstra remoção completa de todos os alvos."
+        },
+        {
+          "text": "Interpretar a ausência de achados nos pontos limpos como evidência de que não houve contato naquele ambiente.",
+          "reason": "A intervenção compromete esse tipo de inferência negativa."
+        },
+        {
+          "text": "Reproduzir a limpeza em toda a área para uniformizar as condições antes de realizar a busca comparativa.",
+          "reason": "Introduz nova alteração e pode destruir dados remanescentes."
+        }
+      ],
+      "reference": "POP"
+    },
+    {
+      "id": "criminalistica-399",
+      "number": 399,
+      "action": "replaced",
+      "objective": "Vestígio introduzido deliberadamente e finalidade de simulação",
+      "area": "Vestígios de interesse forense e classificações",
+      "answer": "B",
+      "correctText": "Introdução intencional de elemento para falsear a interpretação da cena, usualmente descrita como vestígio forjado.",
+      "distractorReview": [
+        {
+          "text": "Transferência secundária necessária, pois todo objeto colocado depois do evento chegou por intermédio de outra pessoa.",
+          "reason": "Intermediação material não descreve a intenção de simular apresentada."
+        },
+        {
+          "text": "Vestígio negativo, porque sua posição não corresponde à dinâmica original que se pretende reconstruir.",
+          "reason": "Vestígio negativo não é sinônimo de objeto plantado deliberadamente."
+        },
+        {
+          "text": "Padrão de referência, porque o objeto foi colocado para permitir comparar uma hipótese sobre terceiro.",
+          "reason": "Finalidade de falsear não se confunde com padrão autêntico de origem conhecida."
+        },
+        {
+          "text": "Contaminação involuntária, cuja classificação independe do propósito de quem introduziu o objeto.",
+          "reason": "Contraria a intencionalidade expressamente demonstrada no enunciado."
+        }
+      ],
+      "reference": "POP; método de classificação explicitado no enunciado"
+    }
+  ],
+  "limits": [
+    "Structural tests do not independently establish scientific/legal validity.",
+    "Editorial reasoning and distractor rejection are documented per question.",
+    "No claim that other Criminalistica lots are closed."
+  ]
+}

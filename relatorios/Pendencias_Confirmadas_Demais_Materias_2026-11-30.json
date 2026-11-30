@@ -1,0 +1,2996 @@
+{
+  "date": "2026-11-30",
+  "baseline": "daf4c64",
+  "scope": "Inventário de achados dirigidos; não equivale à totalidade das pendências editoriais. Números são de exibição; preservar IDs.",
+  "criminalPolarityCount": 70,
+  "cases": [
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-104",
+        "subjectId": "criminalistica",
+        "number": 104,
+        "topic": "Papiloscopia",
+        "area": "Papiloscopia, genética e documentos",
+        "stem": "Em exame papiloscópico, erro metodológico grave seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de admitir identificação a partir de semelhança geral, sem confronto suficiente."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de comparar características suficientes com padrão conhecido, documentando método e limitações."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a qualidade da impressão."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de padrão de confronto."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de atribuir autoria com base exclusivamente no achado técnico."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Contaminar ou manusear suporte sem controle pode produzir marcas novas e comprometer a interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-109",
+        "subjectId": "criminalistica",
+        "number": 109,
+        "topic": "Impressão latente",
+        "area": "Papiloscopia, genética e documentos",
+        "stem": "Falha grave em revelação de impressão latente consiste em:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de selecionar técnica de revelação adequada à superfície e preservar o registro obtido."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de iniciar o exame após limpeza prévia da superfície."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de tratar a ausência de revelação como resultado definitivo."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de usar uma única reagente sem avaliar suporte."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de fotografia."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Aplicar método inadequado sem avaliar o suporte ou sem controlar risco de destruir vestígios concorrentes."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-114",
+        "subjectId": "criminalistica",
+        "number": 114,
+        "topic": "DNA",
+        "area": "Papiloscopia, genética e documentos",
+        "stem": "Erro metodológico crítico em exame de DNA é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de atribuir autoria pela presença isolada."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de interpretar o resultado com referência, controles, cadeia de custódia e contexto de deposição."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a mistura possível."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de controles."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de explicar a dinâmica exclusivamente a partir daquele achado."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Ignorar controles de contaminação ou tratar mistura como perfil simples sem justificativa técnica. A conclusão deve permanecer vinculada às condições efetivamente observadas."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-119",
+        "subjectId": "criminalistica",
+        "number": 119,
+        "topic": "Mistura genética",
+        "area": "Papiloscopia, genética e documentos",
+        "stem": "Falha em análise de mistura genética seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de atribuir todos os alelos a uma pessoa."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de tratar perfil complexo como simples."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de omitir a mistura."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de concluir sem referência."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de avaliar a mistura por método apropriado e expressar limites de interpretação."
+          }
+        ],
+        "answer": "E",
+        "explanation": "Desconsiderar contribuinte adicional ou presumir que todo alelo pertence a uma única pessoa. A conclusão deve permanecer vinculada às condições efetivamente observadas."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-124",
+        "subjectId": "criminalistica",
+        "number": 124,
+        "topic": "Contaminação",
+        "area": "Papiloscopia, genética e documentos",
+        "stem": "Constitui falha grave de controle de contaminação:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de presumir fraude por relação direta."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de tratar a divergência como irrelevante sem análise complementar."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de conferir ao resultado alcance superior ao permitido pelo método."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de revisar coleta, controles, origem das amostras e impacto sobre a conclusão."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de atribuir peso reduzido à documentação disponível."
+          }
+        ],
+        "answer": "D",
+        "explanation": "Processar amostras sem segregação, troca de materiais ou controles documentados. A conclusão deve permanecer vinculada às condições efetivamente observadas."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-129",
+        "subjectId": "criminalistica",
+        "number": 129,
+        "topic": "Documento",
+        "area": "Papiloscopia, genética e documentos",
+        "stem": "Erro metodológico em documentoscopia seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de preservar o original e aplicar exame compatível antes de intervenções irreversíveis."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de escrever no original."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de substituir por cópia."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de laminar imediatamente."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de concluir por impressão visual."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Fazer anotação, recorte ou procedimento destrutivo no original sem necessidade e sem registro. A conclusão deve permanecer vinculada às condições efetivamente observadas."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-134",
+        "subjectId": "criminalistica",
+        "number": 134,
+        "topic": "Grafoscopia",
+        "area": "Papiloscopia, genética e documentos",
+        "stem": "Falha típica em grafoscopia é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de comparar somente assinatura curta."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de usar padrão não autenticado."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de definir intenção do escritor."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a variação natural."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de confrontar características com padrões autênticos e suficientes."
+          }
+        ],
+        "answer": "E",
+        "explanation": "Basear conclusão em um único traço comum, sem confrontar conjunto de características e variação natural."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-139",
+        "subjectId": "criminalistica",
+        "number": 139,
+        "topic": "Vestígio biológico",
+        "area": "Papiloscopia, genética e documentos",
+        "stem": "Constitui falha na perícia de mancha biológica:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de misturar coletas."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de lavar o suporte."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de embalar sem identificação."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de individualizar, documentar e evitar transferência cruzada entre amostras."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de luvas."
+          }
+        ],
+        "answer": "D",
+        "explanation": "Misturar amostras ou usar o mesmo instrumento sem controle entre pontos distintos. A conclusão deve permanecer vinculada às condições efetivamente observadas."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-144",
+        "subjectId": "criminalistica",
+        "number": 144,
+        "topic": "Banco de dados",
+        "area": "Papiloscopia, genética e documentos",
+        "stem": "Falha na utilização de banco de perfis seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de considerá-lo sentença."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de tratá-lo como informação de investigação que requer confirmação e interpretação pericial adequada."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de atribuir autoria por relação direta."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de nova coleta."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a qualidade do perfil."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Confundir coincidência de busca com prova definitiva sem confirmação e análise contextual. A conclusão deve permanecer vinculada às condições efetivamente observadas."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-149",
+        "subjectId": "criminalistica",
+        "number": 149,
+        "topic": "Laudo",
+        "area": "Papiloscopia, genética e documentos",
+        "stem": "Erro grave de elaboração de laudo é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de separar achado, método, interpretação e limitação com linguagem proporcional à evidência."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de ocultar limitações."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de usar conclusão definitiva sem suporte."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de definir responsabilidade penal."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de substituir decisão judicial."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Afirmar certeza sem apresentar método, material examinado ou limites de confiabilidade. A conclusão deve permanecer vinculada às condições efetivamente observadas."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-154",
+        "subjectId": "criminalistica",
+        "number": 154,
+        "topic": "Dispositivo eletrônico",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de telefone entregue por testemunha, Qual conduta representaria interpretação metodologicamente inadequada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de explorar livremente o conteúdo."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de conectar à internet sem registro."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de formatar o dispositivo."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de preservar seu estado, documentar condição e aplicar procedimento forense que evite alteração indevida."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de atribuir usuário pelo simples porte."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A leitura inadequada transforma um dado técnico limitado em conclusão que ele não suporta. Em dispositivo eletrônico, preservação e contexto são indispensáveis. Inferências devem respeitar limites do material, da ferramenta e dos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-159",
+        "subjectId": "criminalistica",
+        "number": 159,
+        "topic": "Integridade digital",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de conjunto de dados coletado em servidor, Qual conduta representaria interpretação metodologicamente inadequada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de verificar e registrar mecanismos de integridade que permitam demonstrar preservação do conteúdo analisado."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de editar arquivos para facilitar leitura."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a metadados."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de cópia forense."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de presumir autenticidade sem verificar origem e integridade."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A leitura inadequada transforma um dado técnico limitado em conclusão que ele não suporta. Em integridade digital, preservação e contexto são indispensáveis. Inferências devem respeitar limites do material, da ferramenta e dos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-164",
+        "subjectId": "criminalistica",
+        "number": 164,
+        "topic": "Metadados",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de vídeo encaminhado à perícia, Qual conduta representaria interpretação metodologicamente inadequada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de tratar data como prova sem ressalvas."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de interpretar data, origem e histórico considerando sistema, configuração, cópias e limites técnicos."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a fuso horário."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de atribuir autoria a partir de metadado isolado."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de confronto com outros dados."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A leitura inadequada transforma um dado técnico limitado em conclusão que ele não suporta. Em metadados, preservação e contexto são indispensáveis. Inferências devem respeitar limites do material, da ferramenta e dos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-169",
+        "subjectId": "criminalistica",
+        "number": 169,
+        "topic": "Registro de acesso",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de log de alteração de arquivo, Qual conduta representaria interpretação metodologicamente inadequada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de equiparar IP a autoria certa."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a compartilhamento de conta."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de correlacionar identificadores, horários, fonte do registro e demais evidências antes de atribuir conduta a pessoa."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de omitir origem do log."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de análise temporal."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A leitura inadequada transforma um dado técnico limitado em conclusão que ele não suporta. Em registro de acesso, preservação e contexto são indispensáveis. Inferências devem respeitar limites do material, da ferramenta e dos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-174",
+        "subjectId": "criminalistica",
+        "number": 174,
+        "topic": "Imagem forense",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de espelho técnico de disco, Qual conduta representaria interpretação metodologicamente inadequada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de analisar predominantemente o original."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de criar cópia tecnicamente verificável e trabalhar sobre a cópia preservando o original."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de alterar arquivos do original."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de verificação."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de apagar dados irrelevantes."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A leitura inadequada transforma um dado técnico limitado em conclusão que ele não suporta. Em imagem forense, preservação e contexto são indispensáveis. Inferências devem respeitar limites do material, da ferramenta e dos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-179",
+        "subjectId": "criminalistica",
+        "number": 179,
+        "topic": "Local de crime",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de local externo com possíveis áreas periféricas, Qual conduta representaria interpretação metodologicamente inadequada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de coletar itens sem ordem."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de liberar acesso amplo."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de registrar somente ao final."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de examinar só área principal."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de planejar busca, setores, registro de acessos e prioridades de preservação conforme risco de perda."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A leitura inadequada transforma um dado técnico limitado em conclusão que ele não suporta. Em local de crime, preservação e contexto são indispensáveis. Inferências devem respeitar limites do material, da ferramenta e dos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-184",
+        "subjectId": "criminalistica",
+        "number": 184,
+        "topic": "Vestígio temporal",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de ordem de ações sugerida por vestígios, Qual conduta representaria interpretação metodologicamente inadequada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de usar uma hora isolada."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de assumir sincronização perfeita."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a logs divergentes."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de confrontar horários de fontes independentes e registrar diferenças de relógio ou configuração."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de definir autor pelo horário."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A leitura inadequada transforma um dado técnico limitado em conclusão que ele não suporta. Em vestígio temporal, preservação e contexto são indispensáveis. Inferências devem respeitar limites do material, da ferramenta e dos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-189",
+        "subjectId": "criminalistica",
+        "number": 189,
+        "topic": "Geolocalização",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de histórico de localização de aparelho, Qual conduta representaria interpretação metodologicamente inadequada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de avaliar precisão, método de obtenção, intervalo temporal e contexto antes de inferir posição."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de tratá-lo como coordenada infalível."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a margem de erro."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de definir atividade pelo ponto."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de outras fontes."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A leitura inadequada transforma um dado técnico limitado em conclusão que ele não suporta. Em geolocalização, preservação e contexto são indispensáveis. Inferências devem respeitar limites do material, da ferramenta e dos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-194",
+        "subjectId": "criminalistica",
+        "number": 194,
+        "topic": "Nuvem",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de dado hospedado em provedor externo, Qual conduta representaria interpretação metodologicamente inadequada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de supor que todo dado é local."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de misturar contas diferentes."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de documentar origem, forma de obtenção, escopo e preservação dos dados recebidos."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de omitir data de obtenção."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de registro de custódia."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A leitura inadequada transforma um dado técnico limitado em conclusão que ele não suporta. Em nuvem, preservação e contexto são indispensáveis. Inferências devem respeitar limites do material, da ferramenta e dos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-199",
+        "subjectId": "criminalistica",
+        "number": 199,
+        "topic": "Laudo digital",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de achado produzido por ferramenta forense, Qual conduta representaria interpretação metodologicamente inadequada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de resolver questão jurídica."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de ocultar limitações."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de explicitar ferramentas, dados analisados, resultados e limitações sem extrapolar para autoria automática."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de confundir conta com pessoa."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de afirmar conclusão definitiva sem suporte."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A leitura inadequada transforma um dado técnico limitado em conclusão que ele não suporta. Em laudo digital, preservação e contexto são indispensáveis. Inferências devem respeitar limites do material, da ferramenta e dos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-254",
+        "subjectId": "criminalistica",
+        "number": 254,
+        "topic": "Documentoscopia",
+        "area": "Documentoscopia e vestígios materiais",
+        "stem": "Em exame de documento questionado, a conduta metodologicamente inadequada em exame de documento com possível alteração seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de anotar diretamente no documento."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de substituir o original por fotocópia."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de laminar o documento antes do exame."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de concluir predominantemente pela aparência visual."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de preservar o original, registrar suas condições e selecionar exames que não eliminem informações relevantes."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O erro metodológico decorre de reduzir a análise a uma característica isolada. Em documentoscopia, o valor do achado depende de método e documentação. A inferência deve ser proporcional às características efetivamente examinadas e aos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-259",
+        "subjectId": "criminalistica",
+        "number": 259,
+        "topic": "Documentoscopia",
+        "area": "Documentoscopia e vestígios materiais",
+        "stem": "Em exame de documento questionado, a conduta metodologicamente inadequada em exame de rasura ou acréscimo suspeito seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de atribuir autoria pela cor da tinta."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de comparar suporte, tintas, traços e sequência gráfica com método compatível e conclusão limitada aos achados."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de remover a área alterada para análise."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de presumir fraude sem confronto técnico."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de desconsiderar o contexto documental."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O erro metodológico decorre de reduzir a análise a uma característica isolada. Em documentoscopia, o valor do achado depende de método e documentação. A inferência deve ser proporcional às características efetivamente examinadas e aos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-264",
+        "subjectId": "criminalistica",
+        "number": 264,
+        "topic": "Grafoscopia",
+        "area": "Documentoscopia e vestígios materiais",
+        "stem": "Ao confrontar escrita questionada e padrões autênticos, a conduta metodologicamente inadequada em exame de assinatura questionada seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de confrontar características gráficas com padrões autênticos, adequados e suficientes."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de comparar somente o desenho geral."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de usar uma assinatura sem origem conhecida."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de definir intenção do escritor."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a variações naturais de escrita."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O erro metodológico decorre de reduzir a análise a uma característica isolada. Em grafoscopia, o valor do achado depende de método e documentação. A inferência deve ser proporcional às características efetivamente examinadas e aos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-269",
+        "subjectId": "criminalistica",
+        "number": 269,
+        "topic": "Moeda e cédula",
+        "area": "Documentoscopia e vestígios materiais",
+        "stem": "Em análise de cédula suspeita, a conduta metodologicamente inadequada em exame de cédula suspeita de falsificação seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de avaliar somente o estado de conservação."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de afirmar falsidade pelo valor facial."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de examinar elementos de segurança e características do suporte mediante técnica apropriada."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de substituir o exame por fotografia."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de atribuir a origem da cédula ao seu portador."
+          }
+        ],
+        "answer": "C",
+        "explanation": "O erro metodológico decorre de reduzir a análise a uma característica isolada. Em moeda e cédula, o valor do achado depende de método e documentação. A inferência deve ser proporcional às características efetivamente examinadas e aos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-274",
+        "subjectId": "criminalistica",
+        "number": 274,
+        "topic": "Marcas de ferramenta",
+        "area": "Documentoscopia e vestígios materiais",
+        "stem": "Diante de marca de ferramenta em suporte, a conduta metodologicamente inadequada em exame de marca de ferramenta em superfície seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de limar a marca para torná-la visível."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de atribuir a ferramenta por semelhança geral."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de misturar amostras de áreas distintas."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de registrar, preservar e confrontar características de classe e individuais sem afirmar origem exclusiva sem suporte."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de padrão de confronto."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O erro metodológico decorre de reduzir a análise a uma característica isolada. Em marcas de ferramenta, o valor do achado depende de método e documentação. A inferência deve ser proporcional às características efetivamente examinadas e aos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-279",
+        "subjectId": "criminalistica",
+        "number": 279,
+        "topic": "Materiais",
+        "area": "Documentoscopia e vestígios materiais",
+        "stem": "Na comparação de materiais físicos, a conduta metodologicamente inadequada em exame de fragmento de vidro seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de concluir origem predominantemente pela cor."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de reunir todos os fragmentos em uma embalagem."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de lavar o fragmento antes do registro."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de assumir que todo vidro da cena tem mesma origem."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de individualizar a origem e comparar propriedades e características disponíveis entre questionado e padrão."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O erro metodológico decorre de reduzir a análise a uma característica isolada. Em materiais, o valor do achado depende de método e documentação. A inferência deve ser proporcional às características efetivamente examinadas e aos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-284",
+        "subjectId": "criminalistica",
+        "number": 284,
+        "topic": "Materiais",
+        "area": "Documentoscopia e vestígios materiais",
+        "stem": "Na comparação de materiais físicos, a conduta metodologicamente inadequada em exame de fibra encontrada em vestígio seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de comparar características físicas e químicas com fontes de referência, considerando a frequência e o contexto."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de identificar autor predominantemente pela cor."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a possível transferência secundária."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de controle de origem."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de concluir exclusividade em todo confronto."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O erro metodológico decorre de reduzir a análise a uma característica isolada. Em materiais, o valor do achado depende de método e documentação. A inferência deve ser proporcional às características efetivamente examinadas e aos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-289",
+        "subjectId": "criminalistica",
+        "number": 289,
+        "topic": "Materiais",
+        "area": "Documentoscopia e vestígios materiais",
+        "stem": "Na comparação de materiais físicos, a conduta metodologicamente inadequada em exame de traço de tinta seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de considerar tonalidade visual suficiente."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de avaliar composição, camadas, morfologia e relação com padrões conhecidos."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de definir a data exata da aplicação."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de atribuir autoria sem amostra padrão."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de descartar diferenças microscópicas."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O erro metodológico decorre de reduzir a análise a uma característica isolada. Em materiais, o valor do achado depende de método e documentação. A inferência deve ser proporcional às características efetivamente examinadas e aos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-294",
+        "subjectId": "criminalistica",
+        "number": 294,
+        "topic": "Solo",
+        "area": "Documentoscopia e vestígios materiais",
+        "stem": "Ao confrontar amostra de solo de origem conhecida e vestígio, a conduta metodologicamente inadequada em exame de amostra de solo de calçado seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de preservar e comparar características relevantes com amostras de referência individualizadas."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de lavar o calçado antes da coleta."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de concluir presença pela cor do solo."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de misturar amostras de locais diferentes."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de registro de origem."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O erro metodológico decorre de reduzir a análise a uma característica isolada. Em solo, o valor do achado depende de método e documentação. A inferência deve ser proporcional às características efetivamente examinadas e aos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-299",
+        "subjectId": "criminalistica",
+        "number": 299,
+        "topic": "Laudo comparativo",
+        "area": "Documentoscopia e vestígios materiais",
+        "stem": "Em laudo de confronto pericial, a conduta metodologicamente inadequada em exame de resultado de confronto material seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de afirmar identidade necessariamente que houver semelhança."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de omitir diferenças observadas."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de distinguir compatibilidade, grau de suporte e limitações, sem converter semelhança em certeza de origem."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de substituir método por opinião."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de definir responsabilidade penal pelo confronto."
+          }
+        ],
+        "answer": "C",
+        "explanation": "O erro metodológico decorre de reduzir a análise a uma característica isolada. Em laudo comparativo, o valor do achado depende de método e documentação. A inferência deve ser proporcional às características efetivamente examinadas e aos controles aplicados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-304",
+        "subjectId": "criminalistica",
+        "number": 304,
+        "topic": "Cadeia de custódia",
+        "area": "Integração de vestígios e laudo pericial",
+        "stem": "Na rastreabilidade de vestígio, a falha metodológica mais relevante em registro de recebimento de vestígio seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de identificar item, embalagem, lacre, data, responsável e condição de recebimento antes do processamento."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de iniciar exame sem conferir a embalagem."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de substituir a identificação por memória."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de descartar o lacre antes do registro."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de presumir regularidade sem documentação."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A falha indicada enfraquece a possibilidade de controle e revisão do resultado. Em cadeia de custódia, transparência e limites claros qualificam a prova. A resposta técnica deve ser verificável por documentação, método e limites expressamente relatados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-309",
+        "subjectId": "criminalistica",
+        "number": 309,
+        "topic": "Cadeia de custódia",
+        "area": "Integração de vestígios e laudo pericial",
+        "stem": "Na rastreabilidade de vestígio, a falha metodológica mais relevante em rompimento autorizado de lacre seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de omitir o rompimento no laudo."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de reutilizar o lacre sem anotação."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de misturar o item com outro material."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de registrar a abertura, preservar informações anteriores e realizar novo acondicionamento identificável ao final."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de descuidar da identificação de origem."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A falha indicada enfraquece a possibilidade de controle e revisão do resultado. Em cadeia de custódia, transparência e limites claros qualificam a prova. A resposta técnica deve ser verificável por documentação, método e limites expressamente relatados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-314",
+        "subjectId": "criminalistica",
+        "number": 314,
+        "topic": "Cadeia de custódia",
+        "area": "Integração de vestígios e laudo pericial",
+        "stem": "Na rastreabilidade de vestígio, a falha metodológica mais relevante em divergência entre item e requisição seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de corrigir a etiqueta sem registro."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de atribuir o item ao processo mais próximo."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de atribuir relevância reduzida a a divergência se a embalagem estiver lacrada."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de descartar o material sem uma única informação."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de registrar a inconsistência e adotar providências de conferência antes de vincular definitivamente o material ao caso."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A falha indicada enfraquece a possibilidade de controle e revisão do resultado. Em cadeia de custódia, transparência e limites claros qualificam a prova. A resposta técnica deve ser verificável por documentação, método e limites expressamente relatados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-319",
+        "subjectId": "criminalistica",
+        "number": 319,
+        "topic": "Amostra de referência",
+        "area": "Integração de vestígios e laudo pericial",
+        "stem": "Ao obter padrão de referência, a falha metodológica mais relevante em amostra padrão para confronto seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de misturá-la ao material questionado."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de documentar sua origem e coletá-la de modo separado para permitir comparação tecnicamente controlada."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de presumir autenticidade sem origem."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de a identificação do doador ou fonte."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de usar uma única objeto semelhante como padrão."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A falha indicada enfraquece a possibilidade de controle e revisão do resultado. Em amostra de referência, transparência e limites claros qualificam a prova. A resposta técnica deve ser verificável por documentação, método e limites expressamente relatados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-324",
+        "subjectId": "criminalistica",
+        "number": 324,
+        "topic": "Controle de qualidade",
+        "area": "Integração de vestígios e laudo pericial",
+        "stem": "No controle de qualidade pericial, a falha metodológica mais relevante em controle negativo em exame seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de confirmar autoria por relação direta."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de substituir a amostra questionada."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de aumentar a concentração do vestígio."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de avaliar se reagentes, ambiente ou procedimento introduziram interferência no resultado."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de eliminar a necessidade de repetição técnica."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A falha indicada enfraquece a possibilidade de controle e revisão do resultado. Em controle de qualidade, transparência e limites claros qualificam a prova. A resposta técnica deve ser verificável por documentação, método e limites expressamente relatados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-329",
+        "subjectId": "criminalistica",
+        "number": 329,
+        "topic": "Reprodutibilidade",
+        "area": "Integração de vestígios e laudo pericial",
+        "stem": "Para que o resultado possa ser tecnicamente reproduzido, a falha metodológica mais relevante em resultado pericial passível de revisão seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de apresentar predominantemente a conclusão."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de reservar as etapas para comunicação verbal."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de omitir parâmetros aplicados."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de descrever método, instrumentos, dados examinados e registros suficientes para avaliação independente."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de substituir registros por opinião profissional."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A falha indicada enfraquece a possibilidade de controle e revisão do resultado. Em reprodutibilidade, transparência e limites claros qualificam a prova. A resposta técnica deve ser verificável por documentação, método e limites expressamente relatados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-334",
+        "subjectId": "criminalistica",
+        "number": 334,
+        "topic": "Integração de evidências",
+        "area": "Integração de vestígios e laudo pericial",
+        "stem": "Na integração de vestígios independentes, a falha metodológica mais relevante em vestígios de fontes diversas seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de correlacionar resultados independentes preservando a origem, a limitação e o alcance de cada fonte."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de tratar uma fonte como confirmação automática de todas."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de omitir resultados divergentes."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de atribuir autoria pela quantidade de vestígios."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de misturar informações sem identificação."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A falha indicada enfraquece a possibilidade de controle e revisão do resultado. Em integração de evidências, transparência e limites claros qualificam a prova. A resposta técnica deve ser verificável por documentação, método e limites expressamente relatados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-339",
+        "subjectId": "criminalistica",
+        "number": 339,
+        "topic": "Hipóteses periciais",
+        "area": "Integração de vestígios e laudo pericial",
+        "stem": "Ao confrontar hipóteses periciais concorrentes, a falha metodológica mais relevante em hipótese investigativa inicial seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de selecionar somente evidências favoráveis."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de convertê-la em conclusão antes do exame."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de testá-la diante dos vestígios e também confrontá-la com explicações alternativas razoáveis."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de descartar dados incompatíveis."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de atribuir sua formulação ao perito."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A falha indicada enfraquece a possibilidade de controle e revisão do resultado. Em hipóteses periciais, transparência e limites claros qualificam a prova. A resposta técnica deve ser verificável por documentação, método e limites expressamente relatados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-344",
+        "subjectId": "criminalistica",
+        "number": 344,
+        "topic": "Laudo pericial",
+        "area": "Integração de vestígios e laudo pericial",
+        "stem": "Na elaboração de laudo técnico, a falha metodológica mais relevante em conclusão baseada em exame técnico seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de usar linguagem sem ressalvas sem método."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de separar observação, resultado, interpretação, limitações e resposta aos quesitos."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de resolver questões jurídicas no lugar da perícia."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de omitir limitações relevantes."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de confundir hipótese com achado."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A falha indicada enfraquece a possibilidade de controle e revisão do resultado. Em laudo pericial, transparência e limites claros qualificam a prova. A resposta técnica deve ser verificável por documentação, método e limites expressamente relatados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-349",
+        "subjectId": "criminalistica",
+        "number": 349,
+        "topic": "Revisão técnica",
+        "area": "Integração de vestígios e laudo pericial",
+        "stem": "Em revisão técnica de exame, a falha metodológica mais relevante em revisão de laudo antes da emissão seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de alterar conclusões para atender expectativa externa."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de remover dados divergentes."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de verificar coerência entre registros, métodos, resultados, conclusões e identificação dos itens."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de conferência de numeração."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de substituir registros por resumo oral."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A falha indicada enfraquece a possibilidade de controle e revisão do resultado. Em revisão técnica, transparência e limites claros qualificam a prova. A resposta técnica deve ser verificável por documentação, método e limites expressamente relatados."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-354",
+        "subjectId": "criminalistica",
+        "number": 354,
+        "topic": "Prova pericial",
+        "area": "Prova pericial e cenários de local",
+        "stem": "Na valoração da prova pericial, a abordagem inadequada de vestígio material relacionado ao fato seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de atribuir-lhe significado conclusivo antes do exame."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de submetê-lo a exame tecnicamente fundamentado, preservando origem, integridade e possibilidade de controle."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de substituir a análise por relato indireto."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de reduzir sua relevância por não indicar autoria imediata."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de vinculá-lo ao fato sem registrar a origem."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A falha indicada compromete o contexto ou amplia indevidamente o alcance do achado. Em prova pericial, a análise tecnicamente defensável depende de preservação e fundamentação. A conclusão deve explicitar método, dados disponíveis e limites de interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-359",
+        "subjectId": "criminalistica",
+        "number": 359,
+        "topic": "Exame direto e indireto",
+        "area": "Prova pericial e cenários de local",
+        "stem": "Quando o exame direto é inviável, a abordagem inadequada de impossibilidade de exame direto do vestígio seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de utilizar os elementos documentais e técnicos disponíveis, explicitando a limitação decorrente da ausência do objeto original."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de tratar o exame indireto como reprodução integral do objeto."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de concluir que a materialidade é irrelevante."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de substituir as fontes técnicas por hipótese investigativa."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de omitir a razão de não haver exame direto."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A falha indicada compromete o contexto ou amplia indevidamente o alcance do achado. Em exame direto e indireto, a análise tecnicamente defensável depende de preservação e fundamentação. A conclusão deve explicitar método, dados disponíveis e limites de interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-364",
+        "subjectId": "criminalistica",
+        "number": 364,
+        "topic": "Requisição de perícia",
+        "area": "Prova pericial e cenários de local",
+        "stem": "Em requisição de exame técnico, a abordagem inadequada de requisição formulada para exame técnico seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de deixar o objeto indefinido para ampliar o resultado."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de converter a requisição em antecipação de culpa."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de enviar materiais sem identificação individual."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de exigir conclusão além das possibilidades do vestígio."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de delimitar objeto, quesitos e materiais encaminhados de modo que o exame responda à demanda verificável."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A falha indicada compromete o contexto ou amplia indevidamente o alcance do achado. Em requisição de perícia, a análise tecnicamente defensável depende de preservação e fundamentação. A conclusão deve explicitar método, dados disponíveis e limites de interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-369",
+        "subjectId": "criminalistica",
+        "number": 369,
+        "topic": "Quesitos",
+        "area": "Prova pericial e cenários de local",
+        "stem": "Ao formular quesitos periciais, a abordagem inadequada de quesito apresentado ao perito seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de resolver a consequência jurídica do fato."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de adaptar o dado à tese de uma parte."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de respondê-lo dentro do campo técnico, distinguindo dado observado, interpretação e limite do método."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de presumir informação não examinada."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de trocar o quesito por conclusão genérica."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A falha indicada compromete o contexto ou amplia indevidamente o alcance do achado. Em quesitos, a análise tecnicamente defensável depende de preservação e fundamentação. A conclusão deve explicitar método, dados disponíveis e limites de interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-374",
+        "subjectId": "criminalistica",
+        "number": 374,
+        "topic": "Limitação pericial",
+        "area": "Prova pericial e cenários de local",
+        "stem": "Diante de limitação metodológica, a abordagem inadequada de resultado com limitação de material ou método seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de suprimir a limitação para simplificar a leitura."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de tratar a limitação como confirmação de hipótese."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de converter resultado inconclusivo em identificação."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de substituir o método por impressão visual."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de descrever a restrição e indicar de que maneira ela afeta o alcance da conclusão."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A falha indicada compromete o contexto ou amplia indevidamente o alcance do achado. Em limitação pericial, a análise tecnicamente defensável depende de preservação e fundamentação. A conclusão deve explicitar método, dados disponíveis e limites de interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-379",
+        "subjectId": "criminalistica",
+        "number": 379,
+        "topic": "Local contra a vida",
+        "area": "Prova pericial e cenários de local",
+        "stem": "Em local de crime contra a vida, a abordagem inadequada de local de crime contra a vida seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de isolar somente a área imediatamente próxima ao corpo."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de recompor objetos deslocados antes do registro."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de atribuir causa da morte pela disposição da cena."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de preservar relações espaciais entre corpo, vestígios, acessos e intervenções de socorro documentadas."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de desconsiderar deslocamentos de atendimento emergencial."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A falha indicada compromete o contexto ou amplia indevidamente o alcance do achado. Em local contra a vida, a análise tecnicamente defensável depende de preservação e fundamentação. A conclusão deve explicitar método, dados disponíveis e limites de interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-384",
+        "subjectId": "criminalistica",
+        "number": 384,
+        "topic": "Local contra o patrimônio",
+        "area": "Prova pericial e cenários de local",
+        "stem": "Em local de crime patrimonial, a abordagem inadequada de local com possível arrombamento seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de registrar pontos de acesso, danos, marcas e vestígios de transferência antes de remover elementos."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de classificar a ferramenta pela aparência do dano."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de concluir entrada forçada sem confronto dos vestígios."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de alterar fechaduras antes de documentá-las."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de reunir fragmentos de áreas distintas em um único invólucro."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A falha indicada compromete o contexto ou amplia indevidamente o alcance do achado. Em local contra o patrimônio, a análise tecnicamente defensável depende de preservação e fundamentação. A conclusão deve explicitar método, dados disponíveis e limites de interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-389",
+        "subjectId": "criminalistica",
+        "number": 389,
+        "topic": "Local contra a dignidade sexual",
+        "area": "Prova pericial e cenários de local",
+        "stem": "Em local relacionado a crime contra a dignidade sexual, a abordagem inadequada de local relacionado a crime contra a dignidade sexual seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de substituir a coleta por relato de terceiros."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de priorizar preservação, coleta individualizada e registro de contexto dos vestígios físicos e biológicos."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de concentrar todas as amostras em embalagem única."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de inferir consentimento a partir de vestígio isolado."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de reduzir o exame ao item visualmente mais evidente."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A falha indicada compromete o contexto ou amplia indevidamente o alcance do achado. Em local contra a dignidade sexual, a análise tecnicamente defensável depende de preservação e fundamentação. A conclusão deve explicitar método, dados disponíveis e limites de interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-394",
+        "subjectId": "criminalistica",
+        "number": 394,
+        "topic": "Classificação de vestígios",
+        "area": "Prova pericial e cenários de local",
+        "stem": "Na classificação de vestígios, a abordagem inadequada de vestígio que requer diferentes especialidades seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de atribuir-lhe uma única natureza antes da triagem."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de preservar suas características e encaminhá-lo com documentação que permita definir exame compatível."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de usar técnica destrutiva sem avaliar alternativas."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de separar o item de sua informação de origem."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar que a aparência externa esgota sua análise."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A falha indicada compromete o contexto ou amplia indevidamente o alcance do achado. Em classificação de vestígios, a análise tecnicamente defensável depende de preservação e fundamentação. A conclusão deve explicitar método, dados disponíveis e limites de interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-399",
+        "subjectId": "criminalistica",
+        "number": 399,
+        "topic": "Resposta pericial",
+        "area": "Prova pericial e cenários de local",
+        "stem": "Na resposta técnica aos quesitos, a abordagem inadequada de conclusão de exame criminalístico seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de usar linguagem definitiva para compensar incerteza."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de substituir a análise por narrativa investigativa."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de omitir hipótese alternativa relevante."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de associar compatibilidade técnica à autoria comprovada."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de apresentar resposta proporcional aos dados e indicar o que os achados sustentam, não sustentam ou deixam em aberto."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A falha indicada compromete o contexto ou amplia indevidamente o alcance do achado. Em resposta pericial, a análise tecnicamente defensável depende de preservação e fundamentação. A conclusão deve explicitar método, dados disponíveis e limites de interpretação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-404",
+        "subjectId": "criminalistica",
+        "number": 404,
+        "topic": "Método científico",
+        "area": "Método, comparação e controle pericial",
+        "stem": "Na aplicação de método científico à perícia, a leitura metodologicamente inadequada de hipótese construída a partir de vestígios seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de tratá-la como confirmação do cenário inicial."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de selecionar somente dados favoráveis."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de substituir testes por experiência pessoal."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de assumir que uma hipótese exclui as demais."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de submetê-la a confronto com dados observáveis e hipóteses concorrentes antes de incorporá-la à conclusão."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A falha apontada extrapola ou enfraquece o suporte efetivamente disponível. Em método científico, transparência e reprodutibilidade são essenciais. O resultado deve ser tecnicamente rastreável, submetido a controles pertinentes e comunicado sem extrapolação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-409",
+        "subjectId": "criminalistica",
+        "number": 409,
+        "topic": "Comparação pericial",
+        "area": "Método, comparação e controle pericial",
+        "stem": "Em comparação pericial de vestígios, a leitura metodologicamente inadequada de dois materiais aparentemente semelhantes seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de avaliar características discriminantes, método de confronto e limites de associação entre eles."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de concluir origem comum pela aparência geral."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de desconsiderar diferenças relevantes de composição."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de atribuir autoria com base no confronto isolado."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de restringir o exame à característica mais visível."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A falha apontada extrapola ou enfraquece o suporte efetivamente disponível. Em comparação pericial, transparência e reprodutibilidade são essenciais. O resultado deve ser tecnicamente rastreável, submetido a controles pertinentes e comunicado sem extrapolação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-414",
+        "subjectId": "criminalistica",
+        "number": 414,
+        "topic": "Controle de qualidade",
+        "area": "Método, comparação e controle pericial",
+        "stem": "Em procedimento de controle de qualidade, a leitura metodologicamente inadequada de resultado analítico inesperado seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de ajustar o resultado para coincidir com a hipótese."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de verificar cadeia de processamento, controles, instrumentos e possibilidade de interferência antes de reportar a conclusão."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de desprezar o controle que diverge do conjunto."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de repetir o valor anterior sem nova verificação."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de atribuir o resultado à amostra sem examinar o procedimento."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A falha apontada extrapola ou enfraquece o suporte efetivamente disponível. Em controle de qualidade, transparência e reprodutibilidade são essenciais. O resultado deve ser tecnicamente rastreável, submetido a controles pertinentes e comunicado sem extrapolação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-419",
+        "subjectId": "criminalistica",
+        "number": 419,
+        "topic": "Validação",
+        "area": "Método, comparação e controle pericial",
+        "stem": "Ao validar uma técnica pericial, a leitura metodologicamente inadequada de técnica aplicada em exame pericial seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de aplicar a técnica sem avaliar sua finalidade."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de considerar o equipamento suficiente como validação."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de demonstrar que o método é adequado ao objetivo, à matriz analisada e ao nível de conclusão pretendido."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de substituir critérios técnicos por rotina administrativa."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de tratar todo resultado instrumental como autoexplicativo."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A falha apontada extrapola ou enfraquece o suporte efetivamente disponível. Em validação, transparência e reprodutibilidade são essenciais. O resultado deve ser tecnicamente rastreável, submetido a controles pertinentes e comunicado sem extrapolação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-424",
+        "subjectId": "criminalistica",
+        "number": 424,
+        "topic": "Erro de medição",
+        "area": "Método, comparação e controle pericial",
+        "stem": "Diante de incerteza de medição, a leitura metodologicamente inadequada de medida obtida em perícia de local seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de apresentar valor exato sem indicar como foi obtido."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de arredondar dados para adequar ao cenário."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de usar medida estimada como parâmetro fixo."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de omitir condições que possam afetar a medição."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de informar referência, instrumento, condições de obtenção e precisão compatível com a análise."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A falha apontada extrapola ou enfraquece o suporte efetivamente disponível. Em erro de medição, transparência e reprodutibilidade são essenciais. O resultado deve ser tecnicamente rastreável, submetido a controles pertinentes e comunicado sem extrapolação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-429",
+        "subjectId": "criminalistica",
+        "number": 429,
+        "topic": "Confronto de padrões",
+        "area": "Método, comparação e controle pericial",
+        "stem": "No confronto entre padrão e vestígio questionado, a leitura metodologicamente inadequada de padrão conhecido utilizado em comparação seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de tratar uma única exemplar como padrão suficiente."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de presumir origem pela proximidade física."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de substituir o padrão por descrição verbal."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de verificar autenticidade, representatividade e conservação antes de usá-lo como referência."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de atribuir a mesma origem a materiais sem comparação."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A falha apontada extrapola ou enfraquece o suporte efetivamente disponível. Em confronto de padrões, transparência e reprodutibilidade são essenciais. O resultado deve ser tecnicamente rastreável, submetido a controles pertinentes e comunicado sem extrapolação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-434",
+        "subjectId": "criminalistica",
+        "number": 434,
+        "topic": "Fotografia pericial",
+        "area": "Método, comparação e controle pericial",
+        "stem": "Na documentação fotográfica pericial, a leitura metodologicamente inadequada de imagem usada para documentar vestígio seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de manter registro que permita identificar contexto, escala, autoria, momento e eventuais limitações da imagem."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de editar a imagem sem registrar a intervenção."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de usar recorte sem referência espacial."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de descrever a fotografia como prova autônoma de autoria."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de substituir todos os demais registros pela imagem."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A falha apontada extrapola ou enfraquece o suporte efetivamente disponível. Em fotografia pericial, transparência e reprodutibilidade são essenciais. O resultado deve ser tecnicamente rastreável, submetido a controles pertinentes e comunicado sem extrapolação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-439",
+        "subjectId": "criminalistica",
+        "number": 439,
+        "topic": "Exame multidisciplinar",
+        "area": "Método, comparação e controle pericial",
+        "stem": "Em exame que exige especialidades distintas, a leitura metodologicamente inadequada de caso que reúne vestígios físicos, biológicos e digitais seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de fundir resultados em uma conclusão sem fonte identificada."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de atribuir maior peso ao dado mais recente sem análise."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de integrar resultados de especialidades distintas sem perder a origem, o método e o limite de cada achado."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de considerar um único exame suficiente para toda a dinâmica."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de transformar compatibilidade entre dados em autoria comprovada."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A falha apontada extrapola ou enfraquece o suporte efetivamente disponível. Em exame multidisciplinar, transparência e reprodutibilidade são essenciais. O resultado deve ser tecnicamente rastreável, submetido a controles pertinentes e comunicado sem extrapolação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-444",
+        "subjectId": "criminalistica",
+        "number": 444,
+        "topic": "Contraprova",
+        "area": "Método, comparação e controle pericial",
+        "stem": "Na preservação de material para contraprova, a leitura metodologicamente inadequada de pedido tecnicamente viável de reexame seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de preservar material e documentação necessários para que a verificação seja realizada sob condições identificáveis."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de alterar a amostra após a primeira análise."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de substituir o material por transcrição do laudo."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de restringir registros para evitar interpretações distintas."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de tratar a reanálise como irrelevante ao controle técnico."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A falha apontada extrapola ou enfraquece o suporte efetivamente disponível. Em contraprova, transparência e reprodutibilidade são essenciais. O resultado deve ser tecnicamente rastreável, submetido a controles pertinentes e comunicado sem extrapolação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-449",
+        "subjectId": "criminalistica",
+        "number": 449,
+        "topic": "Conclusão probabilística",
+        "area": "Método, comparação e controle pericial",
+        "stem": "Em conclusão de caráter probabilístico, a leitura metodologicamente inadequada de achado que sustenta associação, mas não individualização exclusiva seria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de converter associação em identificação definitiva."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de empregar linguagem proporcional e esclarecer quais alternativas permanecem tecnicamente possíveis."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de omitir possibilidades alternativas relevantes."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de usar conclusão definitiva jurídica para reforçar o laudo."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de afirmar que não há limite metodológico."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A falha apontada extrapola ou enfraquece o suporte efetivamente disponível. Em conclusão probabilística, transparência e reprodutibilidade são essenciais. O resultado deve ser tecnicamente rastreável, submetido a controles pertinentes e comunicado sem extrapolação."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-454",
+        "subjectId": "criminalistica",
+        "number": 454,
+        "topic": "Documentação de local",
+        "area": "Documentação, rastreabilidade e comunicação pericial",
+        "stem": "Na documentação final de local, a prática que fragiliza o controle de registro inicial de um vestígio é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de registrar somente a característica mais chamativa."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de substituir a descrição por memória da equipe."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de fotografar o vestígio sem indicar seu contexto."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de adotar relato verbal como único registro do local."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de descrever posição, condição, relação espacial e responsável pelo registro antes de alterar o cenário."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A falha indicada reduz a auditabilidade e dificulta a conferência posterior. Em documentação de local, a rastreabilidade protege a confiabilidade do exame. A integridade do procedimento depende de registro, transparência metodológica e respeito aos limites do dado disponível."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-459",
+        "subjectId": "criminalistica",
+        "number": 459,
+        "topic": "Lacração",
+        "area": "Documentação, rastreabilidade e comunicação pericial",
+        "stem": "No lacre de vestígio pericial, a prática que fragiliza o controle de embalagem destinada a preservar um item periciado é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de reutilizar embalagem de outro item sem nova identificação."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de usar fechamento que possa ser removido sem registro."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de presumir integridade porque o item chegou ao laboratório."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de utilizar identificação e fechamento que permitam reconhecer violação, origem e integridade do conteúdo."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de separar a etiqueta do recipiente para facilitar o transporte."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A falha indicada reduz a auditabilidade e dificulta a conferência posterior. Em lacração, a rastreabilidade protege a confiabilidade do exame. A integridade do procedimento depende de registro, transparência metodológica e respeito aos limites do dado disponível."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-464",
+        "subjectId": "criminalistica",
+        "number": 464,
+        "topic": "Rastreabilidade",
+        "area": "Documentação, rastreabilidade e comunicação pericial",
+        "stem": "Para manter rastreabilidade do item, a prática que fragiliza o controle de movimentação de vestígio entre setores é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de registrar predominantemente o primeiro responsável pelo material."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de manter registro identificável de quem recebeu, transferiu, examinou e devolveu o material em cada etapa."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de agrupar movimentações distintas em anotação genérica."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de concentrar o histórico no relatório final sem datas."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar suficiente a identificação do setor de destino."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A falha indicada reduz a auditabilidade e dificulta a conferência posterior. Em rastreabilidade, a rastreabilidade protege a confiabilidade do exame. A integridade do procedimento depende de registro, transparência metodológica e respeito aos limites do dado disponível."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-469",
+        "subjectId": "criminalistica",
+        "number": 469,
+        "topic": "Dados digitais",
+        "area": "Documentação, rastreabilidade e comunicação pericial",
+        "stem": "Ao preservar dado digital, a prática que fragiliza o controle de coleta de informação em dispositivo eletrônico é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de alterar configurações para acelerar a consulta."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de produzir capturas sem registrar a origem dos dados."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de converter o conteúdo sem manter referência ao original."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de atribuir autoria ao usuário a partir da presença do arquivo."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de preservar a fonte, documentar o procedimento e assegurar possibilidade de conferência do material obtido."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A falha indicada reduz a auditabilidade e dificulta a conferência posterior. Em dados digitais, a rastreabilidade protege a confiabilidade do exame. A integridade do procedimento depende de registro, transparência metodológica e respeito aos limites do dado disponível."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-474",
+        "subjectId": "criminalistica",
+        "number": 474,
+        "topic": "Croqui pericial",
+        "area": "Documentação, rastreabilidade e comunicação pericial",
+        "stem": "Em croqui pericial de local, a prática que fragiliza o controle de representação espacial de um local é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de indicar referências, escala ou proporção, orientação e posição dos elementos relevantes para a leitura técnica."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de priorizar estética em vez de referência espacial."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de considerar secundária a necessidade de orientação quando houver fotografia."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de usar predominantemente distâncias estimadas sem indicar a origem."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de substituir o croqui por uma lista de objetos."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A falha indicada reduz a auditabilidade e dificulta a conferência posterior. Em croqui pericial, a rastreabilidade protege a confiabilidade do exame. A integridade do procedimento depende de registro, transparência metodológica e respeito aos limites do dado disponível."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-479",
+        "subjectId": "criminalistica",
+        "number": 479,
+        "topic": "Recebimento de vestígio",
+        "area": "Documentação, rastreabilidade e comunicação pericial",
+        "stem": "No recebimento de vestígio, a prática que fragiliza o controle de entrada de material em unidade pericial é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de iniciar exame para corrigir a identificação posteriormente."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de conferir identificação, condição externa, lacres e correspondência com a requisição antes do processamento."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de aceitar divergência documental como detalhe administrativo."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de abrir o recipiente antes de registrar sua condição."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de considerar a requisição dispensável se houver etiqueta."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A falha indicada reduz a auditabilidade e dificulta a conferência posterior. Em recebimento de vestígio, a rastreabilidade protege a confiabilidade do exame. A integridade do procedimento depende de registro, transparência metodológica e respeito aos limites do dado disponível."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-484",
+        "subjectId": "criminalistica",
+        "number": 484,
+        "topic": "Transferência de custódia",
+        "area": "Documentação, rastreabilidade e comunicação pericial",
+        "stem": "Em transferência de custódia, a prática que fragiliza o controle de entrega do material a outro responsável é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de anotar somente o nome de quem entrega."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de usar registro verbal se a entrega ocorrer no mesmo prédio."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de omitir a condição do lacre para simplificar o formulário."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de registrar a transferência predominantemente se houver exame imediato."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de registrar data, hora, identificação das pessoas, condição do item e finalidade da transferência."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A falha indicada reduz a auditabilidade e dificulta a conferência posterior. Em transferência de custódia, a rastreabilidade protege a confiabilidade do exame. A integridade do procedimento depende de registro, transparência metodológica e respeito aos limites do dado disponível."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-489",
+        "subjectId": "criminalistica",
+        "number": 489,
+        "topic": "Revisão de laudo",
+        "area": "Documentação, rastreabilidade e comunicação pericial",
+        "stem": "Na revisão de laudo, a prática que fragiliza o controle de correção necessária após emissão de documento pericial é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de preservar o teor original, identificar a alteração, justificar o motivo e manter rastreabilidade da retificação."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de substituir o documento anterior sem registrar a mudança."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de corrigir o resultado sem informar o fundamento técnico."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de eliminar versões anteriores para evitar divergências."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de alterar o laudo somente quando a conclusão mudar."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A falha indicada reduz a auditabilidade e dificulta a conferência posterior. Em revisão de laudo, a rastreabilidade protege a confiabilidade do exame. A integridade do procedimento depende de registro, transparência metodológica e respeito aos limites do dado disponível."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-494",
+        "subjectId": "criminalistica",
+        "number": 494,
+        "topic": "Corroboração",
+        "area": "Documentação, rastreabilidade e comunicação pericial",
+        "stem": "Na corroboração entre fontes de prova, a prática que fragiliza o controle de convergência entre fontes de informação pericial é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de somar informações derivadas da mesma fonte como confirmações autônomas."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de verificar se cada fonte foi produzida e preservada de forma independente antes de usar a concordância como reforço."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de presumir independência porque os resultados são semelhantes."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de concluir autoria predominantemente pela convergência de dois registros."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de atribuir maior valor ao dado que confirma a hipótese inicial."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A falha indicada reduz a auditabilidade e dificulta a conferência posterior. Em corroboração, a rastreabilidade protege a confiabilidade do exame. A integridade do procedimento depende de registro, transparência metodológica e respeito aos limites do dado disponível."
+      }
+    },
+    {
+      "status": "confirmed_command_answer_conflict",
+      "reason": "O comando pede erro/falha/conduta inadequada, mas a resposta marcada descreve prática adequada; leitura dirigida dos 70 pares.",
+      "question": {
+        "id": "criminalistica-499",
+        "subjectId": "criminalistica",
+        "number": 499,
+        "topic": "Comunicação pericial",
+        "area": "Documentação, rastreabilidade e comunicação pericial",
+        "stem": "Na comunicação de conclusão pericial, a prática que fragiliza o controle de linguagem empregada na conclusão técnica é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A interpretação defendida é a de usar termos conclusivos para eliminar a necessidade de explicação."
+          },
+          {
+            "letter": "B",
+            "text": "A interpretação defendida é a de misturar observação e hipótese no mesmo enunciado."
+          },
+          {
+            "letter": "C",
+            "text": "A interpretação defendida é a de omitir limites para tornar a conclusão mais objetiva."
+          },
+          {
+            "letter": "D",
+            "text": "A interpretação defendida é a de distinguir dado observado, inferência fundamentada e limite metodológico para que o alcance do laudo seja compreensível."
+          },
+          {
+            "letter": "E",
+            "text": "A interpretação defendida é a de adotar linguagem genérica sem indicar o suporte técnico."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A falha indicada reduz a auditabilidade e dificulta a conferência posterior. Em comunicação pericial, a rastreabilidade protege a confiabilidade do exame. A integridade do procedimento depende de registro, transparência metodológica e respeito aos limites do dado disponível."
+      }
+    },
+    {
+      "status": "confirmed_command_options_mismatch",
+      "reason": "Pergunta característica da redação conclusiva; opções descrevem manipulação/cópia de disco.",
+      "question": {
+        "id": "criminalistica-175",
+        "subjectId": "criminalistica",
+        "number": 175,
+        "topic": "Imagem forense",
+        "area": "Perícias de local e informática forense",
+        "stem": "Durante exame de conjunto de dados forense, Qual característica é indispensável na redação conclusiva?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A medida sugerida é analisar predominantemente o original."
+          },
+          {
+            "letter": "B",
+            "text": "A medida sugerida é alterar arquivos do original."
+          },
+          {
+            "letter": "C",
+            "text": "A medida sugerida é considerar secundária a necessidade de verificação."
+          },
+          {
+            "letter": "D",
+            "text": "A medida sugerida é criar cópia tecnicamente verificável e trabalhar sobre a cópia preservando o original."
+          },
+          {
+            "letter": "E",
+            "text": "A medida sugerida é apagar dados irrelevantes."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O laudo precisa expor método, escopo e limites com clareza. Em imagem forense, preservação e contexto são indispensáveis. A conclusão deve separar achados objetivos, método empregado, limites e inferências justificadas."
+      }
+    },
+    {
+      "status": "confirmed_multiple_defensible_answers",
+      "reason": "Concordância plural de committee admitida no inglês britânico; comando não delimita variante americana.",
+      "question": {
+        "id": "ingles-221",
+        "subjectId": "ingles",
+        "number": 221,
+        "topic": "Estruturas gramaticais e vocabulário técnico",
+        "area": "Subject-verb agreement",
+        "stem": "An editor is reviewing a formal report before it is sent to an external audit.\n\nConsidering standard written English and the use of **Subject-verb agreement**, select the sentence that is grammatically accurate and appropriate for this technical context.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "The results of the test are reliable."
+          },
+          {
+            "letter": "B",
+            "text": "The results of the test is reliable."
+          },
+          {
+            "letter": "C",
+            "text": "Each participant receive an identification code."
+          },
+          {
+            "letter": "D",
+            "text": "The committee have reached a decision."
+          },
+          {
+            "letter": "E",
+            "text": "Neither option meet the requirement."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Em comunicação técnica formal, a alternativa correta aplica adequadamente subject-verb agreement, preservando a relação gramatical e o sentido pretendido. As demais alteram a forma exigida ou comprometem a construção."
+      }
+    },
+    {
+      "status": "confirmed_multiple_defensible_answers",
+      "reason": "Concordância plural de committee admitida no inglês britânico; comando não delimita variante americana.",
+      "question": {
+        "id": "ingles-222",
+        "subjectId": "ingles",
+        "number": 222,
+        "topic": "Estruturas gramaticais e vocabulário técnico",
+        "area": "Subject-verb agreement",
+        "stem": "A laboratory must issue a precise English-language note about its procedures.\n\nConsidering standard written English and the use of **Subject-verb agreement**, select the sentence that is grammatically accurate and appropriate for this technical context.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Each participant receive an identification code."
+          },
+          {
+            "letter": "B",
+            "text": "Each participant receives an identification code."
+          },
+          {
+            "letter": "C",
+            "text": "The committee have reached a decision."
+          },
+          {
+            "letter": "D",
+            "text": "Neither option meet the requirement."
+          },
+          {
+            "letter": "E",
+            "text": "A number of records was missing."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Em comunicação técnica formal, a alternativa correta aplica adequadamente subject-verb agreement, preservando a relação gramatical e o sentido pretendido. As demais alteram a forma exigida ou comprometem a construção."
+      }
+    },
+    {
+      "status": "confirmed_multiple_defensible_answers",
+      "reason": "Concordância plural de committee admitida no inglês britânico; comando não delimita variante americana.",
+      "question": {
+        "id": "ingles-223",
+        "subjectId": "ingles",
+        "number": 223,
+        "topic": "Estruturas gramaticais e vocabulário técnico",
+        "area": "Subject-verb agreement",
+        "stem": "During a procurement review, the technical team needs wording that cannot create ambiguity.\n\nConsidering standard written English and the use of **Subject-verb agreement**, select the sentence that is grammatically accurate and appropriate for this technical context.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "The committee have reached a decision."
+          },
+          {
+            "letter": "B",
+            "text": "Neither option meet the requirement."
+          },
+          {
+            "letter": "C",
+            "text": "The committee has reached a decision."
+          },
+          {
+            "letter": "D",
+            "text": "A number of records was missing."
+          },
+          {
+            "letter": "E",
+            "text": "The results of the test is reliable."
+          }
+        ],
+        "answer": "C",
+        "explanation": "Em comunicação técnica formal, a alternativa correta aplica adequadamente subject-verb agreement, preservando a relação gramatical e o sentido pretendido. As demais alteram a forma exigida ou comprometem a construção."
+      }
+    },
+    {
+      "status": "confirmed_multiple_defensible_answers",
+      "reason": "Concordância plural de committee admitida no inglês britânico; comando não delimita variante americana.",
+      "question": {
+        "id": "ingles-225",
+        "subjectId": "ingles",
+        "number": 225,
+        "topic": "Estruturas gramaticais e vocabulário técnico",
+        "area": "Subject-verb agreement",
+        "stem": "A research group is revising a manuscript in response to reviewers' comments.\n\nConsidering standard written English and the use of **Subject-verb agreement**, select the sentence that is grammatically accurate and appropriate for this technical context.",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A number of records was missing."
+          },
+          {
+            "letter": "B",
+            "text": "The results of the test is reliable."
+          },
+          {
+            "letter": "C",
+            "text": "Each participant receive an identification code."
+          },
+          {
+            "letter": "D",
+            "text": "The committee have reached a decision."
+          },
+          {
+            "letter": "E",
+            "text": "A number of records were missing."
+          }
+        ],
+        "answer": "E",
+        "explanation": "Em comunicação técnica formal, a alternativa correta aplica adequadamente subject-verb agreement, preservando a relação gramatical e o sentido pretendido. As demais alteram a forma exigida ou comprometem a construção."
+      }
+    },
+    {
+      "status": "confirmed_missing_legal_condition",
+      "reason": "A consequência para o eventual ocupante depende de estabilidade (CF 41 §2º), omitida na opção.",
+      "question": {
+        "id": "direito-constitucional-188",
+        "subjectId": "direito-constitucional",
+        "number": 188,
+        "topic": "Administração Pública na Constituição",
+        "area": "Estabilidade",
+        "stem": "Invalidada por sentença judicial a demissão de servidor estável, será ele:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "readmitido apenas se houver nova aprovação em concurso."
+          },
+          {
+            "letter": "B",
+            "text": "indenizado sem possibilidade de retorno ao cargo."
+          },
+          {
+            "letter": "C",
+            "text": "reintegrado, e o eventual ocupante da vaga será reconduzido ao cargo de origem, aproveitado em outro cargo ou posto em disponibilidade."
+          },
+          {
+            "letter": "D",
+            "text": "automaticamente aposentado com proventos proporcionais."
+          },
+          {
+            "letter": "E",
+            "text": "substituído definitivamente pelo atual ocupante, sem outra consequência."
+          }
+        ],
+        "answer": "C",
+        "explanation": "O art. 41, § 2º, prevê reintegração do estável e disciplina a situação do eventual ocupante da vaga."
+      }
+    },
+    {
+      "status": "scope_clarification",
+      "reason": "Delimitar art. 41 §1º, distinguindo a hipótese excepcional do art. 169 §4º.",
+      "question": {
+        "id": "direito-constitucional-187",
+        "subjectId": "direito-constitucional",
+        "number": 187,
+        "topic": "Administração Pública na Constituição",
+        "area": "Estabilidade",
+        "stem": "O servidor público estável só perderá o cargo em virtude de sentença judicial transitada em julgado, processo administrativo disciplinar com ampla defesa ou:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "decisão verbal da chefia imediata, por conveniência administrativa."
+          },
+          {
+            "letter": "B",
+            "text": "procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa."
+          },
+          {
+            "letter": "C",
+            "text": "mudança de governo após eleição majoritária."
+          },
+          {
+            "letter": "D",
+            "text": "redução de jornada sem prévia lei."
+          },
+          {
+            "letter": "E",
+            "text": "resultado desfavorável em pesquisa de opinião realizada pelo órgão."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O art. 41, § 1º, admite perda do cargo nas hipóteses constitucionais, inclusive avaliação periódica de desempenho regulamentada por lei complementar e com ampla defesa."
+      }
+    },
+    {
+      "status": "jurisprudential_complement_required",
+      "reason": "Distinguir literalidade do art. 28 e interpretação conforme nas ADIs 6298/6299/6300/6305.",
+      "question": {
+        "id": "direito-processual-penal-048",
+        "subjectId": "direito-processual-penal",
+        "number": 48,
+        "topic": "Inquérito policial",
+        "area": "Arquivamento",
+        "stem": "O Ministério Público ordena o arquivamento de elementos informativos por ausência de justa causa. Segundo o art. 28 do CPP, deve também:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "determinar que o delegado homologue o arquivamento."
+          },
+          {
+            "letter": "B",
+            "text": "oferecer denúncia para que o juiz decida sobre o arquivamento."
+          },
+          {
+            "letter": "C",
+            "text": "guardar os autos sem comunicação a qualquer interessado."
+          },
+          {
+            "letter": "D",
+            "text": "comunicar a vítima, o investigado e a autoridade policial e encaminhar os autos à instância de revisão ministerial para homologação."
+          },
+          {
+            "letter": "E",
+            "text": "remeter os autos à vítima para decisão definitiva."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O art. 28 disciplina o arquivamento pelo órgão ministerial, com comunicação aos interessados e revisão interna ministerial. A vítima possui mecanismo de provocação de revisão nos termos legais."
+      }
+    },
+    {
+      "status": "jurisprudential_complement_required",
+      "reason": "Distinguir literalidade do art. 28 e interpretação conforme nas ADIs 6298/6299/6300/6305.",
+      "question": {
+        "id": "direito-processual-penal-202",
+        "subjectId": "direito-processual-penal",
+        "number": 202,
+        "topic": "Arquivamento",
+        "area": "Comunicação",
+        "stem": "O Ministério Público determina o arquivamento de elementos informativos. Para que o procedimento observe o art. 28 do CPP, deve comunicar a decisão:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "à vítima, ao investigado e à autoridade policial, encaminhando os autos à instância de revisão ministerial para homologação."
+          },
+          {
+            "letter": "B",
+            "text": "somente ao juiz da instrução e julgamento."
+          },
+          {
+            "letter": "C",
+            "text": "somente ao delegado que presidiu o inquérito."
+          },
+          {
+            "letter": "D",
+            "text": "apenas à vítima, sem ciência do investigado."
+          },
+          {
+            "letter": "E",
+            "text": "exclusivamente ao tribunal competente."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O art. 28 prevê comunicação à vítima, ao investigado e à autoridade policial, além do encaminhamento à instância de revisão ministerial. A publicidade do ato observa os limites legais de sigilo e proteção de dados."
+      }
+    },
+    {
+      "status": "confirmed_redundant_exercise",
+      "reason": "Mesmo exercício de plural de cidadão; substituir uma das duas, preservando a outra.",
+      "question": {
+        "id": "portugues-714",
+        "subjectId": "portugues",
+        "number": 714,
+        "topic": "Flexão nominal",
+        "area": "Classes de palavras e morfologia",
+        "stem": "A forma plural correta de “cidadão” é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "cidadães."
+          },
+          {
+            "letter": "B",
+            "text": "cidadãos."
+          },
+          {
+            "letter": "C",
+            "text": "cidadões."
+          },
+          {
+            "letter": "D",
+            "text": "cidadõeses."
+          },
+          {
+            "letter": "E",
+            "text": "cidadãoses."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O plural regular de cidadão é cidadãos."
+      }
+    },
+    {
+      "status": "confirmed_redundant_exercise",
+      "reason": "Mesmo exercício de plural de cidadão; substituir uma das duas, preservando a outra.",
+      "question": {
+        "id": "portugues-971",
+        "subjectId": "portugues",
+        "number": 971,
+        "topic": "Flexão nominal",
+        "area": "Flexões nominais e verbais",
+        "stem": "A forma plural correta de “cidadão” é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "cidadães"
+          },
+          {
+            "letter": "B",
+            "text": "cidadões"
+          },
+          {
+            "letter": "C",
+            "text": "cidadãos"
+          },
+          {
+            "letter": "D",
+            "text": "cidadãoses"
+          },
+          {
+            "letter": "E",
+            "text": "cidadãons"
+          }
+        ],
+        "answer": "C",
+        "explanation": "O plural regular de “cidadão” é “cidadãos”, forma prevista pela flexão nominal desse substantivo terminado em “-ão”."
+      }
+    },
+    {
+      "status": "confirmed_question_answer_grammar_mismatch",
+      "reason": "Sintaxe da resposta não completa a pergunta reformulada.",
+      "question": {
+        "id": "farmacia-259",
+        "subjectId": "farmacia",
+        "number": 163,
+        "topic": "Questão integrada",
+        "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
+        "stem": "O que demonstra que o estudo da Portaria 344 deve ser contínuo?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "somente pela versão original, porque alterações posteriores são exceções sem impacto prático."
+          },
+          {
+            "letter": "B",
+            "text": "apenas por resumos de cursinho, para evitar excessivo detalhamento normativo."
+          },
+          {
+            "letter": "C",
+            "text": "com a estrutura da norma e a consulta contínua às atualizações oficiais vigentes."
+          },
+          {
+            "letter": "D",
+            "text": "unicamente pela tarja e pelo nome comercial dos medicamentos."
+          },
+          {
+            "letter": "E",
+            "text": "ignorando os modelos de receituário e os procedimentos do estabelecimento."
+          }
+        ],
+        "answer": "C",
+        "explanation": "As listas e os instrumentos operacionais podem receber atualizações, exigindo consulta permanente à versão vigente."
+      }
+    },
+    {
+      "status": "confirmed_question_answer_grammar_mismatch",
+      "reason": "Sintaxe da resposta não completa a pergunta reformulada.",
+      "question": {
+        "id": "farmacia-264",
+        "subjectId": "farmacia",
+        "number": 168,
+        "topic": "Portaria 344: encerramento",
+        "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
+        "stem": "Uma receita está bem preenchida, mas incompatível com a lista vigente. Como agir?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "aceita porque o formulário completo prevalece sobre a lista."
+          },
+          {
+            "letter": "B",
+            "text": "aceita se o paciente declarar que utiliza o medicamento há meses."
+          },
+          {
+            "letter": "C",
+            "text": "aceita apenas em quantidade reduzida e complementada depois."
+          },
+          {
+            "letter": "D",
+            "text": "esclarecida ou regularizada antes da dispensação."
+          },
+          {
+            "letter": "E",
+            "text": "transformada pela farmácia em outro tipo de receituário."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A regularidade formal não supera a incompatibilidade material; a dispensação deve aguardar solução adequada."
+      }
+    }
+  ]
+}

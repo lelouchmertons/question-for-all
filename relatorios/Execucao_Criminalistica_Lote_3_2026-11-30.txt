@@ -84,6 +84,14 @@ não são contabilizadas como respostas à substituta, mas continuam armazenadas
 Os resumos históricos de simulados não foram alterados.
 Aplicativo v269, banco v260, cache caderno330-v284; sem mudança de desenho da interface.
 
+PUBLICAÇÃO CONFIRMADA
+Commit de conteúdo: 96b84c6, enviado a origin/main.
+https://question-for-all.vercel.app/ — 27 arquivos conferidos com HTTP 200,
+MIME JavaScript e SHA-256 normalizado correspondentes à versão local testada.
+Inclui aplicativo, banco, três módulos de Criminalística, progresso e service worker.
+Evidência: Publicacao_Criminalistica_Lote_3_2026-11-30.json.
+Reprodução: node scripts/verify-live-bank.mjs https://question-for-all.vercel.app/ 3
+
 LIMITES E CONTINUIDADE
 Controles automáticos não certificam sozinhos o conteúdo jurídico ou científico.
 A revisão semântica e os motivos por alternativa estão documentados como evidência.

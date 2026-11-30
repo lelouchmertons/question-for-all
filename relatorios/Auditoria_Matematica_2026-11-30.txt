@@ -1,0 +1,160 @@
+AUDITORIA EDITORIAL — MATEMÁTICA E RACIOCÍNIO LÓGICO
+Data: 30/11/2026 | Base: commit 42f7969
+Escopo: as 1.000 questões de Matemática. Este documento não certifica as outras matérias.
+Situação atual: lote 1 aplicado e validado em 30/11/2026. Lotes 2, 3 e 4 pendentes.
+O diagnóstico abaixo descreve a base anterior às alterações. A execução está
+documentada em Execucao_Matematica_Auditoria_Lote_1_2026-11-30.txt.
+
+1. CONCLUSÃO
+
+O banco tem conteúdo aproveitável e cobertura ampla, mas ainda não deve ser
+declarado integralmente aprovado no checklist. Há correções objetivas, exercícios
+materialmente repetidos, conteúdos do edital sem núcleo próprio suficientemente
+explícito, itens que merecem maior exigência de raciocínio e um padrão recorrente
+de posições do gabarito. Não é necessário reescrever novamente as 1.000 questões.
+
+Plano: 43 posições com intervenção de conteúdo, em dois lotes editoriais;
+um lote técnico de alternativas e classificação; um lote de validação final.
+São quatro lotes de trabalho, não quatro lotes de novas questões.
+O total permanece em 1.000. Os identificadores e a numeração serão preservados.
+
+2. RESULTADOS REPRODUZÍVEIS
+
+- Banco completo carregado: 5.250 questões; Matemática: 1.000.
+- Numeração de Matemática: 1–1.000, contínua.
+- Todas têm cinco textos de alternativas distintos e uma letra de gabarito válida.
+- Todas têm assunto, área e explicação preenchidos.
+- Nenhum enunciado exatamente repetido após normalização de espaços e caixa,
+  preservando os operadores matemáticos. Remover operadores gera falsos positivos.
+- 627 verificações numéricas embutidas nos módulos passaram.
+  Elas conferem resultados declarados: não equivalem à resolução independente
+  das 1.000 questões nem provam unicidade semântica das alternativas.
+- Gabaritos: A=220; B=196; C=199; D=196; E=189.
+  Essa distribuição é aceitável; o problema é a sequência repetida entre blocos.
+
+Três sequências completas de 50 gabaritos se repetem:
+  Grupo 1: 51–100, 201–250, 401–450, 551–600, 701–750, 851–900.
+  Grupo 2: 101–150, 251–300, 451–500, 601–650, 751–800, 951–1.000.
+  Grupo 3: 151–200, 351–400, 501–550, 651–700, 801–850, 901–950.
+Não basta contar quantas respostas A–E existem; é preciso eliminar esse padrão.
+
+3. ACHADOS OBJETIVOS
+
+Q17: resultado correto, mas a explicação associa os valores das alternativas
+erradas a uma ordem que não corresponde à apresentação. Explicar pelas expressões.
+
+Q26: juros simples com retirada parcial. O resultado pretendido é R$ 7.020,00,
+mas “saldo remanescente continua aplicado” deixa ambígua a remuneração dos juros
+acumulados. Explicitar o principal remunerado e a segregação dos juros anteriores.
+
+Q38: a conclusão deve ser a negação da liberação do lote. A alternativa introduz
+uma relação temporal desnecessária. Harmonizar proposição, resposta e distratores.
+
+Q40: a justificativa menciona E, embora a sequência válida esteja em B.
+Retirar referências frágeis a letras e explicar as restrições da sequência.
+
+Q893: a correta tem extensão e detalhamento muito superiores aos distratores.
+Equilibrar as cinco alternativas e preservar a distinção entre quantificadores.
+
+Repetições de exercício, apesar de enunciados diferentes:
+  Q73 / Q322: mesma equação logarítmica e mesma solução.
+  Q80 / Q338: mesma construção de reta paralela e mesmo resultado.
+  Q42 / Q400: triângulo 9–12–15 e mesma altura relativa à hipotenusa;
+                a troca de unidade não cria outra exigência de raciocínio.
+  Q230 / Q711: mesma contagem de linhas verdadeiras para (p→q)∧r.
+Preservar o primeiro exemplar; substituir o segundo.
+
+Q562: classificada como progressão aritmética, mas sua exigência central é
+divisibilidade/congruência e contagem. Rever classificação sem trocar o enunciado
+apenas para adequá-lo artificialmente ao rótulo.
+
+4. COBERTURA E NÍVEL
+
+Os grandes eixos estão presentes: aritmética e proporcionalidade, matemática
+financeira, álgebra, sistemas/matrizes/determinantes, geometria, trigonometria,
+combinatória/probabilidade, conjuntos, lógica proposicional e de predicados,
+sequências e orientação espacial/temporal. Juros permanece, por integrar o
+escopo combinado dos editais, mesmo não sendo destacado no recorte de Perito.
+
+Reforço necessário: sentenças abertas e fechadas, formação de conceitos e
+discriminação de elementos. A presença de quantificadores ou de uma seleção
+numérica incidental não comprova cobertura própria desses itens do edital.
+Reservar oito substituições: quatro sobre sentenças abertas/fechadas, duas sobre
+formação de conceitos e duas sobre discriminação de elementos. Evitar padrões
+visuais ambíguos: fornecer critérios suficientes para uma única conclusão.
+
+Há itens de aplicação direta que podem integrar um banco de concurso superior.
+Não serão rejeitados só por serem curtos ou usarem uma fórmula básica. A prioridade
+de melhoria recai sobre itens em que a resposta exige quase somente substituição
+imediata, reconhecimento isolado ou cujos distratores discriminam pouco.
+O objetivo é diversidade de dificuldade com exigência compatível com concurso;
+texto comprido, números trabalhosos ou cenário profissional decorativo não são
+substitutos de raciocínio.
+
+5. LOTES FIXADOS
+
+LOTE 1 — CORREÇÃO E COBERTURA: 13 QUESTÕES
+Posições: 17, 26, 38, 40, 322, 338, 341, 356, 400, 433, 711, 849, 893.
+
+- Corrigir os cinco achados: 17, 26, 38, 40, 893.
+- Reaproveitar oito posições: 322, 338, 341, 356, 400, 433, 711, 849.
+  As quatro repetições confirmadas estão incluídas nessa lista.
+  As outras quatro são aplicações particularmente imediatas: diferença vertical
+  entre retas paralelas (341), metade da área por uma mediana (356), razão de
+  volumes de cone/cilindro (433) e divisibilidade de inteiros consecutivos (849).
+- Destinação proposta: 322/338 abertas; 341/356 fechadas e fechamento por
+  quantificação; 400/433 formação de conceitos; 711/849 discriminação de elementos.
+- Comparar com os exercícios remanescentes antes de publicar; preservar a
+  cobertura de retas, áreas, volumes e divisibilidade nas demais posições.
+- Registrar os novos assuntos de forma explícita nos filtros. As posições são
+  reaproveitadas sem renumerar o banco; isso não cria um bloco numérico contíguo
+  para esses novos assuntos. Uma reorganização global de números é outro serviço.
+
+LOTE 2 — EXIGÊNCIA DE RACIOCÍNIO E DISTRATORES: 30 QUESTÕES
+Posições: 35, 44, 46, 50, 313, 323, 328, 334, 350, 518,
+565, 609, 636, 638, 646, 754, 764, 767, 772, 785,
+827, 830, 846, 908, 909, 923, 928, 946, 950, 954.
+
+- Manter os assuntos dessas posições, reconstruindo os problemas quando necessário.
+- Exigir decisão de modelo, restrição, comparação, interpretação de resultado ou
+  encadeamento matemático pertinente, em vez de acrescentar narrativa decorativa.
+- Construir distratores a partir de erros efetivamente possíveis e conferir todos.
+- Conferir domínio, unidades, arredondamento, existência e unicidade da solução.
+- Evitar que todas as novas questões repitam o mesmo formato de “duas etapas”.
+
+LOTE 3 — GABARITOS E METADADOS: INTERVENÇÃO TÉCNICA
+
+- Reorganizar alternativas de forma estável e verificável, sem reutilizar as três
+  sequências de 50 letras. Aplicar a verificação ao banco de Matemática inteiro.
+- Atualizar cada gabarito pela identidade da resposta correta; não sortear letras
+  isoladamente nem deixar explicações referindo-se a posições antigas.
+- Manter sequências numéricas ordenadas quando isso ajudar a leitura da questão;
+  distribuir posições por variação do item ou outra estratégia editorial adequada.
+- Não exigir cotas rígidas nem ciclos A–B–C–D–E. Equilíbrio não deve criar padrão.
+- Corrigir Q562 e verificar inconsistências entre assunto/área e conteúdo efetivo.
+- Conferir contagens e carregamento dos módulos após a intervenção.
+
+LOTE 4 — AUDITORIA DE ACEITAÇÃO E FECHAMENTO
+
+- Resolver de maneira independente os 43 itens alterados, incluindo os distratores.
+- Repetir as verificações estruturais e numéricas nas 1.000 questões.
+- Reexaminar as quatro duplicações confirmadas e procurar semelhanças materiais;
+  igualdade textual não é a única forma de repetição.
+- Conferir matriz de cobertura dos dois editais, discriminando itens menores.
+- Verificar respostas por letra e sequências entre blocos.
+- Conferir no site filtros, contagens, explicações e atualização de cache.
+- Entregar registro com posições alteradas, verificações e limitações restantes.
+
+6. CRITÉRIO DE ACEITAÇÃO DO CHECKLIST
+
+Cada item alterado deve ter: enunciado independente; dados suficientes e
+consistentes; cinco alternativas plausíveis e distintas; uma única correta;
+explicação específica; domínio/unidades explícitos quando necessários; ausência
+de pistas involuntárias de linguagem ou extensão; assunto coerente; resolução
+conferida; ausência de reprodução material de outro exercício.
+
+Não haverá aumento automático do plano nem declaração de “impecável” baseada
+em testes estruturais. Novo defeito concreto deve ser registrado com posição,
+evidência e impacto, distinguindo correção obrigatória de melhoria opcional.
+Os 43 itens são o escopo editorial proposto a partir dos achados desta auditoria;
+não uma garantia de que inexiste qualquer outro defeito nas 1.000 questões.

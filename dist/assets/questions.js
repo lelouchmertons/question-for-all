@@ -3,17 +3,17 @@ import {matematica101a150} from './matematica-101-150.js?v=1';
 import {matematica151a200} from './matematica-151-200.js?v=1';
 import {matematica201a250} from './matematica-201-250.js?v=1';
 import {matematica251a300} from './matematica-251-300.js?v=1';
-import {matematica351a400} from './matematica-351-400.js?v=1';
-import {matematica401a450} from './matematica-401-450.js?v=1';
+import {matematica351a400} from './matematica-351-400.js?v=2';
+import {matematica401a450} from './matematica-401-450.js?v=2';
 import {matematica451a500} from './matematica-451-500.js?v=1';
 import {matematica501a550} from './matematica-501-550.js?v=1';
 import {matematica551a600} from './matematica-551-600.js?v=1';
 import {matematica601a650} from './matematica-601-650.js?v=1';
 import {matematica651a700} from './matematica-651-700.js?v=1';
-import {matematica701a750} from './matematica-701-750.js?v=1';
+import {matematica701a750} from './matematica-701-750.js?v=2';
 import {matematica751a800} from './matematica-751-800.js?v=1';
-import {matematica801a850} from './matematica-801-850.js?v=1';
-import {matematica851a900} from './matematica-851-900.js?v=1';
+import {matematica801a850} from './matematica-801-850.js?v=2';
+import {matematica851a900} from './matematica-851-900.js?v=2';
 import {matematica901a950} from './matematica-901-950.js?v=1';
 import {matematica951a1000} from './matematica-951-1000.js?v=1';
 export const questionBank = {
@@ -623,7 +623,7 @@ export const questionBank = {
         }
       ],
       "answer": "C",
-      "explanation": "√18 − √8 = 3√2 − 2√2 = √2, que é irracional. As demais expressões resultam, respectivamente, em 0, 3, 2 e 4, todos números racionais."
+      "explanation": "√18 − √8 = 3√2 − 2√2 = √2, que é irracional. Nas demais expressões, √27 ÷ √3 = √9 = 3; √50 − 5√2 = 0; (√5)² − 3 = 2; e √48 ÷ √3 = √16 = 4. Esses quatro resultados são racionais."
     },
     {
       "id": "matematica-018",
@@ -887,15 +887,15 @@ export const questionBank = {
       "number": 26,
       "topic": "Juros simples",
       "area": "Juros simples",
-      "stem": "Um capital de R$ 8.000,00 rende juros simples de 1,5% ao mês. Após quatro meses, são retirados R$ 2.000,00 do principal, sem retirada dos juros acumulados. O saldo remanescente continua aplicado por mais seis meses sob a mesma taxa. Qual é o valor existente na aplicação ao final?",
+      "stem": "Um capital de R$ 8.000,00 é aplicado a juros simples de 1,5% ao mês. Após quatro meses, retiram-se R$ 2.000,00 do principal. Os juros já gerados permanecem em uma conta separada, sem remuneração, e os R$ 6.000,00 de principal continuam aplicados por mais seis meses à mesma taxa. Qual é a soma do principal restante com todos os juros gerados nos dois períodos?",
       "options": [
         {
           "letter": "A",
-          "text": "R$ 6.900,00."
+          "text": "R$ 6.480,00."
         },
         {
           "letter": "B",
-          "text": "R$ 6.960,00."
+          "text": "R$ 6.540,00."
         },
         {
           "letter": "C",
@@ -903,15 +903,15 @@ export const questionBank = {
         },
         {
           "letter": "D",
-          "text": "R$ 7.080,00."
+          "text": "R$ 7.063,20."
         },
         {
           "letter": "E",
-          "text": "R$ 7.140,00."
+          "text": "R$ 7.200,00."
         }
       ],
       "answer": "C",
-      "explanation": "Nos quatro primeiros meses, os juros são 8.000 × 0,015 × 4 = R$ 480,00. Após a retirada, permanecem R$ 6.000,00 de principal, que rendem 6.000 × 0,015 × 6 = R$ 540,00. O saldo final é 6.000 + 480 + 540 = R$ 7.020,00."
+      "explanation": "O primeiro período gera 8.000 × 0,015 × 4 = R$ 480,00. O segundo gera 6.000 × 0,015 × 6 = R$ 540,00, pois os juros anteriores não integram o principal remunerado. A soma solicitada é 6.000 + 480 + 540 = R$ 7.020,00. A retirada reduz o principal a partir do quinto mês; ela não altera os juros já gerados."
     },
     {
       "id": "matematica-027",
@@ -1275,23 +1275,23 @@ export const questionBank = {
       "options": [
         {
           "letter": "A",
-          "text": "o lote foi liberado, mas a análise não foi concluída."
+          "text": "o lote foi liberado."
         },
         {
           "letter": "B",
-          "text": "a liberação do lote não ocorreu antes da conclusão da análise."
+          "text": "o lote não foi liberado."
         },
         {
           "letter": "C",
-          "text": "a conclusão da análise será posterior à liberação."
+          "text": "a análise foi concluída."
         },
         {
           "letter": "D",
-          "text": "a ausência de conclusão não informa a situação da liberação."
+          "text": "a liberação independe da análise."
         },
         {
           "letter": "E",
-          "text": "o lote foi liberado em caráter provisório."
+          "text": "a liberação permanece indeterminada."
         }
       ],
       "answer": "B",
@@ -1359,7 +1359,7 @@ export const questionBank = {
         }
       ],
       "answer": "B",
-      "explanation": "Em E, P aparece antes de R, Q vem imediatamente após S e T ocupa a última posição. Em A, Q não vem imediatamente após S; as demais violam pelo menos uma das condições."
+      "explanation": "A sequência P, S, Q, R, T satisfaz simultaneamente as três exigências: P precede R, Q ocupa a posição imediatamente posterior a S e T é o último. Nas sequências P, Q, S, R, T e S, P, Q, R, T, Q não vem imediatamente após S. Na sequência R, S, Q, P, T, P vem depois de R. Em S, Q, R, T, P, T não ocupa a última posição e P vem depois de R."
     },
     {
       "id": "matematica-041",
@@ -23508,7 +23508,7 @@ const matematica301Integral=[
 ["Considere log₁₀ 2≈0,301. Quantos algarismos possui o inteiro 2²⁰?","7",["5","6","8","9"],"log₁₀(2²⁰)≈6,02, logo 10⁶<2²⁰<10⁷. Um inteiro nesse intervalo possui sete algarismos."],
 ["Na equação 2ˣ⁺¹+2ˣ=96, qual é o valor de x?","5",["3","4","6","7"],"Fatorando 2ˣ, temos 3×2ˣ=96. Portanto 2ˣ=32=2⁵, e x=5."],
 ["Uma dose contém 3,2×10⁻³ g por mL. Quantos miligramas há em 2,5 mL?","8",["0,008","0,8","80","800"],"A massa é 3,2×2,5×10⁻³=8×10⁻³ g. Como 1 g=1.000 mg, o resultado é 8 mg."],
-["Resolva log₂ x+log₂(x−2)=3 no domínio real.","x=4",["x=−2","x=2","x=6","x=8"],"O domínio exige x>2. O produto x(x−2)=8 dá x²−2x−8=0, com raízes 4 e −2. Apenas 4 é admissível."],
+["Seja D={1,2,3} e P(x,y) a relação 2x+y=7, com x,y∈D. Na expressão ∃y∈D P(x,y), como se classifica a sentença e quais valores de x a tornam verdadeira?","É aberta em x, com conjunto-verdade {2,3}.",["É aberta em x, com conjunto-verdade {1,2}.","É aberta em x, com conjunto-verdade {3}.","É fechada e verdadeira para todos os valores de x.","É aberta em y, com conjunto-verdade {1,3}."],"O quantificador liga y, mas deixa x livre. Para x=1, seria necessário y=5, fora de D. Para x=2, y=3 serve; para x=3, y=1 serve. Logo a sentença é aberta em x e seu conjunto-verdade é {2,3}. Quantificar y não equivale a quantificar x."],
 ["Se log₉ 3=a, quanto vale 1/a+log₃ 9?","4",["1","2","3","6"],"Como 9¹ᐟ²=3, a=1/2 e 1/a=2. Além disso log₃ 9=2. A soma é 4."],
 ["Um processo conserva 2/3 do material a cada etapa. Partindo de 810 g, quantos gramas restam após três etapas?","240",["180","270","360","540"],"A conservação acumulada é (2/3)³=8/27. Assim 810×8/27=30×8=240 g."],
 ["Resolva 5²ˣ−6×5ˣ+5=0. Qual a soma das soluções reais?","1",["0","2","5","6"],"Tomando y=5ˣ>0, y²−6y+5=0 dá y=1 ou 5. Logo x=0 ou 1, cuja soma é 1."],
@@ -23524,10 +23524,10 @@ const matematica301Integral=[
 ["O ponto (−3,4) é refletido no eixo x e depois transladado cinco unidades à direita. Qual sua posição final?","(2,−4)", ["(−2,4)","(2,4)","(8,−4)","(−3,−1)"],"A reflexão no eixo x troca o sinal da ordenada: (−3,−4). A translação soma 5 à abscissa, produzindo (2,−4)."],
 ["Um ponto P=(4,k) está a cinco unidades de A=(1,2). Se k>2, determine k.","6",["−2","4","5","7"],"A distância impõe (4−1)²+(k−2)²=25. Então (k−2)²=16, k=6 ou −2. A condição k>2 seleciona 6."],
 ["O ponto médio de AB é (5,5), e A=(2,3). Qual a soma das coordenadas de B?","15",["10","12","14","16"],"Pelas fórmulas do ponto médio, (2+xB)/2=5 e (3+yB)/2=5. Assim B=(8,7) e a soma é 15."],
-["A reta que passa por (1,2) e (3,8) é paralela a y=ax−4. Qual a ordenada desta última em x=5?","11",["9","10","12","15"],"O coeficiente angular da primeira é 6/2=3. Por paralelismo a=3, logo em x=5 temos y=15−4=11."],
+["Considere R(y): ∀x∈ℤ, x+y≥x, com y∈ℤ. Qual análise da expressão está correta?","É aberta em y e verdadeira exatamente quando y≥0.",["É aberta em y e verdadeira exatamente quando y>0.","É aberta em y e verdadeira exatamente quando y≤0.","É fechada e verdadeira, pois x está quantificado.","É fechada e falsa, pois há inteiros negativos no domínio."],"A variável x está ligada ao quantificador universal, enquanto y permanece livre. Subtraindo x dos dois membros, x+y≥x equivale a y≥0. Assim, cada y não negativo torna a afirmação verdadeira para todo x; cada y negativo a torna falsa. O caso y=0 também satisfaz a desigualdade."],
 ["O ponto de interseção de y=2x+1 e y=−x+7 tem soma das coordenadas igual a:","7",["4","5","6","8"],"Igualando as ordenadas, 2x+1=−x+7 dá x=2 e y=5. A soma é 2+5=7."],
 ["Um ponto no eixo y está a seis unidades da origem e tem ordenada negativa. Qual a distância dele a (8,0)?","10",["6","8","12","14"],"O ponto é (0,−6). A distância até (8,0) é √(8²+6²)=10."],
-["As retas y=4x−1 e y=4x+7 são paralelas. Qual a diferença entre suas ordenadas para uma mesma abscissa?","8",["4","6","7","16"],"Subtraindo as expressões, (4x+7)−(4x−1)=8. A diferença vertical constante não deve ser confundida com distância perpendicular."],
+["Considere I: ∀x∈ℤ ∃y∈ℤ (x+2y=1) e II: ∃x∈ℤ ∀y∈ℤ (x+2y=1). Quanto ao fechamento e aos valores lógicos, qual análise está correta?","I e II são fechadas e ambas são falsas.",["I e II são fechadas; I é verdadeira e II é falsa.","I e II são fechadas; I é falsa e II é verdadeira.","I e II são fechadas e ambas são verdadeiras.","I é aberta em x e II é aberta em y, sem valor lógico definido."],"As duas variáveis estão ligadas a quantificadores em cada expressão; portanto ambas são fechadas. I é falsa: para x=0, a igualdade exigiria y=1/2, que não é inteiro. II também é falsa: y=0 exigiria x=1, mas y=1 exigiria x=−1. Nenhum único inteiro x atende a todos os valores de y."],
 ["Uma reta perpendicular a y=x/2+3 passa por (2,1). Qual sua ordenada na origem?","5",["−5","−3","3","4"],"O coeficiente perpendicular é −2. Em y=−2x+b, substituindo (2,1), 1=−4+b dá b=5."],
 ["A circunferência (x−1)²+(y+2)²=9 tem centro C. Qual a distância de C ao ponto (5,1)?","5",["3","4","6","7"],"O centro é (1,−2). A diferença até (5,1) é (4,3), cuja norma é √(16+9)=5."],
 ["Uma translação leva A=(−2,5) a A'=(2,2). Aplicada a B=(3,−1), qual é B'?","(7,−4)",["(5,1)","(−1,2)","(7,2)","(1,4)"],"O vetor de translação é (2−(−2),2−5)=(4,−3). Somando-o a B resulta (7,−4)."],
@@ -23701,6 +23701,26 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,topic,area:i<30?'Fundamentos numéricos':'Raciocínio e medidas',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica951a1000Integral={numbers:Array.from({length:50},(_,i)=>951+i),date:'2026-11-29',status:'substituicao integral'};
+// Classificação das oito substituições do lote 1 da auditoria de 30/11/2026.
+// O filtro e o simulado usam area; topic identifica o conteúdo específico no estudo.
+const assuntosAuditoriaMatematicaLote1 = new Map([
+  [322, ['Sentenças abertas - variável livre e conjunto-verdade', 'Sentenças abertas e fechadas']],
+  [338, ['Sentenças abertas - quantificação parcial', 'Sentenças abertas e fechadas']],
+  [341, ['Sentenças fechadas - quantificadores e valor lógico', 'Sentenças abertas e fechadas']],
+  [356, ['Sentenças fechadas - implicação e contraexemplo', 'Sentenças abertas e fechadas']],
+  [400, ['Formação de conceitos - critérios de classificação', 'Formação de conceitos']],
+  [433, ['Formação de conceitos - condições necessárias e suficientes', 'Formação de conceitos']],
+  [711, ['Discriminação de elementos - critérios numéricos simultâneos', 'Discriminação de elementos']],
+  [849, ['Discriminação de elementos - equivalência de expressões', 'Discriminação de elementos']]
+]);
+questionBank.questions=questionBank.questions.map(q=>{
+  const classificacao=q.subjectId==='matematica' && assuntosAuditoriaMatematicaLote1.get(q.number);
+  return classificacao ? {...q,topic:classificacao[0],area:classificacao[1]} : q;
+});
+questionBank.review.matematicaAuditoria20261130Lote1={
+  numbers:[17,26,38,40,322,338,341,356,400,433,711,849,893],
+  date:'2026-11-30',status:'correcoes editoriais e oito substituicoes de cobertura'
+};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

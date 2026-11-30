@@ -1,0 +1,91 @@
+MATEMÁTICA — AUDITORIA, LOTE 1 EXECUTADO
+Data: 30/11/2026 | Comparação de conteúdo com a base 42f7969
+
+ESCOPO CONCLUÍDO
+13 posições: 17, 26, 38, 40, 322, 338, 341, 356, 400, 433, 711, 849, 893.
+Cinco correções e oito substituições, sem renumerar as questões.
+Banco: Matemática 1.000; total 5.250. Nenhuma outra questão foi modificada.
+
+CORREÇÕES
+17 — Justificativa corrigida: cada expressão é identificada diretamente, sem
+     associar os resultados a uma ordem incorreta. Gabarito C: √18−√8=√2.
+26 — Juros acumulados segregados e sem remuneração; principal remanescente
+     explicitado. Gabarito C: R$ 7.020,00. Distratores representam omissão dos
+     juros de um dos períodos, capitalização indevida ou manutenção do principal
+     inicial apesar da retirada. Conferência: 4 meses × 120 + 6 meses × 90 + 6.000.
+38 — Conclusão temporal substituída pela negação exata da liberação do lote.
+     Gabarito B. Enumeração das interpretações de L→A e ¬A: L falsa e A falsa.
+40 — Explicação descreve as sequências e as restrições violadas, sem depender
+     de letras. Gabarito B: P,S,Q,R,T. As cinco sequências foram verificadas.
+893 — Alternativas de extensão semelhante, com descrições compostas da relação
+      de atendimento. Gabarito A. Conferidas as cinco descrições no universo
+      finito informado: uma verdadeira e quatro falsas.
+
+SUBSTITUIÇÕES E RESOLUÇÕES
+322 — Sentença aberta após quantificação de y. Gabarito E: variável livre x;
+      conjunto-verdade {2,3}. Os três valores de x e de y foram enumerados.
+338 — Sentença aberta em y apesar de x estar universalmente quantificado.
+      Gabarito B: verdadeira exatamente para y≥0, pois x+y≥x equivale a y≥0.
+      A inclusão de zero diferencia a resposta do distrator y>0.
+341 — Duas sentenças fechadas. Gabarito D: ambas falsas. A primeira falha em x=0,
+      que exigiria y=1/2 no domínio inteiro. A segunda exigiria simultaneamente
+      x=1 para y=0 e x=−1 para y=1. Os quantificadores ligam todas as variáveis.
+356 — Duas sentenças fechadas com implicação e recíproca. Gabarito D: I verdadeira,
+      II falsa. O produto é não positivo em [2,5]; o contraexemplo x=6 refuta II.
+      A explicação também trata o antecedente falso da primeira implicação.
+400 — Formação de conceito por comparação de critérios explicitamente oferecidos.
+      Gabarito B: produto de dois primos distintos. Todos os critérios foram
+      avaliados nos oito exemplos, inclusive os rejeitados. Não se afirma que
+      uma lista finita determine uma única regra universal entre todas as possíveis.
+433 — Formação de conceito por condições necessárias e suficientes, com geometria.
+      Gabarito E: losango não quadrado. Diagonais que se bissetam dão paralelogramo;
+      perpendicularidade dá lados iguais; diagonais diferentes excluem quadrado.
+      A recíproca também é verdadeira. Retângulo não quadrado, paralelogramo não
+      losango, trapézio não paralelogramo e quadrado não satisfazem as três condições.
+711 — Discriminação por dois critérios numéricos simultâneos. Gabarito C: (15,21).
+      Todas as somas são quadrados perfeitos, mas esse par tem mdc=3. Os demais
+      pares têm mdc=1. Conferidos ambos os critérios nas cinco alternativas.
+849 — Discriminação por equivalência de expressões em domínio explícito.
+      Gabarito D: (x³−8)/(x²−4). As outras quatro são identicamente x+2 no domínio.
+      Identidades verificadas por multiplicação exata de polinômios; a não
+      equivalente vale 7/3 em x=1, enquanto a referência vale 3. Os denominadores
+      são não nulos no domínio D=ℝ∖{−2,0,2}; x²−2x+4=(x−1)²+3>0.
+
+CLASSIFICAÇÃO NOS FILTROS
+Sentenças abertas e fechadas: 4 questões.
+Formação de conceitos: 2 questões.
+Discriminação de elementos: 2 questões.
+Os dois tipos de filtro existentes usam o campo area, que foi atualizado junto
+com topic; não foi alterada a lógica do aplicativo.
+
+COBERTURA PRESERVADA
+Após as substituições permanecem 27 questões na área Geometria analítica,
+54 em Geometria plana, 49 em Geometria espacial e medidas e 49 em Números
+inteiros e divisibilidade. Não se retirou a cobertura desses eixos para criar
+os assuntos novos. A numeração foi preservada conforme o plano; os oito itens
+novos não formam um intervalo numérico contínuo.
+
+VALIDAÇÃO
+Comando reproduzível: node scripts/verify-math-audit-lote1.mjs
+- Comparação com a versão anterior: exatamente as 13 posições autorizadas.
+- IDs, numeração, contagens, cinco alternativas e campos obrigatórios aprovados.
+- Conferências independentes dos resultados e alternativas deste lote aprovadas.
+- Sem enunciados textualmente duplicados nas 1.000 questões de Matemática.
+- 624 verificações numéricas embutidas remanescentes aprovadas. Eram 627:
+  os três cálculos antigos de Q356, Q400 e Q433 foram removidos com os respectivos
+  exercícios, em vez de permanecerem como verificações de conteúdos substituídos.
+- Versões de importação e precache dos cinco módulos modificados conferidas.
+- Sintaxe de questions.js, app.js e sw.js aprovada.
+- Revisão editorial das provas e dos domínios descritos acima concluída.
+
+LIMITES E CONTINUIDADE
+Este lote corrige as pendências selecionadas; não encerra a auditoria inteira.
+O próximo é o lote 2: 30 questões, nas posições já fixadas no planejamento.
+O lote 3 continua responsável pelo padrão global dos gabaritos e por Q562.
+O lote 4 continua sendo a auditoria final de aceitação. Nenhum lote foi acrescentado.
+O texto-base foi alterado diretamente nos arquivos que montam os itens atuais;
+as novas classificações são aplicadas após as regras de classificação por faixa.
+
+CACHE
+questions.js v254; app.js v263; cache caderno330-v278; cinco módulos alterados v2.
+As versões novas evitam reutilizar os módulos anteriores no cache offline.

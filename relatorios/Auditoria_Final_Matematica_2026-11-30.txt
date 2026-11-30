@@ -1,0 +1,162 @@
+MATEMÁTICA E RACIOCÍNIO LÓGICO — FECHAMENTO DOS QUATRO LOTES
+Data: 30/11/2026 | Base anterior ao fechamento: 5ea5ffb
+
+CONCLUSÃO
+O plano de quatro lotes está encerrado. O banco mantém 1.000 questões de
+Matemática, numeração contínua e cobertura identificável dos 39 itens/desdobramentos
+do recorte de Perito enviado pelo usuário, além dos complementos registrados.
+Não foi identificada pendência impeditiva remanescente nas verificações descritas.
+Não é necessária outra reescrita integral do banco.
+
+O nível não é uniforme: há itens fundamentais, intermediários e de integração
+de habilidades. Essa composição é compatível com um banco preparatório para
+concursos de nível superior. Itens curtos não foram classificados como inadequados
+apenas pela extensão. A dificuldade efetiva e o poder de discriminação não foram
+medidos com respostas de candidatos; são avaliações editoriais, não psicométricas.
+
+ESCOPO REAL DA AUDITORIA
+- Estrutura, numeração, opções, gabaritos válidos, contagens e independência textual:
+  todas as 1.000 questões de Matemática, com controles estruturais no banco completo.
+- Coerência entre fontes dos módulos e o banco carregado: 900 questões.
+- Verificações numéricas embutidas: 617, todas aprovadas.
+- Vinculação direta entre valor numérico verificado e texto da correta: 504.
+- Nove casos de resultado intermediário numérico foram resolvidos separadamente.
+- Os demais controles compostos, de horário, fórmula ou componente de uma resposta
+  foram distinguidos dos controles que verificam a resposta numérica final inteira.
+- Resoluções independentes dos 43 itens dos lotes 1 e 2 foram novamente executadas.
+- Três substituições finais tiveram conferência própria de resposta e distratores.
+- Lógica formal recebeu verificações por tabelas-verdade e modelos finitos, além
+  da revisão dos argumentos escritos.
+
+Não se declara que foram refeitas, do zero e por uma segunda pessoa, as resoluções
+das 1.000 questões. Testes estruturais e verificações embutidas não provam sozinhos
+correção semântica integral. A conclusão acima é limitada ao processo e às evidências
+documentados, e não uma garantia de ausência absoluta de qualquer erro futuro.
+
+CORREÇÕES OBRIGATÓRIAS ENCONTRADAS NO FECHAMENTO
+O plano inicial previa 43 posições editoriais. A triagem final confirmou mais três
+repetições materiais e uma explicação dependente de ordem; foram corrigidas dentro
+do lote 4, sem criar outro lote. São 46 posições únicas com intervenção de conteúdo
+no conjunto dos quatro lotes. As alterações de ordem de alternativas são contadas
+separadamente e não representam centenas de novas questões.
+
+Q714 — Repetia Q599: a mesma premissa p→q falsa e o mesmo cálculo de ¬p∨(q∧r).
+       Substituída por encadeamento com bicondicional, duas condicionais e duas
+       negações. Das 32 interpretações das cinco proposições, as premissas admitem
+       o modelo com todas falsas e implicam ¬p∧¬q∧¬r. As outras quatro opções são
+       falsas nesse modelo; há uma única consequência correta entre as propostas.
+
+Q741 — Repetia Q82: negar “Todo candidato entregou algum documento”.
+       Substituída por negação formal de ∀x[P(x)→∃yR(x,y)], cuja forma é
+       ∃x[P(x)∧∀y¬R(x,y)]. Conferidas todas as 64 interpretações de P e R em dois
+       domínios de dois elementos. A prova geral usa as regras de negação da
+       condicional e dos quantificadores; os modelos finitos refutam os distratores.
+
+Q901 — Repetia o núcleo de Q17, inclusive a mesma expressão correta √18−√8.
+       Substituída por classificação de conjuntos definidos sobre ℝ e ℚ:
+       A tem duas raízes irracionais, B é vazio, C é unitário e D é infinito.
+       A irracionalidade de √2 exclui raízes em ℚ; x≥0 seleciona a raiz positiva;
+       a família de racionais distintos 1/n, n≥2, demonstra a infinitude de D.
+       Os distratores confundem domínio, quantidade de raízes e conjunto limitado
+       com conjunto finito. A classificação passa a Tipos de conjuntos e conjuntos
+       numéricos / Teoria de conjuntos.
+
+Q849 — A justificativa dizia “respectivamente” ao listar fatorações dos distratores.
+       Embora as fatorações fossem corretas, a ordem já não correspondia à ordem
+       exibida. A explicação agora identifica cada expressão e sua fatoração,
+       mantendo enunciado, alternativas e resposta. A identidade de quatro opções
+       com x+2 e o contraexemplo x=1 para a quinta continuam verificados.
+
+Não foram modificadas outras questões neste fechamento. Na comparação com 5ea5ffb,
+somente 714, 741, 849 e 901 diferem. As outras matérias permanecem preservadas.
+
+COBERTURA DOS EDITAIS
+Arquivo: Matriz_Cobertura_Matematica_Auditoria_Final_2026-11-30.json.
+São 45 linhas de cobertura, com números de exemplos conferidos:
+- 39 linhas correspondem ao recorte de Matemática e Raciocínio Lógico de Perito.
+- Seis linhas registram complementos: juros; taxas e descontos; estatística e
+  tabelas; medidas e conversões; funções e progressões; geometria analítica mantida.
+
+O recorte de Perito está contemplado nos seguintes núcleos:
+1. Estruturas lógicas, argumentação, diagramas, proposições e conectivos.
+2. Valores lógicos, tabelas, propriedades, tautologia e contradição.
+3. Condições necessária/suficiente, equivalência e implicação.
+4. Sentenças abertas/fechadas, predicados, quantificadores e sua negação.
+5. Conjuntos: notação, representação, tipos, propriedades, operações e relação
+   com lógica. Q901 dá tratamento explícito aos tipos vazio, unitário, finito e infinito.
+6. Trigonometria, matrizes, determinantes, sistemas lineares e álgebra.
+7. Probabilidades, combinações, arranjos e permutações.
+8. Geometria básica plana e espacial.
+9. Inteiros, racionais, reais e complexos; operações, propriedades, frações e decimais.
+10. Proporcionalidade, razão, divisão proporcional, regras de três e porcentagem.
+11. Sequências, orientação espacial/temporal, formação de conceitos e discriminação.
+
+Para o edital de farmacêutico, foram conferidos os temas registrados no histórico
+e nos planejamentos locais, especialmente juros, estatística e medidas. O documento
+original integral não foi localizado neste repositório; portanto este fechamento
+não certifica uma nova comparação literal integral desse edital original.
+
+PROPORÇÃO E PRIORIDADE
+O banco não dedica o mesmo número a todo subitem literal. Há blocos maiores de
+aritmética aplicada, proporcionalidade, álgebra, lógica/conjuntos e geometria;
+itens menores têm presença específica sem ocupar artificialmente blocos de 50.
+Os tópicos de formação de conceitos, discriminação e sentenças abertas/fechadas
+não dependem mais de uma simples menção incidental em uma explicação.
+
+Juros e os complementos anteriores foram mantidos para atender ao escopo combinado,
+mesmo quando não aparecem literalmente no recorte de Perito. A geometria analítica
+remanescente é complemento, não substitui nenhum item obrigatório desse recorte.
+
+Os editais disponíveis não fornecem pesos por assunto para converter em uma
+distribuição estatisticamente ótima. A proporção é uma decisão editorial coerente
+com o escopo combinado, não uma estimativa comprovada de frequência da banca.
+Contagens exatas por área estão no arquivo de resultados técnicos; as categorias
+históricas permanecem separadas, sem fusão global de filtros neste trabalho.
+
+CHECKLIST E QUALIDADE
+- 1.000 números contínuos e IDs preservados; 5.250 questões no banco total.
+- Cinco alternativas distintas, uma letra válida de gabarito e explicação em todas.
+- Sem enunciados exatamente duplicados após normalização que preserva operadores.
+- Sem referência identificada a questão anterior ou dados de outro item.
+- Três repetições materiais adicionais foram removidas, não apenas renomeadas.
+- Similaridade lexical não foi tratada como prova automática de repetição:
+  fórmulas diferentes podem ter as mesmas palavras; um mesmo conteúdo pode exigir
+  várias aplicações. Foram preservadas variações legítimas de cálculo e raciocínio.
+- A triagem por extensão não encontrou correta com mais de 60 caracteres e mais
+  de 1,65 vez a extensão de todas as demais opções. Esse limiar é apenas uma triagem,
+  não uma definição de qualidade ou prova de equivalência visual.
+- Os nove itens cujas opções usam termos como “apenas”, “somente”, “sempre” ou
+  “qualquer” foram conferidos no contexto. São restrições lógicas ou condições de
+  domínio, não uma regra verbal automática para eliminar alternativas.
+- Permanecem itens de dificuldade variável. A presença de itens fundamentais
+  foi aceita; eles não tornam inadequado um banco de preparação de nível superior.
+
+GABARITOS APÓS O FECHAMENTO
+A=200; B=207; C=226; D=189; E=178.
+Os 20 blocos de 50 têm sequências diferentes. Também são diferentes todas as
+951 janelas deslizantes de 50. A maior sequência da mesma letra tem cinco itens.
+Foram preservadas as 132 listas numéricas já ordenadas.
+As três substituições finais ocupam as mesmas posições internas de resposta e
+não alteram a distribuição nem o artefato estático de ordem das alternativas.
+
+VERIFICAÇÃO PUBLICÁVEL
+Comandos:
+node scripts/verify-math-audit-lote1.mjs --allow-later-lots
+node scripts/verify-math-audit-lote2.mjs --allow-later-lots
+node scripts/verify-math-audit-lote3.mjs --allow-final-corrections
+node scripts/verify-math-audit-final.mjs
+node scripts/verify-live-math.mjs
+
+Os quatro primeiros conferem o conteúdo local. O último compara, por HTTP,
+status, tipo de conteúdo JavaScript e SHA-256 dos arquivos publicados com os
+arquivos locais, após normalização de finais de linha. Ele abrange index, service
+worker, app, banco e os 19 módulos/artefatos de Matemática. Não é um teste visual
+interativo de navegador. A lógica da interface não foi alterada neste fechamento.
+
+Versões finais: questions.js v257; app.js v266; cache caderno330-v281.
+Módulo 701–750 v3; 801–850 v4; 901–950 v3.
+
+DECISÃO DE FECHAMENTO
+Os quatro lotes combinados foram cumpridos. Não foi aberto um novo ciclo de
+reescrita. Correções futuras devem partir de evidência específica e indicar
+posição, problema e impacto, preservando o conteúdo que já atende ao objetivo.

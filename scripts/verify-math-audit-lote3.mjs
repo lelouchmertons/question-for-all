@@ -7,6 +7,8 @@ import { loadBaseline, buildOrder, moduleSource, isOrderedNumeric } from './buil
 
 const baseline=await loadBaseline(),before=new Map(baseline.questions.map(q=>[q.id,q]));
 const math=questionBank.questions.filter(q=>q.subjectId==='matematica');
+const finalCorrections=process.argv.includes('--allow-final-corrections');
+const finalReplacements=new Set(finalCorrections?[714,741,901]:[]);
 assert.equal(math.length,1000);assert.equal(questionBank.questions.length,5250);
 assert.equal(new Set(questionBank.questions.map(q=>q.id)).size,5250);
 assert.deepEqual(math.map(q=>q.number),Array.from({length:1000},(_,i)=>i+1));
@@ -24,34 +26,37 @@ const metadata=new Map([
   [696,['Trigonometria - áreas e perímetros','Trigonometria e triângulos']],
   [830,['Divisibilidade e divisores','Números inteiros e divisibilidade']]
 ]);
+if(finalCorrections)metadata.set(901,['Tipos de conjuntos e conjuntos numéricos','Teoria de conjuntos']);
 const answerText=q=>q.options.find(o=>o.letter===q.answer).text;
 let orderChanged=0,letterChanged=0,orderedPreserved=0;
 const metadataChanged=[],explanationsChanged=[];
 for(const q of questionBank.questions) {
   const old=before.get(q.id);assert(old,q.id);
   if(q.subjectId!=='matematica') {assert.deepEqual(q,old,q.id);continue;}
-  assert.equal(q.stem,old.stem,q.id);
+  if(!finalReplacements.has(q.number))assert.equal(q.stem,old.stem,q.id);
   assert.equal(q.options.length,5,q.id);
   assert.deepEqual(q.options.map(o=>o.letter),[...'ABCDE'],q.id);
   assert.equal(new Set(q.options.map(o=>o.text)).size,5,q.id);
-  assert.deepEqual(q.options.map(o=>o.text).sort(),old.options.map(o=>o.text).sort(),q.id);
-  assert.equal(answerText(q),answerText(old),q.id);
+  if(!finalReplacements.has(q.number)) {
+    assert.deepEqual(q.options.map(o=>o.text).sort(),old.options.map(o=>o.text).sort(),q.id);
+    assert.equal(answerText(q),answerText(old),q.id);
+  }
   if(q.explanation!==old.explanation)explanationsChanged.push(q.number);
   if(q.topic!==old.topic||q.area!==old.area) {
     metadataChanged.push(q.number);assert.deepEqual([q.topic,q.area],metadata.get(q.number),q.id);
   }
-  if(JSON.stringify(q.options)!==JSON.stringify(old.options))orderChanged++;
+  if(mathAnswerOrder.slice((q.number-1)*5,q.number*5)!=='01234')orderChanged++;
   if(q.answer!==old.answer)letterChanged++;
   if(isOrderedNumeric(old)) {
     assert.deepEqual(q.options,old.options,q.id);
     assert.equal(q.answer,old.answer,q.id);orderedPreserved++;
   }
   const snapshot=structuredClone(old);
-  assert.deepEqual(orderMathAlternatives(old).options,q.options,q.id);
+  if(!finalReplacements.has(q.number))assert.deepEqual(orderMathAlternatives(old).options,q.options,q.id);
   assert.deepEqual(old,snapshot,`${q.id} mutated the source`);
 }
 assert.deepEqual(metadataChanged,[...metadata.keys()]);
-assert.deepEqual(explanationsChanged,[870]);
+assert.deepEqual(explanationsChanged,finalCorrections?[714,741,849,870,901]:[870]);
 const q870=math.find(q=>q.number===870);
 assert.equal(q870.explanation,'Para cada elemento de A, o pertencimento ao conjunto C é excluído. A disjunção B∨C exige B. A conclusão permanece válida mesmo se A for vazio.');
 assert.equal(answerText(q870),'Todo A é B.');
@@ -95,9 +100,9 @@ const source=fs.readFileSync('dist/assets/questions.js','utf8'),sw=fs.readFileSy
 for(const [,url]of source.matchAll(/from '\.\/(matematica-[^']+)'/g)) {
   assert(fs.existsSync(`dist/assets/${url.split('?')[0]}`));assert(sw.includes(`"assets/${url}"`),url);
 }
-assert(sw.includes('caderno330-v280'));
-assert(app.includes('./questions.js?v=256')&&sw.includes('assets/questions.js?v=256'));
-assert(fs.readFileSync('dist/index.html','utf8').includes('assets/app.js?v=265')&&sw.includes('assets/app.js?v=265'));
+const questionsUrl=app.match(/from "\.\/(questions\.js\?v=\d+)"/)[1];
+const appUrl=fs.readFileSync('dist/index.html','utf8').match(/src="(assets\/app\.js\?v=\d+)"/)[1];
+assert(sw.includes(`assets/${questionsUrl}`));assert(sw.includes(appUrl));
 assert(sw.includes('assets/matematica-ordem-alternativas.js?v=1'));
 assert(sw.includes('assets/matematica-851-900.js?v=3'));
 console.log(JSON.stringify({status:'passed',mathematics:math.length,otherSubjectsPreserved:4250,orderChanged,letterChanged,orderedPreserved,metadataChanged,explanationsChanged,distribution,maxRun,uniqueAlignedBlocks:new Set(alignedBlocks).size,periodicMatches},null,2));

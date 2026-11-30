@@ -10,11 +10,11 @@ import {matematica501a550} from './matematica-501-550.js?v=2';
 import {matematica551a600} from './matematica-551-600.js?v=2';
 import {matematica601a650} from './matematica-601-650.js?v=2';
 import {matematica651a700} from './matematica-651-700.js?v=1';
-import {matematica701a750} from './matematica-701-750.js?v=2';
+import {matematica701a750} from './matematica-701-750.js?v=3';
 import {matematica751a800} from './matematica-751-800.js?v=2';
-import {matematica801a850} from './matematica-801-850.js?v=3';
+import {matematica801a850} from './matematica-801-850.js?v=4';
 import {matematica851a900} from './matematica-851-900.js?v=3';
-import {matematica901a950} from './matematica-901-950.js?v=2';
+import {matematica901a950} from './matematica-901-950.js?v=3';
 import {matematica951a1000} from './matematica-951-1000.js?v=2';
 import {orderMathAlternatives} from './matematica-ordem-alternativas.js?v=1';
 export const questionBank = {
@@ -23724,7 +23724,8 @@ const classificacoesAuditoriaMatematica = new Map([
   [696, ['Trigonometria - áreas e perímetros', 'Trigonometria e triângulos']],
   [711, ['Discriminação de elementos - critérios numéricos simultâneos', 'Discriminação de elementos']],
   [830, ['Divisibilidade e divisores', 'Números inteiros e divisibilidade']],
-  [849, ['Discriminação de elementos - equivalência de expressões', 'Discriminação de elementos']]
+  [849, ['Discriminação de elementos - equivalência de expressões', 'Discriminação de elementos']],
+  [901, ['Tipos de conjuntos e conjuntos numéricos', 'Teoria de conjuntos']]
 ]);
 questionBank.questions=questionBank.questions.map(q=>{
   const classificacao=q.subjectId==='matematica' && classificacoesAuditoriaMatematica.get(q.number);
@@ -23745,6 +23746,10 @@ questionBank.review.matematicaAuditoria20261130Lote3={
   date:'2026-11-30',status:'ordem fixa das alternativas e classificacoes conferidas',
   orderVersion:1,numbersReviewed:1000,
   metadataNumbers:[562,596,597,600,638,654,663,668,674,692,696,830]
+};
+questionBank.review.matematicaAuditoria20261130Lote4={
+  date:'2026-11-30',status:'auditoria de aceitacao com correcoes pontuais de fechamento',
+  replacements:[714,741,901],explanationNumbers:[849],numbersReviewed:1000
 };
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);

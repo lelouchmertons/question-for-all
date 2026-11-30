@@ -70,4 +70,13 @@ LIMITES E CONTINUIDADE
 Não houve teste interativo de navegador nesta execução. Testes estruturais não
 substituem a revisão editorial nem oferecem garantia de erro zero.
 Restam 58 intervenções nos lotes 6 e 7. Este lote não encerra a matéria inteira.
-Publicação e conferência remota serão registradas abaixo após sua execução.
+Publicação confirmada nos registros abaixo.
+
+
+PUBLICAÇÃO CONFIRMADA
+Commit de conteúdo: 90c8c15, enviado a origin/main.
+https://question-for-all.vercel.app/ — 29 arquivos conferidos por HTTP 200,
+MIME JavaScript e SHA-256 normalizado, correspondentes à versão local testada.
+Inclui aplicativo, banco, cinco módulos de reforma, progresso e service worker.
+Evidência: Publicacao_Criminalistica_Lote_5_2026-11-30.json.
+Reprodução: node scripts/verify-live-bank.mjs https://question-for-all.vercel.app/ 5

@@ -20,6 +20,7 @@ import {orderMathAlternatives} from './matematica-ordem-alternativas.js?v=1';
 import {criminalisticaReformaLote1} from './criminalistica-reforma-lote1.js?v=1';
 import {criminalisticaReformaLote2} from './criminalistica-reforma-lote2.js?v=1';
 import {criminalisticaReformaLote3} from './criminalistica-reforma-lote3.js?v=1';
+import {criminalisticaReformaLote4} from './criminalistica-reforma-lote4.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23791,6 +23792,9 @@ questionBank.review.criminalisticaReforma20261130Lote2={date:'2026-11-30',change
 const criminalisticaReformaLote3PorId=new Map(criminalisticaReformaLote3.map(q=>[q.id,q]));
 questionBank.questions=questionBank.questions.map(q=>criminalisticaReformaLote3PorId.get(q.id)||q);
 questionBank.review.criminalisticaReforma20261130Lote3={date:'2026-11-30',replacedIds:[...criminalisticaReformaLote3PorId.keys()],contentVersion:'criminalistica-reforma-20261130-l3'};
+const criminalisticaReformaLote4PorId=new Map(criminalisticaReformaLote4.map(q=>[q.id,q]));
+questionBank.questions=questionBank.questions.map(q=>criminalisticaReformaLote4PorId.get(q.id)||q);
+questionBank.review.criminalisticaReforma20261130Lote4={date:'2026-11-30',replacedIds:[...criminalisticaReformaLote4PorId.keys()],contentVersion:'criminalistica-reforma-20261130-l4'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

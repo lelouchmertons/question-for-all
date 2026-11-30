@@ -1,0 +1,92 @@
+CRIMINALÍSTICA — EXECUÇÃO DO LOTE 4
+30/11/2026 | Base anterior: ff2c8bc | Manifesto: Plano_Criminalistica_2026-11-30.json
+
+ENTREGA
+Cinquenta substituições completas nos cinquenta IDs do lote 4:
+16 de requisição/modalidades/perícia, 18 de classificação e exame de locais,
+15 de cadeia de custódia e uma de local contra a pessoa e a vida.
+Os três lotes anteriores permanecem idênticos em conteúdo.
+
+Acumulado: 200 intervenções, sendo 172 substituições e 28 correções localizadas.
+Restam 108 substituições em três lotes: cinquenta, cinquenta e oito.
+O fechamento continua previsto no último. Nenhum lote foi acrescentado ao plano.
+O banco mantém 500 questões de Criminalística e 5.250 no total.
+
+REVISÃO EDITORIAL
+Foram redigidos e conferidos cinquenta objetivos, cinco opções e explicação para
+cada exercício, com duzentos motivos de rejeição de distratores no JSON de execução.
+Esses motivos constituem documentação interna, sem bloco visual de distratores.
+
+Os casos cobrem pressupostos de quesitos, adequação entre grandeza solicitada e
+método, requisitos e procedimentos do CPP, planejamento de exames interferentes,
+documentação espacial, cobertura de busca, conservação e etapas da custódia.
+Cada questão fornece seus dados e não depende de outra para ser resolvida.
+Foi preservada a distinção entre coleta preferencial por oficial e exclusividade;
+isso não equivale a certificar toda coleta por não oficial como regular.
+
+Na revisão, foram ajustados distratores sobre atores, etapas e condições legais
+para disputar o mesmo objeto da pergunta. Não se manteve alternativa que pretendia
+estimar horário pelo nome do suspeito ou concentração pelo número de palavras.
+As questões de embalagem usam requisitos expressos para os dois materiais,
+evitando transformar recipiente único em solução universal.
+
+Os exercícios 273 e 278 não repetem o mesmo sistema geométrico com dados trocados:
+273 examina ambiguidade de duas distâncias e 278 aplica escala e unidades.
+Há questões fundamentais e de aplicação/análise. Não foi medida dificuldade
+psicométrica nem se afirma nível de dificuldade idêntico para as cinquenta.
+
+FONTES
+CPP compilado: arts. 158-A a 158-F e dispositivos periciais associados a cada item.
+POPs SENASP de Local de Crime, edição 2024.
+Documento técnico OSAC sobre coleta e preservação, versão 2.0 disponível em 2026.
+Forensic Science Regulator: controle de contaminação em locais.
+Links completos e referências por objetivo no módulo e no JSON de execução.
+Documentos estrangeiros são referências técnicas, não legislação brasileira ou
+imposição normativa local. As perguntas e seus cenários são autorais.
+
+MODELOS QUANTITATIVOS CONFERIDOS
+273: x²+y²=9 e (x−4)²+y²=25 dão x=0 e y=±3. Duas posições permanecem possíveis
+     sem indicação de lado; ambas foram conferidas nas duas equações.
+278: escala 1:50 converte 6 cm em 3 m e 3 cm em 1,5 m, mantendo a ordem dos eixos.
+280: alcance de 0,25 m por lado gera largura de 0,50 m, maior espaçamento sem
+     lacuna no modelo. 0,25 m também cobre, mas não é o máximo solicitado.
+282: área 20×12=240 m²; três de quatro setores iguais somam 180 m², ou 75%.
+297: temperatura acima do limite entre minutos 12 e 20, totalizando oito minutos.
+Os modelos explicitam condições e não são apresentados como regras universais
+de detecção em campo, escala de qualquer croqui ou temperatura de todo vestígio.
+
+VERIFICAÇÕES DO BANCO CARREGADO
+node scripts/verify-criminalistica-lote4.mjs — aprovado.
+- Exatamente cinquenta IDs diferentes da base ff2c8bc.
+- As outras 5.200 questões idênticas, inclusive os 150 IDs dos lotes anteriores.
+- Exatamente os duzentos IDs dos quatro primeiros lotes diferem da base daf4c64.
+- 5.250 IDs únicos, contagens corretas e numeração contínua por matéria.
+- Cinco opções distintas e correta vinculada à sua letra em todo o banco.
+- Áreas conforme o manifesto, cinquenta objetivos e duzentas rejeições documentadas.
+- Enunciados e conjuntos completos de opções sem cópia exata no banco final.
+- Cinco modelos calculados e comparados às respectivas alternativas.
+- As setenta inversões históricas continuam removidas pelos lotes 1 e 2.
+- Leitura/escrita do progresso só contabiliza a versão atual das substitutas,
+  preservando entradas anteriores e comportamento das demais matérias.
+- Todos os imports estão incluídos na lista de pré-cache offline.
+
+Gabaritos: A=14, B=5, C=5, D=11, E=15. A ordenação é determinística e acompanha
+texto e letra, sem ciclo A-B-C-D-E ou quota artificial por lote.
+Concordância a cinco posições: 24,4%. Nenhuma correta supera 1,65 vez o tamanho
+do maior distrator. São controles de pista, não prova de validade ou dificuldade.
+node --check: módulo, banco, aplicativo e service worker aprovados.
+git diff --check: aprovado.
+
+INTEGRAÇÃO
+Módulo explícito criminalistica-reforma-lote4.js aplicado após as reformas legadas.
+contentVersion: criminalistica-reforma-20261130-l4. Respostas às questões antigas
+não se tornam acertos/erros das substitutas; continuam armazenadas sob a identidade
+anterior. Resumos históricos de simulados não foram reescritos.
+Aplicativo v270, banco v261 e cache caderno330-v285; sem alteração do desenho do site.
+
+LIMITES E CONTINUIDADE
+Os testes estruturais não substituem a revisão de sentido ou conferência de fontes.
+As razões por alternativa registram essa revisão, sem garantia de erro zero.
+Não houve teste interativo de navegador nesta execução. A publicação é conferida
+separadamente por HTTP, MIME e hashes dos arquivos e imports, com evidência própria.
+A matéria não está encerrada: restam os lotes 5, 6 e 7 do manifesto.

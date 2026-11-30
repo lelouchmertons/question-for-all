@@ -11,6 +11,7 @@ import {matematica551a600} from './matematica-551-600.js?v=1';
 import {matematica601a650} from './matematica-601-650.js?v=1';
 import {matematica651a700} from './matematica-651-700.js?v=1';
 import {matematica701a750} from './matematica-701-750.js?v=1';
+import {matematica751a800} from './matematica-751-800.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23651,6 +23652,15 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,topic,area:'Lógica proposicional e predicados',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica701a750Integral={numbers:Array.from({length:50},(_,i)=>701+i),date:'2026-11-29',status:'substituicao integral'};
+const letrasRevisao751='CBAEDADBCEEBACDDCEABABEDCACDBEABEDCACEBDACBDACEBDAECB';
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<751||q.number>800)return q;
+  const i=q.number-751,[stem,correct,wrong,explanation]=matematica751a800[i],answer=letrasRevisao751[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  const topic=i<20?'Módulo - equações e inequações':i<35?'Álgebra - equações e inequações quadráticas':i<45?'Álgebra - inequações e restrições':'Escala e proporcionalidade';
+  return {...q,topic,area:i<45?'Álgebra e modelagem':'Escalas e medidas',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica751a800Integral={numbers:Array.from({length:50},(_,i)=>751+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

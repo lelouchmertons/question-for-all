@@ -1,4 +1,4 @@
-const CACHE = "caderno330-v272";
+const CACHE = "caderno330-v273";
 const ASSETS = [
   "./",
   "index.html",
@@ -9,8 +9,9 @@ const ASSETS = [
   "assets/all-might-hair-a.png?v=1",
   "assets/all-might-chest.svg?v=2",
   "assets/styles.css?v=25",
-  "assets/app.js?v=257",
-  "assets/questions.js?v=248",
+  "assets/app.js?v=258",
+  "assets/questions.js?v=249",
+  "assets/matematica-751-800.js?v=1",
   "assets/matematica-701-750.js?v=1",
   "assets/matematica-651-700.js?v=1",
   "assets/matematica-601-650.js?v=1",

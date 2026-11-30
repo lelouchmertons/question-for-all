@@ -9,6 +9,7 @@ import {matematica451a500} from './matematica-451-500.js?v=1';
 import {matematica501a550} from './matematica-501-550.js?v=1';
 import {matematica551a600} from './matematica-551-600.js?v=1';
 import {matematica601a650} from './matematica-601-650.js?v=1';
+import {matematica651a700} from './matematica-651-700.js?v=1';
 export const questionBank = {
   "generatedAt": "2026-11-02T22:51:36.177Z",
   "subjects": [
@@ -23631,6 +23632,15 @@ questionBank.questions=questionBank.questions.map(q=>{
   return {...q,topic,area:i<30?'Análise combinatória':'Matrizes e sistemas',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
 });
 questionBank.review.matematica601a650Integral={numbers:Array.from({length:50},(_,i)=>601+i),date:'2026-11-29',status:'substituicao integral'};
+const letrasRevisao651='BEACDDAEBCCDBAEACBEDADCEBACEDBACBEDACBDEADACEBCADBEC';
+questionBank.questions=questionBank.questions.map(q=>{
+  if(q.subjectId!=='matematica'||q.number<651||q.number>700)return q;
+  const i=q.number-651,[stem,correct,wrong,explanation]=matematica651a700[i],answer=letrasRevisao651[i],texts=[...wrong];
+  texts.splice('ABCDE'.indexOf(answer),0,correct);
+  const topic=[13,14,34,40,42].includes(i)?'Lei dos cossenos':[15,35].includes(i)?'Lei dos senos':[4,11,24,32,33,36,39,43,47,49].includes(i)?'Trigonometria - áreas e perímetros':[7,10,18,29,37,46].includes(i)?'Relações trigonométricas':'Trigonometria - alturas e distâncias';
+  return {...q,topic,area:'Trigonometria e triângulos',stem,explanation,answer,options:texts.map((text,j)=>({letter:'ABCDE'[j],text}))};
+});
+questionBank.review.matematica651a700Integral={numbers:Array.from({length:50},(_,i)=>651+i),date:'2026-11-29',status:'substituicao integral'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

@@ -601,7 +601,7 @@
           "reason": "Substituir reiterações de consultar a norma/conferir cadastro por aplicação de requisitos sanitários específicos, mantendo a cobertura temática."
         }
       ],
-      "executionStatus": "integrated_locally_pending_publication"
+      "executionStatus": "pushed_to_origin_pending_vercel_verification"
     },
     {
       "lot": 2,
@@ -8287,7 +8287,7 @@
     {
       "lot": 1,
       "date": "2026-11-30",
-      "status": "integrated_locally_pending_publication",
+      "status": "pushed_to_origin_pending_vercel_verification",
       "displayNumbers": [
         85,
         134
@@ -8361,7 +8361,8 @@
           "E": 14
         }
       },
-      "publication": "pending"
+      "publication": "GitHub push succeeded; Vercel verification unavailable (DNS ENOTFOUND)",
+      "commit": "78fdba5"
     }
   ]
 }

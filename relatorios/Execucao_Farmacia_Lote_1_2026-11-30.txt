@@ -20,4 +20,4 @@ As regras de 2026 foram tratadas por tipo de documento e meio de emissão. A ext
 FONTES PRINCIPAIS
 Portaria SVS/MS 344/1998 consolidada (arts. 35–60); RDC 50/2014 com alterações; Lei 9.965/2000; RDC 11/2011; RDC 873/2024; RDC 1.000/2025; RDC 1.028/2026; RDC 1.046/2026; páginas oficiais da Anvisa sobre receituários físicos e eletrônicos. Os URLs e dispositivos de cada questão constam no módulo de autoria farmacia-reforma-lote1.js.
 
-Publicação remota ainda pendente nesta versão do relatório.
+O commit 78fdba5 foi enviado para origin/main. A conferência HTTP ao domínio Vercel não pôde ser concluída neste ambiente (falha DNS ENOTFOUND); por isso, o envio ao GitHub está confirmado, mas o estado da publicação pelo Vercel permanece sem confirmação.

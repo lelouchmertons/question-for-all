@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "lot": 1,
-  "status": "integrated_locally_pending_publication",
+  "status": "pushed_to_origin_verification_pending",
   "displayNumbers": [
     85,
     134
@@ -85,5 +85,6 @@
     "dist/assets/app.js",
     "dist/sw.js"
   ],
-  "publication": "awaiting deployment"
+  "publication": "GitHub push succeeded; Vercel deployment could not be verified from this environment (DNS ENOTFOUND)",
+  "commit": "78fdba5"
 }

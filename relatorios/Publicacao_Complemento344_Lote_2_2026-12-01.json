@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-01",
+  "contentCommit": "a76e339",
+  "site": "https://question-for-all.vercel.app/",
+  "verified": true,
+  "comparison": "Conteúdo remoto normalizado (quebras de linha) igual ao arquivo local",
+  "files": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "normalizedContentMatch": true,
+      "markerMatch": true,
+      "normalizedSha256": "a3ebde9e97c14b13b221bbb4644e2038c4d08b114909204b45b8ef5ade32f4e4"
+    },
+    {
+      "path": "assets/app.js?v=281",
+      "status": 200,
+      "normalizedContentMatch": true,
+      "markerMatch": true,
+      "normalizedSha256": "123ece384b57f6404b4562ac73186191b00e6372e2284a79a88b26090372f6f5"
+    },
+    {
+      "path": "assets/questions.js?v=274",
+      "status": 200,
+      "normalizedContentMatch": true,
+      "markerMatch": true,
+      "normalizedSha256": "df5f25fa040d3fdb11f54ccdfe008b667b053d2ea9df81faa0d85d00fe3b386b"
+    },
+    {
+      "path": "assets/farmacia-complemento-344-lote2.js?v=2",
+      "status": 200,
+      "normalizedContentMatch": true,
+      "markerMatch": true,
+      "normalizedSha256": "33d12c6db74167cde9b63578ca216f3d7b19d76a853d610104a89b4fd6492095"
+    },
+    {
+      "path": "sw.js",
+      "status": 200,
+      "normalizedContentMatch": true,
+      "markerMatch": true,
+      "normalizedSha256": "dcdce304ac3a85795b67b8387db2fed46f8d5e482e5ff5cc62611c55a6c5b47d"
+    }
+  ]
+}

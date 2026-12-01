@@ -12,4 +12,4 @@ Alternativas numéricas em ordem crescente, com tratamento correto de milhares e
 
 Conferência estrutural: 5.250 questões no banco, 1.000 de Farmácia; exatamente 50 registros alterados frente ao commit anterior; zero mudanças inesperadas; zero enunciados exatos duplicados em Farmácia; 50 itens com cinco alternativas distintas, gabarito, explicação, referência/seção e data. Sintaxe de módulos/app/service worker e diff conferidos. Cache atualizado.
 
-Publicação: aguardando push e comparação remota.
+Publicação confirmada: commit38bb40c enviado ao GitHub. Index, app, banco, cinco módulos de Farmácia e service worker responderam HTTP200 no Vercel e correspondem aos locais após normalizar quebras de linha.

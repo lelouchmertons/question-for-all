@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-30",
+  "lot": 6,
+  "status": "local_verified_pending_publication",
+  "displayNumbers": [
+    805,
+    854
+  ],
+  "ids": [
+    "farmacia-901",
+    "farmacia-950"
+  ],
+  "questionBankCount": 5250,
+  "pharmacyCount": 1000,
+  "plannedClinicalReplacements": 50,
+  "localizedNormativeRepairs": [
+    "farmacia-164",
+    "farmacia-166",
+    "farmacia-169"
+  ],
+  "changedCount": 53,
+  "unexpectedChanges": [],
+  "missingChanges": [],
+  "duplicatePharmacyStems": [],
+  "invalidRecords": [],
+  "allDistractorsHaveRationale": true,
+  "topicCounts": {
+    "Eventos adversos": 5,
+    "Interações medicamentosas": 5,
+    "Função renal": 5,
+    "Função hepática": 5,
+    "Adesão ao tratamento": 5,
+    "Antimicrobianos": 5,
+    "Analgésicos": 5,
+    "Insulinoterapia": 5,
+    "Dispositivos inalatórios": 5,
+    "Conciliação medicamentosa": 5
+  },
+  "answerDistribution": {
+    "A": 10,
+    "B": 10,
+    "C": 10,
+    "D": 12,
+    "E": 8
+  },
+  "numericOptionsOrdered": true,
+  "calculations": [
+    {
+      "n": 815,
+      "result": 34.7,
+      "expected": 34.7
+    },
+    {
+      "n": 819,
+      "result": 50,
+      "expected": 50
+    },
+    {
+      "n": 823,
+      "result": 4,
+      "expected": 4
+    },
+    {
+      "n": 828,
+      "result": 66.7,
+      "expected": 66.7
+    },
+    {
+      "n": 844,
+      "result": 2,
+      "expected": 2
+    }
+  ],
+  "nonNumericAnswerLengthRanks": {
+    "1": 6,
+    "2": 3,
+    "3": 11,
+    "4": 16,
+    "5": 9
+  }
+}

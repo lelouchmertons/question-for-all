@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-30",
+  "requestedCheck": "Cobertura das listas da Portaria344, incluindo F e alterações de2026",
+  "bankCount": 1000,
+  "coverage": {
+    "genericEF": [
+      {
+        "id": "farmacia-169",
+        "number": 73
+      }
+    ],
+    "dedicatedF1F2F3F4": [],
+    "named2026Additions": []
+  },
+  "finding": "Cobertura insuficiente: uma questão geral E/F, nenhuma dedicada aos subgrupos F1–F4 ou às inclusões nominais de2026 verificadas.",
+  "normativeEvidence": {
+    "currentVersionOnOfficialIndex": "RDC1036/2026 identificada como vigente no índice oficial consultado em30/11/2026",
+    "F4History": "F4 incluída e antiga F3 reorganizada pela RDC249/2002, conforme histórico oficial",
+    "examples2026": [
+      "RDC1021/2026: protodesnitazeno emF1; desalquilgidazepam e NMDMSB emF2; fenibut emF4",
+      "RDC1036/2026: dimetocaína emF1 e MMDPPA emD1"
+    ],
+    "warning": "A ListaF não surgiu em2026. A existência de adendos exige examinar o regime aplicável e não generalizar proibição ou dispensação."
+  },
+  "localizedCorrections": [
+    {
+      "id": "farmacia-164",
+      "number": 68,
+      "change": "Explicação diferencia C4 histórica das listas vigentes."
+    },
+    {
+      "id": "farmacia-166",
+      "number": 70,
+      "change": "Enunciado histórico e exclusão da C4 em2016 explicitados."
+    },
+    {
+      "id": "farmacia-169",
+      "number": 73,
+      "change": "E atualizada para plantas e fungos, com ressalva dos adendos."
+    }
+  ],
+  "newFQuestionsAdded": 0,
+  "recommendation": "Complemento dirigido sobre F1–F4, adendos, atualizações de2026 e interfaces D1/E, por substituição de itens redundantes próximos ao bloco de Portaria, mantendo1000. Esta conferência não criou lote adicional nem afirma que a lacuna foi resolvida.",
+  "sources": [
+    "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/lista-substancias",
+    "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1696&cod_modulo=134&numeroAto=00001021&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2026"
+  ]
+}

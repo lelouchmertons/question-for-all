@@ -8347,6 +8347,115 @@
       },
       "publication": "Lotes 1 e 2 confirmados juntos no Vercel: HTTP 200 e conteúdo igual ao local; app importa questions.js?v=265.",
       "liveContentCommit": "472dc5a"
+    },
+    {
+      "lot": 3,
+      "date": "2026-11-30",
+      "status": "local_verified_pending_publication",
+      "displayNumbers": [
+        655,
+        704
+      ],
+      "ids": [
+        "farmacia-751",
+        "farmacia-752",
+        "farmacia-753",
+        "farmacia-754",
+        "farmacia-755",
+        "farmacia-756",
+        "farmacia-757",
+        "farmacia-758",
+        "farmacia-759",
+        "farmacia-760",
+        "farmacia-761",
+        "farmacia-762",
+        "farmacia-763",
+        "farmacia-764",
+        "farmacia-765",
+        "farmacia-766",
+        "farmacia-767",
+        "farmacia-768",
+        "farmacia-769",
+        "farmacia-770",
+        "farmacia-771",
+        "farmacia-772",
+        "farmacia-773",
+        "farmacia-774",
+        "farmacia-775",
+        "farmacia-776",
+        "farmacia-777",
+        "farmacia-778",
+        "farmacia-779",
+        "farmacia-780",
+        "farmacia-781",
+        "farmacia-782",
+        "farmacia-783",
+        "farmacia-784",
+        "farmacia-785",
+        "farmacia-786",
+        "farmacia-787",
+        "farmacia-788",
+        "farmacia-789",
+        "farmacia-790",
+        "farmacia-791",
+        "farmacia-792",
+        "farmacia-793",
+        "farmacia-794",
+        "farmacia-795",
+        "farmacia-796",
+        "farmacia-797",
+        "farmacia-798",
+        "farmacia-799",
+        "farmacia-800"
+      ],
+      "checks": {
+        "date": "2026-11-30",
+        "lot": 3,
+        "totalQuestions": 5250,
+        "pharmacyQuestions": 1000,
+        "newReplacements": 50,
+        "extraLocalizedRepair": "farmacia-280",
+        "actualChanged": 51,
+        "unexpectedChanges": [],
+        "missingChanges": [],
+        "duplicatePharmacyStems": [],
+        "invalidRecords": [],
+        "allDistractorsDocumented": true,
+        "topicCounts": {
+          "Pós e granulados": 5,
+          "Liberação modificada": 5,
+          "Embalagens": 5,
+          "Preparo asséptico": 5,
+          "Controle microbiológico": 5,
+          "Validação e qualificação": 5,
+          "Água farmacêutica": 5,
+          "Reologia": 5,
+          "Compatibilidade": 5,
+          "Armazenamento e transporte": 5
+        },
+        "answerDistribution": {
+          "A": 9,
+          "B": 9,
+          "C": 12,
+          "D": 13,
+          "E": 7
+        },
+        "calculations": {
+          "carr": "100*(250-200)/250=20%",
+          "powerLaw": "0.60-1=-0.40",
+          "sensor": "error=indication-reference; positive means lower real temperature"
+        },
+        "displayRange": [
+          655,
+          704
+        ],
+        "status": "local_verified_pending_publication"
+      },
+      "localizedRepair": {
+        "id": "farmacia-280",
+        "displayNumber": 184,
+        "reason": "Distrator equivalente ao gabarito substituído. Regra e gabarito preservados; contentVersion atualizado."
+      }
     }
   ]
 }

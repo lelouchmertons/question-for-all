@@ -1,0 +1,18 @@
+FARMÁCIA — LOTE 3 — 30/11/2026
+
+50 questões substituídas: exibição 655–704; IDs farmacia-751 a farmacia-800.
+Cinco questões em cada um dos dez tópicos previstos: pós/granulados; liberação modificada; embalagens; preparo asséptico; controle microbiológico; validação/qualificação; água; reologia; compatibilidade; armazenamento/transporte. Os tópicos e a proximidade numérica foram preservados.
+
+Revisão editorial e técnica: casos independentes; dados experimentais hipotéticos explicitados; comando e gabarito examinados; quatro justificativas de descarte registradas por questão no arquivo de autoria. Questões de interpretação de evidências e decisão técnica predominam, com fundamentos e cálculos pontuais. Não se afirma dificuldade idêntica em todas as questões ou ausência absoluta de erros.
+
+Fontes primárias de enquadramento técnico: ICH Q8(R2), Parte I 2.1 a 2.6; FDA SUPAC-MR; FDA Aseptic Processing, seções IV a X; FDA Process Validation, IV.C/IV.D; WHO TRS1033 Annex3, requisitos, distribuição e monitoramento de água; Health Canada GUI0069, conservação e transporte. Diretrizes internacionais são referências técnicas, sem serem apresentadas como legislação brasileira. Limites experimentais e fórmulas são fornecidos nos próprios casos, não atribuídos a uma monografia compendial.
+
+Cálculos resolvidos: índice fornecido = 100×50/250 = 20%; lei de potência: n−1 = −0,40; erro de sensor positivo significa indicação acima da referência.
+
+Uma triagem de redação apontou 47 respostas corretas inicialmente mais longas. As alternativas foram revistas antes da integração, com concisão na correta e distratores técnicos concorrentes; a explicação permanece no gabarito. Gabaritos: A9 B9 C12 D13 E7, sem rodízio fixo.
+
+Correção adicional localizada: farmacia-280 (exibição 184) continha um distrator que expressava a mesma regra da correta. Ele foi substituído por afirmação distinta sobre o escopo da transição RCE/RET; mantidos gabarito e explicação, com nova versão do registro.
+
+Conferência por comparação com o commit anterior: exatamente 51 registros mudaram (50 do lote e a correção descrita); zero alterações inesperadas. Importação do banco: 5.250 questões, 1.000 de Farmácia, 50 itens do lote completos; zero enunciados exatos duplicados em Farmácia. Sintaxe dos módulos, app e service worker e diff verificados. Cache atualizado.
+
+Publicação: aguardando push e comparação do conteúdo remoto.

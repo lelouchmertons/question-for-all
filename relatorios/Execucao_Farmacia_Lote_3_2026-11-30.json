@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-30",
+  "lot": 3,
+  "totalQuestions": 5250,
+  "pharmacyQuestions": 1000,
+  "newReplacements": 50,
+  "extraLocalizedRepair": "farmacia-280",
+  "actualChanged": 51,
+  "unexpectedChanges": [],
+  "missingChanges": [],
+  "duplicatePharmacyStems": [],
+  "invalidRecords": [],
+  "allDistractorsDocumented": true,
+  "topicCounts": {
+    "Pós e granulados": 5,
+    "Liberação modificada": 5,
+    "Embalagens": 5,
+    "Preparo asséptico": 5,
+    "Controle microbiológico": 5,
+    "Validação e qualificação": 5,
+    "Água farmacêutica": 5,
+    "Reologia": 5,
+    "Compatibilidade": 5,
+    "Armazenamento e transporte": 5
+  },
+  "answerDistribution": {
+    "A": 9,
+    "B": 9,
+    "C": 12,
+    "D": 13,
+    "E": 7
+  },
+  "calculations": {
+    "carr": "100*(250-200)/250=20%",
+    "powerLaw": "0.60-1=-0.40",
+    "sensor": "error=indication-reference; positive means lower real temperature"
+  },
+  "displayRange": [
+    655,
+    704
+  ],
+  "status": "local_verified_pending_publication"
+}

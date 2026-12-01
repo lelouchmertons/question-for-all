@@ -1,0 +1,405 @@
+{
+  "date": "2026-11-30",
+  "lot": 8,
+  "status": "local_verified_pending_publication",
+  "plannedReplacements": 32,
+  "localizedRepairs": 7,
+  "changedCount": 39,
+  "ids": [
+    "farmacia-604",
+    "farmacia-605",
+    "farmacia-619",
+    "farmacia-620",
+    "farmacia-644",
+    "farmacia-645",
+    "farmacia-649",
+    "farmacia-650",
+    "farmacia-614",
+    "farmacia-615",
+    "farmacia-624",
+    "farmacia-625",
+    "farmacia-654",
+    "farmacia-655",
+    "farmacia-659",
+    "farmacia-660",
+    "farmacia-629",
+    "farmacia-630",
+    "farmacia-634",
+    "farmacia-635",
+    "farmacia-664",
+    "farmacia-665",
+    "farmacia-674",
+    "farmacia-675",
+    "farmacia-609",
+    "farmacia-610",
+    "farmacia-639",
+    "farmacia-640",
+    "farmacia-669",
+    "farmacia-670",
+    "farmacia-679",
+    "farmacia-680",
+    "farmacia-407",
+    "farmacia-413",
+    "farmacia-418",
+    "farmacia-419",
+    "farmacia-430",
+    "farmacia-444",
+    "farmacia-536"
+  ],
+  "questionBankCount": 5250,
+  "pharmacyCount": 1000,
+  "unexpectedChanges": [],
+  "missingChanges": [],
+  "invalidRecords": [],
+  "duplicatePharmacyStems": [],
+  "answerDistribution": {
+    "A": 9,
+    "B": 6,
+    "D": 11,
+    "E": 6,
+    "C": 7
+  },
+  "numericOptionsOrdered": true,
+  "calculations": [
+    {
+      "id": "farmacia-604",
+      "number": 508,
+      "result": 6,
+      "correctOption": "6 mL",
+      "group": "A",
+      "distractorRationale": "8: fornece 320 mg por tomada; 12: usa metade da dose diária em cada uma das três tomadas; 18: administra a dose diária de uma vez; 22,5: usa o teto diário de 900 mg como se fosse por tomada."
+    },
+    {
+      "id": "farmacia-605",
+      "number": 509,
+      "result": 2,
+      "correctOption": "2 comprimidos",
+      "group": "A",
+      "distractorRationale": "1: reduz a dose diária a 400 mg; 2,5: fornece 1.000 mg/dia, acima do teto; 4: administra a dose diária em cada tomada; 4,5: aproxima a dose diária sem aplicar o teto e a repete por tomada."
+    },
+    {
+      "id": "farmacia-619",
+      "number": 523,
+      "result": 12,
+      "correctOption": "12 frascos",
+      "group": "A",
+      "distractorRationale": "8: subestima o número de tomadas; 9: agrega sobras que devem ser descartadas; 10: não cobre as 12 administrações; 18: trata o conteúdo do frasco como 100 mg em vez de 200 mg."
+    },
+    {
+      "id": "farmacia-620",
+      "number": 524,
+      "result": 40,
+      "correctOption": "40 mL",
+      "group": "A",
+      "distractorRationale": "20: um frasco não cobre o tratamento; 30: fica aquém de 35 mL; 35: é o volume utilizado, não um múltiplo da apresentação; 60: acrescenta um terceiro frasco desnecessário."
+    },
+    {
+      "id": "farmacia-644",
+      "number": 548,
+      "result": 25,
+      "correctOption": "25 dias",
+      "group": "A",
+      "distractorRationale": "20: corresponderia a consumo de 450/dia; 26: supera a cobertura do estoque utilizável; 30: ignora parte da demanda; 40: confunde a quantidade diária em gramas com comprimidos."
+    },
+    {
+      "id": "farmacia-645",
+      "number": 549,
+      "result": 1900,
+      "correctOption": "1.900 comprimidos",
+      "group": "A",
+      "distractorRationale": "0: ignora que o estoque cobre só 25 dias; 380: cobre dois dias, não o déficit de dez; 950: corresponde à reserva, sem cobrir o déficit anterior à chegada; 6.650: é a meta bruta, sem descontar o saldo."
+    },
+    {
+      "id": "farmacia-649",
+      "number": 553,
+      "result": 3,
+      "correctOption": "3 mL",
+      "group": "A",
+      "distractorRationale": "0,3: perde fator dez; 0,75: aplica a redução de 25% novamente sobre o volume já ajustado; 1: mantém 25% em vez de 75%; 2,25: aplica duas reduções sucessivas de 25%."
+    },
+    {
+      "id": "farmacia-650",
+      "number": 554,
+      "result": 10,
+      "correctOption": "10 comprimidos",
+      "group": "A",
+      "distractorRationale": "6: conta apenas as três doses de manutenção; 8: trata a dose inicial como manutenção; 12: acrescenta uma dose de manutenção ao intervalo; 16: repete a dose de ataque nos quatro horários."
+    },
+    {
+      "id": "farmacia-614",
+      "number": 518,
+      "result": 5,
+      "correctOption": "5 mg/mL",
+      "group": "B",
+      "distractorRationale": "0,05: perde fator cem na conversão de gramas; 0,25: dilui novamente por vinte; 0,5: perde fator dez na conversão de massa; 2,5: duplica o volume final."
+    },
+    {
+      "id": "farmacia-615",
+      "number": 519,
+      "result": 12.5,
+      "correctOption": "12,5 mL",
+      "group": "B",
+      "distractorRationale": "1,25: erra a conversão percentual por dez; 5: confunde concentração final com volume de concentrado; 10: forneceria 800 mg; 25: forneceria o dobro da massa necessária."
+    },
+    {
+      "id": "farmacia-624",
+      "number": 528,
+      "result": 2.5,
+      "correctOption": "2,5 mg/mL",
+      "group": "B",
+      "distractorRationale": "0,5: aplica outra diluição por cinco; 5: considera volume final de 20 mL; 12,5: ignora a primeira diluição; 20: conserva a concentração intermediária."
+    },
+    {
+      "id": "farmacia-625",
+      "number": 529,
+      "result": 40,
+      "correctOption": "40 mL",
+      "group": "B",
+      "distractorRationale": "20: produz 7,5 mg/mL; 30: produz 8,75 mg/mL; 60: produz 12,5 mg/mL; 80: inverte as quantidades das soluções e produz 15 mg/mL."
+    },
+    {
+      "id": "farmacia-654",
+      "number": 558,
+      "result": 16.5,
+      "correctOption": "16,5 mL",
+      "group": "B",
+      "distractorRationale": "3,5: é a alíquota de fármaco; 17,5: usa alíquota de 2,5 mL; 20: confunde volume final com diluente adicionado; 23,5: soma a alíquota ao volume final."
+    },
+    {
+      "id": "farmacia-655",
+      "number": 559,
+      "result": 20,
+      "correctOption": "20 mL",
+      "group": "B",
+      "distractorRationale": "5: é a alíquota de medicamento; 12: é o volume do frasco reconstituído; 25: confunde volume final e diluente adicionado; 30: soma a alíquota ao volume final em vez de subtraí-la."
+    },
+    {
+      "id": "farmacia-659",
+      "number": 563,
+      "result": 300,
+      "correctOption": "300 g",
+      "group": "B",
+      "distractorRationale": "150: usa três partes sem considerar o total de cinco; 250: divide igualmente os insumos; 270: calcula 3/5 da massa final, sem compensar a perda; 333,33: emprega fração de 2/3 em vez de 3/5."
+    },
+    {
+      "id": "farmacia-660",
+      "number": 564,
+      "result": 25,
+      "correctOption": "25 mL",
+      "group": "B",
+      "distractorRationale": "0,25: confunde a massa em gramas com o volume em mL; 2,5: perde fator dez; 5: fornece apenas 0,05 g; 10: fornece 0,1 g em vez de 0,25 g."
+    },
+    {
+      "id": "farmacia-629",
+      "number": 533,
+      "result": 80,
+      "correctOption": "80 minutos",
+      "group": "C",
+      "distractorRationale": "20: é um sexto do tempo total; 30: equivale a metade do volume sem conversão adequada; 40: repete o tempo transcorrido; 60: subestima o tempo para os 140 mL restantes."
+    },
+    {
+      "id": "farmacia-630",
+      "number": 534,
+      "result": 120,
+      "correctOption": "120 microgotas/min",
+      "group": "C",
+      "distractorRationale": "80: subestima a taxa restante; 100: conserva a média planejada, sem compensar o atraso; 180: usa volume restante de 360 mL; 240: desconsidera as duas horas disponíveis."
+    },
+    {
+      "id": "farmacia-634",
+      "number": 538,
+      "result": 11.999999999999998,
+      "correctOption": "12 mL/h",
+      "group": "C",
+      "distractorRationale": "19,2: confunde mg/h com mL/h; 32: converte de microgramas para mg por fator dez incorreto e omite o tempo; 120: erra por fator dez; 192: erra por fator dez e ainda ignora a concentração."
+    },
+    {
+      "id": "farmacia-635",
+      "number": 539,
+      "result": 20,
+      "correctOption": "20 microgramas/kg/min",
+      "group": "C",
+      "distractorRationale": "0,3: não converte adequadamente a massa para microgramas; 1,2: corresponde a mg/kg/h, com unidade indevidamente trocada; 12: não resulta da cadeia dimensional; 90: usa mg/h como se fosse dose por peso por minuto."
+    },
+    {
+      "id": "farmacia-664",
+      "number": 568,
+      "result": 6,
+      "correctOption": "6 mL/h",
+      "group": "C",
+      "distractorRationale": "0,06: usa a concentração de estoque na taxa da bomba; 8: não aplica corretamente o peso; 60: erra por fator dez; 600: multiplica pela concentração de estoque em vez de usar a solução preparada."
+    },
+    {
+      "id": "farmacia-665",
+      "number": 569,
+      "result": 11,
+      "correctOption": "11 unidades",
+      "group": "C",
+      "distractorRationale": "7: trata parte das durações em horas incorretamente; 9: aplica 1,5 hora ao segundo período; 10: usa média das taxas sem ponderar corretamente os tempos; 16: mantém 4 unidades/h durante as quatro horas."
+    },
+    {
+      "id": "farmacia-674",
+      "number": 578,
+      "result": 5,
+      "correctOption": "5 horas",
+      "group": "C",
+      "distractorRationale": "3: trata os 350 mL restantes como uma hora de infusão; 3,5: desconsidera parte da segunda etapa; 4: considera duas etapas de duas horas e omite a pausa; 4,5: soma as etapas de infusão sem incluir a pausa."
+    },
+    {
+      "id": "farmacia-675",
+      "number": 579,
+      "result": 175,
+      "correctOption": "175 mL",
+      "group": "C",
+      "distractorRationale": "75: conta só a primeira etapa; 100: conta só a segunda etapa; 125: aplica a concentração da primeira solução às duas massas; 150: duplica o volume da primeira etapa sem calcular a segunda."
+    },
+    {
+      "id": "farmacia-609",
+      "number": 513,
+      "result": 24,
+      "correctOption": "24 mg/h",
+      "group": "D",
+      "distractorRationale": "0,4: é o resultado em mg/min, rotulado como mg/h; 4: não converte corretamente o tempo; 48: duplica a concentração alvo; 400: mistura mL/min com L e hora."
+    },
+    {
+      "id": "farmacia-610",
+      "number": 514,
+      "result": 420,
+      "correctOption": "420 mg",
+      "group": "D",
+      "distractorRationale": "210: reduz o volume de distribuição à metade; 268,8: multiplica por F em vez de dividir; 336: ignora a biodisponibilidade; 525: corrige a biodisponibilidade duas vezes."
+    },
+    {
+      "id": "farmacia-639",
+      "number": 543,
+      "result": 5,
+      "correctOption": "5 g",
+      "group": "D",
+      "distractorRationale": "8: fornece 6,4 g de ativo; 10: fornece o dobro do ativo necessário; 20: confunde a fração de impureza com a de ativo; 25: aplica a correção de teor ao contrário mais de uma vez."
+    },
+    {
+      "id": "farmacia-640",
+      "number": 544,
+      "result": 250,
+      "correctOption": "250 g",
+      "group": "D",
+      "distractorRationale": "125: diluição insuficiente, para 1,2%; 166,67: usa a diferença relativa com denominador incorreto; 500: dilui até 0,75%; 750: informa a massa final em vez da base adicional."
+    },
+    {
+      "id": "farmacia-669",
+      "number": 573,
+      "result": 2,
+      "correctOption": "2 mg/L",
+      "group": "D",
+      "distractorRationale": "4: conta duas meias-vidas; 8: conta uma; 12: subtrai linearmente um valor de meia-vida; 14: subtrai o resultado correto da concentração inicial."
+    },
+    {
+      "id": "farmacia-670",
+      "number": 574,
+      "result": 320,
+      "correctOption": "320 mg",
+      "group": "D",
+      "distractorRationale": "180: multiplica por F; 240: ignora F; 300: não corresponde ao modelo fornecido; 960: apresenta a dose diária, não a dose por administração."
+    },
+    {
+      "id": "farmacia-679",
+      "number": 583,
+      "result": 31.25,
+      "correctOption": "31,25 g",
+      "group": "D",
+      "distractorRationale": "3,125: é a massa de ativo antes da perda, não de triturado; 28,8: multiplica pela recuperação; 30: não compensa a perda; 32,5: acrescenta 2,5 g sem corresponder à recuperação informada."
+    },
+    {
+      "id": "farmacia-680",
+      "number": 584,
+      "result": 5,
+      "correctOption": "5 g",
+      "group": "D",
+      "distractorRationale": "5,3: desconta apenas o diluente presente e esquece a massa ativa; 7,7: desconta apenas a massa ativa; 8: não desconta o triturado; 11: soma triturado à massa final em vez de subtrair."
+    }
+  ],
+  "allDistractorsHaveRationale": true,
+  "semanticOptionLengths": [
+    {
+      "id": "farmacia-407",
+      "lengths": [
+        94,
+        104,
+        99,
+        99,
+        92
+      ]
+    },
+    {
+      "id": "farmacia-413",
+      "lengths": [
+        99,
+        94,
+        112,
+        113,
+        105
+      ]
+    },
+    {
+      "id": "farmacia-418",
+      "lengths": [
+        93,
+        86,
+        89,
+        89,
+        90
+      ]
+    },
+    {
+      "id": "farmacia-419",
+      "lengths": [
+        88,
+        84,
+        84,
+        90,
+        79
+      ]
+    },
+    {
+      "id": "farmacia-430",
+      "lengths": [
+        93,
+        99,
+        93,
+        90,
+        92
+      ]
+    },
+    {
+      "id": "farmacia-444",
+      "lengths": [
+        104,
+        92,
+        95,
+        95,
+        99
+      ]
+    },
+    {
+      "id": "farmacia-536",
+      "lengths": [
+        102,
+        102,
+        103,
+        103,
+        91
+      ]
+    }
+  ],
+  "editorialReview": [
+    "Dados suficientes e unidades explícitas em cada exercício de cálculo.",
+    "Modelos farmacocinéticos e protocolos hipotéticos definidos no enunciado, sem atribuição a diretrizes reais.",
+    "Oito exercícios por grupo: dose/apresentações; diluições/reconstituição; infusões; modelos/formulações.",
+    "Sete reparos preservam o núcleo conceitual e eliminam exclusões fáceis ou desalinhamento entre comando e resposta.",
+    "IDs, números, assuntos e áreas preservados."
+  ],
+  "limits": [
+    "Verificação editorial e matemática não equivale a calibração psicométrica.",
+    "Esta execução não inclui o complemento dedicado F1–F4 documentado na auditoria normativa."
+  ]
+}

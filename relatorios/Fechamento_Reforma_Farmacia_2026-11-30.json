@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-30",
+  "status": "local_verified_pending_publication",
+  "originalScope": {
+    "batches": 8,
+    "plannedUniqueIds": 389,
+    "wholeReplacements": 382,
+    "localizedRepairs": 7,
+    "missing": [],
+    "allPlannedVersionsApplied": true
+  },
+  "additionalConcreteRepairs": [
+    "farmacia-164",
+    "farmacia-166",
+    "farmacia-169"
+  ],
+  "totalUniqueIntervenedIds": 392,
+  "bank": {
+    "total": 5250,
+    "pharmacy": 1000,
+    "invalidRecords": [],
+    "exactDuplicateStems": []
+  },
+  "coverageGap": {
+    "topic": "Portaria 344: cobertura dedicada F1–F4 e exemplos de atualizações de 2026",
+    "resolved": false,
+    "report": "Auditoria_Listas_Portaria_344_2026-11-30.json",
+    "includedInOriginalEightBatches": false
+  },
+  "verificationLimits": [
+    "Fechamento dos IDs, versões e estruturas dos oito lotes; resolução independente das 32 contas deste lote.",
+    "Não constitui nova leitura clínica integral das 1.000 questões nem comprovação psicométrica de dificuldade.",
+    "Não declara cobertura literal integral de edital de farmacêutico não disponível no repositório."
+  ]
+}

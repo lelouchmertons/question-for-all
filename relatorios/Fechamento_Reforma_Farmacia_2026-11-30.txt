@@ -1,0 +1,11 @@
+FECHAMENTO DOS OITO LOTES ORIGINAIS
+389 IDs planejados contemplados: 382 substituições e 7 reparos. Três IDs adicionais reparados fora do conjunto planejado; 392 IDs ao todo.
+As oito versões esperadas estão aplicadas; Farmácia permanece com 1.000 questões. Banco completo: 5.250.
+Checagem estrutural dos 1.000 registros: sem alternativa duplicada interna, gabarito inválido ou enunciado exatamente repetido. Isso não mede dificuldade psicométrica ou similaridade semântica.
+
+PENDÊNCIA DE COBERTURA FORA DO ESCOPO ORIGINAL
+F1–F4 e exemplos nominais das atualizações de 2026 ainda exigem complemento dirigido. Não declarar cobertura concluída dessa frente.
+
+LIMITES DA VERIFICAÇÃO
+A conferência transversal verifica execução, versões e estrutura; não é uma nova resolução clínica integral dos 1.000 registros. As 32 contas do lote 8 foram recalculadas.
+Status: local_verified_pending_publication

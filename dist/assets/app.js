@@ -1,4 +1,4 @@
-import { questionBank } from "./questions.js?v=270";
+import { questionBank } from "./questions.js?v=271";
 import { progressKey, progressRecord } from "./progress-identity.js?v=1";
 
 const STORAGE_KEY = "caderno330-progress-v1";

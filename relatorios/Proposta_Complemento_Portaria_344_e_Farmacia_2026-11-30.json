@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "status": "all_three_batches_implemented_publication_pending",
+  "status": "all_three_batches_published_and_live_verified",
   "baselineCommit": "aeb72bd",
   "method": [
     "Leitura dos títulos e comandos das 130 questões 55–184; respostas selecionadas para sobreposição.",
@@ -16,7 +16,8 @@
       224
     ],
     "formulationQualityAreaCount": 220,
-    "dedicatedF1F4": 16
+    "dedicatedF1F4": 16,
+    "totalCount": 5350
   },
   "recommendation": {
     "interventions": 120,
@@ -429,7 +430,7 @@
   ],
   "planningUpdated": "2026-12-01",
   "executionPlan": {
-    "status": "three_batches_implemented_publication_pending",
+    "status": "all_three_batches_published_and_live_verified",
     "totalInterventions": 130,
     "newQuestions": 100,
     "substitutions": 20,
@@ -515,7 +516,8 @@
           "farmacia-250",
           "farmacia-253",
           "farmacia-255"
-        ]
+        ],
+        "status": "published_and_live_verified"
       },
       {
         "lot": 3,
@@ -550,7 +552,7 @@
           "farmacia-741",
           "farmacia-746"
         ],
-        "status": "validated_ready_for_deployment",
+        "status": "published_and_live_verified",
         "newIds": [
           "farmacia-1081",
           "farmacia-1082",
@@ -635,7 +637,8 @@
       "substitutions": 10,
       "editorialRepairs": 10
     },
-    "contentCommitPending": true
+    "contentCommitPending": false,
+    "contentCommit": "a65b00a"
   },
   "baselineSnapshot": {
     "pharmacyCount": 1000,

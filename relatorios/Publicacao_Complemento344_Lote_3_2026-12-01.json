@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-01",
+  "contentCommit": "a65b00a",
+  "site": "https://question-for-all.vercel.app/",
+  "verified": true,
+  "comparison": "Cinco arquivos de produção responderam HTTP 200; marcadores esperados e conteúdo normalizado coincidem com o build local.",
+  "files": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "contentMatch": true,
+      "markerMatch": true,
+      "normalizedSha256": "fc786e1fb1511945b02aa2f4f2e7451af1849cb02e9e17c224ae11b03268275a"
+    },
+    {
+      "path": "assets/app.js?v=282",
+      "status": 200,
+      "contentMatch": true,
+      "markerMatch": true,
+      "normalizedSha256": "083be4ab22630bc8e146a73fa4c02593a72db0358309d10e4eb532cd49925804"
+    },
+    {
+      "path": "assets/questions.js?v=275",
+      "status": 200,
+      "contentMatch": true,
+      "markerMatch": true,
+      "normalizedSha256": "823e8fec4d7eb58ffbdcde0589b412004ede8186aeeca3b8fcacb9e80e5fb33d"
+    },
+    {
+      "path": "assets/farmacia-complemento-344-lote3.js?v=1",
+      "status": 200,
+      "contentMatch": true,
+      "markerMatch": true,
+      "normalizedSha256": "2510f234f9cff133a3268480b098625006bc3ee60b5d1975d5a900b56a903a5d"
+    },
+    {
+      "path": "sw.js",
+      "status": 200,
+      "contentMatch": true,
+      "markerMatch": true,
+      "normalizedSha256": "1466c155bbdd628a8f1c41fddd749ecf248d92816cf26c82e64f2feed79f8f01"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Verificação conjunta dos lotes 1 e 2 de Farmácia — 30/11/2026
+
+Commit de conteúdo publicado: 472dc5a.
+Push para origin/main concluído. A credencial do Windows funcionou fora do ambiente restrito; não houve necessidade de trocar credenciais.
+Vercel: app.js, questions.js?v=265, farmacia-reforma-lote1.js?v=1, farmacia-reforma-lote2.js?v=1 e sw.js responderam HTTP 200 e são idênticos aos locais após normalizar quebras de linha. O app publicado importa questions.js?v=265.
+Lote 1: questões 85–134. Lote 2: questões 135–184. Ambos publicados conjuntamente.

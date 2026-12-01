@@ -1,3 +1,4 @@
+import {farmaciaReformaLote4} from './farmacia-reforma-lote4.js?v=1';
 import {farmaciaReformaLote3} from './farmacia-reforma-lote3.js?v=1';
 import {criminalisticaReformaFinal} from './criminalistica-reforma-final.js?v=1';
 import {farmaciaReformaLote1} from './farmacia-reforma-lote1.js?v=1';
@@ -23820,6 +23821,10 @@ const farmaciaReformaLote3PorId=new Map(farmaciaReformaLote3.map(q=>[q.id,q]));
 if(farmaciaReformaLote3PorId.size!==50)throw new Error('O lote 3 deve conter 50 IDs únicos.');
 questionBank.questions=questionBank.questions.map(q=>farmaciaReformaLote3PorId.get(q.id)||q);
 questionBank.review.farmaciaReforma20261130Lote3={date:'2026-11-30',displayNumbers:Array.from({length:50},(_,i)=>655+i),replacedIds:[...farmaciaReformaLote3PorId.keys()],contentVersion:'farmacia-reforma-20261130-l3',reviewStatus:'casos independentes; revisão técnica e de distratores antes da integração',localizedRepair:{id:'farmacia-280',displayNumber:184,reason:'Distrator equivalente à correta substituído; gabarito mantido.'}};
+const farmaciaReformaLote4PorId=new Map(farmaciaReformaLote4.map(q=>[q.id,q]));
+if(farmaciaReformaLote4PorId.size!==50)throw new Error('O lote 4 deve conter 50 IDs únicos.');
+questionBank.questions=questionBank.questions.map(q=>farmaciaReformaLote4PorId.get(q.id)||q);
+questionBank.review.farmaciaReforma20261130Lote4={date:'2026-11-30',displayNumbers:Array.from({length:50},(_,i)=>705+i),replacedIds:[...farmaciaReformaLote4PorId.keys()],contentVersion:'farmacia-reforma-20261130-l4',reviewStatus:'revisao tecnica, editorial, calculos e justificativas de distratores antes da integracao'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

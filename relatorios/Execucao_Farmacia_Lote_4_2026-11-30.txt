@@ -1,0 +1,15 @@
+FARMÁCIA — LOTE 4 — 30/11/2026
+
+Escopo concluído localmente: 50 substituições; exibição 705–754, IDs farmacia-801 a farmacia-850. Dez grupos de cinco, conforme blueprint: solubilidade; tampões; conservantes; tonicidade; filtração; liofilização; blísteres; limpeza; desvios; CAPA. Tópicos, números e IDs preservados.
+
+Revisão antes de integrar: cada comando, correta, quatro distratores e explicação foi lido em conjunto; razões de descarte de cada distrator registradas na autoria. Dados hipotéticos e aproximações estão nos enunciados. Predominam aplicação e interpretação de dados de processo; há fundamentos pontuais. A revisão não equivale a calibração psicométrica de dificuldade nem garante ausência absoluta de erro.
+
+Fontes primárias de enquadramento: ICH Q8(R2), Parte I 2.1–2.6; ICH Q10, gestão de mudanças, risco, investigação e CAPA; FDA Aseptic Processing, filtração e integridade; FDA Guide to Inspections of Lyophilization of Parenterals (referência técnica histórica, não regra normativa de 2026); Health Canada GUI0028, limpeza, recuperação, espera, amostragem e limites; FDA Data Integrity Q&A, reprocessamento de cromatografia. Diretrizes internacionais não foram apresentadas como legislação brasileira. Fórmulas, critérios e limites experimentais fornecidos nos casos não foram atribuídos a monografias compendiais.
+
+Cálculos revistos: 705 — 0,20×(1+10)=2,20 mg/mL; 710 — 4,8+log10(10)=5,8; 720 — 0,27−0,06=0,21 g; 722 — (0,52−0,20)/0,58≈0,55% m/v; 740 — 4/0,80=5 µg; 741 — 3×40=120 µg >100 µg; 751 — 10/10.000=0,1% e 5/1.000=0,5%, taxa cinco vezes maior (não é conclusão de significância estatística).
+
+Alternativas exclusivamente numéricas em ordem crescente; as demais com embaralhamento Fisher–Yates determinístico por ID. Gabaritos A7 B9 C11 D10 E13, sem rodízio de letras. Revisão de extensão das alternativas: nas 45 questões não numéricas, a correta ocupa as posições de tamanho 1 a 5 em 9, 6, 7, 15 e 8 questões, respectivamente; a correta não é sistematicamente a mais longa.
+
+Conferência do banco: 5.250 questões, 1.000 em Farmácia. Comparação integral dos registros com o commit anterior confirmou exatamente 50 alterações planejadas, nenhuma inesperada e nenhuma mudança nos lotes anteriores. Zero enunciados exatos duplicados em Farmácia; 50 registros com cinco alternativas distintas, gabarito válido, explicação, fonte/seção e data. Sintaxe dos módulos, app e service worker e diff verificados; cache atualizado.
+
+Publicação: aguardando push e comparação remota.

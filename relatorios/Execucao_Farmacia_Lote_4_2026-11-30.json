@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "lot": 4,
+  "status": "local_verified_pending_publication",
+  "displayNumbers": [
+    705,
+    754
+  ],
+  "ids": [
+    "farmacia-801",
+    "farmacia-850"
+  ],
+  "questionBankCount": 5250,
+  "pharmacyCount": 1000,
+  "plannedReplacements": 50,
+  "changedCount": 50,
+  "unexpectedChanges": [],
+  "missingChanges": [],
+  "duplicatePharmacyStems": [],
+  "invalidRecords": [],
+  "allDistractorsHaveRationale": true,
+  "topicCounts": {
+    "Solubilidade": 5,
+    "Sistemas tamponados": 5,
+    "Conservantes": 5,
+    "Isotonicidade": 5,
+    "Filtração": 5,
+    "Liofilização": 5,
+    "Blísteres": 5,
+    "Limpeza": 5,
+    "Desvios": 5,
+    "CAPA": 5
+  },
+  "answerDistribution": {
+    "A": 7,
+    "B": 9,
+    "C": 11,
+    "D": 10,
+    "E": 13
+  },
+  "numericOptionsOrdered": true,
+  "calculations": [
+    {
+      "n": 705,
+      "value": 2.2,
+      "expected": 2.2
+    },
+    {
+      "n": 710,
+      "value": 5.8,
+      "expected": 5.8
+    },
+    {
+      "n": 720,
+      "value": 0.21000000000000002,
+      "expected": 0.21
+    },
+    {
+      "n": 722,
+      "value": 0.55,
+      "expected": 0.55
+    },
+    {
+      "n": 740,
+      "value": 5,
+      "expected": 5
+    },
+    {
+      "n": 741,
+      "value": 120,
+      "expected": 120
+    },
+    {
+      "n": 751,
+      "value": 5,
+      "expected": 5
+    }
+  ],
+  "nonNumericAnswerLengthRanks": {
+    "1": 9,
+    "2": 6,
+    "3": 7,
+    "4": 15,
+    "5": 8
+  }
+}

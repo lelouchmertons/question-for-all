@@ -1,0 +1,12 @@
+LOTE 2 — COMPLEMENTO DE CONTROLE ESPECIAL
+Status: validação editorial e normativa concluída; publicação pendente.
+40 questões novas e 10 substituições. Farmácia: 1.080; banco completo: 5.330.
+Novos exercícios: números 225–264, mantendo o lote 1 no intervalo 175–224.
+Temas novos: adendos de A/B/C; AFE e AE; importação, exportação e pesquisa; transporte e uso pessoal; Livros Específicos, BSPO, BMPO, RMV, SNCR/SNGPC, guarda e documentação.
+Dez questões substituídas preservam os IDs originais. Numeração de Farmácia conferida de 1 a 1.080 sem lacunas ou colisões.
+Fontes primárias conferidas: Portaria 344/1998 consolidada; RDC 988/2025; RDC 860/2024; RDC 275/2019; lista vigente de substâncias da Anvisa; orientações da Anvisa sobre lenalidomida, AFE/AE, SNCR e SNGPC.
+Durante a revisão foram corrigidas as referências da ordem cronológica do Livro Específico (art. 65) e da apreensão por falta de documento hábil (art. 33).
+Validação automatizada: 50 registros de autoria completos, cada um com cinco alternativas distintas, gabarito único e quatro razões específicas para os distratores; 40 novos IDs; 10 substituições; nenhuma alteração fora do escopo; nenhum enunciado novo duplicado.
+Distribuição das respostas novas: A=7, B=6, C=10, D=7, E=10. Explicações e referências presentes em todos os itens.
+O conteúdo está pronto para publicação; o status será atualizado depois da confirmação da implantação na Vercel.
+Próximo passo: lote 3, com 20 questões novas, nenhuma substituição e 10 reparos de Farmacotécnica.

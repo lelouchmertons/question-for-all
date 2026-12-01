@@ -360,25 +360,33 @@
       "priority": 1,
       "topic": "Dispensação de antimicrobianos e agonistas GLP-1",
       "finding": "Não identificadas questões dedicadas às regras operacionais das RDCs 471/2021 e 973/2025 em enunciados/explicações; há antimicrobianos clínicos e menção geral a RCE/RET.",
-      "suggestion": "Complemento próprio de legislação de dispensação; não apresentar como parte da Portaria 344."
+      "suggestion": "Complemento próprio de legislação de dispensação; não apresentar como parte da Portaria 344.",
+      "status": "conditional_not_confirmed_against_notice",
+      "requiredForCompletion": false
     },
     {
       "priority": 2,
       "topic": "Farmacologia e cuidado em infectologia, saúde mental e neurologia",
       "finding": "Alguns exemplos isolados, com concentração em diabetes, cardiovascular e segurança; aprofundamento por classe e cenário é possível.",
-      "suggestion": "Definir os subtemas exigidos no edital original antes de fixar quantidade."
+      "suggestion": "Definir os subtemas exigidos no edital original antes de fixar quantidade.",
+      "status": "conditional_not_confirmed_against_notice",
+      "requiredForCompletion": false
     },
     {
       "priority": 2,
       "topic": "Farmácia hospitalar",
       "finding": "Dose unitária aparece em uma questão identificada; nutrição parenteral e terapia antineoplásica não foram identificadas como assuntos dedicados.",
-      "suggestion": "Complementar se previsto no edital ou no objetivo de um banco amplo de Farmácia."
+      "suggestion": "Complementar se previsto no edital ou no objetivo de um banco amplo de Farmácia.",
+      "status": "conditional_not_confirmed_against_notice",
+      "requiredForCompletion": false
     },
     {
       "priority": 2,
       "topic": "Ética, atribuições, resíduos e biossegurança",
       "finding": "Há entradas básicas, mas poucos cenários normativos profissionais e de PGRSS.",
-      "suggestion": "Casos dirigidos com referência vigente e sem generalizar regras profissionais em disputa."
+      "suggestion": "Casos dirigidos com referência vigente e sem generalizar regras profissionais em disputa.",
+      "status": "conditional_not_confirmed_against_notice",
+      "requiredForCompletion": false
     }
   ],
   "deprioritize": [
@@ -649,5 +657,10 @@
     ],
     "formulationQualityAreaCount": 220,
     "dedicatedF1F4": 0
+  },
+  "scopeClarification": {
+    "date": "2026-12-01",
+    "rule": "Novos conteúdos devem corresponder aos editais fornecidos pelo usuário. Sugestões sem correspondência comprovada não são pendências nem lotes autorizados.",
+    "originalPharmacyNoticeAvailable": false
   }
 }

@@ -62,7 +62,7 @@ DEZ REPAROS EDITORIAIS ADICIONAIS EM FARMACOTÉCNICA
 650 (farmacia-746): Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.
 As dez usam o prefixo “Em condições usuais de uso” e têm B como correta no banco atualmente renderizado. A questão 635 não responde à causa solicitada. Preservar os temas, substituir a construção.
 
-OUTRAS PRIORIDADES
+SUGESTÕES CONDICIONAIS — VÍNCULO COM EDITAL NÃO CONFIRMADO
 Dispensação de antimicrobianos e agonistas GLP-1: Não identificadas questões dedicadas às regras operacionais das RDCs 471/2021 e 973/2025 em enunciados/explicações; há antimicrobianos clínicos e menção geral a RCE/RET. Complemento próprio de legislação de dispensação; não apresentar como parte da Portaria 344.
 Farmacologia e cuidado em infectologia, saúde mental e neurologia: Alguns exemplos isolados, com concentração em diabetes, cardiovascular e segurança; aprofundamento por classe e cenário é possível. Definir os subtemas exigidos no edital original antes de fixar quantidade.
 Farmácia hospitalar: Dose unitária aparece em uma questão identificada; nutrição parenteral e terapia antineoplásica não foram identificadas como assuntos dedicados. Complementar se previsto no edital ou no objetivo de um banco amplo de Farmácia.
@@ -125,3 +125,6 @@ LOTE 2 PREPARADO — 01/12/2026
 40 novas e 10 substituições; números novos 225–264. Farmácia: 1.080; banco completo: 5.330.
 Revisão editorial e conferência normativa concluídas; publicado no commit a76e339 e verificado na Vercel (cinco arquivos HTTP 200, conteúdo correspondente após normalização). Ver Execucao_Complemento344_Lote_2_2026-12-01.txt.
 Lote 3 publicado e verificado na Vercel (a65b00a): 20 questões novas (265–284) e 10 reparos de Farmacotécnica, IDs preservados. Farmácia: 1.100; banco total: 5.350. As cinco partes da aplicação responderam HTTP 200 e coincidem com o build local. Ver Execucao_Complemento344_Lote_3_2026-12-01.txt.
+
+ESCOPO CONFIRMADO PELO USUÁRIO — 01/12/2026
+Somente conteúdos dos editais enviados devem orientar novas inclusões. As sugestões condicionais acima não constituem pendências nem lotes autorizados: sua correspondência com o edital de Farmácia não foi comprovada. O documento original integral não está disponível nesta verificação. Os três lotes combinados estão concluídos.

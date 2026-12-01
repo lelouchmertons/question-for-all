@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-01",
+  "lot": 3,
+  "status": "validated_ready_for_deployment",
+  "baselineCommit": "cceff31",
+  "authoredInterventions": 30,
+  "newQuestions": 20,
+  "replacements": 0,
+  "editorialRepairs": 10,
+  "pharmacyCount": 1100,
+  "totalCount": 5350,
+  "displayRange": [
+    265,
+    284
+  ],
+  "addedIds": [
+    "farmacia-1081",
+    "farmacia-1082",
+    "farmacia-1083",
+    "farmacia-1084",
+    "farmacia-1085",
+    "farmacia-1086",
+    "farmacia-1087",
+    "farmacia-1088",
+    "farmacia-1089",
+    "farmacia-1090",
+    "farmacia-1091",
+    "farmacia-1092",
+    "farmacia-1093",
+    "farmacia-1094",
+    "farmacia-1095",
+    "farmacia-1096",
+    "farmacia-1097",
+    "farmacia-1098",
+    "farmacia-1099",
+    "farmacia-1100"
+  ],
+  "repairedIds": [
+    "farmacia-701",
+    "farmacia-706",
+    "farmacia-711",
+    "farmacia-716",
+    "farmacia-721",
+    "farmacia-726",
+    "farmacia-731",
+    "farmacia-736",
+    "farmacia-741",
+    "farmacia-746"
+  ],
+  "answerDistribution": {
+    "C": 4,
+    "A": 4,
+    "D": 4,
+    "B": 5,
+    "E": 3
+  },
+  "topics": [
+    "Devolução de medicamento controlado remanescente",
+    "Segregação de controlado vencido",
+    "AE vinculada a estabelecimento",
+    "Estoque após suspensão de AE",
+    "Medicamento controlado apreendido dentro da validade",
+    "Amostra grátis de controlado — regra e exceção",
+    "Amostra grátis de misoprostol",
+    "Receita magistral e intermediação",
+    "Maleta de emergência em serviço assistencial",
+    "Prescrição por médico-veterinário",
+    "Inspeção e apresentação documental",
+    "Rótulo de preparação magistral controlada",
+    "Fracionamento na drogaria",
+    "Embalagem inviolável de medicamento controlado",
+    "Transferência entre estabelecimentos autorizados",
+    "Relato de perda e conciliação de estoque",
+    "Perda por avaria durante transporte",
+    "Destinação de resíduo de controlado",
+    "Publicidade de medicamento sujeito a controle",
+    "Apreensão de substâncias proscritas da Lista F"
+  ],
+  "validation": {
+    "status": "passed",
+    "newQuestions": 20,
+    "repairs": 10,
+    "authoringRowsWithFiveDistinctOptionsAndFourDistinctDistractorRationales": 30,
+    "uniqueAnswerPerQuestion": true,
+    "optionsShuffled": true,
+    "duplicateNewStems": [],
+    "unplannedContentChanges": [],
+    "pharmacySequence": "1–1100 continuous",
+    "allTenRepairIdsPreserved": true,
+    "runtimeImport": "question bank loads; totals, new question display range, answer mappings and IDs checked",
+    "syntaxChecks": [
+      "dist/assets/app.js",
+      "dist/assets/questions.js",
+      "dist/sw.js",
+      "dist/assets/farmacia-complemento-344-lote3.js"
+    ]
+  },
+  "repairSummary": [
+    {
+      "id": "farmacia-701",
+      "topic": "Comprimidos — desintegração e dissolução",
+      "displayNumber": 705
+    },
+    {
+      "id": "farmacia-706",
+      "topic": "Cápsulas — umidade e integridade",
+      "displayNumber": 710
+    },
+    {
+      "id": "farmacia-711",
+      "topic": "Soluções — precipitação após ajuste de pH",
+      "displayNumber": 715
+    },
+    {
+      "id": "farmacia-716",
+      "topic": "Suspensões — sedimentação e redispersibilidade",
+      "displayNumber": 720
+    },
+    {
+      "id": "farmacia-721",
+      "topic": "Emulsões — cremeamento versus ruptura",
+      "displayNumber": 725
+    },
+    {
+      "id": "farmacia-726",
+      "topic": "Semissólidos — liberação a partir da base",
+      "displayNumber": 730
+    },
+    {
+      "id": "farmacia-731",
+      "topic": "Parenterais — esterilidade e endotoxinas",
+      "displayNumber": 735
+    },
+    {
+      "id": "farmacia-736",
+      "topic": "Estabilidade — extrapolação de prazo",
+      "displayNumber": 740
+    },
+    {
+      "id": "farmacia-741",
+      "topic": "Validação — mudança de escala",
+      "displayNumber": 745
+    },
+    {
+      "id": "farmacia-746",
+      "topic": "Controle de qualidade — amostragem representativa",
+      "displayNumber": 750
+    }
+  ],
+  "sources": [
+    {
+      "title": "Portaria SVS/MS 344/1998, texto consolidado",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00000344&orgao=SVS%2FMS&seqAto=000&tipo=POR&valorAno=1998"
+    },
+    {
+      "title": "Anvisa — lista vigente de substâncias sujeitas a controle especial",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/lista-substancias"
+    },
+    {
+      "title": "Anvisa — devolução e troca de medicamentos controlados",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2018/troca-de-medicamentos-no-balcao-de-farmacias/"
+    },
+    {
+      "title": "RDC 44/2009, consolidada (AnvisaLegis)",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00000044&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2009"
+    },
+    {
+      "title": "RDC 67/2007 — boas práticas de manipulação",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2007/rdc0067_08_10_2007.html"
+    },
+    {
+      "title": "Anvisa — boas práticas farmacêuticas",
+      "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/farmacias-e-drogarias/boas-praticas-farmaceuticas"
+    },
+    {
+      "title": "Anvisa — gerenciamento de resíduos de serviços de saúde",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/gerenciamento-de-residuos"
+    },
+    {
+      "title": "Anvisa — FAQ de fracionamento, atualizado em 2026",
+      "url": "https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/medicamentos/fracionamento/"
+    }
+  ],
+  "limitations": [
+    "A revisão editorial e normativa não equivale à calibração psicométrica da dificuldade.",
+    "Este lote conclui o complemento amplo da Portaria 344 e os dez reparos pontuais de Farmacotécnica previstos no escopo; módulos clínicos, hospitalares, antimicrobianos/GLP-1 e normas profissionais não foram incorporados neste plano."
+  ]
+}

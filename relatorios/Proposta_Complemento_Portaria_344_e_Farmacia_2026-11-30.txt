@@ -124,5 +124,4 @@ Publicação do lote 1 verificada em 01/12/2026: 14 arquivos HTTP 200 correspond
 LOTE 2 PREPARADO — 01/12/2026
 40 novas e 10 substituições; números novos 225–264. Farmácia: 1.080; banco completo: 5.330.
 Revisão editorial e conferência normativa concluídas; publicado no commit a76e339 e verificado na Vercel (cinco arquivos HTTP 200, conteúdo correspondente após normalização). Ver Execucao_Complemento344_Lote_2_2026-12-01.txt.
-Restará o lote 3, com 20 questões novas, nenhuma substituição e 10 reparos de Farmacotécnica; o lote 2 foi publicado e verificado; falta somente o lote 3.
-
+Lote 3 validado: 20 questões novas (265–284) e 10 reparos de Farmacotécnica, IDs preservados. Farmácia: 1.100; banco total: 5.350. Falta apenas publicar e verificar o deploy. Ver Execucao_Complemento344_Lote_3_2026-12-01.txt.

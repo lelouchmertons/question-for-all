@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "status": "execution_in_progress",
+  "status": "all_three_batches_implemented_publication_pending",
   "baselineCommit": "aeb72bd",
   "method": [
     "Leitura dos títulos e comandos das 130 questões 55–184; respostas selecionadas para sobreposição.",
@@ -9,7 +9,7 @@
     "Consulta a fontes oficiais atuais para estruturar as lacunas; ausência de palavra não prova ausência de conceito."
   ],
   "current": {
-    "pharmacyCount": 1040,
+    "pharmacyCount": 1100,
     "regulatoryBlockCount": 170,
     "regulatoryDisplayRange": [
       55,
@@ -429,7 +429,7 @@
   ],
   "planningUpdated": "2026-12-01",
   "executionPlan": {
-    "status": "lot1_published_two_batches_remaining",
+    "status": "three_batches_implemented_publication_pending",
     "totalInterventions": 130,
     "newQuestions": 100,
     "substitutions": 20,
@@ -549,6 +549,55 @@
           "farmacia-736",
           "farmacia-741",
           "farmacia-746"
+        ],
+        "status": "validated_ready_for_deployment",
+        "newIds": [
+          "farmacia-1081",
+          "farmacia-1082",
+          "farmacia-1083",
+          "farmacia-1084",
+          "farmacia-1085",
+          "farmacia-1086",
+          "farmacia-1087",
+          "farmacia-1088",
+          "farmacia-1089",
+          "farmacia-1090",
+          "farmacia-1091",
+          "farmacia-1092",
+          "farmacia-1093",
+          "farmacia-1094",
+          "farmacia-1095",
+          "farmacia-1096",
+          "farmacia-1097",
+          "farmacia-1098",
+          "farmacia-1099",
+          "farmacia-1100"
+        ],
+        "displayRange": [
+          265,
+          284
+        ],
+        "newTopics": [
+          "Devolução de medicamento controlado remanescente",
+          "Segregação de controlado vencido",
+          "AE vinculada a estabelecimento",
+          "Estoque após suspensão de AE",
+          "Medicamento controlado apreendido dentro da validade",
+          "Amostra grátis de controlado — regra e exceção",
+          "Amostra grátis de misoprostol",
+          "Receita magistral e intermediação",
+          "Maleta de emergência em serviço assistencial",
+          "Prescrição por médico-veterinário",
+          "Inspeção e apresentação documental",
+          "Rótulo de preparação magistral controlada",
+          "Fracionamento na drogaria",
+          "Embalagem inviolável de medicamento controlado",
+          "Transferência entre estabelecimentos autorizados",
+          "Relato de perda e conciliação de estoque",
+          "Perda por avaria durante transporte",
+          "Destinação de resíduo de controlado",
+          "Publicidade de medicamento sujeito a controle",
+          "Apreensão de substâncias proscritas da Lista F"
         ]
       }
     ],
@@ -585,7 +634,8 @@
       "newQuestions": 60,
       "substitutions": 10,
       "editorialRepairs": 10
-    }
+    },
+    "contentCommitPending": true
   },
   "baselineSnapshot": {
     "pharmacyCount": 1000,

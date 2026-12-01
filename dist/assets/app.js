@@ -1,4 +1,4 @@
-import { questionBank } from "./questions.js?v=274";
+import { questionBank } from "./questions.js?v=275";
 import { progressKey, progressRecord } from "./progress-identity.js?v=1";
 
 const STORAGE_KEY = "caderno330-progress-v1";
@@ -261,4 +261,3 @@ els["reset-progress"].addEventListener("click", () => els["reset-dialog"].showMo
 
 initFocus(); renderBankCounts(); renderSubjectOptions(); renderProgressSubjectOptions(); renderTopicOptions(); renderProgress(); renderSimulatorSubjects(); renderSimulationHistory();
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");
-

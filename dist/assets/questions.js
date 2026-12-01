@@ -1,5 +1,6 @@
 import {aplicarComplemento344Lote1} from './farmacia-complemento-344-lote1.js?v=1';
 import {aplicarComplemento344Lote2} from './farmacia-complemento-344-lote2.js?v=2';
+import {aplicarComplemento344Lote3} from './farmacia-complemento-344-lote3.js?v=1';
 import {farmaciaReformaLote8} from './farmacia-reforma-lote8.js?v=1';
 import {farmaciaReformaLote7} from './farmacia-reforma-lote7.js?v=1';
 import {farmaciaReformaLote6} from './farmacia-reforma-lote6.js?v=1';
@@ -23850,6 +23851,7 @@ questionBank.questions=questionBank.questions.map(q=>farmaciaReformaLote8PorId.g
 questionBank.review.farmaciaReforma20261130Lote8={date:'2026-11-30',displayNumbers:farmaciaReformaLote8.map(q=>q.number),replacedIds:[...farmaciaReformaLote8PorId.keys()],contentVersion:'farmacia-reforma-20261130-l8',reviewStatus:'32 calculos resolvidos e 7 reparos editoriais, com verificacao independente de resultados e referencias'};
 aplicarComplemento344Lote1(questionBank);
 aplicarComplemento344Lote2(questionBank);
+aplicarComplemento344Lote3(questionBank);
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

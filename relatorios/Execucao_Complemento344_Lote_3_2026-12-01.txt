@@ -1,0 +1,15 @@
+LOTE 3 — COMPLEMENTO DA PORTARIA 344 E REPAROS DE FARMACOTÉCNICA
+Status: conteúdo validado; publicação pendente de conferência na Vercel.
+
+20 questões novas, agrupadas em Farmácia 265–284; IDs farmacia-1081 a farmacia-1100. Dez itens de Farmacotécnica reescritos com IDs preservados: farmacia-701 (705), farmacia-706 (710), farmacia-711 (715), farmacia-716 (720), farmacia-721 (725), farmacia-726 (730), farmacia-731 (735), farmacia-736 (740), farmacia-741 (745), farmacia-746 (750).
+Farmácia passa a 1.100 questões; o banco total passa a 5.350.
+
+Cobertura: devolução e destinação de controlados; segregação de vencidos; AE por estabelecimento e efeitos de suspensão; apreensão policial e Lista F; amostras grátis; intermediação magistral; maleta de emergência; prescrição veterinária; inspeção e documentos; rotulagem magistral; fracionamento; embalagem inviolável; transferências; conciliação de estoque e perdas; resíduos; publicidade técnico-científica.
+
+Os dez reparos substituem definições curtas e distratores desbalanceados por casos aplicados de desintegração/dissolução, cápsulas e umidade, pH e solubilidade, suspensões, emulsões, liberação em semissólidos, esterilidade versus endotoxinas, estabilidade, transferência de escala e amostragem representativa.
+
+Checklist: 30 registros de autoria com cinco alternativas distintas e quatro justificativas específicas de descarte; gabarito mapeado a uma única opção; alternativas embaralhadas; explicações e referências presentes; nenhum enunciado novo duplicado no banco; sequência de Farmácia contínua até 1.100; IDs dos dez reparos preservados. Distribuição do gabarito novo: A=4, B=5, C=4, D=4, E=3.
+
+Fontes oficiais: Portaria 344/1998 consolidada, Anvisa, RDC 44/2009, RDC 67/2007 e referências oficiais de resíduos. Detalhes e links em Execucao_Complemento344_Lote_3_2026-12-01.json.
+
+Limite do escopo: concluído este lote, fica concluído o plano de 130 intervenções do complemento da Portaria 344 e os dez reparos pontuais de Farmacotécnica. Isso não significa que todo o conteúdo de Farmácia esteja exaustivamente coberto: módulos clínicos, hospitalares, antimicrobianos/GLP-1 e normas profissionais ficaram fora do plano e podem ser desenvolvidos depois.

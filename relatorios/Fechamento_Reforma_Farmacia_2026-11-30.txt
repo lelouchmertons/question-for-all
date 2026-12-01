@@ -8,4 +8,5 @@ F1–F4 e exemplos nominais das atualizações de 2026 ainda exigem complemento 
 
 LIMITES DA VERIFICAÇÃO
 A conferência transversal verifica execução, versões e estrutura; não é uma nova resolução clínica integral dos 1.000 registros. As 32 contas do lote 8 foram recalculadas.
-Status: local_verified_pending_publication
+Status: published_and_live_verified
+Publicação: commit eae6148, treze arquivos conferidos na Vercel.

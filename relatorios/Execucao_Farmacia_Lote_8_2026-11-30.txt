@@ -1,7 +1,8 @@
 LOTE 8 — CÁLCULOS E REPAROS PONTUAIS
-Status: local_verified_pending_publication
+Status: published_and_live_verified
 32 substituições de cálculos, 7 reparos pontuais; 39 registros alterados e nenhum fora do escopo.
 32 resultados recalculados independentemente, opções numéricas crescentes e quatro razões de descarte registradas por questão.
 Banco: 5.250; Farmácia: 1.000. IDs, numeração, assunto e área mantidos.
 Referências: PNAF, Decreto 7.508, Lei 8.142, NICE NG5; cálculos autorais com premissas explícitas.
 PENDÊNCIA DISTINTA: complemento F1–F4, não incluído neste lote.
+Publicação: commit eae6148, treze arquivos conferidos na Vercel.

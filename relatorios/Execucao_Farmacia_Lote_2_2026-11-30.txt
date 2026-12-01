@@ -1,0 +1,19 @@
+Farmácia — Lote 2 (questões 135–184)
+
+Status: revisado e integrado localmente.
+
+Escopo: 50 substituições, IDs farmacia-231 a farmacia-280.
+
+Distribuição temática:
+- C4: vigência histórica — 5
+- Cetamina/escetamina: classificação e controles atuais — 10
+- Lista vigente, adendos e atualização documental — 10
+- SNGPC: escopo e responsabilidade — 10
+- Inventário, divergências e documentação — 10
+- SNCR: emissão e transição — 5
+
+Auditoria técnica: 5.250 questões no banco, 1.000 de Farmácia; exatamente 50 mudanças planejadas, nenhuma mudança fora do lote; sem enunciados duplicados em Farmácia; 50 registros com cinco alternativas distintas, gabarito válido, referência primária e data de referência; lote 1 preservado. Distribuição do gabarito: A 11, B 9, C 11, D 7, E 12.
+
+Correção normativa aplicada antes da publicação: C4 foi removida do plano como grupo vigente e passou a ser cobrada apenas como contexto histórico, pois a RDC 103/2016 excluiu a Lista C4 e as disposições específicas de controle de antirretrovirais.
+
+Publicação e verificação conjunta com o lote 1: pendentes neste registro, a atualizar após o push e a consulta ao site ativo.

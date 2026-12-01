@@ -608,27 +608,27 @@
       "title": "Portaria 344: exceções, rastreabilidade e atualização de 2026",
       "blueprint": [
         [
-          "C4 e demais grupos: estrutura, insumos, proibições e escopo",
-          10
-        ],
-        [
-          "Adendos e exceções de controle: casos sustentados na lista vigente",
-          10
-        ],
-        [
-          "Retenção, escrituração, inventário e divergências documentadas",
-          10
-        ],
-        [
-          "SNCR: emissão, consulta, utilização e transição de RCE/RET",
-          10
-        ],
-        [
-          "Texto histórico de 1998 versus regra atual explicitamente datada",
+          "C4: revogação histórica e vigência",
           5
         ],
         [
-          "Integração de lista, documento, prazo e quantidade",
+          "Cetamina/escetamina: classificação e controles atuais",
+          10
+        ],
+        [
+          "Lista vigente, adendos e atualização documental",
+          10
+        ],
+        [
+          "SNGPC: escopo, responsabilidade e escrituração",
+          10
+        ],
+        [
+          "Estoque: inventário, divergências e trilha documental",
+          10
+        ],
+        [
+          "SNCR: emissão, consulta e regras transitórias",
           5
         ]
       ],
@@ -637,404 +637,305 @@
         {
           "id": "farmacia-231",
           "baselineDisplayNumber": 135,
-          "currentTopic": "Rastreabilidade",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-232",
           "baselineDisplayNumber": 136,
-          "currentTopic": "Rastreabilidade",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-233",
           "baselineDisplayNumber": 137,
-          "currentTopic": "Fluxo de dispensação",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-234",
           "baselineDisplayNumber": 138,
-          "currentTopic": "Fluxo de dispensação",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-235",
           "baselineDisplayNumber": 139,
-          "currentTopic": "Campo obrigatório",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-236",
           "baselineDisplayNumber": 140,
-          "currentTopic": "Campo obrigatório",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-237",
           "baselineDisplayNumber": 141,
-          "currentTopic": "Atualizações de 2026",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-238",
           "baselineDisplayNumber": 142,
-          "currentTopic": "Atualizações de 2026",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-239",
           "baselineDisplayNumber": 143,
-          "currentTopic": "Atualizações de 2026",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-240",
           "baselineDisplayNumber": 144,
-          "currentTopic": "Atualizações de 2026",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-241",
           "baselineDisplayNumber": 145,
-          "currentTopic": "Casos práticos",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-242",
           "baselineDisplayNumber": 146,
-          "currentTopic": "Casos práticos",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-243",
           "baselineDisplayNumber": 147,
-          "currentTopic": "Casos práticos",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-244",
           "baselineDisplayNumber": 148,
-          "currentTopic": "Casos práticos",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-245",
           "baselineDisplayNumber": 149,
-          "currentTopic": "Casos práticos",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-246",
           "baselineDisplayNumber": 150,
-          "currentTopic": "Casos práticos",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-247",
           "baselineDisplayNumber": 151,
-          "currentTopic": "Gestão de mudanças",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-248",
           "baselineDisplayNumber": 152,
-          "currentTopic": "Gestão de mudanças",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-249",
           "baselineDisplayNumber": 153,
-          "currentTopic": "Auditoria interna",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-250",
           "baselineDisplayNumber": 154,
-          "currentTopic": "Auditoria interna",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-251",
           "baselineDisplayNumber": 155,
-          "currentTopic": "Fonte normativa",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-252",
           "baselineDisplayNumber": 156,
-          "currentTopic": "Fonte normativa",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-253",
           "baselineDisplayNumber": 157,
-          "currentTopic": "Integração de controles",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-254",
           "baselineDisplayNumber": 158,
-          "currentTopic": "Integração de controles",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-255",
           "baselineDisplayNumber": 159,
-          "currentTopic": "Questão integrada",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-256",
           "baselineDisplayNumber": 160,
-          "currentTopic": "Questão integrada",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-257",
           "baselineDisplayNumber": 161,
-          "currentTopic": "Questão integrada",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-258",
           "baselineDisplayNumber": 162,
-          "currentTopic": "Questão integrada",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-259",
           "baselineDisplayNumber": 163,
-          "currentTopic": "Questão integrada",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-260",
           "baselineDisplayNumber": 164,
-          "currentTopic": "Questão integrada",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-261",
           "baselineDisplayNumber": 165,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-262",
           "baselineDisplayNumber": 166,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-263",
           "baselineDisplayNumber": 167,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-264",
           "baselineDisplayNumber": 168,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-265",
           "baselineDisplayNumber": 169,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-266",
           "baselineDisplayNumber": 170,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-267",
           "baselineDisplayNumber": 171,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-268",
           "baselineDisplayNumber": 172,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-269",
           "baselineDisplayNumber": 173,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-270",
           "baselineDisplayNumber": 174,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-271",
           "baselineDisplayNumber": 175,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-272",
           "baselineDisplayNumber": 176,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-273",
           "baselineDisplayNumber": 177,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-274",
           "baselineDisplayNumber": 178,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-275",
           "baselineDisplayNumber": 179,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-276",
           "baselineDisplayNumber": 180,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-277",
           "baselineDisplayNumber": 181,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-278",
           "baselineDisplayNumber": 182,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-279",
           "baselineDisplayNumber": 183,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         },
         {
           "id": "farmacia-280",
           "baselineDisplayNumber": 184,
-          "currentTopic": "Portaria 344: encerramento",
-          "area": "Portaria SVS/MS nº 344/1998 e atualizações 2026",
-          "action": "replace_entire_exercise",
-          "reason": "Retirar sínteses genéricas repetidas, corrigir os comandos de 163/168 e cobrar exceções e decisões operacionais específicas."
+          "currentTopic": "Revisão normativa e operacional: listas, SNGPC e SNCR",
+          "area": "Portaria SVS/MS nº 344/1998 e atos sanitários vigentes em 30/11/2026"
         }
-      ]
+      ],
+      "note": "A alocação inicialmente prevista para C4 como lista vigente foi corrigida antes da publicação: a RDC 103/2016 excluiu a lista e as disposições específicas de controle dos antirretrovirais. O bloco cobra apenas a vigência histórica e concentra as demais questões em regras atuais."
     },
     {
       "lot": 3,
@@ -8363,6 +8264,87 @@
       },
       "publication": "GitHub push succeeded; Vercel verification unavailable (DNS ENOTFOUND)",
       "commit": "78fdba5"
+    },
+    {
+      "lot": 2,
+      "date": "2026-11-30",
+      "status": "local_verified_pending_publication",
+      "displayNumbers": [
+        135,
+        184
+      ],
+      "ids": [
+        "farmacia-231",
+        "farmacia-232",
+        "farmacia-233",
+        "farmacia-234",
+        "farmacia-235",
+        "farmacia-236",
+        "farmacia-237",
+        "farmacia-238",
+        "farmacia-239",
+        "farmacia-240",
+        "farmacia-241",
+        "farmacia-242",
+        "farmacia-243",
+        "farmacia-244",
+        "farmacia-245",
+        "farmacia-246",
+        "farmacia-247",
+        "farmacia-248",
+        "farmacia-249",
+        "farmacia-250",
+        "farmacia-251",
+        "farmacia-252",
+        "farmacia-253",
+        "farmacia-254",
+        "farmacia-255",
+        "farmacia-256",
+        "farmacia-257",
+        "farmacia-258",
+        "farmacia-259",
+        "farmacia-260",
+        "farmacia-261",
+        "farmacia-262",
+        "farmacia-263",
+        "farmacia-264",
+        "farmacia-265",
+        "farmacia-266",
+        "farmacia-267",
+        "farmacia-268",
+        "farmacia-269",
+        "farmacia-270",
+        "farmacia-271",
+        "farmacia-272",
+        "farmacia-273",
+        "farmacia-274",
+        "farmacia-275",
+        "farmacia-276",
+        "farmacia-277",
+        "farmacia-278",
+        "farmacia-279",
+        "farmacia-280"
+      ],
+      "checks": {
+        "runtimeImport": true,
+        "questionBank": 5250,
+        "pharmacy": 1000,
+        "actualTargetChanges": 50,
+        "unintendedChanges": 0,
+        "missingPlannedChanges": 0,
+        "pharmacyDuplicateStems": 0,
+        "allItemsHaveFiveDistinctOptionsAndAnswer": true,
+        "allItemsHavePrimaryReferenceAndDate": true,
+        "lot1StillIntegrated": true,
+        "answerDistribution": {
+          "A": 11,
+          "B": 9,
+          "C": 11,
+          "D": 7,
+          "E": 12
+        }
+      },
+      "publication": "Aguardando push e verificação de disponibilidade simultânea dos lotes 1 e 2"
     }
   ]
 }

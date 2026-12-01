@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-30",
+  "subject": "Farmácia",
+  "lot": 2,
+  "displayNumbers": [
+    135,
+    184
+  ],
+  "ids": {
+    "first": "farmacia-231",
+    "last": "farmacia-280",
+    "count": 50
+  },
+  "status": "revisado e integrado localmente",
+  "blueprint": [
+    [
+      "C4: vigência histórica",
+      5
+    ],
+    [
+      "Cetamina e escetamina: classificação/controles atuais",
+      10
+    ],
+    [
+      "Lista vigente, adendos e atualização documental",
+      10
+    ],
+    [
+      "SNGPC: escopo e responsabilidade",
+      10
+    ],
+    [
+      "Inventário, divergências e documentação",
+      10
+    ],
+    [
+      "SNCR: emissão e transição",
+      5
+    ]
+  ],
+  "validation": {
+    "bankQuestions": 5250,
+    "pharmacyQuestions": 1000,
+    "changedTargetRecords": 50,
+    "unplannedChanges": 0,
+    "duplicatePharmacyStems": 0,
+    "validFiveOptionRecords": 50,
+    "primaryReferencesAndDate": 50,
+    "lot1Retained": true,
+    "answers": {
+      "A": 11,
+      "B": 9,
+      "C": 11,
+      "D": 7,
+      "E": 12
+    }
+  },
+  "normativeCorrection": "O plano inicial tratava C4 como grupo vigente. Antes da integração, esse bloco foi corrigido para cobrar a vigência histórica: a RDC 103/2016 excluiu a Lista C4 e as disposições específicas de controle de antirretrovirais. As questões atuais do bloco cobram a classificação e as regras operacionais vigentes.",
+  "publication": "Push e verificação simultânea do lote 1 e 2 pendentes."
+}

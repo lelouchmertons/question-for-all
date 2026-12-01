@@ -1,0 +1,15 @@
+FARMÁCIA — LOTE 5 — 30/11/2026
+
+Escopo: 50 substituições, exibição 755–804, IDs farmacia-851 a farmacia-900. Cinco questões por tópico, conforme planejamento: desintegração; dissolução/perfis; uniformidade de doses; identificação/seletividade; amostragem; metrologia/calibração; reclamações; recolhimento; gerenciamento de risco; garantia da qualidade/auditoria. Proximidade numérica e IDs preservados.
+
+Revisão editorial e técnica antes da integração: comando, correta, quatro distratores e explicação examinados em conjunto; razões de descarte registradas por questão na autoria. Casos independentes com dados, modelos e critérios explícitos. Predominam análise de resultados e decisão técnica, com fundamentos pontuais. A revisão não representa calibração psicométrica de dificuldade nem garantia absoluta de ausência de erro.
+
+Fontes: ICH Q6A para distinção de controles e justificativa de especificações; ICH Q2(R2), versão final FDA 2024, para seletividade, exatidão e finalidade analítica; WHO TRS929 Annex4 para amostragem; JCGM VIM e NIST para calibração, rastreabilidade e adequação ao uso; ICH Q9(R1), final2023, para risco e subjetividade; ICH Q10 para reclamações, terceirização e auditoria; FDA Data Integrity Q&A para dados eletrônicos; RDC625/2022, arts.8 e16, para os casos normativos específicos de alerta e inutilização. As diretrizes internacionais são referências técnicas, não apresentadas como legislação brasileira. Fórmulas e limiares hipotéticos nos enunciados não foram atribuídos a exigência compendial real.
+
+Cálculos conferidos: 761 f2=75, com condições de uso admitidas no comando; 763 capacidade/dose=4,5; 765 AV=12,0; 767 maior fragmento=8mg; 782 intervalo99,5–101,5%, sem demonstração de conformidade sob a regra expressa; 783 volume=10,00mL; 791 saldo não conciliado=500 unidades, distinguindo consumo comprovado e devolução física.
+
+Alternativas numéricas em ordem crescente, com tratamento correto de milhares e decimais. Demais alternativas embaralhadas por Fisher–Yates determinístico por ID, sem rodízio fixo. Gabaritos A9 B8 C10 D12 E11. Nas 44 questões não numéricas, posições de tamanho da correta 1 a5: 9,11,9,9,6; não há predominância de correta mais longa. Distratores excessivamente artificiais foram substituídos por erros técnicos ou de inferência específicos.
+
+Conferência estrutural: 5.250 questões no banco, 1.000 de Farmácia; exatamente 50 registros alterados frente ao commit anterior; zero mudanças inesperadas; zero enunciados exatos duplicados em Farmácia; 50 itens com cinco alternativas distintas, gabarito, explicação, referência/seção e data. Sintaxe de módulos/app/service worker e diff conferidos. Cache atualizado.
+
+Publicação: aguardando push e comparação remota.

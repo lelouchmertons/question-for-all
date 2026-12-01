@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-30",
+  "lot": 5,
+  "status": "local_verified_pending_publication",
+  "displayNumbers": [
+    755,
+    804
+  ],
+  "ids": [
+    "farmacia-851",
+    "farmacia-900"
+  ],
+  "questionBankCount": 5250,
+  "pharmacyCount": 1000,
+  "plannedReplacements": 50,
+  "changedCount": 50,
+  "unexpectedChanges": [],
+  "missingChanges": [],
+  "duplicatePharmacyStems": [],
+  "invalidRecords": [],
+  "allDistractorsHaveRationale": true,
+  "topicCounts": {
+    "Desintegração": 5,
+    "Dissolução": 5,
+    "Uniformidade de doses": 5,
+    "Ensaios de identificação": 5,
+    "Amostragem": 5,
+    "Calibração": 5,
+    "Reclamações": 5,
+    "Recolhimento": 5,
+    "Gerenciamento de risco": 5,
+    "Auditorias": 5
+  },
+  "answerDistribution": {
+    "A": 9,
+    "B": 8,
+    "C": 10,
+    "D": 12,
+    "E": 11
+  },
+  "numericOptionsOrdered": true,
+  "numericQuestionNumbers": [
+    761,
+    763,
+    765,
+    767,
+    783,
+    791
+  ],
+  "calculations": [
+    {
+      "n": 761,
+      "result": 75,
+      "expected": 75
+    },
+    {
+      "n": 763,
+      "result": 4.5,
+      "expected": 4.5
+    },
+    {
+      "n": 765,
+      "result": 12,
+      "expected": 12
+    },
+    {
+      "n": 767,
+      "result": 8,
+      "expected": 8
+    },
+    {
+      "n": 782,
+      "interval": [
+        99.5,
+        101.5
+      ],
+      "expected": [
+        99.5,
+        101.5
+      ],
+      "decision": "not fully inside [99,101] under stated rule"
+    },
+    {
+      "n": 783,
+      "result": 10,
+      "expected": 10
+    },
+    {
+      "n": 791,
+      "result": 500,
+      "expected": 500
+    }
+  ],
+  "nonNumericAnswerLengthRanks": {
+    "1": 9,
+    "2": 11,
+    "3": 9,
+    "4": 9,
+    "5": 6
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "date": "2026-11-30",
+  "status": "execution_in_progress",
+  "baselineCommit": "aeb72bd",
+  "method": [
+    "Leitura dos títulos e comandos das 130 questões 55–184; respostas selecionadas para sobreposição.",
+    "Mapa das áreas e assuntos dos 1.000 registros e buscas direcionadas em enunciados e explicações.",
+    "Leitura dirigida de exemplos fora do bloco regulatório, sem nova revisão integral das 1.000 respostas.",
+    "Consulta a fontes oficiais atuais para estruturar as lacunas; ausência de palavra não prova ausência de conceito."
+  ],
+  "current": {
+    "pharmacyCount": 1000,
+    "regulatoryBlockCount": 130,
+    "regulatoryDisplayRange": [
+      55,
+      184
+    ],
+    "formulationQualityAreaCount": 220,
+    "dedicatedF1F4": 0
+  },
+  "recommendation": {
+    "interventions": 120,
+    "newQuestions": 100,
+    "substitutions": 20,
+    "resultingPharmacyCount": 1100,
+    "resultingRegulatoryCount": 230,
+    "batches": [
+      50,
+      50,
+      30
+    ],
+    "estimateNotMathematicalMinimum": true,
+    "scope": "Cobertura ampla de decisões, capítulos e exceções relevantes à preparação; não um item para cada substância nem certificação de literalidade total.",
+    "numbering": "Preservar IDs existentes e agrupar novas questões com os assuntos regulatórios; planejamento da numeração deve manter o histórico local associado aos IDs.",
+    "batchCountsIncludeAdditionalEditorialRepairs": true
+  },
+  "coverageMatrix": [
+    {
+      "subject": "F1–F4: distinções, adendos e exemplos relevantes de 2026",
+      "slots": 16,
+      "priority": 1,
+      "coverage": "Sem questão dedicada identificada; apenas distinção geral E/F na 73.",
+      "scope": [
+        "F1: quatro casos",
+        "F2: quatro casos",
+        "F3: três casos",
+        "F4: cinco casos",
+        "Atualizações de 2026 integradas a esses casos, sem contabilização adicional"
+      ]
+    },
+    {
+      "subject": "D1 e D2: precursores, insumos e regimes aplicáveis",
+      "slots": 8,
+      "priority": 2,
+      "coverage": "Uma distinção genérica na 72; sem aprofundamento dedicado identificado."
+    },
+    {
+      "subject": "Lista E, Cannabis e interfaces de pesquisa e uso autorizado",
+      "slots": 12,
+      "priority": 2,
+      "coverage": "E/F genérica na 73; sem caso nominal Cannabis no texto das questões.",
+      "scope": [
+        "Separar planta, substância, insumo, produto e finalidade",
+        "Aplicar adendos vigentes e normas específicas; não tratar todos os produtos como um mesmo regime"
+      ]
+    },
+    {
+      "subject": "Adendos de A, B e C: preparações, concentração, associações, sais e exceções",
+      "slots": 22,
+      "priority": 1,
+      "coverage": "Há método genérico de leitura de adendos, mas poucos casos com substâncias e critérios concretos.",
+      "scope": [
+        "Priorizar preparações de uso prático e condições cumulativas",
+        "Não confundir exceção de documento com liberação de todo controle"
+      ]
+    },
+    {
+      "subject": "AFE, AE, licença, atividades e responsabilidades",
+      "slots": 10,
+      "priority": 1,
+      "coverage": "Não localizada questão dedicada por leitura de títulos e busca no enunciado/explicação.",
+      "scope": [
+        "Distinguir drogaria e manipulação",
+        "Distinguir autorização de empresa, licença local e responsabilidade profissional",
+        "Conferir normas posteriores ao texto de 1998"
+      ]
+    },
+    {
+      "subject": "Importação, exportação, transporte e uso pessoal em viagem",
+      "slots": 12,
+      "priority": 2,
+      "coverage": "Não localizados casos dedicados de importação/exportação; logística geral não equivale a controle de substâncias.",
+      "scope": [
+        "Interfaces de documentos, atores e finalidade",
+        "Regras aplicáveis à operação, não generalização de autorização de dispensação"
+      ]
+    },
+    {
+      "subject": "Livros, BSPO, BMPO, relações e arquivo: fora e dentro do escopo do SNGPC",
+      "slots": 18,
+      "priority": 1,
+      "coverage": "SNGPC tem vinte questões nos números 160–179; balanços específicos ficam praticamente na questão 63.",
+      "scope": [
+        "Separar substâncias de medicamentos e estabelecimento dispensador de fabricante/distribuidor",
+        "Conferir alterações e dispensas antes de cobrar prazo histórico",
+        "Incluir situações institucionais sem generalizar o SNGPC privado"
+      ]
+    },
+    {
+      "subject": "Guarda, embalagem, fracionamento, perdas, destinação e fiscalização",
+      "slots": 14,
+      "priority": 1,
+      "coverage": "Guarda na 61; perdas eletrônicas na 164; faltam casos dirigidos ao regime sanitário de destinação e embalagem.",
+      "scope": [
+        "Rótulos e revogações posteriores",
+        "Segregação versus baixa escritural versus destinação",
+        "Furto/extravio e evidências, conforme norma vigente",
+        "Não confundir recolhimento de lote com destinação de controlado vencido"
+      ]
+    },
+    {
+      "subject": "Prescrição/manipulação e integração de lacunas específicas",
+      "slots": 8,
+      "priority": 2,
+      "coverage": "Receituário ordinário, B2, C2/C3 e transição SNCR já têm boa presença; não ampliar apenas por volume.",
+      "scope": [
+        "Restrições de manipulação e apresentações",
+        "Casos finais devem introduzir decisão nova, sem repetir cor, formulário ou consulta de lista",
+        "Conteúdo histórico apenas quando o comando fixa a data"
+      ]
+    }
+  ],
+  "substitutionCandidates": [
+    {
+      "id": "farmacia-162",
+      "number": 66,
+      "topic": "Listas A",
+      "reason": "Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-171",
+      "number": 75,
+      "topic": "Notificação de Receita A",
+      "reason": "Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-172",
+      "number": 76,
+      "topic": "Notificação de Receita B",
+      "reason": "Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-173",
+      "number": 77,
+      "topic": "Receita de Controle Especial",
+      "reason": "Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-175",
+      "number": 79,
+      "topic": "Análise de prescrição",
+      "reason": "Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-177",
+      "number": 81,
+      "topic": "Modelos de receituário em 2026",
+      "reason": "Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-180",
+      "number": 84,
+      "topic": "SNCR e atualização de 2026",
+      "reason": "Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-232",
+      "number": 136,
+      "topic": "C4: limite histórico por receita",
+      "reason": "Excesso de variações da exclusão histórica da C4.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-233",
+      "number": 137,
+      "topic": "C4: protocolo de serviço público",
+      "reason": "Excesso de variações da exclusão histórica da C4.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-234",
+      "number": 138,
+      "topic": "C4: leitura temporal de texto consolidado",
+      "reason": "Excesso de variações da exclusão histórica da C4.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-241",
+      "number": 145,
+      "topic": "Cetamina: atualização da matriz documental",
+      "reason": "Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-242",
+      "number": 146,
+      "topic": "Escetamina: cadastro legado incompatível",
+      "reason": "Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-244",
+      "number": 148,
+      "topic": "Cetamina: prescrição não substitui condição de uso",
+      "reason": "Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-245",
+      "number": 149,
+      "topic": "RDC 607: classificação e bula",
+      "reason": "Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-246",
+      "number": 150,
+      "topic": "Anexo I: versão vigente",
+      "reason": "Repetição do princípio de consultar e aplicar a lista vigente.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-248",
+      "number": 152,
+      "topic": "Transferência de lista e procedimento",
+      "reason": "Repetição do princípio de consultar e aplicar a lista vigente.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-249",
+      "number": 153,
+      "topic": "C1/B1: forma farmacêutica não define lista",
+      "reason": "Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-250",
+      "number": 154,
+      "topic": "B1: restrição de estabelecimento",
+      "reason": "Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-253",
+      "number": 157,
+      "topic": "Integridade da receita após mudança de lista",
+      "reason": "Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.",
+      "action": "candidate_for_substitution_not_deleted"
+    },
+    {
+      "id": "farmacia-255",
+      "number": 159,
+      "topic": "Ato atualizador e data de corte",
+      "reason": "Repetição do princípio de consultar e aplicar a lista vigente.",
+      "action": "candidate_for_substitution_not_deleted"
+    }
+  ],
+  "additionalConcreteEditorialRepairs": [
+    {
+      "id": "farmacia-701",
+      "number": 605,
+      "topic": "Comprimidos",
+      "answer": "B",
+      "issue": "Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.",
+      "action": "rewrite_or_replace_preserving_topic_value"
+    },
+    {
+      "id": "farmacia-706",
+      "number": 610,
+      "topic": "Cápsulas",
+      "answer": "B",
+      "issue": "Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.",
+      "action": "rewrite_or_replace_preserving_topic_value"
+    },
+    {
+      "id": "farmacia-711",
+      "number": 615,
+      "topic": "Soluções",
+      "answer": "B",
+      "issue": "Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.",
+      "action": "rewrite_or_replace_preserving_topic_value"
+    },
+    {
+      "id": "farmacia-716",
+      "number": 620,
+      "topic": "Suspensões",
+      "answer": "B",
+      "issue": "Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.",
+      "action": "rewrite_or_replace_preserving_topic_value"
+    },
+    {
+      "id": "farmacia-721",
+      "number": 625,
+      "topic": "Emulsões",
+      "answer": "B",
+      "issue": "Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.",
+      "action": "rewrite_or_replace_preserving_topic_value"
+    },
+    {
+      "id": "farmacia-726",
+      "number": 630,
+      "topic": "Semissólidos",
+      "answer": "B",
+      "issue": "Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.",
+      "action": "rewrite_or_replace_preserving_topic_value"
+    },
+    {
+      "id": "farmacia-731",
+      "number": 635,
+      "topic": "Esterilidade",
+      "answer": "B",
+      "issue": "Comando causal, mas correta repete a exigência do enunciado.",
+      "action": "rewrite_or_replace_preserving_topic_value"
+    },
+    {
+      "id": "farmacia-736",
+      "number": 640,
+      "topic": "Estabilidade",
+      "answer": "B",
+      "issue": "Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.",
+      "action": "rewrite_or_replace_preserving_topic_value"
+    },
+    {
+      "id": "farmacia-741",
+      "number": 645,
+      "topic": "Boas práticas",
+      "answer": "B",
+      "issue": "Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.",
+      "action": "rewrite_or_replace_preserving_topic_value"
+    },
+    {
+      "id": "farmacia-746",
+      "number": 650,
+      "topic": "Controle de qualidade",
+      "answer": "B",
+      "issue": "Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.",
+      "action": "rewrite_or_replace_preserving_topic_value"
+    }
+  ],
+  "otherGaps": [
+    {
+      "priority": 1,
+      "topic": "Dispensação de antimicrobianos e agonistas GLP-1",
+      "finding": "Não identificadas questões dedicadas às regras operacionais das RDCs 471/2021 e 973/2025 em enunciados/explicações; há antimicrobianos clínicos e menção geral a RCE/RET.",
+      "suggestion": "Complemento próprio de legislação de dispensação; não apresentar como parte da Portaria 344."
+    },
+    {
+      "priority": 2,
+      "topic": "Farmacologia e cuidado em infectologia, saúde mental e neurologia",
+      "finding": "Alguns exemplos isolados, com concentração em diabetes, cardiovascular e segurança; aprofundamento por classe e cenário é possível.",
+      "suggestion": "Definir os subtemas exigidos no edital original antes de fixar quantidade."
+    },
+    {
+      "priority": 2,
+      "topic": "Farmácia hospitalar",
+      "finding": "Dose unitária aparece em uma questão identificada; nutrição parenteral e terapia antineoplásica não foram identificadas como assuntos dedicados.",
+      "suggestion": "Complementar se previsto no edital ou no objetivo de um banco amplo de Farmácia."
+    },
+    {
+      "priority": 2,
+      "topic": "Ética, atribuições, resíduos e biossegurança",
+      "finding": "Há entradas básicas, mas poucos cenários normativos profissionais e de PGRSS.",
+      "suggestion": "Casos dirigidos com referência vigente e sem generalizar regras profissionais em disputa."
+    }
+  ],
+  "deprioritize": [
+    "Decorar a data de publicação de um modelo sem aplicar a regra de transição.",
+    "Novas variações da mesma mudança de lista ou da mesma cor de notificação.",
+    "Repetir definições de solução, suspensão, emulsão, estabilidade ou validação quando já cobertas.",
+    "Expandir detalhe de embalagem industrial e gestão genérica antes das lacunas regulatórias e clínicas."
+  ],
+  "preserve": [
+    "Fundamentos distintos; questão fácil não é automaticamente inútil.",
+    "Cálculos, logística, SUS, farmacotécnica e segurança: não remover capítulos inteiros.",
+    "História de 1998 versus regime vigente com datas e finalidades explícitas, em quantidade proporcional."
+  ],
+  "limits": [
+    "O edital de farmacêutico original não foi localizado nos arquivos desta verificação; não declarar descumprimento literal de todos os seus itens.",
+    "Não há medição estatística de incidência por banca; prioridade é julgamento editorial justificado.",
+    "Normas complementares devem ser revisadas na data de produção das questões, especialmente autorizações, Cannabis e controles eletrônicos.",
+    "Os dez reparos editoriais de Farmacotécnica são adicionais à estimativa de 120 intervenções regulatórias e não aumentam a quantidade de questões."
+  ],
+  "sources": [
+    {
+      "title": "Listas vigentes e histórico oficial",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/lista-substancias"
+    },
+    {
+      "title": "Portaria 344 no AnvisaLegis, com alterações e redações históricas",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00000344&orgao=SVS%2FMS&seqAto=000&tipo=POR&valorAno=1998"
+    },
+    {
+      "title": "RDC 1.036/2026, Anexo I",
+      "url": "https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&cod_menu=1696&cod_modulo=134&num_ato=00001036&seq_ato=000&sgl_orgao=RDC%2FDC%2FANVISA%2FMS&sgl_tipo=RDC&vlr_ano=2026"
+    },
+    {
+      "title": "AE de farmácias e drogarias, Anvisa, atualização de setembro de 2026",
+      "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/farmacias-e-drogarias/autorizacao-de-funcionamento-afe-ou-autorizacao-especial-ae/perguntas-frequentes/informacoes-gerais-sobre-autorizacao-especial-de-farmacias-e-drogarias-ae/"
+    },
+    {
+      "title": "Modelos de receituários físicos",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/sncr/modelos-de-receituarios"
+    },
+    {
+      "title": "GLP-1: perguntas e respostas oficiais",
+      "url": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/controlados/perguntas_respostas_glp1_2025_06_v1_final.pdf"
+    },
+    {
+      "title": "Resíduos de serviços de saúde",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/gerenciamento-de-residuos"
+    }
+  ],
+  "planningUpdated": "2026-12-01",
+  "executionPlan": {
+    "status": "lot1_local_verified_pending_publication",
+    "totalInterventions": 130,
+    "newQuestions": 100,
+    "substitutions": 20,
+    "editorialRepairs": 10,
+    "finalPharmacyCount": 1100,
+    "batches": [
+      {
+        "lot": 1,
+        "title": "Listas e adendos",
+        "count": 50,
+        "newQuestions": 40,
+        "substitutions": 10,
+        "editorialRepairs": 0,
+        "topics": [
+          [
+            "F1–F4 e exemplos de 2026",
+            16
+          ],
+          [
+            "D1/D2",
+            8
+          ],
+          [
+            "Lista E e interfaces de Cannabis",
+            12
+          ],
+          [
+            "Adendos de A, B e C — primeira parte",
+            14
+          ]
+        ],
+        "replacementIds": [
+          "farmacia-162",
+          "farmacia-171",
+          "farmacia-172",
+          "farmacia-173",
+          "farmacia-175",
+          "farmacia-177",
+          "farmacia-180",
+          "farmacia-232",
+          "farmacia-233",
+          "farmacia-234"
+        ]
+      },
+      {
+        "lot": 2,
+        "title": "Operações e controles documentais",
+        "count": 50,
+        "newQuestions": 40,
+        "substitutions": 10,
+        "editorialRepairs": 0,
+        "topics": [
+          [
+            "Adendos de A, B e C — segunda parte",
+            8
+          ],
+          [
+            "AFE, AE, atividades e responsabilidades",
+            10
+          ],
+          [
+            "Importação, exportação e transporte",
+            12
+          ],
+          [
+            "Livros, balanços, relações e arquivo",
+            18
+          ],
+          [
+            "Guarda e rastreabilidade — primeira parte",
+            2
+          ]
+        ],
+        "replacementIds": [
+          "farmacia-241",
+          "farmacia-242",
+          "farmacia-244",
+          "farmacia-245",
+          "farmacia-246",
+          "farmacia-248",
+          "farmacia-249",
+          "farmacia-250",
+          "farmacia-253",
+          "farmacia-255"
+        ]
+      },
+      {
+        "lot": 3,
+        "title": "Destinação, integração e reparos editoriais",
+        "count": 30,
+        "newQuestions": 20,
+        "substitutions": 0,
+        "editorialRepairs": 10,
+        "topics": [
+          [
+            "Guarda, embalagem, perdas, destinação e fiscalização — restante",
+            12
+          ],
+          [
+            "Prescrição, manipulação e casos integrados",
+            8
+          ],
+          [
+            "Reparos de Farmacotécnica identificados",
+            10
+          ]
+        ],
+        "repairIds": [
+          "farmacia-701",
+          "farmacia-706",
+          "farmacia-711",
+          "farmacia-716",
+          "farmacia-721",
+          "farmacia-726",
+          "farmacia-731",
+          "farmacia-736",
+          "farmacia-741",
+          "farmacia-746"
+        ]
+      }
+    ],
+    "executionRule": "Um lote por comando, completo e revisado antes de integrar; manter IDs antigos e agrupar novos itens por assunto.",
+    "acceptance": [
+      "Fonte normativa vigente, data de corte e condições de cada exceção verificadas antes de redigir.",
+      "Questões independentes e compatíveis com concurso de nível superior.",
+      "Cinco alternativas plausíveis, resposta única, sem padrão fixo de letras ou pista pelo tamanho.",
+      "Enunciado e resposta alinhados, explicação útil e sem repetição tautológica.",
+      "Checar duplicidade conceitual e cálculos quando aplicáveis.",
+      "Conferir contagens, IDs, ordenação por assunto, publicação e cache."
+    ],
+    "scopeNote": "Estes três lotes cobrem as 120 intervenções regulatórias dimensionadas e os dez reparos editoriais confirmados. Os outros complementos sugeridos no relatório (antimicrobianos/GLP-1, clínica, hospitalar e normas profissionais) não foram quantificados neste escopo e não são declarados concluídos por ele.",
+    "execution": [
+      {
+        "lot": 1,
+        "date": "2026-12-01",
+        "status": "local_verified_pending_publication",
+        "report": "Execucao_Complemento344_Lote_1_2026-12-01.json",
+        "newQuestions": 40,
+        "substitutions": 10,
+        "pharmacyCount": 1040,
+        "displayRange": [
+          175,
+          224
+        ]
+      }
+    ],
+    "remaining": {
+      "batches": 2,
+      "interventions": 80,
+      "newQuestions": 60,
+      "substitutions": 10,
+      "editorialRepairs": 10
+    }
+  }
+}

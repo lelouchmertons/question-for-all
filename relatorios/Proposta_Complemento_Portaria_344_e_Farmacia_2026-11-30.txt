@@ -1,0 +1,122 @@
+PROPOSTA — PORTARIA 344 E PRIORIDADES DE FARMÁCIA
+Data: 30/11/2026. Apenas análise; nenhuma questão ou arquivo do site foi alterado.
+
+DIMENSIONAMENTO
+Há 130 questões no bloco regulatório 55–184, incluindo normas correlatas. A lacuna não se restringe a F1–F4.
+Proposta editorial: 120 intervenções = 100 novas + 20 substituições. Farmácia passaria de 1.000 para 1.100 questões; bloco regulatório, de 130 para 230.
+Distribuição atualizada em 01/12/2026: três lotes de 50, 50 e 30, incluindo os dez reparos editoriais adicionais. As 20 substituições não são 20 exclusões definitivas nesta análise.
+Os números são uma distribuição proposta, não um mínimo comprovado nem garantia de cobertura de cada substância.
+
+MATRIZ DE CONTEÚDO
+16 — F1–F4: distinções, adendos e exemplos relevantes de 2026
+Cobertura identificada: Sem questão dedicada identificada; apenas distinção geral E/F na 73.
+8 — D1 e D2: precursores, insumos e regimes aplicáveis
+Cobertura identificada: Uma distinção genérica na 72; sem aprofundamento dedicado identificado.
+12 — Lista E, Cannabis e interfaces de pesquisa e uso autorizado
+Cobertura identificada: E/F genérica na 73; sem caso nominal Cannabis no texto das questões.
+22 — Adendos de A, B e C: preparações, concentração, associações, sais e exceções
+Cobertura identificada: Há método genérico de leitura de adendos, mas poucos casos com substâncias e critérios concretos.
+10 — AFE, AE, licença, atividades e responsabilidades
+Cobertura identificada: Não localizada questão dedicada por leitura de títulos e busca no enunciado/explicação.
+12 — Importação, exportação, transporte e uso pessoal em viagem
+Cobertura identificada: Não localizados casos dedicados de importação/exportação; logística geral não equivale a controle de substâncias.
+18 — Livros, BSPO, BMPO, relações e arquivo: fora e dentro do escopo do SNGPC
+Cobertura identificada: SNGPC tem vinte questões nos números 160–179; balanços específicos ficam praticamente na questão 63.
+14 — Guarda, embalagem, fracionamento, perdas, destinação e fiscalização
+Cobertura identificada: Guarda na 61; perdas eletrônicas na 164; faltam casos dirigidos ao regime sanitário de destinação e embalagem.
+8 — Prescrição/manipulação e integração de lacunas específicas
+Cobertura identificada: Receituário ordinário, B2, C2/C3 e transição SNCR já têm boa presença; não ampliar apenas por volume.
+
+VINTE CANDIDATAS À SUBSTITUIÇÃO
+66 (farmacia-162): Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.
+75 (farmacia-171): Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.
+76 (farmacia-172): Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.
+77 (farmacia-173): Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.
+79 (farmacia-175): Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.
+81 (farmacia-177): Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.
+84 (farmacia-180): Repetição de núcleo já coberto ou memorização de data com baixo ganho incremental.
+136 (farmacia-232): Excesso de variações da exclusão histórica da C4.
+137 (farmacia-233): Excesso de variações da exclusão histórica da C4.
+138 (farmacia-234): Excesso de variações da exclusão histórica da C4.
+145 (farmacia-241): Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.
+146 (farmacia-242): Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.
+148 (farmacia-244): Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.
+149 (farmacia-245): Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.
+150 (farmacia-246): Repetição do princípio de consultar e aplicar a lista vigente.
+152 (farmacia-248): Repetição do princípio de consultar e aplicar a lista vigente.
+153 (farmacia-249): Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.
+154 (farmacia-250): Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.
+157 (farmacia-253): Sobreposição de casos da mesma mudança de classificação/restrição de cetamina e escetamina.
+159 (farmacia-255): Repetição do princípio de consultar e aplicar a lista vigente.
+
+DEZ REPAROS EDITORIAIS ADICIONAIS EM FARMACOTÉCNICA
+605 (farmacia-701): Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.
+610 (farmacia-706): Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.
+615 (farmacia-711): Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.
+620 (farmacia-716): Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.
+625 (farmacia-721): Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.
+630 (farmacia-726): Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.
+635 (farmacia-731): Comando causal, mas correta repete a exigência do enunciado.
+640 (farmacia-736): Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.
+645 (farmacia-741): Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.
+650 (farmacia-746): Prefixo padronizado, cobrança predominantemente definicional e distratores desbalanceados; avaliar caso aplicado.
+As dez usam o prefixo “Em condições usuais de uso” e têm B como correta no banco atualmente renderizado. A questão 635 não responde à causa solicitada. Preservar os temas, substituir a construção.
+
+OUTRAS PRIORIDADES
+Dispensação de antimicrobianos e agonistas GLP-1: Não identificadas questões dedicadas às regras operacionais das RDCs 471/2021 e 973/2025 em enunciados/explicações; há antimicrobianos clínicos e menção geral a RCE/RET. Complemento próprio de legislação de dispensação; não apresentar como parte da Portaria 344.
+Farmacologia e cuidado em infectologia, saúde mental e neurologia: Alguns exemplos isolados, com concentração em diabetes, cardiovascular e segurança; aprofundamento por classe e cenário é possível. Definir os subtemas exigidos no edital original antes de fixar quantidade.
+Farmácia hospitalar: Dose unitária aparece em uma questão identificada; nutrição parenteral e terapia antineoplásica não foram identificadas como assuntos dedicados. Complementar se previsto no edital ou no objetivo de um banco amplo de Farmácia.
+Ética, atribuições, resíduos e biossegurança: Há entradas básicas, mas poucos cenários normativos profissionais e de PGRSS. Casos dirigidos com referência vigente e sem generalizar regras profissionais em disputa.
+
+O QUE TEM BAIXO GANHO INCREMENTAL
+Decorar a data de publicação de um modelo sem aplicar a regra de transição.
+Novas variações da mesma mudança de lista ou da mesma cor de notificação.
+Repetir definições de solução, suspensão, emulsão, estabilidade ou validação quando já cobertas.
+Expandir detalhe de embalagem industrial e gestão genérica antes das lacunas regulatórias e clínicas.
+
+LIMITES
+O edital de farmacêutico original não foi localizado nos arquivos desta verificação; não declarar descumprimento literal de todos os seus itens.
+Não há medição estatística de incidência por banca; prioridade é julgamento editorial justificado.
+Normas complementares devem ser revisadas na data de produção das questões, especialmente autorizações, Cannabis e controles eletrônicos.
+Os dez reparos editoriais de Farmacotécnica são adicionais à estimativa de 120 intervenções regulatórias e não aumentam a quantidade de questões.
+
+FONTES OFICIAIS
+Listas vigentes e histórico oficial: https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/lista-substancias
+Portaria 344 no AnvisaLegis, com alterações e redações históricas: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=8542&cod_modulo=310&link=S&numeroAto=00000344&orgao=SVS%2FMS&seqAto=000&tipo=POR&valorAno=1998
+RDC 1.036/2026, Anexo I: https://anvisalegis.datalegis.net/action/UrlPublicasAction.php?acao=abrirAtoPublico&cod_menu=1696&cod_modulo=134&num_ato=00001036&seq_ato=000&sgl_orgao=RDC%2FDC%2FANVISA%2FMS&sgl_tipo=RDC&vlr_ano=2026
+AE de farmácias e drogarias, Anvisa, atualização de setembro de 2026: https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/farmacias-e-drogarias/autorizacao-de-funcionamento-afe-ou-autorizacao-especial-ae/perguntas-frequentes/informacoes-gerais-sobre-autorizacao-especial-de-farmacias-e-drogarias-ae/
+Modelos de receituários físicos: https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/sncr/modelos-de-receituarios
+GLP-1: perguntas e respostas oficiais: https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos/controlados/perguntas_respostas_glp1_2025_06_v1_final.pdf
+Resíduos de serviços de saúde: https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/gerenciamento-de-residuos
+
+PLANO DE EXECUÇÃO EM TRÊS LOTES — 01/12/2026
+
+LOTE 1: Listas e adendos — 50 intervenções
+40 novas; 10 substituições; 0 reparos editoriais.
+16: F1–F4 e exemplos de 2026
+8: D1/D2
+12: Lista E e interfaces de Cannabis
+14: Adendos de A, B e C — primeira parte
+
+LOTE 2: Operações e controles documentais — 50 intervenções
+40 novas; 10 substituições; 0 reparos editoriais.
+8: Adendos de A, B e C — segunda parte
+10: AFE, AE, atividades e responsabilidades
+12: Importação, exportação e transporte
+18: Livros, balanços, relações e arquivo
+2: Guarda e rastreabilidade — primeira parte
+
+LOTE 3: Destinação, integração e reparos editoriais — 30 intervenções
+20 novas; 0 substituições; 10 reparos editoriais.
+12: Guarda, embalagem, perdas, destinação e fiscalização — restante
+8: Prescrição, manipulação e casos integrados
+10: Reparos de Farmacotécnica identificados
+
+TOTAL: 130 intervenções, sendo 100 novas, 20 substituições e 10 reparos. Resultado previsto: 1.100 questões em Farmácia.
+Estes três lotes cobrem as 120 intervenções regulatórias dimensionadas e os dez reparos editoriais confirmados. Os outros complementos sugeridos no relatório (antimicrobianos/GLP-1, clínica, hospitalar e normas profissionais) não foram quantificados neste escopo e não são declarados concluídos por ele.
+
+EXECUÇÃO INICIADA — 01/12/2026
+Lote 1: 40 novas e 10 substituições; verificado localmente, publicação pendente.
+Farmácia: 1.040 questões. Exercícios do lote agrupados nos números 175–224.
+As 16 questões F incluem as quatro subdivisões; isso resolve a ausência de exercícios dedicados, não encerra os demais assuntos do complemento.
+Restam os lotes 2 (50) e 3 (30).

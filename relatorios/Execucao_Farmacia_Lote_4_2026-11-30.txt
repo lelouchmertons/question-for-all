@@ -12,4 +12,4 @@ Alternativas exclusivamente numéricas em ordem crescente; as demais com embaral
 
 Conferência do banco: 5.250 questões, 1.000 em Farmácia. Comparação integral dos registros com o commit anterior confirmou exatamente 50 alterações planejadas, nenhuma inesperada e nenhuma mudança nos lotes anteriores. Zero enunciados exatos duplicados em Farmácia; 50 registros com cinco alternativas distintas, gabarito válido, explicação, fonte/seção e data. Sintaxe dos módulos, app e service worker e diff verificados; cache atualizado.
 
-Publicação: aguardando push e comparação remota.
+Publicação confirmada: commit 6265906 enviado ao GitHub. Index, app, banco, quatro módulos de Farmácia e service worker responderam HTTP 200 no Vercel; os oito arquivos correspondem aos locais após normalizar quebras de linha.

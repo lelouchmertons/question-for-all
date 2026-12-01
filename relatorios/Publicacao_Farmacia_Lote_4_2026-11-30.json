@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-30",
+  "contentCommit": "6265906",
+  "checks": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/app.js?v=274",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/questions.js?v=267",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote1.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote2.js?v=2",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote3.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote4.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "sw.js",
+      "status": 200,
+      "matchesLocal": true
+    }
+  ],
+  "verified": true
+}

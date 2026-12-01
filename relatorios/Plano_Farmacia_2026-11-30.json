@@ -8923,6 +8923,165 @@
       },
       "commit": "b126aa9",
       "publication": "Onze arquivos HTTP200 e correspondentes aos locais: index, app, banco, seis lotes, reparos normativos e service worker."
+    },
+    {
+      "lot": 7,
+      "date": "2026-11-30",
+      "status": "local_verified_pending_publication",
+      "displayNumbers": [
+        855,
+        904
+      ],
+      "ids": [
+        "farmacia-951",
+        "farmacia-952",
+        "farmacia-953",
+        "farmacia-954",
+        "farmacia-955",
+        "farmacia-956",
+        "farmacia-957",
+        "farmacia-958",
+        "farmacia-959",
+        "farmacia-960",
+        "farmacia-961",
+        "farmacia-962",
+        "farmacia-963",
+        "farmacia-964",
+        "farmacia-965",
+        "farmacia-966",
+        "farmacia-967",
+        "farmacia-968",
+        "farmacia-969",
+        "farmacia-970",
+        "farmacia-971",
+        "farmacia-972",
+        "farmacia-973",
+        "farmacia-974",
+        "farmacia-975",
+        "farmacia-976",
+        "farmacia-977",
+        "farmacia-978",
+        "farmacia-979",
+        "farmacia-980",
+        "farmacia-981",
+        "farmacia-982",
+        "farmacia-983",
+        "farmacia-984",
+        "farmacia-985",
+        "farmacia-986",
+        "farmacia-987",
+        "farmacia-988",
+        "farmacia-989",
+        "farmacia-990",
+        "farmacia-991",
+        "farmacia-992",
+        "farmacia-993",
+        "farmacia-994",
+        "farmacia-995",
+        "farmacia-996",
+        "farmacia-997",
+        "farmacia-998",
+        "farmacia-999",
+        "farmacia-1000"
+      ],
+      "checks": {
+        "date": "2026-11-30",
+        "lot": 7,
+        "status": "local_verified_pending_publication",
+        "displayNumbers": [
+          855,
+          904
+        ],
+        "ids": [
+          "farmacia-951",
+          "farmacia-1000"
+        ],
+        "questionBankCount": 5250,
+        "pharmacyCount": 1000,
+        "plannedReplacements": 50,
+        "changedCount": 50,
+        "unexpectedChanges": [],
+        "missingChanges": [],
+        "duplicatePharmacyStems": [],
+        "invalidRecords": [],
+        "allDistractorsHaveRationale": true,
+        "topicCounts": {
+          "Anticoagulantes": 5,
+          "Anti-hipertensivos": 5,
+          "Antidiabéticos orais": 5,
+          "Corticosteroides": 5,
+          "Medicamentos para asma": 5,
+          "Uso pediátrico": 5,
+          "Pessoa idosa": 5,
+          "Gestação e lactação": 5,
+          "Vacinação": 5,
+          "Uso racional de medicamentos": 5
+        },
+        "answerDistribution": {
+          "A": 7,
+          "B": 14,
+          "C": 12,
+          "D": 10,
+          "E": 7
+        },
+        "numericOptionsOrdered": true,
+        "numericQuestionNumbers": [
+          880,
+          881,
+          894,
+          901
+        ],
+        "calculations": [
+          {
+            "n": 857,
+            "criteriaMet": 1,
+            "requiredAtLeast": 2,
+            "decision": "A regra informada não indica redução isolada por idade."
+          },
+          {
+            "n": 880,
+            "result": 7.5,
+            "expected": 7.5,
+            "dailyMg": 540,
+            "dailyLimitMg": 540
+          },
+          {
+            "n": 881,
+            "result": 240,
+            "expected": 240
+          },
+          {
+            "n": 882,
+            "result": 0.4,
+            "expected": 0.4,
+            "oldDoseMg": 40,
+            "wrongVolumeDoseMg": 200
+          },
+          {
+            "n": 894,
+            "result": 2,
+            "expected": 2
+          },
+          {
+            "n": 901,
+            "result": 500,
+            "expected": 500
+          },
+          {
+            "n": 902,
+            "costA": 20,
+            "costB": 24,
+            "expectedA": 20,
+            "expectedB": 24
+          }
+        ],
+        "nonNumericAnswerLengthRanks": {
+          "1": 10,
+          "2": 16,
+          "3": 14,
+          "4": 6
+        }
+      }
     }
   ],
   "additionalChecks": [

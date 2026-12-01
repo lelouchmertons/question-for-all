@@ -1,0 +1,19 @@
+LOTE 7 — CLÍNICA E FARMACOLOGIA APLICADA II — 30/11/2026
+
+50 substituições, questões 855–904, IDs farmacia-951 a farmacia-1000. Cinco questões em cada grupo do planejamento: anticoagulantes; anti-hipertensivos; antidiabéticos; corticoides; asma; pediatria; pessoa idosa; gestação/lactação; vacinação/rede de frio; uso racional. Proximidade temática, números e IDs mantidos.
+
+Revisão antes da integração: comando, correta, quatro distratores e explicação examinados conjuntamente; justificativas dos distratores registradas na autoria. Casos independentes, predominantemente de aplicação e análise, com fundamentos pontuais. Dados e regras hipotéticos estão explicitados. Não se afirma calibração psicométrica de dificuldade ou ausência absoluta de erros.
+
+Fontes primárias consultadas: PCDT HAS 2025; PCDT DM2 2026; PCDT Asma, Portaria Conjunta43/2026 (em lugar da versão anterior); bula profissional DailyMed de apixabana/varfarina/metformina; ESE/Endocrine Society2024 para retirada de corticoide; EMA para cetoacidose com SGLT2; FDA para benzodiazepínicos e AINEs na gravidez; Ministério da Saúde, Amamentação e Uso de Medicamentos, 3ªed.revista2025; Manual de Rede de Frio do PNI, 6ªed.2025; Manual de Normas e Procedimentos para Vacinação2024; Conitec, Nota Técnica3/2022 para evidência e responsabilidade no uso off-label; AAP para medida de líquidos pediátricos; NICE para multimorbidade e decisão compartilhada; orientação governamental escocesa2026 para carga anticolinérgica. Fontes internacionais são referências técnicas e não foram apresentadas como legislação brasileira.
+
+Decisões sensíveis revisadas: INR não transferido da varfarina para titulação de apixabana; critérios de dose delimitados à indicação e à regra do caso; não extrapolação de resgate com formoterol para qualquer LABA; diferença entre curso curto e prolongado de corticoide; distinção entre alerta geral de AINE e uso obstétrico específico de AAS em baixa dose; exposição infantil na lactação não transformada em regra universal de segurança; MFV de calor não usado para excluir congelamento; prazos de frasco reconstituído explicitamente específicos do exemplo.
+
+Cálculos revistos: 857 atende a um de dois critérios exigidos; 880 dose180mg, concentração24mg/mL, volume7,5mL, total diário540mg=30mg/kg/dia; 881 dose diária720mg, tomada240mg; 882 dose40mg, novo volume0,4mL, manter2mL daria200mg; 894 dose materna5mg/kg/dia, dose relativa infantil2%; 901 redução absoluta0,002 e NNT500 em um ano sob as premissas; 902 custo de curso A=R$20 e B=R$24, com demais resultados/custos dados como equivalentes.
+
+Alternativas numéricas em ordem crescente; demais com Fisher–Yates determinístico por ID e hash com mistura final, sem rodízio fixo. Gabaritos A7 B14 C12 D10 E7. Redação final revisada para clareza, plausibilidade e pistas de tamanho: nas46 questões não numéricas, posições de extensão da correta1 a5: 10,16,14,6,0. A correta não é sistematicamente a mais longa. Espaçamento de doses, unidades e números revisado.
+
+Conferência estrutural: 5.250 questões no banco; 1.000 em Farmácia; exatamente50 registros alterados na comparação com o commit anterior; zero mudanças inesperadas; zero enunciados exatos duplicados em Farmácia;50 registros com cinco alternativas distintas, gabarito, explicação, referência/seção e data. Todos os distratores possuem razão de descarte. Sintaxe dos módulos/app/service worker, diff, contas e ordenação numérica conferidos. Cache atualizado.
+
+A conferência das listas da Portaria feita no lote6 continua registrada em relatório próprio. Este lote clínico não adicionou F1–F4 nem declarou resolvida a lacuna.
+
+Publicação: aguardando push e comparação remota.

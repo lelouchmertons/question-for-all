@@ -1,3 +1,4 @@
+import {farmaciaReformaLote7} from './farmacia-reforma-lote7.js?v=1';
 import {farmaciaReformaLote6} from './farmacia-reforma-lote6.js?v=1';
 import {repararListasFarmacia} from './farmacia-reparos-listas-20261130.js?v=1';
 import {farmaciaReformaLote5} from './farmacia-reforma-lote5.js?v=1';
@@ -23836,6 +23837,10 @@ const farmaciaReformaLote6PorId=new Map(farmaciaReformaLote6.map(q=>[q.id,q]));
 if(farmaciaReformaLote6PorId.size!==50)throw new Error('O lote 6 deve conter 50 IDs únicos.');
 questionBank.questions=questionBank.questions.map(q=>farmaciaReformaLote6PorId.get(q.id)||q).map(repararListasFarmacia);
 questionBank.review.farmaciaReforma20261130Lote6={date:'2026-11-30',displayNumbers:Array.from({length:50},(_,i)=>805+i),replacedIds:[...farmaciaReformaLote6PorId.keys()],contentVersion:'farmacia-reforma-20261130-l6',reviewStatus:'revisao tecnica, clinica, editorial, calculos e distratores antes da integracao',localizedRepairs:['farmacia-164','farmacia-166','farmacia-169']};
+const farmaciaReformaLote7PorId=new Map(farmaciaReformaLote7.map(q=>[q.id,q]));
+if(farmaciaReformaLote7PorId.size!==50)throw new Error('O lote 7 deve conter 50 IDs únicos.');
+questionBank.questions=questionBank.questions.map(q=>farmaciaReformaLote7PorId.get(q.id)||q);
+questionBank.review.farmaciaReforma20261130Lote7={date:'2026-11-30',displayNumbers:Array.from({length:50},(_,i)=>855+i),replacedIds:[...farmaciaReformaLote7PorId.keys()],contentVersion:'farmacia-reforma-20261130-l7',reviewStatus:'revisao tecnica, clinica, editorial, calculos e distratores antes da integracao'};
 const ordemMaterias=new Map(questionBank.subjects.map((subject,index)=>[subject.id,index]));
 questionBank.questions.sort((a,b)=>(ordemMaterias.get(a.subjectId)-ordemMaterias.get(b.subjectId))||a.number-b.number);
 questionBank.subjects.forEach(subject=>{subject.count=questionBank.questions.filter(question=>question.subjectId===subject.id).length;});

@@ -16,4 +16,4 @@ Conferência estrutural: 5.250 questões no banco; 1.000 em Farmácia; exatament
 
 A conferência das listas da Portaria feita no lote6 continua registrada em relatório próprio. Este lote clínico não adicionou F1–F4 nem declarou resolvida a lacuna.
 
-Publicação: aguardando push e comparação remota.
+Publicação confirmada: commit a006e9a enviado ao GitHub. Index, app, banco, sete módulos de Farmácia, reparos normativos e service worker responderam HTTP 200 no Vercel e correspondem aos locais após normalizar quebras de linha.

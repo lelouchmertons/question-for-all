@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-30",
+  "contentCommit": "a006e9a",
+  "checks": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/app.js?v=277",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/questions.js?v=270",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote1.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote2.js?v=2",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote3.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote4.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote5.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote6.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reforma-lote7.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/farmacia-reparos-listas-20261130.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "sw.js",
+      "status": 200,
+      "matchesLocal": true
+    }
+  ],
+  "verified": true
+}

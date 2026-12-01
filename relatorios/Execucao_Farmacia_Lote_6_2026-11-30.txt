@@ -1,8 +1,8 @@
-LOTE6 — CLÍNICA E FARMACOLOGIA APLICADA I
+LOTE 6 — CLÍNICA E FARMACOLOGIA APLICADA I
 
 50 substituições: exibição805–854, IDs farmacia-901 a farmacia-950. Cinco casos por tópico: eventos adversos; interações; função renal; função hepática; adesão; antimicrobianos; analgésicos; insulinoterapia; dispositivos; conciliação. Casos independentes com gabarito, explicação e justificativas de descarte dos quatro distratores. Predominam decisões de cuidado e interpretação de dados; não há afirmação de dificuldade psicométrica idêntica ou ausência absoluta de erros.
 
-Referências primárias consultadas: WHO-UMC; Anvisa/VigiMed; ICH E2A para intensidade e gravidade (sem importar prazos de ensaios clínicos); bulas profissionais DailyMed/FDA para claritromicina, ciprofloxacino, meloxicam, fenitoína e Tresiba; NIDDK para estimativa renal; AASLD para marcadores hepáticos; Anvisa2023 para antimicrobianos; Ministério da Saúde para insulina e inaladores; NICE para adesão, escolha do dispositivo e conciliação. A minuta FDA sobre farmacocinética hepática de2026 é referência conceitual identificada como minuta, sem lhe atribuir força normativa ou regra posológica. Os casos que a citam fornecem o modelo/mecanismo ou a restrição hipotética; não se propõe dose real a partir dela. Recomendações internacionais não foram apresentadas como legislação brasileira.
+Referências primárias consultadas: WHO-UMC; Anvisa/VigiMed; ICH E2A para intensidade e gravidade (sem importar prazos de ensaios clínicos); bulas profissionais DailyMed/FDA para claritromicina, ciprofloxacino, meloxicam, fenitoína e Tresiba; NIDDK para estimativa renal; AASLD para marcadores hepáticos; Anvisa2023 para antimicrobianos; Ministério da Saúde para insulina e inaladores; NICE para adesão, escolha do dispositivo e conciliação. A minuta FDA sobre farmacocinética hepática de 2026 é referência conceitual identificada como minuta, sem lhe atribuir força normativa ou regra posológica. Os casos que a citam fornecem o modelo/mecanismo ou a restrição hipotética; não se propõe dose real a partir dela. Recomendações internacionais não foram apresentadas como legislação brasileira.
 
 Cálculos: 815=34,7mL/min por desindexação fornecida; 819=50% da taxa no modelo; 823=AUC4vezes; 828=66,7% de disponibilidade, não prova de ingestão; 844=2mL/h para a concentração e prescrição hipotéticas. Alternativas numéricas ordenadas; demais embaralhadas porID, sem rodízio. Gabaritos A10 B10 C10 D12 E8. A primeira redação tinha pista de extensão e foi revista antes de integrar; nas45 questões não numéricas, posições de tamanho da correta1a5: 6,3,11,16,9.
 
@@ -14,4 +14,4 @@ CONFERÊNCIA TÉCNICA E PUBLICAÇÃO
 
 Importação:5.250 questões,1.000 de Farmácia. Comparação com o commit anterior: exatamente53 registros alterados (50planejados+3reparos documentados), zero mudanças inesperadas. Zero enunciados exatos duplicados em Farmácia; registros do lote completos e alternativas distintas; justificativas de todos os distratores presentes. Sintaxe, diff, cálculos e cache conferidos.
 
-Publicação: aguardando push e comparação remota.
+Publicação confirmada: commit b126aa9 enviado ao GitHub. Index, app, banco, seis módulos de Farmácia, reparos normativos e service worker responderam HTTP 200 no Vercel e correspondem aos locais após normalizar quebras de linha.

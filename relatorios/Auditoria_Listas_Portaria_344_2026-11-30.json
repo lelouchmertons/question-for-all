@@ -44,5 +44,9 @@
   "sources": [
     "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/lista-substancias",
     "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1696&cod_modulo=134&numeroAto=00001021&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2026"
-  ]
+  ],
+  "correctionsPublication": {
+    "status": "published_and_live_verified",
+    "contentCommit": "b126aa9"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "lot": 1,
-  "status": "local_verified_pending_publication",
+  "status": "published_and_live_verified",
   "baselineCommit": "aeb72bd",
   "newQuestions": 40,
   "replacements": 10,
@@ -4871,5 +4871,7 @@
     "newQuestions": 60,
     "replacements": 10,
     "editorialRepairs": 10
-  }
+  },
+  "contentCommit": "b5c5927",
+  "publication": "Quatorze arquivos HTTP 200 correspondentes aos revisados localmente, com normalização CRLF."
 }

@@ -116,7 +116,8 @@ TOTAL: 130 intervenções, sendo 100 novas, 20 substituições e 10 reparos. Res
 Estes três lotes cobrem as 120 intervenções regulatórias dimensionadas e os dez reparos editoriais confirmados. Os outros complementos sugeridos no relatório (antimicrobianos/GLP-1, clínica, hospitalar e normas profissionais) não foram quantificados neste escopo e não são declarados concluídos por ele.
 
 EXECUÇÃO INICIADA — 01/12/2026
-Lote 1: 40 novas e 10 substituições; verificado localmente, publicação pendente.
+Lote 1: 40 novas e 10 substituições; publicado e conferido na Vercel (b5c5927).
 Farmácia: 1.040 questões. Exercícios do lote agrupados nos números 175–224.
 As 16 questões F incluem as quatro subdivisões; isso resolve a ausência de exercícios dedicados, não encerra os demais assuntos do complemento.
 Restam os lotes 2 (50) e 3 (30).
+Publicação do lote 1 verificada em 01/12/2026: 14 arquivos HTTP 200 correspondentes aos locais.

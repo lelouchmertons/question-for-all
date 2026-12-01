@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-01",
+  "contentCommit": "b5c5927",
+  "site": "https://question-for-all.vercel.app/",
+  "verified": true,
+  "files": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "match": true,
+      "sha256": "c957494adccb6fa702cb050e2540b3c39d9cec616c842318a488061e4d88a7fe"
+    },
+    {
+      "path": "assets/app.js?v=279",
+      "status": 200,
+      "match": true,
+      "sha256": "642c7f7f5631643bb35c65d7333ee11fa1b42449013a66437857a60081bc2b0e"
+    },
+    {
+      "path": "assets/questions.js?v=272",
+      "status": 200,
+      "match": true,
+      "sha256": "f884245f7292e3dc7a03c7b8fde719cfbe53cd7feaafa2839080ae84cc8b5221"
+    },
+    {
+      "path": "assets/farmacia-reforma-lote1.js?v=1",
+      "status": 200,
+      "match": true,
+      "sha256": "afd0ae360e3f696f38eeeb6388b34e0b78f82ee09cb3813564ad7177cb60a532"
+    },
+    {
+      "path": "assets/farmacia-reforma-lote2.js?v=2",
+      "status": 200,
+      "match": true,
+      "sha256": "e67cca7e6311e2ff2885ba5c18adf0a58bf2597bb98192ff4218fdf504901ac0"
+    },
+    {
+      "path": "assets/farmacia-reforma-lote3.js?v=1",
+      "status": 200,
+      "match": true,
+      "sha256": "328e4bc082654d224e15b36b1d7a31311406bf710440f65f866765b4a6fe9ac6"
+    },
+    {
+      "path": "assets/farmacia-reforma-lote4.js?v=1",
+      "status": 200,
+      "match": true,
+      "sha256": "1f2b83f85f2325e6fb6db7349f9c337d7addb453417d80ad53fd09a548c51abf"
+    },
+    {
+      "path": "assets/farmacia-reforma-lote5.js?v=1",
+      "status": 200,
+      "match": true,
+      "sha256": "075053c3b96fd895401c14b9ab797d015ff0c1fa8d1758d5121f9889bbb309e3"
+    },
+    {
+      "path": "assets/farmacia-reforma-lote6.js?v=1",
+      "status": 200,
+      "match": true,
+      "sha256": "5d2537ecc32c0b855fe774ba8baf5076a1aee3e1479ae4d0ddaa359c8ed9fd4a"
+    },
+    {
+      "path": "assets/farmacia-reforma-lote7.js?v=1",
+      "status": 200,
+      "match": true,
+      "sha256": "92d1d23b162c610c0601fa65b164aea49bb254bb55da308973b9ed8d8b0537d8"
+    },
+    {
+      "path": "assets/farmacia-reforma-lote8.js?v=1",
+      "status": 200,
+      "match": true,
+      "sha256": "4d29e3dc86b42c28d5bf624a09997e6176d2438f8ed7ce165fc7f90b6de35a2a"
+    },
+    {
+      "path": "assets/farmacia-complemento-344-lote1.js?v=1",
+      "status": 200,
+      "match": true,
+      "sha256": "b1ed42be6249783eadc122885d02820229cae2cc19d77cfaded1f79c942056a7"
+    },
+    {
+      "path": "assets/farmacia-reparos-listas-20261130.js?v=1",
+      "status": 200,
+      "match": true,
+      "sha256": "aa6a1e5ac7b902bec35b54fc98659297a330cf06a18d6f2a13e20c329a54f274"
+    },
+    {
+      "path": "sw.js",
+      "status": 200,
+      "match": true,
+      "sha256": "8276c9dd3e2d863dab2b0415cd2fe0c613e76770953f1012d3efe566d060e38f"
+    }
+  ]
+}

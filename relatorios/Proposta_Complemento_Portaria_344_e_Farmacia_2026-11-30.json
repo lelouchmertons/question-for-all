@@ -9,14 +9,14 @@
     "Consulta a fontes oficiais atuais para estruturar as lacunas; ausência de palavra não prova ausência de conceito."
   ],
   "current": {
-    "pharmacyCount": 1000,
-    "regulatoryBlockCount": 130,
+    "pharmacyCount": 1040,
+    "regulatoryBlockCount": 170,
     "regulatoryDisplayRange": [
       55,
-      184
+      224
     ],
     "formulationQualityAreaCount": 220,
-    "dedicatedF1F4": 0
+    "dedicatedF1F4": 16
   },
   "recommendation": {
     "interventions": 120,
@@ -429,7 +429,7 @@
   ],
   "planningUpdated": "2026-12-01",
   "executionPlan": {
-    "status": "lot1_local_verified_pending_publication",
+    "status": "lot1_published_two_batches_remaining",
     "totalInterventions": 130,
     "newQuestions": 100,
     "substitutions": 20,
@@ -472,7 +472,8 @@
           "farmacia-232",
           "farmacia-233",
           "farmacia-234"
-        ]
+        ],
+        "status": "published_and_live_verified"
       },
       {
         "lot": 2,
@@ -565,7 +566,7 @@
       {
         "lot": 1,
         "date": "2026-12-01",
-        "status": "local_verified_pending_publication",
+        "status": "published_and_live_verified",
         "report": "Execucao_Complemento344_Lote_1_2026-12-01.json",
         "newQuestions": 40,
         "substitutions": 10,
@@ -573,7 +574,9 @@
         "displayRange": [
           175,
           224
-        ]
+        ],
+        "contentCommit": "b5c5927",
+        "publicationReport": "Publicacao_Complemento344_Lote_1_2026-12-01.json"
       }
     ],
     "remaining": {
@@ -583,5 +586,15 @@
       "substitutions": 10,
       "editorialRepairs": 10
     }
+  },
+  "baselineSnapshot": {
+    "pharmacyCount": 1000,
+    "regulatoryBlockCount": 130,
+    "regulatoryDisplayRange": [
+      55,
+      184
+    ],
+    "formulationQualityAreaCount": 220,
+    "dedicatedF1F4": 0
   }
 }

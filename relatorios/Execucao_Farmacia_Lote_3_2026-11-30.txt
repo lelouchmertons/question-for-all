@@ -15,4 +15,4 @@ Correção adicional localizada: farmacia-280 (exibição 184) continha um distr
 
 Conferência por comparação com o commit anterior: exatamente 51 registros mudaram (50 do lote e a correção descrita); zero alterações inesperadas. Importação do banco: 5.250 questões, 1.000 de Farmácia, 50 itens do lote completos; zero enunciados exatos duplicados em Farmácia. Sintaxe dos módulos, app e service worker e diff verificados. Cache atualizado.
 
-Publicação: aguardando push e comparação do conteúdo remoto.
+Publicação confirmada: commit 35a2c22 enviado ao GitHub. Index, app, banco, módulos dos lotes 1/2/3 e service worker responderam HTTP 200 no Vercel e correspondem aos arquivos locais após normalizar quebras de linha.

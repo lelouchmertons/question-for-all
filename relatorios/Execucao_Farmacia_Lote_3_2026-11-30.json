@@ -39,5 +39,7 @@
     655,
     704
   ],
-  "status": "local_verified_pending_publication"
+  "status": "published_and_live_verified",
+  "contentCommit": "35a2c22",
+  "publication": "Sete arquivos HTTP 200 e conteúdo igual ao local: index, app, banco, lotes 1/2/3 e service worker."
 }

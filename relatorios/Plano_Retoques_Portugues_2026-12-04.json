@@ -1,0 +1,2751 @@
+{
+  "date": "2026-12-04",
+  "baseline": "40699f4",
+  "scope": "Relatório e planejamento; nenhuma questão alterada.",
+  "questionCount": 1000,
+  "structural": {
+    "uniqueIds": true,
+    "continuous": true,
+    "fiveDistinctOptions": true,
+    "validKeys": true,
+    "distribution": {
+      "B": 200,
+      "A": 200,
+      "C": 200,
+      "D": 200,
+      "E": 200
+    },
+    "period5Agreement": 0.8522613065326633,
+    "note": "Distinção literal preserva sinais de pontuação, que podem ser o objeto da questão."
+  },
+  "candidateCount": 408,
+  "batchCount": 8,
+  "lots": [
+    {
+      "lot": 1,
+      "count": 50,
+      "items": [
+        {
+          "id": "portugues-165",
+          "number": 165,
+          "area": "Coesão e coerência",
+          "reason": "Achado localizado descrito no relatório"
+        },
+        {
+          "id": "portugues-251",
+          "number": 251,
+          "area": "Concordância",
+          "reason": "Achado localizado descrito no relatório"
+        },
+        {
+          "id": "portugues-701",
+          "number": 701,
+          "area": "Colocação pronominal",
+          "reason": "Achado localizado descrito no relatório"
+        },
+        {
+          "id": "portugues-971",
+          "number": 971,
+          "area": "Flexões nominais e verbais",
+          "reason": "Achado localizado descrito no relatório"
+        },
+        {
+          "id": "portugues-964",
+          "number": 964,
+          "area": "Concordância ideológica",
+          "reason": "Achado localizado descrito no relatório"
+        },
+        {
+          "id": "portugues-102",
+          "number": 102,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-105",
+          "number": 105,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-107",
+          "number": 107,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-110",
+          "number": 110,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-115",
+          "number": 115,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-120",
+          "number": 120,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-122",
+          "number": 122,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-125",
+          "number": 125,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-127",
+          "number": 127,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-130",
+          "number": 130,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-135",
+          "number": 135,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-140",
+          "number": 140,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-145",
+          "number": 145,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-147",
+          "number": 147,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-150",
+          "number": 150,
+          "area": "Interpretação de texto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-155",
+          "number": 155,
+          "area": "Coesão e coerência",
+          "reason": "Referente ausente e alternativas desbalanceadas"
+        },
+        {
+          "id": "portugues-160",
+          "number": 160,
+          "area": "Coesão e coerência",
+          "reason": "Referente ausente e alternativas desbalanceadas"
+        },
+        {
+          "id": "portugues-170",
+          "number": 170,
+          "area": "Coesão e coerência",
+          "reason": "Referente ausente e alternativas desbalanceadas"
+        },
+        {
+          "id": "portugues-175",
+          "number": 175,
+          "area": "Coesão e coerência",
+          "reason": "Referente ausente e alternativas desbalanceadas"
+        },
+        {
+          "id": "portugues-180",
+          "number": 180,
+          "area": "Coesão e coerência",
+          "reason": "Referente ausente e alternativas desbalanceadas"
+        },
+        {
+          "id": "portugues-185",
+          "number": 185,
+          "area": "Coesão e coerência",
+          "reason": "Referente ausente e alternativas desbalanceadas"
+        },
+        {
+          "id": "portugues-190",
+          "number": 190,
+          "area": "Coesão e coerência",
+          "reason": "Referente ausente e alternativas desbalanceadas"
+        },
+        {
+          "id": "portugues-195",
+          "number": 195,
+          "area": "Coesão e coerência",
+          "reason": "Referente ausente e alternativas desbalanceadas"
+        },
+        {
+          "id": "portugues-200",
+          "number": 200,
+          "area": "Coesão e coerência",
+          "reason": "Referente ausente e alternativas desbalanceadas"
+        },
+        {
+          "id": "portugues-202",
+          "number": 202,
+          "area": "Pontuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-207",
+          "number": 207,
+          "area": "Pontuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-212",
+          "number": 212,
+          "area": "Pontuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-217",
+          "number": 217,
+          "area": "Pontuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-222",
+          "number": 222,
+          "area": "Pontuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-227",
+          "number": 227,
+          "area": "Pontuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-232",
+          "number": 232,
+          "area": "Pontuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-237",
+          "number": 237,
+          "area": "Pontuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-242",
+          "number": 242,
+          "area": "Pontuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-247",
+          "number": 247,
+          "area": "Pontuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-254",
+          "number": 254,
+          "area": "Concordância",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-259",
+          "number": 259,
+          "area": "Concordância",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-264",
+          "number": 264,
+          "area": "Concordância",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-269",
+          "number": 269,
+          "area": "Concordância",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-274",
+          "number": 274,
+          "area": "Concordância",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-279",
+          "number": 279,
+          "area": "Concordância",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-284",
+          "number": 284,
+          "area": "Concordância",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-289",
+          "number": 289,
+          "area": "Concordância",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-294",
+          "number": 294,
+          "area": "Concordância",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-299",
+          "number": 299,
+          "area": "Concordância",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-303",
+          "number": 303,
+          "area": "Regência e crase",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        }
+      ],
+      "status": "validated_pending_publication"
+    },
+    {
+      "lot": 2,
+      "count": 50,
+      "items": [
+        {
+          "id": "portugues-308",
+          "number": 308,
+          "area": "Regência e crase",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-313",
+          "number": 313,
+          "area": "Regência e crase",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-318",
+          "number": 318,
+          "area": "Regência e crase",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-323",
+          "number": 323,
+          "area": "Regência e crase",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-328",
+          "number": 328,
+          "area": "Regência e crase",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-333",
+          "number": 333,
+          "area": "Regência e crase",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-338",
+          "number": 338,
+          "area": "Regência e crase",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-343",
+          "number": 343,
+          "area": "Regência e crase",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-348",
+          "number": 348,
+          "area": "Regência e crase",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-352",
+          "number": 352,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-354",
+          "number": 354,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-355",
+          "number": 355,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-357",
+          "number": 357,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-359",
+          "number": 359,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-360",
+          "number": 360,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-362",
+          "number": 362,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-364",
+          "number": 364,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-365",
+          "number": 365,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-367",
+          "number": 367,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-369",
+          "number": 369,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-370",
+          "number": 370,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-372",
+          "number": 372,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-374",
+          "number": 374,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-375",
+          "number": 375,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-377",
+          "number": 377,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-379",
+          "number": 379,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-380",
+          "number": 380,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-382",
+          "number": 382,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-383",
+          "number": 383,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-384",
+          "number": 384,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-385",
+          "number": 385,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-387",
+          "number": 387,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-389",
+          "number": 389,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-390",
+          "number": 390,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-392",
+          "number": 392,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-394",
+          "number": 394,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-395",
+          "number": 395,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-397",
+          "number": 397,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-399",
+          "number": 399,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-400",
+          "number": 400,
+          "area": "Semântica e sentido",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-402",
+          "number": 402,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-403",
+          "number": 403,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-404",
+          "number": 404,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-405",
+          "number": 405,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-407",
+          "number": 407,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-408",
+          "number": 408,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-409",
+          "number": 409,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-410",
+          "number": 410,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-412",
+          "number": 412,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-413",
+          "number": 413,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        }
+      ]
+    },
+    {
+      "lot": 3,
+      "count": 50,
+      "items": [
+        {
+          "id": "portugues-414",
+          "number": 414,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-415",
+          "number": 415,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-417",
+          "number": 417,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-418",
+          "number": 418,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-419",
+          "number": 419,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-420",
+          "number": 420,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-422",
+          "number": 422,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-423",
+          "number": 423,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-424",
+          "number": 424,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-425",
+          "number": 425,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-427",
+          "number": 427,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-428",
+          "number": 428,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-429",
+          "number": 429,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-430",
+          "number": 430,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-432",
+          "number": 432,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-433",
+          "number": 433,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-434",
+          "number": 434,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-435",
+          "number": 435,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-437",
+          "number": 437,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-438",
+          "number": 438,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-439",
+          "number": 439,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-440",
+          "number": 440,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-441",
+          "number": 441,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-442",
+          "number": 442,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-443",
+          "number": 443,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-444",
+          "number": 444,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-445",
+          "number": 445,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-447",
+          "number": 447,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-448",
+          "number": 448,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-449",
+          "number": 449,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-450",
+          "number": 450,
+          "area": "Sintaxe e período composto",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-452",
+          "number": 452,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-453",
+          "number": 453,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-454",
+          "number": 454,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-455",
+          "number": 455,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-457",
+          "number": 457,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-458",
+          "number": 458,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-459",
+          "number": 459,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-460",
+          "number": 460,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-462",
+          "number": 462,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-463",
+          "number": 463,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-464",
+          "number": 464,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-465",
+          "number": 465,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-467",
+          "number": 467,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-468",
+          "number": 468,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-469",
+          "number": 469,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-470",
+          "number": 470,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-472",
+          "number": 472,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-473",
+          "number": 473,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-474",
+          "number": 474,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        }
+      ]
+    },
+    {
+      "lot": 4,
+      "count": 50,
+      "items": [
+        {
+          "id": "portugues-475",
+          "number": 475,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-477",
+          "number": 477,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-478",
+          "number": 478,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-479",
+          "number": 479,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-480",
+          "number": 480,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-482",
+          "number": 482,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-483",
+          "number": 483,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-484",
+          "number": 484,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-485",
+          "number": 485,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-487",
+          "number": 487,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-488",
+          "number": 488,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-489",
+          "number": 489,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-490",
+          "number": 490,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-492",
+          "number": 492,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-493",
+          "number": 493,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-494",
+          "number": 494,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-495",
+          "number": 495,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-497",
+          "number": 497,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-498",
+          "number": 498,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-499",
+          "number": 499,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-500",
+          "number": 500,
+          "area": "Classes de palavras e morfologia",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-502",
+          "number": 502,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-504",
+          "number": 504,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-505",
+          "number": 505,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-507",
+          "number": 507,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-509",
+          "number": 509,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-510",
+          "number": 510,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-512",
+          "number": 512,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-514",
+          "number": 514,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-515",
+          "number": 515,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-517",
+          "number": 517,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-519",
+          "number": 519,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-520",
+          "number": 520,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-522",
+          "number": 522,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-524",
+          "number": 524,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-525",
+          "number": 525,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-527",
+          "number": 527,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-529",
+          "number": 529,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-530",
+          "number": 530,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-532",
+          "number": 532,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-534",
+          "number": 534,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-535",
+          "number": 535,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-537",
+          "number": 537,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-539",
+          "number": 539,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-540",
+          "number": 540,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-542",
+          "number": 542,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-543",
+          "number": 543,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-544",
+          "number": 544,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-545",
+          "number": 545,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-547",
+          "number": 547,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        }
+      ]
+    },
+    {
+      "lot": 5,
+      "count": 50,
+      "items": [
+        {
+          "id": "portugues-549",
+          "number": 549,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-550",
+          "number": 550,
+          "area": "Formação de palavras e vocabulário",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-552",
+          "number": 552,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-554",
+          "number": 554,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-555",
+          "number": 555,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-557",
+          "number": 557,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-560",
+          "number": 560,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-562",
+          "number": 562,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-565",
+          "number": 565,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-567",
+          "number": 567,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-570",
+          "number": 570,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-572",
+          "number": 572,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-575",
+          "number": 575,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-577",
+          "number": 577,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-580",
+          "number": 580,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-582",
+          "number": 582,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-585",
+          "number": 585,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-586",
+          "number": 586,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-587",
+          "number": 587,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-590",
+          "number": 590,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-591",
+          "number": 591,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-592",
+          "number": 592,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-595",
+          "number": 595,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-596",
+          "number": 596,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-597",
+          "number": 597,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-600",
+          "number": 600,
+          "area": "Redação oficial e comunicação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-602",
+          "number": 602,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-603",
+          "number": 603,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-604",
+          "number": 604,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-605",
+          "number": 605,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-607",
+          "number": 607,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-608",
+          "number": 608,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-610",
+          "number": 610,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-612",
+          "number": 612,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-613",
+          "number": 613,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-615",
+          "number": 615,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-617",
+          "number": 617,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-618",
+          "number": 618,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-620",
+          "number": 620,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-622",
+          "number": 622,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-623",
+          "number": 623,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-625",
+          "number": 625,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-627",
+          "number": 627,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-628",
+          "number": 628,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-630",
+          "number": 630,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-632",
+          "number": 632,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-633",
+          "number": 633,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-635",
+          "number": 635,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-637",
+          "number": 637,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-638",
+          "number": 638,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        }
+      ]
+    },
+    {
+      "lot": 6,
+      "count": 50,
+      "items": [
+        {
+          "id": "portugues-640",
+          "number": 640,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-642",
+          "number": 642,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-643",
+          "number": 643,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-645",
+          "number": 645,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-647",
+          "number": 647,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-648",
+          "number": 648,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-650",
+          "number": 650,
+          "area": "Tipologia e gêneros textuais",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-653",
+          "number": 653,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-654",
+          "number": 654,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-655",
+          "number": 655,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-658",
+          "number": 658,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-660",
+          "number": 660,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-663",
+          "number": 663,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-665",
+          "number": 665,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-668",
+          "number": 668,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-670",
+          "number": 670,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-673",
+          "number": 673,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-675",
+          "number": 675,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-678",
+          "number": 678,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-680",
+          "number": 680,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-683",
+          "number": 683,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-685",
+          "number": 685,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-688",
+          "number": 688,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-690",
+          "number": 690,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-693",
+          "number": 693,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-695",
+          "number": 695,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-698",
+          "number": 698,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-700",
+          "number": 700,
+          "area": "Ortografia e acentuação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-702",
+          "number": 702,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-703",
+          "number": 703,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-704",
+          "number": 704,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-705",
+          "number": 705,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-707",
+          "number": 707,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-708",
+          "number": 708,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-710",
+          "number": 710,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-712",
+          "number": 712,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-713",
+          "number": 713,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-715",
+          "number": 715,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-717",
+          "number": 717,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-718",
+          "number": 718,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-720",
+          "number": 720,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-722",
+          "number": 722,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-723",
+          "number": 723,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-725",
+          "number": 725,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-726",
+          "number": 726,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-727",
+          "number": 727,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-728",
+          "number": 728,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-730",
+          "number": 730,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-732",
+          "number": 732,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-733",
+          "number": 733,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        }
+      ]
+    },
+    {
+      "lot": 7,
+      "count": 50,
+      "items": [
+        {
+          "id": "portugues-735",
+          "number": 735,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-737",
+          "number": 737,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-738",
+          "number": 738,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-740",
+          "number": 740,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-742",
+          "number": 742,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-743",
+          "number": 743,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-745",
+          "number": 745,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-747",
+          "number": 747,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-748",
+          "number": 748,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-750",
+          "number": 750,
+          "area": "Colocação pronominal",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-752",
+          "number": 752,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-753",
+          "number": 753,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-754",
+          "number": 754,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-755",
+          "number": 755,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-757",
+          "number": 757,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-758",
+          "number": 758,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-760",
+          "number": 760,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-762",
+          "number": 762,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-763",
+          "number": 763,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-765",
+          "number": 765,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-767",
+          "number": 767,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-768",
+          "number": 768,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-770",
+          "number": 770,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-772",
+          "number": 772,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-773",
+          "number": 773,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-775",
+          "number": 775,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-777",
+          "number": 777,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-778",
+          "number": 778,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-780",
+          "number": 780,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-782",
+          "number": 782,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-783",
+          "number": 783,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-785",
+          "number": 785,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-787",
+          "number": 787,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-788",
+          "number": 788,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-790",
+          "number": 790,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-792",
+          "number": 792,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-793",
+          "number": 793,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-795",
+          "number": 795,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-797",
+          "number": 797,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-798",
+          "number": 798,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-800",
+          "number": 800,
+          "area": "Figuras de linguagem e estilo",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-802",
+          "number": 802,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-804",
+          "number": 804,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-805",
+          "number": 805,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-807",
+          "number": 807,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-810",
+          "number": 810,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-812",
+          "number": 812,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-815",
+          "number": 815,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-817",
+          "number": 817,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-820",
+          "number": 820,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        }
+      ]
+    },
+    {
+      "lot": 8,
+      "count": 58,
+      "items": [
+        {
+          "id": "portugues-822",
+          "number": 822,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-825",
+          "number": 825,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-827",
+          "number": 827,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-830",
+          "number": 830,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-832",
+          "number": 832,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-835",
+          "number": 835,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-837",
+          "number": 837,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-840",
+          "number": 840,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-842",
+          "number": 842,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-845",
+          "number": 845,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-847",
+          "number": 847,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-850",
+          "number": 850,
+          "area": "Conectivos e relações lógico-discursivas",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-852",
+          "number": 852,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-853",
+          "number": 853,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-855",
+          "number": 855,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-857",
+          "number": 857,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-860",
+          "number": 860,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-862",
+          "number": 862,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-865",
+          "number": 865,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-867",
+          "number": 867,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-870",
+          "number": 870,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-872",
+          "number": 872,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-875",
+          "number": 875,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-877",
+          "number": 877,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-880",
+          "number": 880,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-882",
+          "number": 882,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-885",
+          "number": 885,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-887",
+          "number": 887,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-890",
+          "number": 890,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-892",
+          "number": 892,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-895",
+          "number": 895,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-897",
+          "number": 897,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-900",
+          "number": 900,
+          "area": "Orações e períodos",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-903",
+          "number": 903,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-904",
+          "number": 904,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-905",
+          "number": 905,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-908",
+          "number": 908,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-910",
+          "number": 910,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-913",
+          "number": 913,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-915",
+          "number": 915,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-918",
+          "number": 918,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-920",
+          "number": 920,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-923",
+          "number": 923,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-925",
+          "number": 925,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-928",
+          "number": 928,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-930",
+          "number": 930,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-933",
+          "number": 933,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-935",
+          "number": 935,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-938",
+          "number": 938,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-940",
+          "number": 940,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-943",
+          "number": 943,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-945",
+          "number": 945,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-948",
+          "number": 948,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-950",
+          "number": 950,
+          "area": "Leitura inferencial e argumentação",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-970",
+          "number": 970,
+          "area": "Concordância ideológica",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-992",
+          "number": 992,
+          "area": "Correspondência oficial",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-998",
+          "number": 998,
+          "area": "Correspondência oficial",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        },
+        {
+          "id": "portugues-1000",
+          "number": 1000,
+          "area": "Correspondência oficial",
+          "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Triagem automatizada de todas as 1.000 e leitura dirigida de padrões e casos; não houve resolução independente integral das 1.000.",
+    "408 é a fila de revisão identificada, não contagem de erros gramaticais nem garantia de exaustividade.",
+    "O edital de perito está transcrito no histórico; o edital integral de farmacêutico não foi localizado. Não certificar cobertura literal integral de ambos."
+  ],
+  "coverageAreas": [
+    {
+      "area": "Interpretação de texto",
+      "count": 56
+    },
+    {
+      "area": "Interpretação",
+      "count": 3
+    },
+    {
+      "area": "Coesão referencial",
+      "count": 1
+    },
+    {
+      "area": "Coesão sequencial",
+      "count": 1
+    },
+    {
+      "area": "Coerência textual",
+      "count": 1
+    },
+    {
+      "area": "Intertextualidade",
+      "count": 1
+    },
+    {
+      "area": "Modalização",
+      "count": 1
+    },
+    {
+      "area": "Sintaxe",
+      "count": 14
+    },
+    {
+      "area": "Classes de palavras",
+      "count": 8
+    },
+    {
+      "area": "Concordância verbal",
+      "count": 2
+    },
+    {
+      "area": "Pontuação",
+      "count": 68
+    },
+    {
+      "area": "Regência verbal",
+      "count": 1
+    },
+    {
+      "area": "Regência nominal",
+      "count": 1
+    },
+    {
+      "area": "Colocação pronominal",
+      "count": 45
+    },
+    {
+      "area": "Pontuação e sentido",
+      "count": 1
+    },
+    {
+      "area": "Semântica",
+      "count": 7
+    },
+    {
+      "area": "Crase",
+      "count": 6
+    },
+    {
+      "area": "Ortografia",
+      "count": 3
+    },
+    {
+      "area": "Acentuação gráfica",
+      "count": 1
+    },
+    {
+      "area": "Acentuação e reforma ortográfica",
+      "count": 1
+    },
+    {
+      "area": "Tipologia textual",
+      "count": 1
+    },
+    {
+      "area": "Funções da linguagem",
+      "count": 1
+    },
+    {
+      "area": "Registros de linguagem",
+      "count": 1
+    },
+    {
+      "area": "Formação de palavras",
+      "count": 1
+    },
+    {
+      "area": "Vocabulário",
+      "count": 1
+    },
+    {
+      "area": "Reescrita e manutenção de sentido",
+      "count": 1
+    },
+    {
+      "area": "Dicionários e verbetes",
+      "count": 1
+    },
+    {
+      "area": "Questão integrada",
+      "count": 1
+    },
+    {
+      "area": "Coesão e coerência",
+      "count": 53
+    },
+    {
+      "area": "Reescrita",
+      "count": 3
+    },
+    {
+      "area": "Período composto",
+      "count": 4
+    },
+    {
+      "area": "Concordância",
+      "count": 53
+    },
+    {
+      "area": "Regência",
+      "count": 2
+    },
+    {
+      "area": "Acentuação",
+      "count": 1
+    },
+    {
+      "area": "Redação oficial",
+      "count": 2
+    },
+    {
+      "area": "Tipologia e gêneros",
+      "count": 1
+    },
+    {
+      "area": "Semântica verbal",
+      "count": 1
+    },
+    {
+      "area": "Regência e crase",
+      "count": 50
+    },
+    {
+      "area": "Semântica e sentido",
+      "count": 52
+    },
+    {
+      "area": "Sintaxe e período composto",
+      "count": 68
+    },
+    {
+      "area": "Classes de palavras e morfologia",
+      "count": 59
+    },
+    {
+      "area": "Formação de palavras e vocabulário",
+      "count": 50
+    },
+    {
+      "area": "Redação oficial e comunicação",
+      "count": 50
+    },
+    {
+      "area": "Figuras de linguagem e estilo",
+      "count": 48
+    },
+    {
+      "area": "Tipologia e gêneros textuais",
+      "count": 41
+    },
+    {
+      "area": "Ortografia e acentuação",
+      "count": 41
+    },
+    {
+      "area": "Significação das palavras",
+      "count": 19
+    },
+    {
+      "area": "Conectivos e relações lógico-discursivas",
+      "count": 41
+    },
+    {
+      "area": "Concordância e regência",
+      "count": 9
+    },
+    {
+      "area": "Orações e períodos",
+      "count": 41
+    },
+    {
+      "area": "Leitura inferencial e argumentação",
+      "count": 41
+    },
+    {
+      "area": "Concordância ideológica",
+      "count": 10
+    },
+    {
+      "area": "Flexões nominais e verbais",
+      "count": 10
+    },
+    {
+      "area": "Formas de tratamento",
+      "count": 10
+    },
+    {
+      "area": "Correspondência oficial",
+      "count": 10
+    }
+  ],
+  "executionRule": "Sete lotes de 50 e último de 58; um lote completo por comando.",
+  "status": "lot1_validated"
+}

@@ -1,0 +1,40 @@
+PORTUGUÊS — PENDÊNCIAS E PLANO DE RETOQUES
+04/12/2026 | Base 40699f4 | Relatório, sem alterações no site
+
+RECOMENDAÇÃO
+Oito lotes: sete de 50 questões sinalizadas e um de 58, total 408 itens para revisão dirigida. Não reescrever as 1.000 por obrigação. A fila reúne sinais editoriais e casos confirmados sem duplicar IDs. Não equivale a 408 erros gramaticais: em parte bastará substituir distratores, corrigir comando ou melhorar explicação. Não prometer zero achados adicionais.
+
+O QUE FOI CONFERIDO
+Banco final importado em execução: 1.000 questões; IDs únicos, numeração 1–1000, cinco alternativas distintas e chaves válidas. Distribuição: {"B":200,"A":200,"C":200,"D":200,"E":200}. Concordância do gabarito com o de cinco posições antes: 85.2%; esse padrão é previsível. Revisar a ordem das alternativas no banco completo como etapa técnica incorporada ao plano, preservando a resposta por conteúdo e o funcionamento do progresso salvo. Estrutura válida não demonstra correção linguística.
+
+PROBLEMAS CONFIRMADOS EM LEITURA DIRIGIDA
+• 165: o comando pede substituir “Essa mudança”, expressão que não está no texto. A chave se refere à formulação de perguntas, mas a explicação aponta a sequência didática. Reconstruir o comando, o referente e a justificativa juntos. Examinar as outras nove questões de substituição referencial a cada cinco posições entre 155 e 200.
+• 701: D (“Não se divulgarão...”) e E (“Não se divulgariam...”) atendem à próclise com palavra negativa e à concordância. O comando não fixa o tempo verbal. Tornar a resposta única.
+• 251: o comando não fixa referência temporal; “Faz...” e a construção com “Fazia...” exigem distinguir concordância de escolha de tempo. Eliminar a ambiguidade do alvo cobrado.
+• 964: melhorar a explicação sobre concordância com expressão partitiva, sem transformar preferência pelo singular em proibição geral do plural. Não foi identificada dupla resposta no conjunto atual, pois outra opção acrescenta “obrigatoriamente”.
+• 714/971: mesmo plural de cidadão. Substituir uma; manter a outra se pedagogicamente útil.
+• 125/150: distratores de vocabulário são comentários genéricos sobre comunicação/aprendizagem, não sentidos concorrentes da palavra.
+• 375/400/450/500/550/600/625/650/700/750/800/850/900/950: alternativas repetem o nome da análise ou do conceito, enquanto as erradas dizem que se ignora o contexto, se elimina o sentido ou se altera uma relação não especificada. Há pistas e alternativas que não concorrem com a correta. Corrigir o padrão em todos os IDs da fila, sem meramente trocar sinônimos.
+• 204/254/304: pede-se reescrita, mas várias alternativas apenas descrevem uma alteração abstrata. Todas as opções devem oferecer reescritas concretas comparáveis.
+
+COBERTURA DO EDITAL E PRIORIDADE
+O banco possui eixos identificáveis para ortografia, classes/flexões, sintaxe e relações entre orações, regência/crase, concordância/silepse, colocação pronominal, homônimos/parônimos, denotação/conotação, figuras, sinonímia/antonímia, pontuação, redação oficial e interpretação, conforme o trecho de perito enviado. Presença de área ou palavra-chave não certifica profundidade de cada subitem. Não se confirmou nesta rodada um eixo principal inteiramente ausente. A prioridade é melhorar a prática que já existe, sem acrescentar conteúdos estranhos ao edital nem aumentar automaticamente o total.
+Na execução, registrar por objetivo: predicação e funções sintáticas; coordenação/subordinação; flexões nominais/verbais; silepse; próclise/mesóclise/ênclise; metáfora/metonímia/prosopopeia/antítese/pleonasmo; vírgula/ponto e vírgula/dois-pontos/exclamação/interrogação/ponto final; tratamento e correspondência oficial. Preservar maior densidade em interpretação, sintaxe, concordância, regência e pontuação. A taxonomia atual mistura áreas sinônimas: normalizar rótulos e filtros na conferência final sem apagar objetivos menores.
+O original integral do edital de farmacêutico não está disponível nesta revisão; não afirmar cotejo literal completo com ele.
+
+LOTES — LISTA FIXA DE IDs NO JSON ANEXO
+Lote 1: 50 itens; números 165, 251, 701, 971, 964, 102, 105, 107, 110, 115, 120, 122, 125, 127, 130, 135, 140, 145, 147, 150, 155, 160, 170, 175, 180, 185, 190, 195, 200, 202, 207, 212, 217, 222, 227, 232, 237, 242, 247, 254, 259, 264, 269, 274, 279, 284, 289, 294, 299, 303.
+Lote 2: 50 itens; números 308, 313, 318, 323, 328, 333, 338, 343, 348, 352, 354, 355, 357, 359, 360, 362, 364, 365, 367, 369, 370, 372, 374, 375, 377, 379, 380, 382, 383, 384, 385, 387, 389, 390, 392, 394, 395, 397, 399, 400, 402, 403, 404, 405, 407, 408, 409, 410, 412, 413.
+Lote 3: 50 itens; números 414, 415, 417, 418, 419, 420, 422, 423, 424, 425, 427, 428, 429, 430, 432, 433, 434, 435, 437, 438, 439, 440, 441, 442, 443, 444, 445, 447, 448, 449, 450, 452, 453, 454, 455, 457, 458, 459, 460, 462, 463, 464, 465, 467, 468, 469, 470, 472, 473, 474.
+Lote 4: 50 itens; números 475, 477, 478, 479, 480, 482, 483, 484, 485, 487, 488, 489, 490, 492, 493, 494, 495, 497, 498, 499, 500, 502, 504, 505, 507, 509, 510, 512, 514, 515, 517, 519, 520, 522, 524, 525, 527, 529, 530, 532, 534, 535, 537, 539, 540, 542, 543, 544, 545, 547.
+Lote 5: 50 itens; números 549, 550, 552, 554, 555, 557, 560, 562, 565, 567, 570, 572, 575, 577, 580, 582, 585, 586, 587, 590, 591, 592, 595, 596, 597, 600, 602, 603, 604, 605, 607, 608, 610, 612, 613, 615, 617, 618, 620, 622, 623, 625, 627, 628, 630, 632, 633, 635, 637, 638.
+Lote 6: 50 itens; números 640, 642, 643, 645, 647, 648, 650, 653, 654, 655, 658, 660, 663, 665, 668, 670, 673, 675, 678, 680, 683, 685, 688, 690, 693, 695, 698, 700, 702, 703, 704, 705, 707, 708, 710, 712, 713, 715, 717, 718, 720, 722, 723, 725, 726, 727, 728, 730, 732, 733.
+Lote 7: 50 itens; números 735, 737, 738, 740, 742, 743, 745, 747, 748, 750, 752, 753, 754, 755, 757, 758, 760, 762, 763, 765, 767, 768, 770, 772, 773, 775, 777, 778, 780, 782, 783, 785, 787, 788, 790, 792, 793, 795, 797, 798, 800, 802, 804, 805, 807, 810, 812, 815, 817, 820.
+Lote 8: 58 itens; números 822, 825, 827, 830, 832, 835, 837, 840, 842, 845, 847, 850, 852, 853, 855, 857, 860, 862, 865, 867, 870, 872, 875, 877, 880, 882, 885, 887, 890, 892, 895, 897, 900, 903, 904, 905, 908, 910, 913, 915, 918, 920, 923, 925, 928, 930, 933, 935, 938, 940, 943, 945, 948, 950, 970, 992, 998, 1000.
+O primeiro lote prioriza os conflitos localizados; os seguintes seguem a numeração dos itens restantes. São lotes de intervenções, não intervalos inteiros de questões. O lote 8 inclui também conferência estrutural global, sequência de gabaritos, matriz de cobertura e rótulos. Se surgirem novos erros de conteúdo fora da fila, registrá-los explicitamente antes de ampliar o plano; não substituir a contagem por estimativa silenciosa.
+
+ACEITE POR LOTE
+Resolver cada item sem consultar a chave; uma única resposta defensável no escopo do comando; cinco opções concretas e plausíveis, paralelas em forma e extensão; nenhum nome de conceito entregue nos distratores; dificuldade compatível com concurso superior, sem exigir dificuldade idêntica em todos. Manter questões independentes e textos-base presentes. Explicações devem demonstrar a solução e resolver ambiguidades, sem repetir o gabarito nem inserir parágrafo genérico. Corrigir integralmente os itens ruins do lote, preservar IDs e registrar mudança e objetivo. Randomização deve acompanhar o conteúdo correto. Conferir números, contagens, duplicidade e compatibilidade do progresso antes de publicar cada lote.
+
+LIMITES DESTA ANÁLISE
+Triagem estrutural e de padrões sobre as 1.000; leitura dirigida de casos e famílias. Não houve nova resolução independente das 1.000. O número 408 é a fila rastreável de revisão, não prova de que as outras 592 estejam impecáveis. O relatório antigo de 73 substituições é histórico e não deve ser somado automaticamente a esta fila. Lote 1 implementado em 04/12/2026; execução e publicação documentadas em relatório próprio.

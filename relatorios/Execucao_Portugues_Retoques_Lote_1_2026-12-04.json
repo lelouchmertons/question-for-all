@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-04",
+  "lot": 1,
+  "status": "validated_pending_publication",
+  "count": 50,
+  "ids": [
+    "portugues-165",
+    "portugues-251",
+    "portugues-701",
+    "portugues-971",
+    "portugues-964",
+    "portugues-102",
+    "portugues-105",
+    "portugues-107",
+    "portugues-110",
+    "portugues-115",
+    "portugues-120",
+    "portugues-122",
+    "portugues-125",
+    "portugues-127",
+    "portugues-130",
+    "portugues-135",
+    "portugues-140",
+    "portugues-145",
+    "portugues-147",
+    "portugues-150",
+    "portugues-155",
+    "portugues-160",
+    "portugues-170",
+    "portugues-175",
+    "portugues-180",
+    "portugues-185",
+    "portugues-190",
+    "portugues-195",
+    "portugues-200",
+    "portugues-202",
+    "portugues-207",
+    "portugues-212",
+    "portugues-217",
+    "portugues-222",
+    "portugues-227",
+    "portugues-232",
+    "portugues-237",
+    "portugues-242",
+    "portugues-247",
+    "portugues-254",
+    "portugues-259",
+    "portugues-264",
+    "portugues-269",
+    "portugues-274",
+    "portugues-279",
+    "portugues-284",
+    "portugues-289",
+    "portugues-294",
+    "portugues-299",
+    "portugues-303"
+  ],
+  "baseline": "40699f4",
+  "remaining": {
+    "lots": 7,
+    "items": 358,
+    "distribution": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      50,
+      58
+    ]
+  },
+  "verification": {
+    "date": "2026-12-04",
+    "status": "passed",
+    "total": 5350,
+    "portugues": 1000,
+    "changed": 50,
+    "unexpectedChanges": 0,
+    "preservedIds": true,
+    "continuous": true,
+    "uniqueStems": true,
+    "fiveDistinctOptions": true,
+    "answerRationaleMappings": true,
+    "legacyProgressRetainedButNotReused": true,
+    "distribution": {
+      "C": 12,
+      "E": 10,
+      "B": 6,
+      "A": 9,
+      "D": 13
+    },
+    "remainingLots": 7,
+    "remainingItems": 358
+  },
+  "sources": [
+    {
+      "title": "Senado — Concordância verbal",
+      "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+      "scope": "Partitivas, fazer/haver impessoais, mais de um, topônimo plural e nem...nem."
+    },
+    {
+      "title": "FUNAG — Colocação pronominal",
+      "url": "https://funag.gov.br/manual/index.php?title=Coloca%C3%A7%C3%A3o_pronominal",
+      "scope": "Próclise com negativa e restrições de colocação em futuro."
+    }
+  ],
+  "editorial": {
+    "method": "Reescrita autoral dos 50 itens, resolução e confronto das cinco alternativas, justificativas por opção; controles automatizados de estrutura e comparação com baseline.",
+    "examples": [
+      "165: alinhados referente, comando, chave e explicação.",
+      "251: explicitada a referência presente e evitada variação temporal como dupla resposta.",
+      "701: fixado futuro do presente, conservando apenas uma alternativa que satisfaz os três requisitos.",
+      "971: substituído plural isolado repetido por confronto de três flexões.",
+      "964: reconhecida a dupla concordância admitida em expressão partitiva.",
+      "264: explicitado valor de probabilidade e corrigida a equivalência modal."
+    ],
+    "limits": "Não houve auditoria integral nova dos outros 950 itens nem avaliação psicométrica empírica de dificuldade."
+  },
+  "progress": "IDs preservados. Versão do conteúdo impede aplicar respostas antigas a exercícios reescritos; registros antigos não são apagados."
+}

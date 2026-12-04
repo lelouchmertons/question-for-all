@@ -1,0 +1,20 @@
+PORTUGUÊS — RETOQUES, LOTE 1
+04/12/2026 | 50 questões reescritas | Validação concluída, publicação pendente
+
+PLANO
+Oito lotes autorizados: sete de 50, último de 58. Lote 1 concluído no código; restam 358 itens em sete lotes. Números deste lote: 102, 105, 107, 110, 115, 120, 122, 125, 127, 130, 135, 140, 145, 147, 150, 155, 160, 165, 170, 175, 180, 185, 190, 195, 200, 202, 207, 212, 217, 222, 227, 232, 237, 242, 247, 251, 254, 259, 264, 269, 274, 279, 284, 289, 294, 299, 303, 701, 964, 971.
+
+ENTREGA EDITORIAL
+Reescritos comandos, alternativas e explicações dos 50 itens. Textos-base presentes nos próprios enunciados; comandos que retomavam expressão inexistente foram substituídos por referências efetivamente expressas. Distratores oferecem interpretações, construções ou regras concretas. Os exercícios de reescrita contêm cinco redações comparáveis. Cada alternativa tem justificativa registrada no relatório de autoria. Nenhuma questão de outra matéria foi alterada.
+Casos prioritários: 165 (referência e explicação), 251 (tempo decorrido), 701 (próclise e tempo verbal), 971 (duplicação), 964 (concordância partitiva). Na 264, corrigida a equivalência modal.
+
+CONFERÊNCIA
+Banco importado: 5.350 questões, Português 1.000, IDs únicos e numeração contínua. Exatamente 50 IDs mudaram e correspondem ao manifesto. Cinco opções distintas por item, gabaritos e justificativas vinculados após embaralhamento persistido, sem novo enunciado duplicado. Letras: {"C":12,"E":10,"B":6,"A":9,"D":13}. Sintaxe JavaScript e git diff --check aprovados. Cache offline caderno330-v300, app 283, banco 276.
+IDs preservados; registros antigos ficam armazenados, mas não são usados como respostas à nova versão das questões reescritas.
+
+FONTES CONSULTADAS
+Senado — Concordância verbal: https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal — Partitivas, fazer/haver impessoais, mais de um, topônimo plural e nem...nem.
+FUNAG — Colocação pronominal: https://funag.gov.br/manual/index.php?title=Coloca%C3%A7%C3%A3o_pronominal — Próclise com negativa e restrições de colocação em futuro.
+
+LIMITES
+Revisão autoral com justificativa de todas as alternativas e conferência das regras citadas. Não afirmar teste empírico de dificuldade, revisão por segundo especialista ou ausência de defeitos em todas as outras 950 questões.

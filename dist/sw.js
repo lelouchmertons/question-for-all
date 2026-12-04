@@ -1,5 +1,6 @@
-const CACHE = "caderno330-v299";
+const CACHE = "caderno330-v300";
 const ASSETS = [
+  "assets/portugues-retoques-lote1.js?v=1",
   "./",
   "index.html",
   "manifest.webmanifest",
@@ -9,8 +10,8 @@ const ASSETS = [
   "assets/all-might-hair-a.png?v=1",
   "assets/all-might-chest.svg?v=2",
   "assets/styles.css?v=25",
-  "assets/app.js?v=282",
-  "assets/questions.js?v=275",
+  "assets/app.js?v=283",
+  "assets/questions.js?v=276",
   "assets/farmacia-reforma-lote1.js?v=1",
   "assets/farmacia-reforma-lote2.js?v=2",
   "assets/farmacia-reforma-lote3.js?v=1",

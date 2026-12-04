@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "lot": 4,
-  "status": "validated_pending_publication",
+  "status": "published_and_live_verified",
   "baseline": "0a5ccf5",
   "count": 50,
   "ids": [
@@ -166,5 +166,38 @@
     ],
     "limits": "Não houve revisão por segundo especialista ou medição psicométrica. Este lote não certifica as demais 800 questões fora dos quatro lotes já reescritos."
   },
-  "progress": "IDs e números preservados; respostas antigas ficam armazenadas, mas não são reaplicadas à nova versão de conteúdo."
+  "progress": "IDs e números preservados; respostas antigas ficam armazenadas, mas não são reaplicadas à nova versão de conteúdo.",
+  "publication": {
+    "verified": true,
+    "site": "https://question-for-all.vercel.app/",
+    "date": "2026-12-04",
+    "contentCommit": "5ad0d02",
+    "files": [
+      {
+        "path": "",
+        "status": 200,
+        "match": true
+      },
+      {
+        "path": "assets/app.js?v=286",
+        "status": 200,
+        "match": true
+      },
+      {
+        "path": "assets/questions.js?v=279",
+        "status": 200,
+        "match": true
+      },
+      {
+        "path": "assets/portugues-retoques-lote4.js?v=1",
+        "status": 200,
+        "match": true
+      },
+      {
+        "path": "sw.js",
+        "status": 200,
+        "match": true
+      }
+    ]
+  }
 }

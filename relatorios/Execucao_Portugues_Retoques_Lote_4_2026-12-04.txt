@@ -1,5 +1,5 @@
 PORTUGUÊS — RETOQUES, LOTE 4
-04/12/2026 | 50 questões reescritas e validadas; publicação pendente
+04/12/2026 | 50 questões reescritas, publicadas e verificadas na Vercel
 
 NÚMEROS
 475, 477, 478, 479, 480, 482, 483, 484, 485, 487, 488, 489, 490, 492, 493, 494, 495, 497, 498, 499, 500, 502, 504, 505, 507, 509, 510, 512, 514, 515, 517, 519, 520, 522, 524, 525, 527, 529, 530, 532, 534, 535, 537, 539, 540, 542, 543, 544, 545, 547.
@@ -27,3 +27,6 @@ PLANEJAMENTO
 
 LIMITES
 Não houve revisão por segundo especialista ou medição psicométrica. Este lote não certifica as demais 800 questões fora dos quatro lotes já reescritos.
+
+PUBLICAÇÃO
+Commit 5ad0d02. Página, app 286, banco 279, módulo do lote 4 e service worker: HTTP 200 e conteúdo igual ao build local após normalizar quebras de linha.

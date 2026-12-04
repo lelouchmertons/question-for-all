@@ -1250,7 +1250,8 @@
           "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
         }
       ],
-      "status": "validated_pending_publication"
+      "status": "published_and_live_verified",
+      "contentCommit": "5ad0d02"
     },
     {
       "lot": 5,
@@ -2753,7 +2754,7 @@
     }
   ],
   "executionRule": "Sete lotes de 50 e último de 58; um lote completo por comando.",
-  "status": "lot4_validated",
+  "status": "lot4_published",
   "remaining": {
     "lots": 4,
     "items": 208,

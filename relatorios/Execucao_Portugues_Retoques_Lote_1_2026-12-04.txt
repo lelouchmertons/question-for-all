@@ -1,5 +1,5 @@
 PORTUGUÊS — RETOQUES, LOTE 1
-04/12/2026 | 50 questões reescritas | Validação concluída, publicação pendente
+04/12/2026 | 50 questões reescritas | Publicado e verificado na Vercel
 
 PLANO
 Oito lotes autorizados: sete de 50, último de 58. Lote 1 concluído no código; restam 358 itens em sete lotes. Números deste lote: 102, 105, 107, 110, 115, 120, 122, 125, 127, 130, 135, 140, 145, 147, 150, 155, 160, 165, 170, 175, 180, 185, 190, 195, 200, 202, 207, 212, 217, 222, 227, 232, 237, 242, 247, 251, 254, 259, 264, 269, 274, 279, 284, 289, 294, 299, 303, 701, 964, 971.
@@ -18,3 +18,6 @@ FUNAG — Colocação pronominal: https://funag.gov.br/manual/index.php?title=Co
 
 LIMITES
 Revisão autoral com justificativa de todas as alternativas e conferência das regras citadas. Não afirmar teste empírico de dificuldade, revisão por segundo especialista ou ausência de defeitos em todas as outras 950 questões.
+
+PUBLICAÇÃO
+Commit de conteúdo 0c3c589 enviado ao GitHub; página, app 283, banco 276, módulo de Português e service worker responderam HTTP 200 com conteúdo igual ao build local após normalizar quebras de linha.

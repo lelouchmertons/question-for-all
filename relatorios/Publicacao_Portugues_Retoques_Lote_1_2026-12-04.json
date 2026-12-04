@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "path": "",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "assets/app.js?v=283",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "assets/questions.js?v=276",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "assets/portugues-retoques-lote1.js?v=1",
+      "status": 200,
+      "match": true
+    },
+    {
+      "path": "sw.js",
+      "status": 200,
+      "match": true
+    }
+  ],
+  "verified": true,
+  "site": "https://question-for-all.vercel.app/",
+  "contentCommit": "0c3c589",
+  "date": "2026-12-04"
+}

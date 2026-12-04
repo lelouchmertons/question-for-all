@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "lot": 1,
-  "status": "validated_pending_publication",
+  "status": "published_and_live_verified",
   "count": 50,
   "ids": [
     "portugues-165",
@@ -116,5 +116,38 @@
     ],
     "limits": "Não houve auditoria integral nova dos outros 950 itens nem avaliação psicométrica empírica de dificuldade."
   },
-  "progress": "IDs preservados. Versão do conteúdo impede aplicar respostas antigas a exercícios reescritos; registros antigos não são apagados."
+  "progress": "IDs preservados. Versão do conteúdo impede aplicar respostas antigas a exercícios reescritos; registros antigos não são apagados.",
+  "publication": {
+    "files": [
+      {
+        "path": "",
+        "status": 200,
+        "match": true
+      },
+      {
+        "path": "assets/app.js?v=283",
+        "status": 200,
+        "match": true
+      },
+      {
+        "path": "assets/questions.js?v=276",
+        "status": 200,
+        "match": true
+      },
+      {
+        "path": "assets/portugues-retoques-lote1.js?v=1",
+        "status": 200,
+        "match": true
+      },
+      {
+        "path": "sw.js",
+        "status": 200,
+        "match": true
+      }
+    ],
+    "verified": true,
+    "site": "https://question-for-all.vercel.app/",
+    "contentCommit": "0c3c589",
+    "date": "2026-12-04"
+  }
 }

@@ -38,3 +38,6 @@ Resolver cada item sem consultar a chave; uma única resposta defensável no esc
 
 LIMITES DESTA ANÁLISE
 Triagem estrutural e de padrões sobre as 1.000; leitura dirigida de casos e famílias. Não houve nova resolução independente das 1.000. O número 408 é a fila rastreável de revisão, não prova de que as outras 592 estejam impecáveis. O relatório antigo de 73 substituições é histórico e não deve ser somado automaticamente a esta fila. Lote 1 implementado em 04/12/2026; execução e publicação documentadas em relatório próprio.
+
+EXECUÇÃO ATUALIZADA — 04/12/2026
+Lote 1 de 50 publicado e conferido na Vercel (0c3c589). Restam seis lotes de 50 e o último de 58: sete lotes, 358 itens.

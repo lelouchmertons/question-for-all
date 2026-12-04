@@ -44,3 +44,6 @@ Lote 1 de 50 publicado e conferido na Vercel (0c3c589). Restam seis lotes de 50 
 
 LOTE 2 PUBLICADO — 04/12/2026
 50 questões reescritas, validadas e conferidas em produção (9da50ab). Restam 308 itens em seis lotes: cinco de 50 e o último de 58.
+
+LOTE 3 PUBLICADO — 04/12/2026
+50 questões reescritas, validadas e conferidas em produção (e859fe0). Total da reforma: 150. Restam 258 itens em cinco lotes: quatro de 50 e o último de 58.

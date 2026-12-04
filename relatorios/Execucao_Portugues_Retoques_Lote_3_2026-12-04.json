@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "lot": 3,
-  "status": "validated_pending_publication",
+  "status": "published_and_live_verified",
   "baseline": "fd6b575",
   "count": 50,
   "ids": [
@@ -167,5 +167,38 @@
     ],
     "limits": "Não houve avaliação psicométrica nem nova resolução integral dos 850 itens fora dos três lotes já reformulados."
   },
-  "progress": "IDs mantidos; nova contentVersion distingue respostas antigas das versões reescritas, sem apagar armazenamento anterior."
+  "progress": "IDs mantidos; nova contentVersion distingue respostas antigas das versões reescritas, sem apagar armazenamento anterior.",
+  "publication": {
+    "verified": true,
+    "date": "2026-12-04",
+    "files": [
+      {
+        "match": true,
+        "status": 200,
+        "path": ""
+      },
+      {
+        "match": true,
+        "status": 200,
+        "path": "assets/app.js?v=285"
+      },
+      {
+        "match": true,
+        "status": 200,
+        "path": "assets/questions.js?v=278"
+      },
+      {
+        "match": true,
+        "status": 200,
+        "path": "assets/portugues-retoques-lote3.js?v=1"
+      },
+      {
+        "match": true,
+        "status": 200,
+        "path": "sw.js"
+      }
+    ],
+    "contentCommit": "e859fe0",
+    "site": "https://question-for-all.vercel.app/"
+  }
 }

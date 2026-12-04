@@ -1,5 +1,5 @@
 PORTUGUÊS — RETOQUES, LOTE 3
-04/12/2026 | 50 questões reescritas e validadas; publicação pendente
+04/12/2026 | 50 questões reescritas, publicadas e verificadas na Vercel
 
 NÚMEROS
 414, 415, 417, 418, 419, 420, 422, 423, 424, 425, 427, 428, 429, 430, 432, 433, 434, 435, 437, 438, 439, 440, 441, 442, 443, 444, 445, 447, 448, 449, 450, 452, 453, 454, 455, 457, 458, 459, 460, 462, 463, 464, 465, 467, 468, 469, 470, 472, 473, 474.
@@ -27,3 +27,6 @@ PLANEJAMENTO
 
 LIMITES
 Não houve avaliação psicométrica nem nova resolução integral dos 850 itens fora dos três lotes já reformulados.
+
+PUBLICAÇÃO
+Commit e859fe0. Página, app 285, banco 278, módulo do lote 3 e service worker: HTTP 200 e conteúdo igual ao build local após normalizar quebras de linha.

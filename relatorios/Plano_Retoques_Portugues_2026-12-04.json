@@ -2173,7 +2173,8 @@
           "area": "Conectivos e relações lógico-discursivas",
           "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
         }
-      ]
+      ],
+      "status": "validated_pending_publication"
     },
     {
       "lot": 8,
@@ -2758,12 +2759,11 @@
     }
   ],
   "executionRule": "Sete lotes de 50 e último de 58; um lote completo por comando.",
-  "status": "lot6_published",
+  "status": "lot7_validated",
   "remaining": {
-    "lots": 2,
-    "items": 108,
+    "lots": 1,
+    "items": 58,
     "distribution": [
-      50,
       58
     ]
   }

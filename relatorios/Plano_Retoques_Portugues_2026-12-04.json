@@ -1249,7 +1249,8 @@
           "area": "Formação de palavras e vocabulário",
           "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
         }
-      ]
+      ],
+      "status": "validated_pending_publication"
     },
     {
       "lot": 5,
@@ -2752,12 +2753,11 @@
     }
   ],
   "executionRule": "Sete lotes de 50 e último de 58; um lote completo por comando.",
-  "status": "lot3_published",
+  "status": "lot4_validated",
   "remaining": {
-    "lots": 5,
-    "items": 258,
+    "lots": 4,
+    "items": 208,
     "distribution": [
-      50,
       50,
       50,
       50,

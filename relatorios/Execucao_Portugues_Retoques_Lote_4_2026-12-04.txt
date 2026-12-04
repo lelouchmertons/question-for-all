@@ -1,0 +1,29 @@
+PORTUGUÊS — RETOQUES, LOTE 4
+04/12/2026 | 50 questões reescritas e validadas; publicação pendente
+
+NÚMEROS
+475, 477, 478, 479, 480, 482, 483, 484, 485, 487, 488, 489, 490, 492, 493, 494, 495, 497, 498, 499, 500, 502, 504, 505, 507, 509, 510, 512, 514, 515, 517, 519, 520, 522, 524, 525, 527, 529, 530, 532, 534, 535, 537, 539, 540, 542, 543, 544, 545, 547.
+
+REVISÃO EDITORIAL
+• Referência temporal: datas e situação de enunciação permitem distinguir amanhã e no dia seguinte, sem equivalência automática.
+• Derivação imprópria: removida associação inadequada com especialista; 525 passa a demonstrar substantivação de indispensável sem novo afixo.
+• Parassíntese: usada análise escolar explícita de envelhecer, sem depender da existência histórica de formas raras relacionadas a esclarecer.
+• Flexão e derivação: distinguidos criação lexical, mudança de classe, plural e valor dos afixos.
+• Compostos: classificação não depende apenas do hífen; plural de guarda-chuva distinguido de guarda-civil.
+• Paráfrases: conservados agentes, objetos, modo, quantidade e alcance das avaliações.
+• Formação nominal e pronomes analisados em contexto, sem distratores metalinguísticos vazios.
+Cada questão tem cinco alternativas distintas e uma resposta editorial, com quatro justificativas de distratores registradas no arquivo de autoria. O material de consulta fornece regras e exemplos de formação; a dificuldade e os cenários são decisões editoriais das questões autorais.
+
+VERIFICAÇÃO
+Banco em execução: 5.350 questões; Português: 1.000. Comparação com 0a5ccf5 confirma exatamente 50 alterações, todas as do manifesto. IDs e números preservados, sequência contínua, cinco opções distintas, chaves vinculadas às justificativas e nenhum novo enunciado duplicado. Distribuição de letras: {"D":14,"A":11,"B":6,"C":11,"E":8}. Não há ciclo predeterminado ou obrigação artificial de dez por letra. Verificações de sintaxe JavaScript e git diff --check aprovadas.
+O progresso antigo permanece armazenado; versões reescritas usam identidade própria. Cache caderno330-v303, app 286 e banco 279; módulo do lote 4 incluído no cache.
+
+FONTES
+SME Goiânia — Processos de formação de palavras: https://sme.goiania.go.gov.br/conexaoescola/eaja/lingua-portuguesa-processos-de-formacao-de-palavras-e-seus-novos-sentidos/ — Material institucional de consulta sobre derivação e composição.
+UNINASSAU — Formação de palavras: https://blog.uninassau.edu.br/formacao-de-palavras/ — Exemplos didáticos de envelhecer, guarda-chuva e planalto; não adotada a generalização de simultaneidade para qualquer formação prefixal e sufixal.
+
+PLANEJAMENTO
+200 itens reescritos nesta reforma. Restam 208 em quatro lotes: três de 50 e o último de 58.
+
+LIMITES
+Não houve revisão por segundo especialista ou medição psicométrica. Este lote não certifica as demais 800 questões fora dos quatro lotes já reescritos.

@@ -941,7 +941,8 @@
           "area": "Classes de palavras e morfologia",
           "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
         }
-      ]
+      ],
+      "status": "validated_pending_publication"
     },
     {
       "lot": 4,
@@ -2750,12 +2751,11 @@
     }
   ],
   "executionRule": "Sete lotes de 50 e último de 58; um lote completo por comando.",
-  "status": "lot2_published",
+  "status": "lot3_validated",
   "remaining": {
-    "lots": 6,
-    "items": 308,
+    "lots": 5,
+    "items": 258,
     "distribution": [
-      50,
       50,
       50,
       50,

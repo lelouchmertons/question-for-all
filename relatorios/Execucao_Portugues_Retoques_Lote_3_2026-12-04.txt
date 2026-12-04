@@ -1,0 +1,29 @@
+PORTUGUÊS — RETOQUES, LOTE 3
+04/12/2026 | 50 questões reescritas e validadas; publicação pendente
+
+NÚMEROS
+414, 415, 417, 418, 419, 420, 422, 423, 424, 425, 427, 428, 429, 430, 432, 433, 434, 435, 437, 438, 439, 440, 441, 442, 443, 444, 445, 447, 448, 449, 450, 452, 453, 454, 455, 457, 458, 459, 460, 462, 463, 464, 465, 467, 468, 469, 470, 472, 473, 474.
+
+REVISÃO EDITORIAL
+• Orações temporais: retirado o pressuposto de posterioridade estrita a partir de quando.
+• Aposto: usado grupo nominal explícito para distinguir identificação de um referente e predicativo de estado.
+• Relativas: restrição não foi tomada como prova de quantidade de outros referentes.
+• Negação: ninguém tratado como sujeito simples expresso, sem confundir referência indefinida e indeterminação sintática.
+• Subordinadas substantivas: diferenciação de funções apesar de mesma conjunção integrante.
+• Reescritas preservam modalidade, negação, agentes, pacientes e relação temporal, em vez de apenas repetir palavras.
+• Na revisão final, explicitada a projeção futura em 438 e esclarecida a negação de ocorrência em 434; 463 recebeu situações concretas para distinguir concessão factual e hipotética.
+As cinco opções de cada questão foram confrontadas com o comando e a explicação. As quatro justificativas dos distratores estão no arquivo de autoria. Mesmos assuntos e IDs, com comandos e contextos próprios para evitar reiteração mecânica.
+
+VERIFICAÇÃO
+Exatamente 50 alterações correspondentes ao manifesto, sem alterações em outras questões. Banco: 5.350; Português: 1.000; IDs únicos e numeração contínua. Cinco alternativas distintas por questão, enunciados novos sem duplicações e correspondência de chaves e justificativas após embaralhamento persistido. Letras: {"C":6,"D":9,"B":13,"A":9,"E":13}. Não se força distribuição de dez por letra nem um ciclo. Sintaxe JavaScript e controles de diff aprovados.
+O progresso antigo fica armazenado; respostas a versões anteriores não são reutilizadas como respostas às novas. Cache caderno330-v302, app 285, banco 278, módulo do lote 3 no cache offline.
+
+FONTES
+FUNAG — Vírgula: https://funag.gov.br/manual/index.php?title=V%C3%ADrgula — Aposto, explicação, restrição e delimitação de orações.
+Senado — Concordância verbal: https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal — Concordância com sujeito e distinção entre passiva sintética e sujeito indeterminado.
+
+PLANEJAMENTO
+150 itens reformulados em três lotes. Restam 258 itens em cinco lotes: quatro de 50 e o último de 58.
+
+LIMITES
+Não houve avaliação psicométrica nem nova resolução integral dos 850 itens fora dos três lotes já reformulados.

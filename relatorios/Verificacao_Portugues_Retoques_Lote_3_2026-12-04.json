@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-04",
+  "status": "passed",
+  "total": 5350,
+  "portugues": 1000,
+  "changed": 50,
+  "unexpectedChanges": 0,
+  "preservedIds": true,
+  "continuous": true,
+  "uniqueStems": true,
+  "fiveDistinctOptions": true,
+  "answerRationaleMappings": true,
+  "legacyProgressRetainedButNotReused": true,
+  "distribution": {
+    "C": 6,
+    "D": 9,
+    "B": 13,
+    "A": 9,
+    "E": 13
+  },
+  "remainingLots": 5,
+  "remainingItems": 258
+}

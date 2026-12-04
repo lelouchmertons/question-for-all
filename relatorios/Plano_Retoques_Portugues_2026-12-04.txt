@@ -59,3 +59,6 @@ LOTE 6 PUBLICADO — 04/12/2026
 
 LOTE 7 PUBLICADO — 04/12/2026
 50 questões reescritas, validadas e conferidas em produção (54bd110). Total da reforma: 350. Resta somente o lote 8, de 58 itens, e a conferência final prevista.
+
+FECHAMENTO DO LOTE 8 — 04/12/2026
+58 itens concluídos; os 408 previstos estão implementados. Mais 43 reparos identificados na conferência final foram resolvidos no próprio fechamento, sem nono lote. Restam zero lotes. Conferência técnica passou; publicação registrada separadamente. Ver Fechamento_Portugues_2026-12-04.txt e Verificacao_Portugues_Fechamento_2026-12-04.json.

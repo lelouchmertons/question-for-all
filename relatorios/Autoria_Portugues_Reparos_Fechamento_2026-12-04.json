@@ -1,0 +1,2672 @@
+{
+  "date": "2026-12-04",
+  "count": 43,
+  "items": [
+    {
+      "question": {
+        "id": "portugues-851",
+        "subjectId": "portugues",
+        "number": 851,
+        "topic": "Período composto",
+        "area": "Orações e períodos",
+        "stem": "A oração em “É indispensável que os candidatos apresentem o comprovante” pode ser substituída por isso em “Isso é indispensável”. Essa substituição evidencia função de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "objeto direto."
+          },
+          {
+            "letter": "B",
+            "text": "adjunto adverbial."
+          },
+          {
+            "letter": "C",
+            "text": "agente da passiva."
+          },
+          {
+            "letter": "D",
+            "text": "objeto indireto."
+          },
+          {
+            "letter": "E",
+            "text": "sujeito."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O conteúdo oracional constitui aquilo de que se predica a indispensabilidade. Por isso, ocupa a função de sujeito da construção avaliativa.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Ser não recebe objeto direto nesse uso."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A oração não localiza uma circunstância da ação."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não se indica agente de verbo passivo."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Não há preposição exigida para objeto indireto."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "O conteúdo oracional constitui aquilo de que se predica a indispensabilidade. Por isso, ocupa a função de sujeito da construção avaliativa."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-854",
+        "subjectId": "portugues",
+        "number": 854,
+        "topic": "Sintaxe do período",
+        "area": "Orações e períodos",
+        "stem": "Em “É necessário que os candidatos apresentem a documentação”, quantas relações de sujeito devem ser distinguidas na análise das duas orações?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A subordinada inteira é sujeito da principal, e os candidatos é sujeito de apresentem."
+          },
+          {
+            "letter": "B",
+            "text": "Necessário é sujeito da principal e que é objeto direto de apresentem."
+          },
+          {
+            "letter": "C",
+            "text": "A documentação é sujeito das duas orações."
+          },
+          {
+            "letter": "D",
+            "text": "A principal não possui sujeito e a subordinada também não."
+          },
+          {
+            "letter": "E",
+            "text": "Os candidatos é sujeito de é e documentação é sujeito de apresentem."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A análise distingue os níveis: a oração substantiva exerce função na principal, mas contém internamente o sujeito os candidatos e o objeto documentação.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "A análise distingue os níveis: a oração substantiva exerce função na principal, mas contém internamente o sujeito os candidatos e o objeto documentação."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Necessário é predicativo, e que é conjunção integrante."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Documentação é objeto de apresentar."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Há sujeito oracional na principal e nominal na subordinada."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Transporta participantes para funções que não exercem."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-856",
+        "subjectId": "portugues",
+        "number": 856,
+        "topic": "Período composto",
+        "area": "Orações e períodos",
+        "stem": "Compare “Os documentos que contêm rasuras retornaram” e “Os documentos, que contêm rasuras, retornaram”. A primeira relativa:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "explica todos os documentos de qualquer arquivo, independentemente do contexto."
+          },
+          {
+            "letter": "B",
+            "text": "restringe a referência do nome, ao contrário da leitura explicativa marcada na segunda."
+          },
+          {
+            "letter": "C",
+            "text": "indica a finalidade de produzir rasuras."
+          },
+          {
+            "letter": "D",
+            "text": "apresenta uma consequência introduzida por que consecutivo."
+          },
+          {
+            "letter": "E",
+            "text": "é uma oração substantiva que substitui o nome documentos."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Sem vírgulas, a relativa delimita os documentos referidos; entre vírgulas, acrescenta uma explicação sobre um conjunto já referido.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não há referência universal a qualquer arquivo."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "Sem vírgulas, a relativa delimita os documentos referidos; entre vírgulas, acrescenta uma explicação sobre um conjunto já referido."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não se formula objetivo de produzir rasuras."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Não existe correlação consecutiva como tão...que."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A relativa caracteriza um antecedente que continua expresso."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-859",
+        "subjectId": "portugues",
+        "number": 859,
+        "topic": "Sintaxe do período",
+        "area": "Orações e períodos",
+        "stem": "Em “Os documentos que apresentavam rasuras foram devolvidos”, a função interna de que na relativa é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "agente da passiva."
+          },
+          {
+            "letter": "B",
+            "text": "sujeito de apresentavam."
+          },
+          {
+            "letter": "C",
+            "text": "objeto direto de apresentavam."
+          },
+          {
+            "letter": "D",
+            "text": "objeto indireto de foram devolvidos."
+          },
+          {
+            "letter": "E",
+            "text": "conjunção sem função pronominal."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O relativo retoma documentos: os documentos apresentavam rasuras. Nessa reconstituição, documentos é sujeito e rasuras é objeto direto.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não é o agente que devolveu os documentos."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "O relativo retoma documentos: os documentos apresentavam rasuras. Nessa reconstituição, documentos é sujeito e rasuras é objeto direto."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Rasuras é o objeto direto."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O relativo atua na subordinada, não como esse objeto da principal."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Há antecedente retomado e função de sujeito."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-861",
+        "subjectId": "portugues",
+        "number": 861,
+        "topic": "Período composto",
+        "area": "Orações e períodos",
+        "stem": "Na frase “Os documentos, que já estavam digitalizados, foram enviados”, a oração relativa contribui para:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "afirmar que o envio produziu a digitalização posterior."
+          },
+          {
+            "letter": "B",
+            "text": "expressar uma ordem ao leitor para digitalizar documentos."
+          },
+          {
+            "letter": "C",
+            "text": "acrescentar um estado anterior dos documentos ao relato de seu envio."
+          },
+          {
+            "letter": "D",
+            "text": "selecionar obrigatoriamente os únicos documentos que poderiam ser enviados."
+          },
+          {
+            "letter": "E",
+            "text": "substituir o sujeito documentos por uma oração sem antecedente."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A explicativa acrescenta o estado já estavam digitalizados ao conjunto mencionado. Já indica anterioridade desse estado em relação ao envio, sem impor exclusividade universal.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Inverte o estado já existente e o envio."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Não há imperativo."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "A explicativa acrescenta o estado já estavam digitalizados ao conjunto mencionado. Já indica anterioridade desse estado em relação ao envio, sem impor exclusividade universal."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A leitura explicativa não seleciona um subconjunto pela mesma função da restritiva."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "O nome continua como antecedente e núcleo do sujeito."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-864",
+        "subjectId": "portugues",
+        "number": 864,
+        "topic": "Sintaxe do período",
+        "area": "Orações e períodos",
+        "stem": "Qual redação desenvolve a informação explicativa de “Os anexos, já digitalizados, seguiram ao arquivo”, sem transformá-la em critério restritivo?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Somente os anexos que ainda não estavam digitalizados seguiram ao arquivo."
+          },
+          {
+            "letter": "B",
+            "text": "Os anexos não seguiram ao arquivo porque estavam digitalizados."
+          },
+          {
+            "letter": "C",
+            "text": "Os anexos seguiram ao arquivo para serem digitalizados posteriormente."
+          },
+          {
+            "letter": "D",
+            "text": "Os anexos seguirão ao arquivo se algum dia forem digitalizados."
+          },
+          {
+            "letter": "E",
+            "text": "Os anexos, que já estavam digitalizados, seguiram ao arquivo."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A oração entre vírgulas desenvolve a caracterização explicativa, preservando o estado anterior e o encaminhamento passado.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Muda o estado e acrescenta exclusividade."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Nega o encaminhamento e acrescenta causa."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Transforma estado anterior em objetivo posterior."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Muda fato passado para hipótese futura."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "A oração entre vírgulas desenvolve a caracterização explicativa, preservando o estado anterior e o encaminhamento passado."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-866",
+        "subjectId": "portugues",
+        "number": 866,
+        "topic": "Período composto",
+        "area": "Orações e períodos",
+        "stem": "Em “Quando a sessão terminou, a equipe registrou a decisão”, quando estabelece relação distinta da que ocorre em:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A equipe registrou a decisão no momento em que a sessão terminou."
+          },
+          {
+            "letter": "B",
+            "text": "Assim que a sessão terminou, a equipe registrou a decisão."
+          },
+          {
+            "letter": "C",
+            "text": "A equipe registrou a decisão para que fosse divulgada."
+          },
+          {
+            "letter": "D",
+            "text": "Depois que a sessão terminou, a equipe registrou a decisão."
+          },
+          {
+            "letter": "E",
+            "text": "Ao terminar a sessão, a equipe registrou a decisão."
+          }
+        ],
+        "answer": "C",
+        "explanation": "Para que introduz finalidade; as outras expressões situam temporalmente o registro. A pergunta distingue relações, sem exigir identidade de todos os detalhes temporais.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "No momento em que fixa um marco temporal."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Assim que marca uma relação temporal com imediatidade."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "Para que introduz finalidade; as outras expressões situam temporalmente o registro. A pergunta distingue relações, sem exigir identidade de todos os detalhes temporais."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Depois que estabelece sucessão temporal."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Ao terminar tem valor temporal."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-869",
+        "subjectId": "portugues",
+        "number": 869,
+        "topic": "Sintaxe do período",
+        "area": "Orações e períodos",
+        "stem": "Em “Quando a sessão terminou, a equipe registrou a decisão”, a inversão “A equipe registrou a decisão quando a sessão terminou”:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "transforma a subordinada temporal em sujeito de registrou."
+          },
+          {
+            "letter": "B",
+            "text": "mantém a relação temporal, sem exigir a vírgula de separação da oração antecipada."
+          },
+          {
+            "letter": "C",
+            "text": "muda o pretérito para o futuro."
+          },
+          {
+            "letter": "D",
+            "text": "faz a sessão ser agente do registro."
+          },
+          {
+            "letter": "E",
+            "text": "nega a realização da decisão."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A inversão mantém a função temporal. A vírgula que destaca a subordinada antecipada não precisa ser transportada obrigatoriamente para a posição final.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A equipe permanece sujeito."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "A inversão mantém a função temporal. A vírgula que destaca a subordinada antecipada não precisa ser transportada obrigatoriamente para a posição final."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "As formas verbais permanecem passadas."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A sessão é sujeito de terminou, não de registrou."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A ordem não nega a realização do registro."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-871",
+        "subjectId": "portugues",
+        "number": 871,
+        "topic": "Período composto",
+        "area": "Orações e períodos",
+        "stem": "Qual período apresenta a causa como fato, em vez de hipótese condicionante?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O transporte mudará de rota se houver interdição."
+          },
+          {
+            "letter": "B",
+            "text": "Se a via estiver interditada, o transporte mudará de rota."
+          },
+          {
+            "letter": "C",
+            "text": "Como a via estava interditada, o transporte mudou de rota."
+          },
+          {
+            "letter": "D",
+            "text": "Havendo interdição, o transporte poderá mudar de rota."
+          },
+          {
+            "letter": "E",
+            "text": "Caso a via seja interditada, o transporte mudará de rota."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A primeira frase apresenta a interdição passada como causa da mudança já realizada. As demais subordinam a mudança a uma ocorrência eventual.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A condição não é afirmada como realizada."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Se introduz hipótese futura."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "A primeira frase apresenta a interdição passada como causa da mudança já realizada. As demais subordinam a mudança a uma ocorrência eventual."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O gerúndio nesse contexto tem leitura condicional eventual."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Caso introduz hipótese."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-874",
+        "subjectId": "portugues",
+        "number": 874,
+        "topic": "Sintaxe do período",
+        "area": "Orações e períodos",
+        "stem": "Compare “Como a via estava fechada, mudamos a rota” e “Mudamos a rota como o manual recomendava”. A substituição por porque é adequada:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "apenas no primeiro período, em que como tem valor causal."
+          },
+          {
+            "letter": "B",
+            "text": "em nenhum, porque como só pode ser comparativo."
+          },
+          {
+            "letter": "C",
+            "text": "nos dois períodos, sem alteração de sentido."
+          },
+          {
+            "letter": "D",
+            "text": "somente se o verbo de ambos passar ao futuro."
+          },
+          {
+            "letter": "E",
+            "text": "apenas no segundo, em que como estabelece conformidade."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Porque conserva a causa no primeiro caso. No segundo, a relação é de agir de acordo com o manual; substituir o conector mudaria essa conformidade para causa.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "Porque conserva a causa no primeiro caso. No segundo, a relação é de agir de acordo com o manual; substituir o conector mudaria essa conformidade para causa."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Como apresenta valores diversos, inclusive causal."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A segunda relação seria alterada."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O tempo verbal não é a condição dessa equivalência."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Conformidade não equivale automaticamente a causa."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-876",
+        "subjectId": "portugues",
+        "number": 876,
+        "topic": "Período composto",
+        "area": "Orações e períodos",
+        "stem": "Em “Se o parecer for aprovado, o processo seguirá”, for aprovado é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "futuro do presente do indicativo com mesóclise."
+          },
+          {
+            "letter": "B",
+            "text": "infinitivo pessoal com pronome apassivador."
+          },
+          {
+            "letter": "C",
+            "text": "presente do indicativo em construção reflexiva."
+          },
+          {
+            "letter": "D",
+            "text": "pretérito perfeito do indicativo em voz ativa."
+          },
+          {
+            "letter": "E",
+            "text": "futuro do subjuntivo em construção passiva."
+          }
+        ],
+        "answer": "E",
+        "explanation": "For é futuro do subjuntivo de ser, seguido do particípio aprovado em passiva analítica. A forma introduz a hipótese projetada por se.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não há forma futura do indicativo nem pronome intercalado."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Não existe pronome se ligado a esse verbo; se é conjunção."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não há presente nem reflexividade."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Não está no indicativo nem na voz ativa."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "For é futuro do subjuntivo de ser, seguido do particípio aprovado em passiva analítica. A forma introduz a hipótese projetada por se."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-879",
+        "subjectId": "portugues",
+        "number": 879,
+        "topic": "Sintaxe do período",
+        "area": "Orações e períodos",
+        "stem": "A reescrita que conserva “Se o parecer for aprovado, o processo seguirá” é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O processo seguirá para que o parecer seja aprovado."
+          },
+          {
+            "letter": "B",
+            "text": "Caso o parecer seja aprovado, o processo seguirá."
+          },
+          {
+            "letter": "C",
+            "text": "O processo só seguiu porque o parecer foi rejeitado."
+          },
+          {
+            "letter": "D",
+            "text": "Embora o parecer seja aprovado, o processo não seguirá."
+          },
+          {
+            "letter": "E",
+            "text": "Porque o parecer foi aprovado, o processo já seguiu."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Caso com presente do subjuntivo preserva a hipótese futura e sua relação com seguirá. As demais versões alteram relação, polaridade ou estatuto de realização.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Troca condição por finalidade."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "Caso com presente do subjuntivo preserva a hipótese futura e sua relação com seguirá. As demais versões alteram relação, polaridade ou estatuto de realização."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Inverte aprovação em rejeição e afirma fato passado."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Transforma condição em concessão e nega a principal."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Afirma aprovação e avanço já realizados."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-881",
+        "subjectId": "portugues",
+        "number": 881,
+        "topic": "Período composto",
+        "area": "Orações e períodos",
+        "stem": "Em “Embora o prazo fosse curto, concluímos o exame”, o emprego do subjuntivo na subordinada:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "obriga a ler toda a frase como uma ordem futura."
+          },
+          {
+            "letter": "B",
+            "text": "prova que o prazo não era curto no mundo descrito."
+          },
+          {
+            "letter": "C",
+            "text": "não impede que o prazo curto seja admitido como uma circunstância real no contexto concessivo."
+          },
+          {
+            "letter": "D",
+            "text": "transforma a conclusão afirmada em fato impossível."
+          },
+          {
+            "letter": "E",
+            "text": "retira de concluímos sua forma de primeira pessoa plural."
+          }
+        ],
+        "answer": "C",
+        "explanation": "O subjuntivo é compatível com concessão factual: admite-se o prazo curto e afirma-se a conclusão apesar dele. O modo não deve ser mecanicamente equiparado a falsidade.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não há imperativo ou projeção obrigatória futura."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Modo subjuntivo não significa negação necessária do conteúdo."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "O subjuntivo é compatível com concessão factual: admite-se o prazo curto e afirma-se a conclusão apesar dele. O modo não deve ser mecanicamente equiparado a falsidade."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A principal afirma conclusão, não impossibilidade."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A forma da principal permanece primeira pessoa plural."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-884",
+        "subjectId": "portugues",
+        "number": 884,
+        "topic": "Sintaxe do período",
+        "area": "Orações e períodos",
+        "stem": "Qual troca altera a concessão de “Embora o prazo fosse curto, concluímos o exame” para uma relação causal?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Como o prazo era curto, concluímos o exame."
+          },
+          {
+            "letter": "B",
+            "text": "Apesar de o prazo ser curto, concluímos o exame."
+          },
+          {
+            "letter": "C",
+            "text": "Mesmo com prazo curto, concluímos o exame."
+          },
+          {
+            "letter": "D",
+            "text": "Ainda que o prazo fosse curto, concluímos o exame."
+          },
+          {
+            "letter": "E",
+            "text": "O prazo era curto, mas concluímos o exame."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Como anteposto, nesse período, apresenta o prazo como causa da conclusão. As outras formas mantêm contraste concessivo ou adversativo, ainda que suas estruturas não sejam idênticas.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "Como anteposto, nesse período, apresenta o prazo como causa da conclusão. As outras formas mantêm contraste concessivo ou adversativo, ainda que suas estruturas não sejam idênticas."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Apesar de mantém concessão."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Mesmo com marca circunstância não impeditiva."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Ainda que preserva relação concessiva."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Mas introduz adversidade."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-886",
+        "subjectId": "portugues",
+        "number": 886,
+        "topic": "Período composto",
+        "area": "Orações e períodos",
+        "stem": "No trecho “A proposta foi discutida, mas a votação ficou para depois”, a segunda oração é coordenada porque:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "completa o nome proposta por uma preposição obrigatória."
+          },
+          {
+            "letter": "B",
+            "text": "funciona como objeto direto do verbo discutida."
+          },
+          {
+            "letter": "C",
+            "text": "depende de um pronome relativo cujo antecedente é proposta."
+          },
+          {
+            "letter": "D",
+            "text": "é sujeito oracional de foi discutida."
+          },
+          {
+            "letter": "E",
+            "text": "se liga à primeira sem exercer nela função de sujeito, complemento ou circunstância subordinada."
+          }
+        ],
+        "answer": "E",
+        "explanation": "Mas articula duas orações em coordenação adversativa. A segunda não desempenha função sintática de termo da primeira, embora ambas se relacionem no sentido.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A segunda não completa o nome proposta."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Discutida integra passiva e não recebe essa oração como objeto."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Mas não é pronome relativo."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A proposta é sujeito paciente da primeira."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "Mas articula duas orações em coordenação adversativa. A segunda não desempenha função sintática de termo da primeira, embora ambas se relacionem no sentido."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-889",
+        "subjectId": "portugues",
+        "number": 889,
+        "topic": "Sintaxe do período",
+        "area": "Orações e períodos",
+        "stem": "A paráfrase fiel de “A proposta foi discutida, mas a votação ficou para a próxima reunião” é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Houve discussão; a votação foi adiada para a próxima reunião."
+          },
+          {
+            "letter": "B",
+            "text": "Houve aprovação; a discussão será retomada depois de uma votação unânime."
+          },
+          {
+            "letter": "C",
+            "text": "A discussão e a votação foram canceladas definitivamente."
+          },
+          {
+            "letter": "D",
+            "text": "A votação foi concluída; a discussão ficou proibida."
+          },
+          {
+            "letter": "E",
+            "text": "Não houve discussão, pois a proposta foi votada antes."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A correta mantém discussão realizada e votação adiada. Adiar uma etapa não equivale a aprovar, proibir ou cancelar definitivamente todo o processo.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "A correta mantém discussão realizada e votação adiada. Adiar uma etapa não equivale a aprovar, proibir ou cancelar definitivamente todo o processo."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Acrescenta aprovação e unanimidade."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Converte adiamento de uma etapa em cancelamento integral."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Inverte a situação das duas etapas."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Nega a discussão afirmada."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-891",
+        "subjectId": "portugues",
+        "number": 891,
+        "topic": "Período composto",
+        "area": "Orações e períodos",
+        "stem": "Em “Os requisitos foram cumpridos; portanto, a inscrição será homologada”, portanto pode ser substituído, sem mudar a orientação argumentativa, por:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "para que."
+          },
+          {
+            "letter": "B",
+            "text": "enquanto."
+          },
+          {
+            "letter": "C",
+            "text": "apesar disso."
+          },
+          {
+            "letter": "D",
+            "text": "a menos que."
+          },
+          {
+            "letter": "E",
+            "text": "por conseguinte."
+          }
+        ],
+        "answer": "E",
+        "explanation": "Por conseguinte mantém o vínculo conclusivo. Os demais conectores introduzem contraexpectativa, finalidade, condição ou tempo, alterando a relação entre cumprimento e homologação.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Introduz finalidade e exigiria outra estrutura."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Introduz tempo ou contraste, não a conclusão original."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Introduz contraexpectativa."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Introduz condição negativa."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "Por conseguinte mantém o vínculo conclusivo. Os demais conectores introduzem contraexpectativa, finalidade, condição ou tempo, alterando a relação entre cumprimento e homologação."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-894",
+        "subjectId": "portugues",
+        "number": 894,
+        "topic": "Sintaxe do período",
+        "area": "Orações e períodos",
+        "stem": "Em “Os requisitos foram cumpridos; portanto, a inscrição será homologada”, as formas verbais distinguem:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "duas ações ambas já concluídas."
+          },
+          {
+            "letter": "B",
+            "text": "cumprimento apresentado como passado e homologação projetada para depois."
+          },
+          {
+            "letter": "C",
+            "text": "duas ordens dirigidas ao interlocutor."
+          },
+          {
+            "letter": "D",
+            "text": "duas hipóteses impossíveis no passado."
+          },
+          {
+            "letter": "E",
+            "text": "homologação anterior e cumprimento futuro."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Foram cumpridos é passiva no pretérito; será homologada é passiva no futuro. A conclusão argumentativa não apaga essa diferença temporal nem certifica a execução do segundo ato.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A segunda forma é futura."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "Foram cumpridos é passiva no pretérito; será homologada é passiva no futuro. A conclusão argumentativa não apaga essa diferença temporal nem certifica a execução do segundo ato."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "As formas são declarativas, não imperativas."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Não há marca de impossibilidade."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Inverte os marcos apresentados."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-896",
+        "subjectId": "portugues",
+        "number": 896,
+        "topic": "Período composto",
+        "area": "Orações e períodos",
+        "stem": "No período “Para evitar atrasos, a comissão revisará o cronograma”, a oração inicial é reduzida porque:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "tem verbo no infinitivo e não apresenta a forma desenvolvida para que seguida de verbo finito."
+          },
+          {
+            "letter": "B",
+            "text": "não contém qualquer forma verbal."
+          },
+          {
+            "letter": "C",
+            "text": "seu sujeito é necessariamente indeterminado por terceira pessoa plural."
+          },
+          {
+            "letter": "D",
+            "text": "é uma palavra composta sem valor oracional."
+          },
+          {
+            "letter": "E",
+            "text": "não expressa nenhuma relação com a oração principal."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Evitar é infinitivo e integra uma oração final reduzida. A redução diz respeito à construção verbal e à ausência de desenvolvimento com para que, não à inexistência de verbo ou de função.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "Evitar é infinitivo e integra uma oração final reduzida. A redução diz respeito à construção verbal e à ausência de desenvolvimento com para que, não à inexistência de verbo ou de função."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Evitar é verbo."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A redução não exige sujeito indeterminado."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Trata-se de oração, não composto lexical."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A oração expressa finalidade da revisão."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-899",
+        "subjectId": "portugues",
+        "number": 899,
+        "topic": "Sintaxe do período",
+        "area": "Orações e períodos",
+        "stem": "Em “A comissão revisará o cronograma para evitar atrasos”, a leitura mais direta do agente de evitar é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "um sujeito plural indeterminado que substitui a comissão."
+          },
+          {
+            "letter": "B",
+            "text": "os atrasos, porque são o termo mais próximo do infinitivo."
+          },
+          {
+            "letter": "C",
+            "text": "a comissão, recuperada da oração principal."
+          },
+          {
+            "letter": "D",
+            "text": "o cronograma, necessariamente apresentado como pessoa."
+          },
+          {
+            "letter": "E",
+            "text": "um agente gramaticalmente obrigatório chamado para."
+          }
+        ],
+        "answer": "C",
+        "explanation": "Na construção dada, a finalidade da ação da comissão é evitar atrasos; ela é o agente recuperado do infinitivo. Atrasos é objeto de evitar e para introduz finalidade, não pessoa.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não há base para impor outro sujeito plural indeterminado."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Atrasos é objeto direto do infinitivo."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "Na construção dada, a finalidade da ação da comissão é evitar atrasos; ela é o agente recuperado do infinitivo. Atrasos é objeto de evitar e para introduz finalidade, não pessoa."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O cronograma é objeto da revisão, não pessoa agente."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Para é preposição."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-901",
+        "subjectId": "portugues",
+        "number": 901,
+        "topic": "Leitura inferencial",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Compare “O relatório passou a apresentar falhas” e “O relatório voltou a apresentar falhas”. O segundo enunciado distingue-se por:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "fixar o número de falhas em duas."
+          },
+          {
+            "letter": "B",
+            "text": "negar a presença de falhas em qualquer momento."
+          },
+          {
+            "letter": "C",
+            "text": "apresentar recorrência, enquanto o primeiro focaliza início de uma situação."
+          },
+          {
+            "letter": "D",
+            "text": "indicar obrigatoriamente o deslocamento físico do relatório."
+          },
+          {
+            "letter": "E",
+            "text": "afirmar uma correção definitiva já concluída."
+          }
+        ],
+        "answer": "C",
+        "explanation": "Passar a focaliza o início; voltar a recupera ocorrência anterior. A mudança aspectual não fornece contagem nem impõe sentido de movimento físico.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não há contagem de ocorrências."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "As duas afirmam falhas."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "Passar a focaliza o início; voltar a recupera ocorrência anterior. A mudança aspectual não fornece contagem nem impõe sentido de movimento físico."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O uso é aspectual, não necessariamente espacial."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A recorrência não é correção definitiva."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-902",
+        "subjectId": "portugues",
+        "number": 902,
+        "topic": "Compreensão textual",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Em “O relatório não voltou a apresentar falhas”, a negação de voltou a:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "transforma o relatório em autor das falhas de outra equipe."
+          },
+          {
+            "letter": "B",
+            "text": "nega necessariamente toda ocorrência anterior de falhas."
+          },
+          {
+            "letter": "C",
+            "text": "afirma que as falhas reapareceram três vezes."
+          },
+          {
+            "letter": "D",
+            "text": "nega a recorrência no intervalo considerado, sem exigir que nunca tenha havido falhas."
+          },
+          {
+            "letter": "E",
+            "text": "prova a inexistência do relatório."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A negação incide sobre a retomada da ocorrência. A informação de falhas anteriores pode permanecer como pano de fundo; negar recorrência não é apagar todo o histórico.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não se introduz outra equipe ou autoria."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Confunde recorrência negada com inexistência histórica."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não há afirmação ou número de reaparecimentos."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "A negação incide sobre a retomada da ocorrência. A informação de falhas anteriores pode permanecer como pano de fundo; negar recorrência não é apagar todo o histórico."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "O relatório continua sendo referido."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-906",
+        "subjectId": "portugues",
+        "number": 906,
+        "topic": "Leitura inferencial",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Em “A biblioteca manteve as luzes acesas até tarde na véspera da prova”, véspera indica:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o dia posterior ao da prova."
+          },
+          {
+            "letter": "B",
+            "text": "o dia anterior ao da prova."
+          },
+          {
+            "letter": "C",
+            "text": "qualquer data do ano em que haverá prova."
+          },
+          {
+            "letter": "D",
+            "text": "o horário exato de início da prova."
+          },
+          {
+            "letter": "E",
+            "text": "o resultado de aprovação dos estudantes."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Véspera estabelece uma relação temporal de anterioridade entre dias. Não fixa o horário da prova nem explica, sozinha, a causa de manter luzes acesas.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Inverte anterioridade e posterioridade."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "Véspera estabelece uma relação temporal de anterioridade entre dias. Não fixa o horário da prova nem explica, sozinha, a causa de manter luzes acesas."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Elimina a relação temporal específica."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O termo não fixa uma hora."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Não se refere a resultado de avaliação."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-907",
+        "subjectId": "portugues",
+        "number": 907,
+        "topic": "Compreensão textual",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Uma biblioteca ficou iluminada até tarde na véspera da prova. Qual dado adicional permite sustentar melhor a hipótese de uso para estudo, em vez de simples manutenção interna?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Registros de entrada identificam alunos que solicitaram mesas para revisar o conteúdo."
+          },
+          {
+            "letter": "B",
+            "text": "O prédio permaneceu interditado aos usuários durante toda a noite."
+          },
+          {
+            "letter": "C",
+            "text": "O expediente estudantil terminara cedo, e as salas estavam vazias segundo o registro."
+          },
+          {
+            "letter": "D",
+            "text": "O setor de limpeza informa ter sido o único ocupante do prédio."
+          },
+          {
+            "letter": "E",
+            "text": "A equipe elétrica tinha programado manutenção noturna sem acesso do público."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A solicitação de mesas e o acesso de alunos fornecem evidências específicas de uso para estudo. Os outros dados sustentam atividades internas ou ausência de estudantes.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "A solicitação de mesas e o acesso de alunos fornecem evidências específicas de uso para estudo. Os outros dados sustentam atividades internas ou ausência de estudantes."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A interdição desfavorece uso estudantil presencial."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A ausência registrada desfavorece a hipótese de estudo no prédio."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Identifica atividade de limpeza, não estudo."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Favorece a hipótese alternativa de manutenção."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-911",
+        "subjectId": "portugues",
+        "number": 911,
+        "topic": "Leitura inferencial",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Em “A digitalização é útil, mas não elimina toda barreira”, a oração após mas:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "afirma que nenhuma barreira existiu antes."
+          },
+          {
+            "letter": "B",
+            "text": "nega qualquer utilidade à digitalização."
+          },
+          {
+            "letter": "C",
+            "text": "limita o alcance de uma avaliação favorável."
+          },
+          {
+            "letter": "D",
+            "text": "ordena a interrupção imediata da digitalização."
+          },
+          {
+            "letter": "E",
+            "text": "prova a eliminação de todas as barreiras."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A avaliação de utilidade é preservada com ressalva. O contraste impede convertê-la em solução total, mas não produz rejeição integral.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "O histórico de barreiras não é negado."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Apaga a utilidade expressa na primeira oração."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "A avaliação de utilidade é preservada com ressalva. O contraste impede convertê-la em solução total, mas não produz rejeição integral."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Não há comando de interrupção."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Contraria a ressalva."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-912",
+        "subjectId": "portugues",
+        "number": 912,
+        "topic": "Compreensão textual",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "A frase “A medida não resolve todos os problemas” é compatível com qual situação?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A frase informa o número exato de problemas resolvidos."
+          },
+          {
+            "letter": "B",
+            "text": "A medida é a única causa de todos os problemas, segundo a própria frase."
+          },
+          {
+            "letter": "C",
+            "text": "A medida resolveu obrigatoriamente todos os problemas existentes."
+          },
+          {
+            "letter": "D",
+            "text": "A medida resolve alguns problemas e deixa outros sem solução."
+          },
+          {
+            "letter": "E",
+            "text": "A medida garante que nenhum problema voltará a existir."
+          }
+        ],
+        "answer": "D",
+        "explanation": "Negar a solução de todos é compatível com resolver parte deles, sem fixar quantidade. O comando pergunta compatibilidade, não uma conclusão de que necessariamente alguns foram resolvidos.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não há informação numérica exata."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Troca resultado parcial por causa universal."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Afirma a totalidade negada."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "Negar a solução de todos é compatível com resolver parte deles, sem fixar quantidade. O comando pergunta compatibilidade, não uma conclusão de que necessariamente alguns foram resolvidos."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Acrescenta garantia futura ausente."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-916",
+        "subjectId": "portugues",
+        "number": 916,
+        "topic": "Leitura inferencial",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Leia: “A gestão decidiu ampliar a coleta depois de avaliar a redução dos recicláveis enviados ao aterro”. Qual sequência o texto estabelece?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a avaliação da redução antecedeu a decisão de ampliar."
+          },
+          {
+            "letter": "B",
+            "text": "a gestão rejeitou a ampliação após concluir que não houve redução."
+          },
+          {
+            "letter": "C",
+            "text": "a avaliação ocorreu apenas depois de encerrada a nova coleta."
+          },
+          {
+            "letter": "D",
+            "text": "a decisão foi executada antes de qualquer avaliação."
+          },
+          {
+            "letter": "E",
+            "text": "a redução ocorreu necessariamente porque a ampliação futura já produzira efeito."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Depois de avaliar situa a avaliação antes da decisão. Não prova que uma ampliação ainda decidida tenha causado a redução nem descreve toda a execução posterior.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "Depois de avaliar situa a avaliação antes da decisão. Não prova que uma ampliação ainda decidida tenha causado a redução nem descreve toda a execução posterior."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Nega a decisão e a redução mencionadas."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Acrescenta encerramento de execução não relatado."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Inverte a ordem indicada."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Atribui efeito passado à medida futura."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-917",
+        "subjectId": "portugues",
+        "number": 917,
+        "topic": "Compreensão textual",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Em “Os resultados sustentam a continuidade do programa”, sustentar tem, no contexto argumentativo, o sentido de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "indicar a localização física dos dados sobre um suporte."
+          },
+          {
+            "letter": "B",
+            "text": "substituir os resultados por uma ordem de cancelamento."
+          },
+          {
+            "letter": "C",
+            "text": "declarar que não existe qualquer resultado."
+          },
+          {
+            "letter": "D",
+            "text": "fornecer apoio à defesa de sua manutenção."
+          },
+          {
+            "letter": "E",
+            "text": "provar que o programa jamais poderá ser alterado."
+          }
+        ],
+        "answer": "D",
+        "explanation": "Sustentar exprime apoio argumentativo. O verbo não transforma uma evidência favorável em garantia universal ou impossibilidade de revisão futura.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Literaliza suporte onde há relação argumentativa."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Inverte a orientação de continuidade."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Nega os resultados que funcionam como apoio."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "Sustentar exprime apoio argumentativo. O verbo não transforma uma evidência favorável em garantia universal ou impossibilidade de revisão futura."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Converte apoio em necessidade absoluta permanente."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-921",
+        "subjectId": "portugues",
+        "number": 921,
+        "topic": "Leitura inferencial",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "No relato “Após três horas de espera, o usuário elogiou a ‘rapidez’”, o contexto orienta rapidez para:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o nome próprio de quem prestou atendimento."
+          },
+          {
+            "letter": "B",
+            "text": "uma unidade de medida equivalente a três horas."
+          },
+          {
+            "letter": "C",
+            "text": "um elogio aparente que pode comunicar reprovação."
+          },
+          {
+            "letter": "D",
+            "text": "uma conclusão de que todos foram atendidos sem espera."
+          },
+          {
+            "letter": "E",
+            "text": "uma ordem técnica para diminuir o relógio."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A demora narrada e o destaque da palavra constroem a discrepância da ironia. A leitura não decorre apenas de a palavra estar entre aspas.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não há referência nominal a atendente."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Rapidez não é unidade de tempo."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "A demora narrada e o destaque da palavra constroem a discrepância da ironia. A leitura não decorre apenas de a palavra estar entre aspas."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Generaliza e contraria a espera informada."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Não há ordem técnica no enunciado."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-922",
+        "subjectId": "portugues",
+        "number": 922,
+        "topic": "Compreensão textual",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Qual paráfrase explicita o sentido irônico de “Que rapidez!”, dito com reprovação depois de uma espera prolongada?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "O atendimento foi tão rápido que não houve tempo de esperar."
+          },
+          {
+            "letter": "B",
+            "text": "O usuário aprovou literalmente o tempo de espera."
+          },
+          {
+            "letter": "C",
+            "text": "O usuário solicitou que a próxima espera fosse maior."
+          },
+          {
+            "letter": "D",
+            "text": "O atendimento demorou mais do que o usuário considerava adequado."
+          },
+          {
+            "letter": "E",
+            "text": "O usuário declarou não ter qualquer avaliação do atendimento."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O contexto fixa uma crítica à demora. A paráfrase deve explicitar a avaliação negativa, em vez de conservar literalmente o elogio.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Interpreta o elogio como literal e nega a demora."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Contraria a reprovação explicitada."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Troca crítica por desejo de mais demora."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "O contexto fixa uma crítica à demora. A paráfrase deve explicitar a avaliação negativa, em vez de conservar literalmente o elogio."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A fala tem orientação avaliativa."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-926",
+        "subjectId": "portugues",
+        "number": 926,
+        "topic": "Leitura inferencial",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Em “Os dados orientam a decisão, mas não a substituem”, a posição defendida rejeita:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "tanto ignorar os dados como tomar sua existência por dispensa de decidir."
+          },
+          {
+            "letter": "B",
+            "text": "a existência de diferentes interpretações possíveis dos dados em qualquer caso."
+          },
+          {
+            "letter": "C",
+            "text": "a possibilidade de haver dados disponíveis antes da decisão."
+          },
+          {
+            "letter": "D",
+            "text": "qualquer uso de informação na decisão."
+          },
+          {
+            "letter": "E",
+            "text": "a necessidade de escolher entre alternativas."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Orientar preserva o uso de dados; não substituir mantém a tarefa de decidir. A oposição evita os dois extremos sem impor impossibilidade de interpretação ou uma ordem rígida de produção de dados.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "Orientar preserva o uso de dados; não substituir mantém a tarefa de decidir. A oposição evita os dois extremos sem impor impossibilidade de interpretação ou uma ordem rígida de produção de dados."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Não se formula essa proibição universal."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "O trecho não nega disponibilidade anterior."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Contraria a orientação por dados."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Contraria a manutenção da decisão."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-927",
+        "subjectId": "portugues",
+        "number": 927,
+        "topic": "Compreensão textual",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Na frase “Para a pesquisadora, os dados devem orientar a decisão”, a retirada de “Para a pesquisadora”:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "muda necessariamente o significado lexical de dados."
+          },
+          {
+            "letter": "B",
+            "text": "prova que todos os pesquisadores concordam com a posição."
+          },
+          {
+            "letter": "C",
+            "text": "elimina a atribuição explícita dessa posição a uma fonte identificada."
+          },
+          {
+            "letter": "D",
+            "text": "faz a frase deixar de ter qualquer sujeito."
+          },
+          {
+            "letter": "E",
+            "text": "transforma devem em verbo no passado."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A posição pode continuar expressa, mas já não fica explicitamente atribuída à pesquisadora. O marcador de fonte não controla a classe dos nomes, o tempo de devem ou a existência do sujeito.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "O sentido lexical não muda necessariamente."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Não se cria consenso pela retirada da fonte."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "A posição pode continuar expressa, mas já não fica explicitamente atribuída à pesquisadora. O marcador de fonte não controla a classe dos nomes, o tempo de devem ou a existência do sujeito."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Os dados continua sujeito."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Devem mantém sua forma."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-931",
+        "subjectId": "portugues",
+        "number": 931,
+        "topic": "Leitura inferencial",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Em “O consumo caiu; segundo os técnicos, a campanha contribuiu para a queda”, a expressão segundo os técnicos:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "quantifica o consumo em uma unidade de medida."
+          },
+          {
+            "letter": "B",
+            "text": "marca a fonte da explicação sobre a contribuição da campanha."
+          },
+          {
+            "letter": "C",
+            "text": "afirma que a campanha foi a única causa possível."
+          },
+          {
+            "letter": "D",
+            "text": "nega a existência de técnicos responsáveis pela análise."
+          },
+          {
+            "letter": "E",
+            "text": "introduz uma ordem para que o leitor reduza o consumo."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O marcador atribui a avaliação causal aos técnicos. Ele não quantifica a queda nem torna a explicação exclusiva ou uma ordem ao leitor.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não apresenta medida de consumo."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "O marcador atribui a avaliação causal aos técnicos. Ele não quantifica a queda nem torna a explicação exclusiva ou uma ordem ao leitor."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Contribuiu não equivale a causa única."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A fonte é mencionada, não negada."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Não há imperativo dirigido ao leitor."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-932",
+        "subjectId": "portugues",
+        "number": 932,
+        "topic": "Compreensão textual",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Qual alteração fortalece o compromisso com uma causa única, indo além de “Para os técnicos, a campanha contribuiu para a queda”?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Segundo os técnicos, houve participação da campanha na redução."
+          },
+          {
+            "letter": "B",
+            "text": "Os técnicos consideram que a campanha colaborou para o resultado."
+          },
+          {
+            "letter": "C",
+            "text": "Os técnicos atribuem parte do resultado à campanha."
+          },
+          {
+            "letter": "D",
+            "text": "Na avaliação dos técnicos, a campanha teve contribuição na queda."
+          },
+          {
+            "letter": "E",
+            "text": "A campanha foi a única causa da queda, sem participação de outros fatores."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A primeira redação acrescenta exclusividade e apresenta a causa sem a atribuição de avaliação. As demais conservam contribuição ou parcialidade, ainda que com formulações diferentes.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Mantém fonte e participação sem exclusividade."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Mantém avaliação de colaboração."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Delimita contribuição parcial."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Mantém fonte e contribuição."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "A primeira redação acrescenta exclusividade e apresenta a causa sem a atribuição de avaliação. As demais conservam contribuição ou parcialidade, ainda que com formulações diferentes."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-936",
+        "subjectId": "portugues",
+        "number": 936,
+        "topic": "Leitura inferencial",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Em “O trabalho remoto pode favorecer isolamento; contudo, certas equipes preservam contato frequente”, contudo:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "faz o contato frequente ser prova de isolamento de todos."
+          },
+          {
+            "letter": "B",
+            "text": "introduz uma ressalva que limita uma leitura geral do risco."
+          },
+          {
+            "letter": "C",
+            "text": "converte a primeira oração em uma ordem."
+          },
+          {
+            "letter": "D",
+            "text": "impede qualquer distinção entre risco e resultado."
+          },
+          {
+            "letter": "E",
+            "text": "expressa a finalidade de isolar as equipes."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A segunda oração apresenta situação que restringe uma generalização sobre isolamento. O contraste não elimina a possibilidade de risco nem a transforma em destino inevitável.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "O contato não comprova isolamento universal."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "A segunda oração apresenta situação que restringe uma generalização sobre isolamento. O contraste não elimina a possibilidade de risco nem a transforma em destino inevitável."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "O período é declarativo."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A distinção entre possibilidade e ocorrência permanece."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Não se apresenta isolamento como propósito."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-937",
+        "subjectId": "portugues",
+        "number": 937,
+        "topic": "Compreensão textual",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Uma resposta diz: “Nem todo trabalho remoto causa isolamento”. Essa formulação:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "prova a inexistência de trabalho remoto."
+          },
+          {
+            "letter": "B",
+            "text": "garante que todas as equipes terão contato frequente."
+          },
+          {
+            "letter": "C",
+            "text": "equivale necessariamente a nenhum trabalho remoto causa isolamento."
+          },
+          {
+            "letter": "D",
+            "text": "afirma que todo trabalho remoto causa isolamento."
+          },
+          {
+            "letter": "E",
+            "text": "nega a universalidade da relação sem afirmar que nenhum trabalho remoto cause isolamento."
+          }
+        ],
+        "answer": "E",
+        "explanation": "Nem todo rejeita uma generalização universal. Não exclui que alguns casos tenham isolamento nem assegura sociabilidade em todos os demais contextos.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não se nega a existência da modalidade."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Acrescenta garantia universal ausente."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Troca negação de todo por negação de qualquer caso."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Contraria a negação da universalidade."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "Nem todo rejeita uma generalização universal. Não exclui que alguns casos tenham isolamento nem assegura sociabilidade em todos os demais contextos."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-941",
+        "subjectId": "portugues",
+        "number": 941,
+        "topic": "Leitura inferencial",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Em “A coordenação informou ao servidor que seu pedido seria analisado”, o possessivo concorda com pedido, mas:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "torna servidor o possuidor por concordância de gênero com ele."
+          },
+          {
+            "letter": "B",
+            "text": "impede que pedido seja sujeito paciente da análise."
+          },
+          {
+            "letter": "C",
+            "text": "indica posse de todos os pedidos existentes."
+          },
+          {
+            "letter": "D",
+            "text": "precisa concordar obrigatoriamente no feminino com coordenação."
+          },
+          {
+            "letter": "E",
+            "text": "seu gênero e número não bastam para identificar qual participante é o possuidor."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O possessivo se flexiona pelo elemento possuído, pedido. Coordenação e servidor podem disputar a referência ao possuidor independentemente de seu gênero próprio.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "O masculino de seu acompanha pedido e não prova possuidor masculino."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Pedido pode ser sujeito paciente de seria analisado."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não há quantificação de todos os pedidos."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A concordância é com pedido, não diretamente com o possuidor."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "O possessivo se flexiona pelo elemento possuído, pedido. Coordenação e servidor podem disputar a referência ao possuidor independentemente de seu gênero próprio."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-942",
+        "subjectId": "portugues",
+        "number": 942,
+        "topic": "Compreensão textual",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Para indicar que o pedido é da coordenação em “A coordenação informou ao servidor que seu pedido seria analisado”, qual versão resolve o referente?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A coordenação informou ao servidor que o pedido seria analisado por alguém."
+          },
+          {
+            "letter": "B",
+            "text": "A coordenação informou ao servidor que seu próprio pedido seria analisado."
+          },
+          {
+            "letter": "C",
+            "text": "A coordenação informou ao servidor que aquele seu pedido seria analisado."
+          },
+          {
+            "letter": "D",
+            "text": "A coordenação informou ao servidor que o seu pedido seria analisado."
+          },
+          {
+            "letter": "E",
+            "text": "A coordenação informou ao servidor que o pedido da coordenação seria analisado."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A referência nominal expressa identifica o possuidor pretendido. As outras opções mantêm possessivos ou omitem a posse, sem eliminar com a mesma segurança a disputa referencial.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A informação sobre agente da análise não esclarece a posse."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Próprio não individualiza inequivocamente o possuidor nessa frase."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "O demonstrativo não fixa a referência de seu."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O artigo não determina quem possui o pedido."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "A referência nominal expressa identifica o possuidor pretendido. As outras opções mantêm possessivos ou omitem a posse, sem eliminar com a mesma segurança a disputa referencial."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-946",
+        "subjectId": "portugues",
+        "number": 946,
+        "topic": "Leitura inferencial",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Em “Primeiro identificamos o problema; em seguida, reunimos evidências; só então decidimos”, as expressões destacadas:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "comprovam a verdade de qualquer decisão assim tomada."
+          },
+          {
+            "letter": "B",
+            "text": "negam que existisse um problema antes da decisão."
+          },
+          {
+            "letter": "C",
+            "text": "fixam a duração exata de cada atividade."
+          },
+          {
+            "letter": "D",
+            "text": "indicam três locais físicos do trabalho."
+          },
+          {
+            "letter": "E",
+            "text": "organizam etapas temporais e conferem relevo à decisão posterior à coleta."
+          }
+        ],
+        "answer": "E",
+        "explanation": "Os marcadores ordenam as ações e realçam a decisão tomada depois das evidências. Essa organização pode sustentar uma imagem de fundamentação, mas não mede duração nem garante a correção do resultado.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A sequência não é prova universal de verdade."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "O problema é identificado antes."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não há medida de duração."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Os marcadores são de sequência, não lugares."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "Os marcadores ordenam as ações e realçam a decisão tomada depois das evidências. Essa organização pode sustentar uma imagem de fundamentação, mas não mede duração nem garante a correção do resultado."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-947",
+        "subjectId": "portugues",
+        "number": 947,
+        "topic": "Compreensão textual",
+        "area": "Leitura inferencial e argumentação",
+        "stem": "Qual mudança inverte a ordem de coleta e decisão de “A equipe reuniu evidências e só então definiu a medida”?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A equipe definiu a medida e depois reuniu evidências."
+          },
+          {
+            "letter": "B",
+            "text": "Reunidas as evidências, a equipe definiu a medida."
+          },
+          {
+            "letter": "C",
+            "text": "Após reunir evidências, a equipe definiu a medida."
+          },
+          {
+            "letter": "D",
+            "text": "A equipe definiu a medida depois de reunir evidências."
+          },
+          {
+            "letter": "E",
+            "text": "Só depois da coleta de evidências a equipe definiu a medida."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A primeira coloca a decisão antes da reunião de evidências. As demais conservam a coleta anterior à escolha, ainda que por construções reduzidas ou conectores distintos.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "A primeira coloca a decisão antes da reunião de evidências. As demais conservam a coleta anterior à escolha, ainda que por construções reduzidas ou conectores distintos."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "O particípio apresenta a coleta como anterior no contexto."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Após mantém a coleta antes da decisão."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Depois de mantém a sequência."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Só depois reforça a sequência original."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-203",
+        "subjectId": "portugues",
+        "number": 203,
+        "topic": "Pontuação e sentido",
+        "area": "Pontuação",
+        "stem": "Considere “Os candidatos que entregaram os documentos no prazo participaram da etapa seguinte”. Qual conclusão não acrescenta exclusividade?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Todos os candidatos existentes entregaram documentos no prazo."
+          },
+          {
+            "letter": "B",
+            "text": "A entrega no prazo ocorreu necessariamente depois da participação."
+          },
+          {
+            "letter": "C",
+            "text": "A frase comprova que nenhum outro candidato participou por qualquer outro critério."
+          },
+          {
+            "letter": "D",
+            "text": "A frase informa o número exato de participantes."
+          },
+          {
+            "letter": "E",
+            "text": "O grupo referido pela entrega no prazo é apresentado como participante da etapa seguinte."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A relativa restringe o grupo de que se afirma a participação. Ela não basta para excluir universalmente outras formas de participação, contar candidatos ou generalizar a entrega para todos.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Generaliza a propriedade para fora do grupo referido."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Inverte a referência temporal usual sem apoio."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Acrescenta regra universal não expressa."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Nenhum número é fornecido."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "A relativa restringe o grupo de que se afirma a participação. Ela não basta para excluir universalmente outras formas de participação, contar candidatos ou generalizar a entrega para todos."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-584",
+        "subjectId": "portugues",
+        "number": 584,
+        "topic": "Pleonasmo",
+        "area": "Figuras de linguagem e estilo",
+        "stem": "Um aviso objetiva informar apenas que a reunião ocorrerá amanhã: “A reunião ocorrerá amanhã, no dia seguinte ao de hoje”. Qual redução elimina a repetição sem perder a informação pretendida?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "A reunião ocorreu ontem."
+          },
+          {
+            "letter": "B",
+            "text": "A reunião ocorrerá amanhã."
+          },
+          {
+            "letter": "C",
+            "text": "A reunião foi cancelada para hoje."
+          },
+          {
+            "letter": "D",
+            "text": "A reunião talvez ocorra algum dia."
+          },
+          {
+            "letter": "E",
+            "text": "A reunião ocorrerá em data ainda desconhecida."
+          }
+        ],
+        "answer": "B",
+        "explanation": "No contexto fixado, amanhã e no dia seguinte ao de hoje repetem a mesma referência. A redução conserva o evento futuro e o dia previsto, sem necessidade de julgar viciosa toda redundância fora de contexto.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Muda o evento para o passado e outro dia."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "No contexto fixado, amanhã e no dia seguinte ao de hoje repetem a mesma referência. A redução conserva o evento futuro e o dia previsto, sem necessidade de julgar viciosa toda redundância fora de contexto."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Troca ocorrência prevista por cancelamento."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Acrescenta dúvida e perde a data."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Apaga uma referência temporal que era conhecida."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "portugues-858",
+        "subjectId": "portugues",
+        "number": 858,
+        "topic": "Formas de tratamento",
+        "area": "Redação oficial e comunicação",
+        "stem": "No quadro tradicional de tratamentos do Manual de Redação da Presidência da República, 3ª edição de 2018, a forma apresentada para dirigir-se a ministro de Estado é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "Vossa Senhoria."
+          },
+          {
+            "letter": "B",
+            "text": "Vossa Santidade."
+          },
+          {
+            "letter": "C",
+            "text": "Vossa Reverendíssima."
+          },
+          {
+            "letter": "D",
+            "text": "Vossa Magnificência."
+          },
+          {
+            "letter": "E",
+            "text": "Vossa Excelência."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A questão delimita o quadro do Manual citado, que apresenta Vossa Excelência para ministros. Não se deve extrapolar essa resposta para afirmar que o tratamento é obrigatório em toda comunicação atual, pois normas específicas podem adotar outro regime.",
+        "contentVersion": "portugues-fechamento-20261204"
+      },
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "No quadro referido, não é o tratamento indicado para ministro."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "É tratamento do papa, não do cargo público indicado."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "É tratamento eclesiástico, não do ministro nesse quadro."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Corresponde tradicionalmente a reitor, não ao cargo indicado."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "A questão delimita o quadro do Manual citado, que apresenta Vossa Excelência para ministros. Não se deve extrapolar essa resposta para afirmar que o tratamento é obrigatório em toda comunicação atual, pois normas específicas podem adotar outro regime."
+        }
+      ]
+    }
+  ]
+}

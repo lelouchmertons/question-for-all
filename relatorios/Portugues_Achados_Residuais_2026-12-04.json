@@ -1,0 +1,1169 @@
+{
+  "date": "2026-12-04",
+  "method": "Triagem adicional de moldes metalinguísticos sobre os 592 itens fora do manifesto original; contagem não equivale a erros gramaticais.",
+  "count": 40,
+  "items": [
+    {
+      "id": "portugues-851",
+      "number": 851,
+      "area": "Orações e períodos",
+      "stem": "Leia o período:\n\n“É necessário que os candidatos apresentem a documentação completa.”\n\nA oração “que os candidatos apresentem a documentação completa” é classificada como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "oração independente na análise de oração subordinada substantiva, pois não mantém relação sintática com o restante do período."
+        },
+        {
+          "letter": "B",
+          "text": "oração coordenada assindética na análise de oração subordinada substantiva, como se não houvesse vínculo expresso entre as ideias."
+        },
+        {
+          "letter": "C",
+          "text": "oração subordinada substantiva subjetiva, pois exerce a função de sujeito da construção impessoal “é necessário”"
+        },
+        {
+          "letter": "D",
+          "text": "oração subordinada de valor incompatível com a função exercida por que os candidatos apresentem a documentação completa no enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "expressão nominal isolada no estudo de oração subordinada substantiva, sem valor oracional no período."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-854",
+      "number": 854,
+      "area": "Orações e períodos",
+      "stem": "No período “É necessário que os candidatos apresentem a documentação completa.”, a oração “que os candidatos apresentem a documentação completa”:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Transforma uma ação dos candidatos no conteúdo exigido pela avaliação de necessidade. Essa função organiza a leitura do período."
+        },
+        {
+          "letter": "B",
+          "text": "funciona como comentário sem ligação com a informação principal de oração subordinada substantiva."
+        },
+        {
+          "letter": "C",
+          "text": "substitui o núcleo verbal associado a oração subordinada substantiva por uma enumeração sem função sintática."
+        },
+        {
+          "letter": "D",
+          "text": "transforma oração subordinada substantiva em sequência de ideias sem dependência sintática ou semântica."
+        },
+        {
+          "letter": "E",
+          "text": "apresenta dado que contradiz a construção de oração subordinada substantiva estabelecida no enunciado."
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "portugues-856",
+      "number": 856,
+      "area": "Orações e períodos",
+      "stem": "Leia o período:\n\n“Os documentos que apresentavam rasuras foram devolvidos aos interessados.”\n\nA oração “que apresentavam rasuras” é classificada como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "oração independente na análise de oração subordinada adjetiva restritiva, pois não mantém relação sintática com o restante do período."
+        },
+        {
+          "letter": "B",
+          "text": "oração coordenada assindética na análise de oração subordinada adjetiva restritiva, como se não houvesse vínculo expresso entre as ideias."
+        },
+        {
+          "letter": "C",
+          "text": "oração subordinada adjetiva restritiva, pois delimita quais documentos foram devolvidos"
+        },
+        {
+          "letter": "D",
+          "text": "oração subordinada de valor incompatível com a função exercida por que apresentavam rasuras no enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "expressão nominal isolada no estudo de oração subordinada adjetiva restritiva, sem valor oracional no período."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-859",
+      "number": 859,
+      "area": "Orações e períodos",
+      "stem": "No período “Os documentos que apresentavam rasuras foram devolvidos aos interessados.”, a oração “que apresentavam rasuras”:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Restringe o conjunto de documentos abrangidos pela informação principal. Essa função organiza a leitura do período."
+        },
+        {
+          "letter": "B",
+          "text": "funciona como comentário sem ligação com a informação principal de oração subordinada adjetiva restritiva."
+        },
+        {
+          "letter": "C",
+          "text": "substitui o núcleo verbal associado a oração subordinada adjetiva restritiva por uma enumeração sem função sintática."
+        },
+        {
+          "letter": "D",
+          "text": "transforma oração subordinada adjetiva restritiva em sequência de ideias sem dependência sintática ou semântica."
+        },
+        {
+          "letter": "E",
+          "text": "apresenta dado que contradiz a construção de oração subordinada adjetiva restritiva estabelecida no enunciado."
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "portugues-861",
+      "number": 861,
+      "area": "Orações e períodos",
+      "stem": "Leia o período:\n\n“Os documentos, que já estavam digitalizados, foram encaminhados ao arquivo.”\n\nA oração “que já estavam digitalizados” é classificada como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "oração independente na análise de oração subordinada adjetiva explicativa, pois não mantém relação sintática com o restante do período."
+        },
+        {
+          "letter": "B",
+          "text": "oração coordenada assindética na análise de oração subordinada adjetiva explicativa, como se não houvesse vínculo expresso entre as ideias."
+        },
+        {
+          "letter": "C",
+          "text": "oração subordinada adjetiva explicativa, pois acrescenta uma informação sobre todos os documentos mencionados"
+        },
+        {
+          "letter": "D",
+          "text": "oração subordinada de valor incompatível com a função exercida por que já estavam digitalizados no enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "expressão nominal isolada no estudo de oração subordinada adjetiva explicativa, sem valor oracional no período."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-864",
+      "number": 864,
+      "area": "Orações e períodos",
+      "stem": "No período “Os documentos, que já estavam digitalizados, foram encaminhados ao arquivo.”, a oração “que já estavam digitalizados”:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apresenta uma característica adicional, sem selecionar apenas parte do conjunto. Essa função organiza a leitura do período."
+        },
+        {
+          "letter": "B",
+          "text": "funciona como comentário sem ligação com a informação principal de oração subordinada adjetiva explicativa."
+        },
+        {
+          "letter": "C",
+          "text": "substitui o núcleo verbal associado a oração subordinada adjetiva explicativa por uma enumeração sem função sintática."
+        },
+        {
+          "letter": "D",
+          "text": "transforma oração subordinada adjetiva explicativa em sequência de ideias sem dependência sintática ou semântica."
+        },
+        {
+          "letter": "E",
+          "text": "apresenta dado que contradiz a construção de oração subordinada adjetiva explicativa estabelecida no enunciado."
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "portugues-866",
+      "number": 866,
+      "area": "Orações e períodos",
+      "stem": "Leia o período:\n\n“Quando a sessão terminou, a equipe registrou as deliberações.”\n\nA oração “Quando a sessão terminou” é classificada como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "oração independente na análise de oração subordinada adverbial temporal, pois não mantém relação sintática com o restante do período."
+        },
+        {
+          "letter": "B",
+          "text": "oração coordenada assindética na análise de oração subordinada adverbial temporal, como se não houvesse vínculo expresso entre as ideias."
+        },
+        {
+          "letter": "C",
+          "text": "oração subordinada adverbial temporal, pois situa no tempo o registro das deliberações"
+        },
+        {
+          "letter": "D",
+          "text": "oração subordinada de valor incompatível com a função exercida por Quando a sessão terminou no enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "expressão nominal isolada no estudo de oração subordinada adverbial temporal, sem valor oracional no período."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-869",
+      "number": 869,
+      "area": "Orações e períodos",
+      "stem": "No período “Quando a sessão terminou, a equipe registrou as deliberações.”, a oração “Quando a sessão terminou”:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Organiza os fatos segundo a sucessão temporal indicada no período. Essa função organiza a leitura do período."
+        },
+        {
+          "letter": "B",
+          "text": "funciona como comentário sem ligação com a informação principal de oração subordinada adverbial temporal."
+        },
+        {
+          "letter": "C",
+          "text": "substitui o núcleo verbal associado a oração subordinada adverbial temporal por uma enumeração sem função sintática."
+        },
+        {
+          "letter": "D",
+          "text": "transforma oração subordinada adverbial temporal em sequência de ideias sem dependência sintática ou semântica."
+        },
+        {
+          "letter": "E",
+          "text": "apresenta dado que contradiz a construção de oração subordinada adverbial temporal estabelecida no enunciado."
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "portugues-871",
+      "number": 871,
+      "area": "Orações e períodos",
+      "stem": "Leia o período:\n\n“Como a via estava interditada, o transporte seguiu por rota alternativa.”\n\nA oração “Como a via estava interditada” é classificada como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "oração independente na análise de oração subordinada adverbial causal, pois não mantém relação sintática com o restante do período."
+        },
+        {
+          "letter": "B",
+          "text": "oração coordenada assindética na análise de oração subordinada adverbial causal, como se não houvesse vínculo expresso entre as ideias."
+        },
+        {
+          "letter": "C",
+          "text": "oração subordinada adverbial causal, pois apresenta o motivo para a mudança de rota"
+        },
+        {
+          "letter": "D",
+          "text": "oração subordinada de valor incompatível com a função exercida por Como a via estava interditada no enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "expressão nominal isolada no estudo de oração subordinada adverbial causal, sem valor oracional no período."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-874",
+      "number": 874,
+      "area": "Orações e períodos",
+      "stem": "No período “Como a via estava interditada, o transporte seguiu por rota alternativa.”, a oração “Como a via estava interditada”:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apresenta um fato como razão da decisão descrita na oração principal. Essa função organiza a leitura do período."
+        },
+        {
+          "letter": "B",
+          "text": "funciona como comentário sem ligação com a informação principal de oração subordinada adverbial causal."
+        },
+        {
+          "letter": "C",
+          "text": "substitui o núcleo verbal associado a oração subordinada adverbial causal por uma enumeração sem função sintática."
+        },
+        {
+          "letter": "D",
+          "text": "transforma oração subordinada adverbial causal em sequência de ideias sem dependência sintática ou semântica."
+        },
+        {
+          "letter": "E",
+          "text": "apresenta dado que contradiz a construção de oração subordinada adverbial causal estabelecida no enunciado."
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "portugues-876",
+      "number": 876,
+      "area": "Orações e períodos",
+      "stem": "Leia o período:\n\n“Se o parecer for aprovado, o processo seguirá para a etapa final.”\n\nA oração “Se o parecer for aprovado” é classificada como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "oração independente na análise de oração subordinada adverbial condicional, pois não mantém relação sintática com o restante do período."
+        },
+        {
+          "letter": "B",
+          "text": "oração coordenada assindética na análise de oração subordinada adverbial condicional, como se não houvesse vínculo expresso entre as ideias."
+        },
+        {
+          "letter": "C",
+          "text": "oração subordinada adverbial condicional, pois apresenta requisito para o avanço do processo"
+        },
+        {
+          "letter": "D",
+          "text": "oração subordinada de valor incompatível com a função exercida por Se o parecer for aprovado no enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "expressão nominal isolada no estudo de oração subordinada adverbial condicional, sem valor oracional no período."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-879",
+      "number": 879,
+      "area": "Orações e períodos",
+      "stem": "No período “Se o parecer for aprovado, o processo seguirá para a etapa final.”, a oração “Se o parecer for aprovado”:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Subordina a realização da ação principal a uma hipótese expressa. Essa função organiza a leitura do período."
+        },
+        {
+          "letter": "B",
+          "text": "funciona como comentário sem ligação com a informação principal de oração subordinada adverbial condicional."
+        },
+        {
+          "letter": "C",
+          "text": "substitui o núcleo verbal associado a oração subordinada adverbial condicional por uma enumeração sem função sintática."
+        },
+        {
+          "letter": "D",
+          "text": "transforma oração subordinada adverbial condicional em sequência de ideias sem dependência sintática ou semântica."
+        },
+        {
+          "letter": "E",
+          "text": "apresenta dado que contradiz a construção de oração subordinada adverbial condicional estabelecida no enunciado."
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "portugues-881",
+      "number": 881,
+      "area": "Orações e períodos",
+      "stem": "Leia o período:\n\n“Embora o prazo fosse curto, a equipe concluiu a análise.”\n\nA oração “Embora o prazo fosse curto” é classificada como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "oração independente na análise de oração subordinada adverbial concessiva, pois não mantém relação sintática com o restante do período."
+        },
+        {
+          "letter": "B",
+          "text": "oração coordenada assindética na análise de oração subordinada adverbial concessiva, como se não houvesse vínculo expresso entre as ideias."
+        },
+        {
+          "letter": "C",
+          "text": "oração subordinada adverbial concessiva, pois indica obstáculo que não impediu a conclusão da análise"
+        },
+        {
+          "letter": "D",
+          "text": "oração subordinada de valor incompatível com a função exercida por Embora o prazo fosse curto no enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "expressão nominal isolada no estudo de oração subordinada adverbial concessiva, sem valor oracional no período."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-884",
+      "number": 884,
+      "area": "Orações e períodos",
+      "stem": "No período “Embora o prazo fosse curto, a equipe concluiu a análise.”, a oração “Embora o prazo fosse curto”:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Contrasta uma dificuldade apresentada com a realização efetiva da ação principal. Essa função organiza a leitura do período."
+        },
+        {
+          "letter": "B",
+          "text": "funciona como comentário sem ligação com a informação principal de oração subordinada adverbial concessiva."
+        },
+        {
+          "letter": "C",
+          "text": "substitui o núcleo verbal associado a oração subordinada adverbial concessiva por uma enumeração sem função sintática."
+        },
+        {
+          "letter": "D",
+          "text": "transforma oração subordinada adverbial concessiva em sequência de ideias sem dependência sintática ou semântica."
+        },
+        {
+          "letter": "E",
+          "text": "apresenta dado que contradiz a construção de oração subordinada adverbial concessiva estabelecida no enunciado."
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "portugues-886",
+      "number": 886,
+      "area": "Orações e períodos",
+      "stem": "Leia o período:\n\n“A proposta foi discutida, mas a votação ficou para a próxima reunião.”\n\nA oração “mas a votação ficou para a próxima reunião” é classificada como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "oração independente na análise de oração coordenada sindética adversativa, pois não mantém relação sintática com o restante do período."
+        },
+        {
+          "letter": "B",
+          "text": "oração coordenada assindética na análise de oração coordenada sindética adversativa, como se não houvesse vínculo expresso entre as ideias."
+        },
+        {
+          "letter": "C",
+          "text": "oração coordenada sindética adversativa, pois contrapõe a discussão da proposta ao adiamento da votação"
+        },
+        {
+          "letter": "D",
+          "text": "oração subordinada de valor incompatível com a função exercida por mas a votação ficou para a próxima reunião no enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "expressão nominal isolada no estudo de oração coordenada sindética adversativa, sem valor oracional no período."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-889",
+      "number": 889,
+      "area": "Orações e períodos",
+      "stem": "No período “A proposta foi discutida, mas a votação ficou para a próxima reunião.”, a oração “mas a votação ficou para a próxima reunião”:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Opõe uma etapa já realizada a outra que não se concretizou no mesmo momento. Essa função organiza a leitura do período."
+        },
+        {
+          "letter": "B",
+          "text": "funciona como comentário sem ligação com a informação principal de oração coordenada sindética adversativa."
+        },
+        {
+          "letter": "C",
+          "text": "substitui o núcleo verbal associado a oração coordenada sindética adversativa por uma enumeração sem função sintática."
+        },
+        {
+          "letter": "D",
+          "text": "transforma oração coordenada sindética adversativa em sequência de ideias sem dependência sintática ou semântica."
+        },
+        {
+          "letter": "E",
+          "text": "apresenta dado que contradiz a construção de oração coordenada sindética adversativa estabelecida no enunciado."
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "portugues-891",
+      "number": 891,
+      "area": "Orações e períodos",
+      "stem": "Leia o período:\n\n“Os requisitos foram cumpridos; portanto, a inscrição será homologada.”\n\nA oração “portanto, a inscrição será homologada” é classificada como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "oração independente na análise de oração coordenada sindética conclusiva, pois não mantém relação sintática com o restante do período."
+        },
+        {
+          "letter": "B",
+          "text": "oração coordenada assindética na análise de oração coordenada sindética conclusiva, como se não houvesse vínculo expresso entre as ideias."
+        },
+        {
+          "letter": "C",
+          "text": "oração coordenada sindética conclusiva, pois apresenta a homologação como conclusão do cumprimento dos requisitos"
+        },
+        {
+          "letter": "D",
+          "text": "oração subordinada de valor incompatível com a função exercida por portanto, a inscrição será homologada no enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "expressão nominal isolada no estudo de oração coordenada sindética conclusiva, sem valor oracional no período."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-894",
+      "number": 894,
+      "area": "Orações e períodos",
+      "stem": "No período “Os requisitos foram cumpridos; portanto, a inscrição será homologada.”, a oração “portanto, a inscrição será homologada”:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Encadeia uma consequência à informação exposta no primeiro segmento. Essa função organiza a leitura do período."
+        },
+        {
+          "letter": "B",
+          "text": "funciona como comentário sem ligação com a informação principal de oração coordenada sindética conclusiva."
+        },
+        {
+          "letter": "C",
+          "text": "substitui o núcleo verbal associado a oração coordenada sindética conclusiva por uma enumeração sem função sintática."
+        },
+        {
+          "letter": "D",
+          "text": "transforma oração coordenada sindética conclusiva em sequência de ideias sem dependência sintática ou semântica."
+        },
+        {
+          "letter": "E",
+          "text": "apresenta dado que contradiz a construção de oração coordenada sindética conclusiva estabelecida no enunciado."
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "portugues-896",
+      "number": 896,
+      "area": "Orações e períodos",
+      "stem": "Leia o período:\n\n“Para evitar atrasos, a comissão revisará o cronograma.”\n\nA oração “Para evitar atrasos” é classificada como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "oração independente na análise de oração reduzida de infinitivo, pois não mantém relação sintática com o restante do período."
+        },
+        {
+          "letter": "B",
+          "text": "oração coordenada assindética na análise de oração reduzida de infinitivo, como se não houvesse vínculo expresso entre as ideias."
+        },
+        {
+          "letter": "C",
+          "text": "oração subordinada adverbial final reduzida de infinitivo, pois expressa a finalidade da revisão"
+        },
+        {
+          "letter": "D",
+          "text": "oração subordinada de valor incompatível com a função exercida por Para evitar atrasos no enunciado."
+        },
+        {
+          "letter": "E",
+          "text": "expressão nominal isolada no estudo de oração reduzida de infinitivo, sem valor oracional no período."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-899",
+      "number": 899,
+      "area": "Orações e períodos",
+      "stem": "No período “Para evitar atrasos, a comissão revisará o cronograma.”, a oração “Para evitar atrasos”:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apresenta o resultado pretendido com a ação da comissão. Essa função organiza a leitura do período."
+        },
+        {
+          "letter": "B",
+          "text": "funciona como comentário sem ligação com a informação principal de oração reduzida de infinitivo."
+        },
+        {
+          "letter": "C",
+          "text": "substitui o núcleo verbal associado a oração reduzida de infinitivo por uma enumeração sem função sintática."
+        },
+        {
+          "letter": "D",
+          "text": "transforma oração reduzida de infinitivo em sequência de ideias sem dependência sintática ou semântica."
+        },
+        {
+          "letter": "E",
+          "text": "apresenta dado que contradiz a construção de oração reduzida de infinitivo estabelecida no enunciado."
+        }
+      ],
+      "answer": "A"
+    },
+    {
+      "id": "portugues-901",
+      "number": 901,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Leia o trecho:\n\n“O relatório voltou a apresentar falhas de preenchimento.”\n\nA interpretação mais adequada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o trecho de pressuposto afirma informação incompatível com os termos empregados."
+        },
+        {
+          "letter": "B",
+          "text": "a leitura de pressuposto elimina qualquer relação entre as informações do enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "a palavra “voltou” pressupõe que falhas de preenchimento já haviam ocorrido anteriormente"
+        },
+        {
+          "letter": "D",
+          "text": "o sentido de pressuposto depende de acontecimento que o texto explicitamente nega."
+        },
+        {
+          "letter": "E",
+          "text": "a passagem de pressuposto reduz o texto a uma descrição sem posição ou efeito."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-902",
+      "number": 902,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Considerando o trecho “O relatório voltou a apresentar falhas de preenchimento.”, pode-se inferir que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a construção de pressuposto impede extrair qualquer conclusão do contexto apresentado."
+        },
+        {
+          "letter": "B",
+          "text": "a ideia de pressuposto equivale a informação que contraria o enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o trecho de pressuposto apresenta fato sem possibilidade de interpretação contextual."
+        },
+        {
+          "letter": "D",
+          "text": "a leitura de pressuposto substitui o ponto central por assunto não mencionado."
+        },
+        {
+          "letter": "E",
+          "text": "há referência a uma recorrência de falhas no relatório"
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "id": "portugues-906",
+      "number": 906,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Leia o trecho:\n\n“A biblioteca manteve as luzes acesas até tarde na véspera da prova.”\n\nA interpretação mais adequada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o trecho de inferência afirma informação incompatível com os termos empregados."
+        },
+        {
+          "letter": "B",
+          "text": "a leitura de inferência elimina qualquer relação entre as informações do enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "é razoável inferir que a proximidade da prova aumentou a procura pelo espaço de estudo"
+        },
+        {
+          "letter": "D",
+          "text": "o sentido de inferência depende de acontecimento que o texto explicitamente nega."
+        },
+        {
+          "letter": "E",
+          "text": "a passagem de inferência reduz o texto a uma descrição sem posição ou efeito."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-907",
+      "number": 907,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Considerando o trecho “A biblioteca manteve as luzes acesas até tarde na véspera da prova.”, pode-se inferir que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a construção de inferência impede extrair qualquer conclusão do contexto apresentado."
+        },
+        {
+          "letter": "B",
+          "text": "a ideia de inferência equivale a informação que contraria o enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o trecho de inferência apresenta fato sem possibilidade de interpretação contextual."
+        },
+        {
+          "letter": "D",
+          "text": "a leitura de inferência substitui o ponto central por assunto não mencionado."
+        },
+        {
+          "letter": "E",
+          "text": "o horário estendido está associado à expectativa de maior presença de estudantes"
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "id": "portugues-911",
+      "number": 911,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Leia o trecho:\n\n“A digitalização não resolve todos os problemas, mas reduz etapas e amplia o acesso aos serviços.”\n\nA interpretação mais adequada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o trecho de tese afirma informação incompatível com os termos empregados."
+        },
+        {
+          "letter": "B",
+          "text": "a leitura de tese elimina qualquer relação entre as informações do enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "a tese defende a digitalização como medida útil, embora reconheça que ela não é solução absoluta"
+        },
+        {
+          "letter": "D",
+          "text": "o sentido de tese depende de acontecimento que o texto explicitamente nega."
+        },
+        {
+          "letter": "E",
+          "text": "a passagem de tese reduz o texto a uma descrição sem posição ou efeito."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-912",
+      "number": 912,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Considerando o trecho “A digitalização não resolve todos os problemas, mas reduz etapas e amplia o acesso aos serviços.”, pode-se inferir que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a construção de tese impede extrair qualquer conclusão do contexto apresentado."
+        },
+        {
+          "letter": "B",
+          "text": "a ideia de tese equivale a informação que contraria o enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o trecho de tese apresenta fato sem possibilidade de interpretação contextual."
+        },
+        {
+          "letter": "D",
+          "text": "a leitura de tese substitui o ponto central por assunto não mencionado."
+        },
+        {
+          "letter": "E",
+          "text": "o autor adota posição favorável com ressalva sobre os limites da digitalização"
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "id": "portugues-916",
+      "number": 916,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Leia o trecho:\n\n“A coleta seletiva foi ampliada porque os resíduos recicláveis enviados ao aterro diminuíram no último semestre.”\n\nA interpretação mais adequada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o trecho de argumento afirma informação incompatível com os termos empregados."
+        },
+        {
+          "letter": "B",
+          "text": "a leitura de argumento elimina qualquer relação entre as informações do enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "a redução dos resíduos no aterro sustenta a ampliação da coleta seletiva"
+        },
+        {
+          "letter": "D",
+          "text": "o sentido de argumento depende de acontecimento que o texto explicitamente nega."
+        },
+        {
+          "letter": "E",
+          "text": "a passagem de argumento reduz o texto a uma descrição sem posição ou efeito."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-917",
+      "number": 917,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Considerando o trecho “A coleta seletiva foi ampliada porque os resíduos recicláveis enviados ao aterro diminuíram no último semestre.”, pode-se inferir que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a construção de argumento impede extrair qualquer conclusão do contexto apresentado."
+        },
+        {
+          "letter": "B",
+          "text": "a ideia de argumento equivale a informação que contraria o enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o trecho de argumento apresenta fato sem possibilidade de interpretação contextual."
+        },
+        {
+          "letter": "D",
+          "text": "a leitura de argumento substitui o ponto central por assunto não mencionado."
+        },
+        {
+          "letter": "E",
+          "text": "o resultado apresentado sustenta a continuidade ou o reforço da medida"
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "id": "portugues-921",
+      "number": 921,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Leia o trecho:\n\n“Depois de três horas de espera, o usuário agradeceu pela ‘agilidade’ do atendimento.”\n\nA interpretação mais adequada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o trecho de ironia afirma informação incompatível com os termos empregados."
+        },
+        {
+          "letter": "B",
+          "text": "a leitura de ironia elimina qualquer relação entre as informações do enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "as aspas em “agilidade” revelam ironia diante da longa espera"
+        },
+        {
+          "letter": "D",
+          "text": "o sentido de ironia depende de acontecimento que o texto explicitamente nega."
+        },
+        {
+          "letter": "E",
+          "text": "a passagem de ironia reduz o texto a uma descrição sem posição ou efeito."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-922",
+      "number": 922,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Considerando o trecho “Depois de três horas de espera, o usuário agradeceu pela ‘agilidade’ do atendimento.”, pode-se inferir que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a construção de ironia impede extrair qualquer conclusão do contexto apresentado."
+        },
+        {
+          "letter": "B",
+          "text": "a ideia de ironia equivale a informação que contraria o enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o trecho de ironia apresenta fato sem possibilidade de interpretação contextual."
+        },
+        {
+          "letter": "D",
+          "text": "a leitura de ironia substitui o ponto central por assunto não mencionado."
+        },
+        {
+          "letter": "E",
+          "text": "o enunciador critica a demora do atendimento por meio de uma avaliação aparentemente elogiosa"
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "id": "portugues-926",
+      "number": 926,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Leia o trecho:\n\n“Para a pesquisadora, os dados devem orientar a decisão, não substituí-la.”\n\nA interpretação mais adequada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o trecho de ponto de vista afirma informação incompatível com os termos empregados."
+        },
+        {
+          "letter": "B",
+          "text": "a leitura de ponto de vista elimina qualquer relação entre as informações do enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "a autora defende dados como apoio, sem transferir a eles a decisão humana"
+        },
+        {
+          "letter": "D",
+          "text": "o sentido de ponto de vista depende de acontecimento que o texto explicitamente nega."
+        },
+        {
+          "letter": "E",
+          "text": "a passagem de ponto de vista reduz o texto a uma descrição sem posição ou efeito."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-927",
+      "number": 927,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Considerando o trecho “Para a pesquisadora, os dados devem orientar a decisão, não substituí-la.”, pode-se inferir que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a construção de ponto de vista impede extrair qualquer conclusão do contexto apresentado."
+        },
+        {
+          "letter": "B",
+          "text": "a ideia de ponto de vista equivale a informação que contraria o enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o trecho de ponto de vista apresenta fato sem possibilidade de interpretação contextual."
+        },
+        {
+          "letter": "D",
+          "text": "a leitura de ponto de vista substitui o ponto central por assunto não mencionado."
+        },
+        {
+          "letter": "E",
+          "text": "a pesquisadora rejeita tanto a decisão sem dados quanto a transferência integral da decisão aos números"
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "id": "portugues-931",
+      "number": 931,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Leia o trecho:\n\n“O município registrou queda no consumo de água; para os técnicos, a campanha de conscientização teve papel decisivo.”\n\nA interpretação mais adequada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o trecho de relação entre fato e opinião afirma informação incompatível com os termos empregados."
+        },
+        {
+          "letter": "B",
+          "text": "a leitura de relação entre fato e opinião elimina qualquer relação entre as informações do enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "a queda no consumo é apresentada como fato, enquanto o papel decisivo da campanha é uma interpretação dos técnicos"
+        },
+        {
+          "letter": "D",
+          "text": "o sentido de relação entre fato e opinião depende de acontecimento que o texto explicitamente nega."
+        },
+        {
+          "letter": "E",
+          "text": "a passagem de relação entre fato e opinião reduz o texto a uma descrição sem posição ou efeito."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-932",
+      "number": 932,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Considerando o trecho “O município registrou queda no consumo de água; para os técnicos, a campanha de conscientização teve papel decisivo.”, pode-se inferir que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a construção de relação entre fato e opinião impede extrair qualquer conclusão do contexto apresentado."
+        },
+        {
+          "letter": "B",
+          "text": "a ideia de relação entre fato e opinião equivale a informação que contraria o enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o trecho de relação entre fato e opinião apresenta fato sem possibilidade de interpretação contextual."
+        },
+        {
+          "letter": "D",
+          "text": "a leitura de relação entre fato e opinião substitui o ponto central por assunto não mencionado."
+        },
+        {
+          "letter": "E",
+          "text": "o texto diferencia um dado verificável de uma avaliação sobre suas possíveis causas"
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "id": "portugues-936",
+      "number": 936,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Leia o trecho:\n\n“Há quem veja o trabalho remoto como isolamento; contudo, equipes bem organizadas podem manter trocas frequentes.”\n\nA interpretação mais adequada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o trecho de contra-argumento afirma informação incompatível com os termos empregados."
+        },
+        {
+          "letter": "B",
+          "text": "a leitura de contra-argumento elimina qualquer relação entre as informações do enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o segundo segmento apresenta contra-argumento à ideia de que o trabalho remoto produz inevitavelmente isolamento"
+        },
+        {
+          "letter": "D",
+          "text": "o sentido de contra-argumento depende de acontecimento que o texto explicitamente nega."
+        },
+        {
+          "letter": "E",
+          "text": "a passagem de contra-argumento reduz o texto a uma descrição sem posição ou efeito."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-937",
+      "number": 937,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Considerando o trecho “Há quem veja o trabalho remoto como isolamento; contudo, equipes bem organizadas podem manter trocas frequentes.”, pode-se inferir que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a construção de contra-argumento impede extrair qualquer conclusão do contexto apresentado."
+        },
+        {
+          "letter": "B",
+          "text": "a ideia de contra-argumento equivale a informação que contraria o enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o trecho de contra-argumento apresenta fato sem possibilidade de interpretação contextual."
+        },
+        {
+          "letter": "D",
+          "text": "a leitura de contra-argumento substitui o ponto central por assunto não mencionado."
+        },
+        {
+          "letter": "E",
+          "text": "o texto admite uma crítica, mas mostra que a organização da equipe pode modificar esse resultado"
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "id": "portugues-941",
+      "number": 941,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Leia o trecho:\n\n“A coordenação informou ao servidor que seu pedido seria analisado amanhã.”\n\nA interpretação mais adequada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o trecho de ambiguidade afirma informação incompatível com os termos empregados."
+        },
+        {
+          "letter": "B",
+          "text": "a leitura de ambiguidade elimina qualquer relação entre as informações do enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o possessivo “seu” pode referir-se à coordenação ou ao servidor, o que torna a redação ambígua"
+        },
+        {
+          "letter": "D",
+          "text": "o sentido de ambiguidade depende de acontecimento que o texto explicitamente nega."
+        },
+        {
+          "letter": "E",
+          "text": "a passagem de ambiguidade reduz o texto a uma descrição sem posição ou efeito."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-942",
+      "number": 942,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Considerando o trecho “A coordenação informou ao servidor que seu pedido seria analisado amanhã.”, pode-se inferir que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a construção de ambiguidade impede extrair qualquer conclusão do contexto apresentado."
+        },
+        {
+          "letter": "B",
+          "text": "a ideia de ambiguidade equivale a informação que contraria o enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o trecho de ambiguidade apresenta fato sem possibilidade de interpretação contextual."
+        },
+        {
+          "letter": "D",
+          "text": "a leitura de ambiguidade substitui o ponto central por assunto não mencionado."
+        },
+        {
+          "letter": "E",
+          "text": "a identificação de quem apresentou o pedido depende de esclarecimento adicional"
+        }
+      ],
+      "answer": "E"
+    },
+    {
+      "id": "portugues-946",
+      "number": 946,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Leia o trecho:\n\n“Primeiro, a equipe identificou o problema. Em seguida, reuniu evidências. Só então definiu a medida a ser adotada.”\n\nA interpretação mais adequada é:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "o trecho de progressão argumentativa afirma informação incompatível com os termos empregados."
+        },
+        {
+          "letter": "B",
+          "text": "a leitura de progressão argumentativa elimina qualquer relação entre as informações do enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "a sequência mostra que a decisão foi tomada após identificação do problema e reunião de evidências"
+        },
+        {
+          "letter": "D",
+          "text": "o sentido de progressão argumentativa depende de acontecimento que o texto explicitamente nega."
+        },
+        {
+          "letter": "E",
+          "text": "a passagem de progressão argumentativa reduz o texto a uma descrição sem posição ou efeito."
+        }
+      ],
+      "answer": "C"
+    },
+    {
+      "id": "portugues-947",
+      "number": 947,
+      "area": "Leitura inferencial e argumentação",
+      "stem": "Considerando o trecho “Primeiro, a equipe identificou o problema. Em seguida, reuniu evidências. Só então definiu a medida a ser adotada.”, pode-se inferir que:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "a construção de progressão argumentativa impede extrair qualquer conclusão do contexto apresentado."
+        },
+        {
+          "letter": "B",
+          "text": "a ideia de progressão argumentativa equivale a informação que contraria o enunciado."
+        },
+        {
+          "letter": "C",
+          "text": "o trecho de progressão argumentativa apresenta fato sem possibilidade de interpretação contextual."
+        },
+        {
+          "letter": "D",
+          "text": "a leitura de progressão argumentativa substitui o ponto central por assunto não mencionado."
+        },
+        {
+          "letter": "E",
+          "text": "as ações são organizadas como etapas sucessivas de um procedimento de análise"
+        }
+      ],
+      "answer": "E"
+    }
+  ],
+  "status": "resolved",
+  "resolution": "Os 40 achados foram substituídos; mais três reparos concretos (203, 584 e 858) constam em Autoria_Portugues_Reparos_Fechamento_2026-12-04.json."
+}

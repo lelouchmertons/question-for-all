@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04",
+  "status": "passed",
+  "total": 5350,
+  "portugues": 1000,
+  "plannedLot": 58,
+  "additionalRepairs": 43,
+  "contentChangesThisTurn": 101,
+  "plannedRewrittenTotal": 408,
+  "closingRepairs": 43,
+  "orderOnly": 549,
+  "unchangedOtherSubjects": true,
+  "duplicateCompleteItems": [],
+  "answerDistribution": {
+    "A": 182,
+    "B": 208,
+    "C": 194,
+    "D": 200,
+    "E": 216
+  },
+  "periodicAgreement": {
+    "5": 0.22512562814070353,
+    "10": 0.1919191919191919,
+    "25": 0.19794871794871796,
+    "50": 0.19894736842105262
+  },
+  "progressMigrationCases": 2745,
+  "migrationIdempotent": true,
+  "rewrittenItemsDoNotInheritOldAnswers": true,
+  "areasBefore": 55,
+  "areasAfter": 40
+}

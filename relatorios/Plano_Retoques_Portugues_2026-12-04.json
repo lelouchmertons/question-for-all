@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "baseline": "40699f4",
-  "scope": "Relatório e planejamento; nenhuma questão alterada.",
+  "scope": "Plano original de 408 intervenções concluído; 43 reparos adicionais registrados no fechamento.",
   "questionCount": 1000,
   "structural": {
     "uniqueIds": true,
@@ -2529,7 +2529,8 @@
           "area": "Correspondência oficial",
           "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
         }
-      ]
+      ],
+      "status": "validated_pending_publication"
     }
   ],
   "limitations": [
@@ -2760,12 +2761,15 @@
     }
   ],
   "executionRule": "Sete lotes de 50 e último de 58; um lote completo por comando.",
-  "status": "lot7_published",
+  "status": "validated_pending_publication",
   "remaining": {
-    "lots": 1,
-    "items": 58,
-    "distribution": [
-      58
-    ]
+    "lots": 0,
+    "items": 0,
+    "distribution": []
+  },
+  "closing": {
+    "additionalContentRepairs": 43,
+    "orderOnly": 549,
+    "verification": "Verificacao_Portugues_Fechamento_2026-12-04.json"
   }
 }

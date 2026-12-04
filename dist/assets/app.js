@@ -1,4 +1,5 @@
-import { questionBank } from "./questions.js?v=282";
+import {migratePortugueseAnswerLayouts} from './portugues-fechamento-final.js?v=1';
+import { questionBank } from "./questions.js?v=283";
 import { progressKey, progressRecord } from "./progress-identity.js?v=1";
 
 const STORAGE_KEY = "caderno330-progress-v1";
@@ -8,6 +9,7 @@ const recommendedOrder = ["portugues", "ingles", "matematica", "direito-constitu
 const ids = ["subject-filter","topic-filter","order-filter","question-number","setup-message","start-study","open-simulator","simulador","back-from-simulator","simulator-config","sim-total","sim-subjects","sim-message","start-simulation","simulation-results","simulation-summary","simulation-subject-results","simulation-topic-results","save-simulation","review-simulation-errors","new-simulation","simulation-history-list","answered-count","answered-total","correct-count","wrong-count","accuracy-rate","progress-fill","progress-subject-filter","reset-progress","reset-dialog","estudo","back-home","session-position","session-label","question-strip","question-subject","question-display-number","question-topic","question-stem","alternatives","confirm-answer","answer-hint","feedback","feedback-result","feedback-explanation","correct-answer","feedback-topic","previous-question","next-question","focus-toggle","total-count"];
 const els = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
 let progress = loadJson(STORAGE_KEY, {});
+if (migratePortugueseAnswerLayouts(progress, questionBank.questions)) { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(progress)); } catch {} }
 let savedSimulations = loadJson(SIMULATION_STORAGE_KEY, []);
 let session = [], cursor = 0, selectedAnswer = null, revealed = false, studyMode = "practice", simulation = null;
 let simulatorOrder = [...new Set([...recommendedOrder, ...orderedSubjects().map(subject => subject.id)])].filter(id => questionBank.subjects.some(subject => subject.id === id));
@@ -175,7 +177,7 @@ function renderReviewQuestion() {
 function renderQuestion() { if (studyMode === "simulation") renderSimulationQuestion(); else if (studyMode === "review") renderReviewQuestion(); else renderPracticeQuestion(); }
 function confirmPractice() {
   if (!selectedAnswer || revealed) return; const question = session[cursor], correct = selectedAnswer === question.answer; revealed = true;
-  progress[progressKey(question)] = { status: correct ? "correct" : "wrong", selected: selectedAnswer, answeredAt: new Date().toISOString() }; saveProgress();
+  progress[progressKey(question)] = { status: correct ? "correct" : "wrong", selected: selectedAnswer, answerLayoutVersion: question.answerLayoutVersion || null, answeredAt: new Date().toISOString() }; saveProgress();
   els.alternatives.querySelectorAll(".alternative").forEach(label => { const input = label.querySelector("input"); input.disabled = true; label.classList.add("locked"); if (input.value === question.answer) label.classList.add("correct-answer"); if (input.value === selectedAnswer && !correct) label.classList.add("wrong-answer"); });
   els["confirm-answer"].hidden = true; els["answer-hint"].textContent = "Resposta registrada neste aparelho."; showFeedback(question, selectedAnswer, correct); renderQuestionStrip();
 }

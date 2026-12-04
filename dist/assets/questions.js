@@ -1,3 +1,5 @@
+import {applyPortugueseClosing} from './portugues-fechamento-final.js?v=1';
+import {portuguesRetoquesLote8} from './portugues-retoques-lote8.js?v=1';
 import {portuguesRetoquesLote7} from './portugues-retoques-lote7.js?v=1';
 import {portuguesRetoquesLote6} from './portugues-retoques-lote6.js?v=1';
 import {portuguesRetoquesLote5} from './portugues-retoques-lote5.js?v=1';
@@ -23897,3 +23899,11 @@ const portuguesRetoquesL7=new Map(portuguesRetoquesLote7.map(q=>[q.id,q]));
 if(portuguesRetoquesL7.size!==50)throw new Error('Lote 7 de Português deve conter 50 IDs únicos.');
 questionBank.questions=questionBank.questions.map(q=>portuguesRetoquesL7.get(q.id)||q);
 questionBank.review.portuguesRetoques20261204Lote7={date:'2026-12-04',count:50,ids:[...portuguesRetoquesL7.keys()],contentVersion:'portugues-retoques-20261204-l7'};
+
+const portuguesRetoquesL8=new Map(portuguesRetoquesLote8.map(q=>[q.id,q]));
+if(portuguesRetoquesL8.size!==58)throw new Error('Lote 8 de Português deve conter 58 IDs únicos.');
+questionBank.questions=questionBank.questions.map(q=>portuguesRetoquesL8.get(q.id)||q);
+questionBank.review.portuguesRetoques20261204Lote8={date:'2026-12-04',count:58,ids:[...portuguesRetoquesL8.keys()],contentVersion:'portugues-retoques-20261204-l8'};
+
+applyPortugueseClosing(questionBank);
+questionBank.review.portuguesFechamento20261204={planned:408,additionalRepairs:43,legacyLayouts:549,areaAliases:true};

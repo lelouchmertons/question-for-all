@@ -1,0 +1,84 @@
+FECHAMENTO DE PORTUGUÊS — 04/12/2026
+
+Oito lotes concluídos: 408 intervenções planejadas, mais 43 reparos residuais identificados no fechamento. Permanecem 1.000 questões de Português e 5.350 no site.
+
+LOTE 8
+58 questões reescritas integralmente com alternativas concretas, explicações e razões editoriais para cada distrator. Os 40 moldes residuais fora do manifesto e os problemas dos itens 203, 584 e 858 foram corrigidos neste mesmo fechamento. IDs e números preservados; conteúdo alterado recebe versão própria.
+
+ORGANIZAÇÃO E PROGRESSO
+549 itens restantes tiveram apenas suas alternativas reordenadas. Não são contados como reescritos. Distribuição final: A 182; B 208; C 194; D 200; E 216. Removido o ciclo previsível de letras. 55 rótulos de área foram normalizados para 40, preservando subtópicos. Respostas anteriores dos itens apenas reordenados migram pela correspondência da alternativa; itens reescritos não herdam respostas de versões antigas. A migração passou por 2.745 casos e teste de idempotência. Não se apagam registros antigos nem históricos de simulados.
+
+COBERTURA
+Ortografia oficial: questões 050, 052.
+Classes de palavras e flexões nominais e verbais: questões 023, 024, 025, 026, 027, 028, 971, 973.
+Sintaxe: funções, períodos e relações entre orações: questões 016, 852, 857.
+Predicação, regência verbal/nominal e crase: questões 016, 023, 033, 046, 047.
+Concordância nominal, verbal e ideológica: questões 029, 030, exp-075, 970.
+Colocação pronominal: questões 035, exp-080, 702.
+Homônimos e parônimos: questões 043, 659, 669.
+Denotação e conotação: questões exp-086, 589.
+Metáfora, metonímia, prosopopeia, antítese e pleonasmo: questões 352, 760, 765, 775, 790.
+Sinonímia e antonímia: questões 679, 684.
+Pontuação: ponto, ponto e vírgula, dois-pontos, exclamação e interrogação: questões 31, 039, 609, 624, 634, 644.
+Redação oficial, tratamento e correspondência: questões 346, 858, 878, 883.
+Compreensão e interpretação: questões 001, 002, 005.
+A matriz JSON contém exemplos efetivamente presentes. A pontuação e os demais subtemas têm também itens além dessas testemunhas.
+
+VALIDAÇÃO
+Contagens, IDs únicos, sequência 1–1.000, cinco alternativas distintas, chave válida, autoria das 101 intervenções deste fechamento, ausência de duplicatas integrais, preservação das outras matérias, migração de progresso e referências do cache passaram pelas verificações. Duplicação integral não detecta automaticamente toda semelhança pedagógica.
+
+LIMITES
+Cobertura indica presença de temas, não equivalência de profundidade nem previsão de incidência em prova.
+Triagem estrutural e de padrões sobre 1.000 itens; revisão editorial dos 408 planejados mais 43 achados. Não houve nova resolução independente das 1.000 neste fechamento.
+O edital original integral de farmacêutico não está disponível neste fechamento; não se certifica sua cobertura literal integral.
+Não há validação psicométrica nem promessa de dificuldade idêntica ou erro zero. Há itens básicos e itens de análise/inferência.
+
+Distribuição por área (não é estimativa estatística de incidência):
+Sintaxe e período composto: 127
+Semântica e significação: 78
+Pontuação: 69
+Classes de palavras: 67
+Interpretação de texto: 59
+Coesão e coerência: 53
+Concordância: 53
+Redação oficial: 52
+Formação de palavras: 51
+Regência e crase: 50
+Figuras de linguagem e estilo: 48
+Colocação pronominal: 45
+Tipologia e gêneros textuais: 43
+Ortografia e acentuação: 41
+Conectivos e relações lógico-discursivas: 41
+Leitura inferencial e argumentação: 41
+Concordância ideológica: 10
+Flexões nominais e verbais: 10
+Formas de tratamento: 10
+Correspondência oficial: 10
+Concordância e regência: 9
+Crase: 6
+Reescrita: 4
+Ortografia: 3
+Acentuação gráfica: 3
+Concordância verbal: 2
+Regência: 2
+Coesão referencial: 1
+Coesão sequencial: 1
+Coerência textual: 1
+Intertextualidade: 1
+Modalização: 1
+Regência verbal: 1
+Regência nominal: 1
+Funções da linguagem: 1
+Registros de linguagem: 1
+Vocabulário: 1
+Dicionários e verbetes: 1
+Questão integrada: 1
+Semântica verbal: 1
+
+Fontes de consulta: https://funag.gov.br/manual/index.php?title=V%C3%ADrgula
+https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal
+https://funag.gov.br/manual/index.php?title=Coloca%C3%A7%C3%A3o_pronominal
+https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica
+Publicação será registrada em Publicacao_Portugues_Retoques_Lote_8_2026-12-04.json.
+
+Testemunhas complementares: vírgula 36; ênclise 717; silepse de gênero 962; silepse de número 965.

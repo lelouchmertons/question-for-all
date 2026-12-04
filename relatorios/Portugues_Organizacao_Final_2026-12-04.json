@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-04",
+  "version": "portugues-layout-20261204",
+  "additionalRepairs": 43,
+  "legacyLayouts": 549,
+  "areaAliases": {
+    "Interpretação": "Interpretação de texto",
+    "Pontuação e sentido": "Pontuação",
+    "Acentuação": "Acentuação gráfica",
+    "Acentuação e reforma ortográfica": "Acentuação gráfica",
+    "Tipologia textual": "Tipologia e gêneros textuais",
+    "Tipologia e gêneros": "Tipologia e gêneros textuais",
+    "Semântica": "Semântica e significação",
+    "Semântica e sentido": "Semântica e significação",
+    "Significação das palavras": "Semântica e significação",
+    "Reescrita e manutenção de sentido": "Reescrita",
+    "Período composto": "Sintaxe e período composto",
+    "Orações e períodos": "Sintaxe e período composto",
+    "Sintaxe": "Sintaxe e período composto",
+    "Classes de palavras e morfologia": "Classes de palavras",
+    "Formação de palavras e vocabulário": "Formação de palavras",
+    "Redação oficial e comunicação": "Redação oficial"
+  },
+  "answerDistribution": {
+    "A": 182,
+    "B": 208,
+    "C": 194,
+    "D": 200,
+    "E": 216
+  },
+  "periodicAgreement": {
+    "5": 0.22512562814070353,
+    "10": 0.1919191919191919,
+    "25": 0.19794871794871796,
+    "50": 0.19894736842105262
+  },
+  "method": "Reordenação aleatória dos 549 itens sem reescrita, preservando conteúdos e mapeando letras antigas para novas. Quotas globais aproximadas de 180–220 por letra, sem ciclo."
+}

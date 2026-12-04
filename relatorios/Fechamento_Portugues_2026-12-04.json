@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-04",
+  "status": "validated_pending_publication",
+  "plannedLots": 8,
+  "plannedRewrites": 408,
+  "additionalRewrites": 43,
+  "totalContentRewrites": 451,
+  "portugueseCount": 1000,
+  "totalSiteCount": 5350,
+  "coverageBasis": "Trecho de Língua Portuguesa do edital de perito fornecido na conversa; os temas históricos do banco foram preservados.",
+  "coverage": [
+    {
+      "theme": "Ortografia oficial",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-050",
+          "topic": "Ortografia",
+          "stem": "Assinale a alternativa em que todas as palavras estão grafadas de acordo com a ortografia oficial vigente:",
+          "correct": "exceção, empecilho, privilégio."
+        },
+        {
+          "id": "portugues-052",
+          "topic": "Acentuação e reforma ortográfica",
+          "stem": "Em comunicado que distingue fato passado de possibilidade presente, assinale a redação correta segundo as regras de acentuação e a ortografia oficial:",
+          "correct": "O servidor pôde comparecer ontem, mas não pode comparecer hoje."
+        }
+      ]
+    },
+    {
+      "theme": "Classes de palavras e flexões nominais e verbais",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-023",
+          "topic": "Classes de palavras - pronome relativo",
+          "stem": "Em qual alternativa o pronome relativo foi empregado com a regência exigida pelo verbo da oração?",
+          "correct": "O medicamento de que o paciente necessita está disponível."
+        },
+        {
+          "id": "portugues-024",
+          "topic": "Classes de palavras - valor da conjunção",
+          "stem": "No enunciado ‘Como o sistema estava indisponível, os registros foram feitos manualmente’, a palavra ‘Como’ introduz ideia de:",
+          "correct": "causa."
+        },
+        {
+          "id": "portugues-025",
+          "topic": "Classes de palavras - advérbio",
+          "stem": "No trecho ‘A equipe respondeu bastante rapidamente às solicitações’, os termos ‘bastante’ e ‘rapidamente’ são, respectivamente:",
+          "correct": "advérbio de intensidade e advérbio de modo."
+        },
+        {
+          "id": "portugues-026",
+          "topic": "Classes de palavras - emprego de “se”",
+          "stem": "Em nota de divulgação, lê-se: ‘Publicaram-se os resultados definitivos.’ A classificação correta do termo ‘se’ é:",
+          "correct": "partícula apassivadora."
+        },
+        {
+          "id": "portugues-027",
+          "topic": "Classes de palavras - valor de “que”",
+          "stem": "No período ‘É necessário que os dados sejam conferidos’, a palavra ‘que’ exerce a função de:",
+          "correct": "conjunção integrante."
+        },
+        {
+          "id": "portugues-028",
+          "topic": "Classes de palavras - artigo e pronome",
+          "stem": "Em qual alternativa a forma ‘a’ funciona como pronome demonstrativo, e não como artigo?",
+          "correct": "A que recebeu maior pontuação foi classificada."
+        },
+        {
+          "id": "portugues-971",
+          "topic": "Flexão nominal",
+          "stem": "Uma revisão deve flexionar para o plural as expressões “o cidadão responsável”, “o escrivão atento” e “o caráter essencial”. Qual sequência atende à norma-padrão?",
+          "correct": "os cidadãos responsáveis; os escrivães atentos; os caracteres essenciais."
+        },
+        {
+          "id": "portugues-973",
+          "topic": "Flexão verbal",
+          "stem": "Na frase “Se ele vier amanhã, iniciaremos a análise”, a forma “vier” está no:",
+          "correct": "futuro do subjuntivo"
+        }
+      ]
+    },
+    {
+      "theme": "Sintaxe: funções, períodos e relações entre orações",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-016",
+          "topic": "Sintaxe - predicação verbal",
+          "stem": "Na frase de um parecer, ‘A comissão considerou inadequada a proposta’, os termos ‘a proposta’ e ‘inadequada’ exercem, respectivamente, as funções de:",
+          "correct": "objeto direto e predicativo do objeto."
+        },
+        {
+          "id": "portugues-852",
+          "topic": "Relações entre orações",
+          "stem": "Leia: “É necessário que os candidatos apresentem a documentação completa”. O enunciado estabelece:",
+          "correct": "uma exigência de apresentação, sem comprovar que os candidatos já a cumpriram."
+        },
+        {
+          "id": "portugues-857",
+          "topic": "Relações entre orações",
+          "stem": "Leia: “Os documentos que apresentavam rasuras foram devolvidos”. Qual conclusão evita acrescentar exclusividade não expressa?",
+          "correct": "os documentos com rasuras mencionados foram devolvidos, sem que se determine a situação de todos os demais documentos."
+        }
+      ]
+    },
+    {
+      "theme": "Predicação, regência verbal/nominal e crase",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-016",
+          "topic": "Sintaxe - predicação verbal",
+          "stem": "Na frase de um parecer, ‘A comissão considerou inadequada a proposta’, os termos ‘a proposta’ e ‘inadequada’ exercem, respectivamente, as funções de:",
+          "correct": "objeto direto e predicativo do objeto."
+        },
+        {
+          "id": "portugues-023",
+          "topic": "Classes de palavras - pronome relativo",
+          "stem": "Em qual alternativa o pronome relativo foi empregado com a regência exigida pelo verbo da oração?",
+          "correct": "O medicamento de que o paciente necessita está disponível."
+        },
+        {
+          "id": "portugues-033",
+          "topic": "Regência nominal",
+          "stem": "Assinale a alternativa em que a relação entre o nome e seu complemento está construída de acordo com a regência normativa:",
+          "correct": "A medida foi favorável aos usuários."
+        },
+        {
+          "id": "portugues-046",
+          "topic": "Crase",
+          "stem": "Em qual alternativa o acento grave indicativo de crase foi empregado de acordo com a norma-padrão?",
+          "correct": "A equipe encaminhou o relatório à autoridade competente."
+        },
+        {
+          "id": "portugues-047",
+          "topic": "Crase - locução",
+          "stem": "Em aviso de urgência, assinale a frase que emprega corretamente crase em locução adverbial:",
+          "correct": "A equipe realizou o procedimento às pressas."
+        }
+      ]
+    },
+    {
+      "theme": "Concordância nominal, verbal e ideológica",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-029",
+          "topic": "Concordância verbal",
+          "stem": "Em um despacho, a concordância deve obedecer à norma-padrão. Assinale a alternativa correta:",
+          "correct": "Devem existir soluções mais adequadas para o problema."
+        },
+        {
+          "id": "portugues-030",
+          "topic": "Concordância verbal",
+          "stem": "Para redigir comunicado formal sem desvio de concordância verbal, assinale a frase correta:",
+          "correct": "Cerca de vinte processos permanecem pendentes."
+        },
+        {
+          "id": "portugues-exp-075",
+          "topic": "Concordância nominal",
+          "stem": "Em relatório acompanhado de documentos, assinale a alternativa que apresenta concordância nominal adequada:",
+          "correct": "Seguem anexas as planilhas solicitadas."
+        },
+        {
+          "id": "portugues-970",
+          "topic": "Concordância ideológica",
+          "stem": "Compare I. “Os brasileiros somos responsáveis por esse patrimônio.” II. “Nós, brasileiros, somos responsáveis por esse patrimônio.” Na análise tradicional:",
+          "correct": "I apresenta silepse de pessoa; II tem concordância regular com o pronome nós expresso."
+        },
+        {
+          "id": "portugues-962",
+          "topic": "Silepse de gênero",
+          "stem": "Considerando que a autoridade mencionada é uma mulher, a redação adequada é:",
+          "correct": "Vossa Excelência está satisfeita com o resultado."
+        },
+        {
+          "id": "portugues-965",
+          "topic": "Silepse de número",
+          "stem": "A frase que apresenta concordância ideológica de número é:",
+          "correct": "O casal chegou animado e saíram logo depois da cerimônia."
+        }
+      ]
+    },
+    {
+      "theme": "Colocação pronominal",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-035",
+          "topic": "Colocação pronominal - mesóclise",
+          "stem": "Em registro formal sem palavra atrativa, a forma com mesóclise adequada é:",
+          "correct": "Informar-me-iam os resultados amanhã."
+        },
+        {
+          "id": "portugues-exp-080",
+          "topic": "Colocação pronominal - próclise",
+          "stem": "Em comunicado iniciado por palavra negativa, a colocação pronominal conforme a norma-padrão é:",
+          "correct": "Não me comunicaram a alteração."
+        },
+        {
+          "id": "portugues-702",
+          "topic": "Próclise, ênclise e mesóclise",
+          "stem": "Na norma-padrão de colocação pronominal, qual análise justifica “Nunca se divulgarão esses dados”?",
+          "correct": "A palavra negativa sem pausa antes do verbo exige a próclise, mesmo com o verbo no futuro."
+        },
+        {
+          "id": "portugues-717",
+          "topic": "Próclise, ênclise e mesóclise",
+          "stem": "No padrão formal de colocação pronominal adotado em provas, qual abertura de período emprega ênclise sem elemento atrativo anterior?",
+          "correct": "Encaminham-se os anexos para conferência."
+        }
+      ]
+    },
+    {
+      "theme": "Homônimos e parônimos",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-043",
+          "topic": "Semântica - parônimos",
+          "stem": "Complete corretamente o trecho: ‘Após examinar o processo, a autoridade decidiu ________ a decisão anterior e determinou a ________ do documento pelo setor responsável.’",
+          "correct": "retificar / retificação"
+        },
+        {
+          "id": "portugues-659",
+          "topic": "Homônimos",
+          "stem": "Assinale a alternativa em que a palavra destacada tem o mesmo sentido de “sessão” em “A sessão foi encerrada”.",
+          "correct": "A sessão de cinema começou às oito horas."
+        },
+        {
+          "id": "portugues-669",
+          "topic": "Parônimos",
+          "stem": "Assinale a frase redigida conforme a norma-padrão.",
+          "correct": "O servidor ratificou a decisão depois de revisar o processo."
+        }
+      ]
+    },
+    {
+      "theme": "Denotação e conotação",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-exp-086",
+          "topic": "Semântica - denotação e conotação",
+          "stem": "No trecho ‘A notícia acendeu o debate sobre a medida’, o verbo ‘acendeu’ é empregado em sentido:",
+          "correct": "conotativo, pois indica o surgimento de atenção ou preocupação."
+        },
+        {
+          "id": "portugues-589",
+          "topic": "Denotação e conotação",
+          "stem": "Na frase “O diretor colocou os pés no chão antes de decidir”, a expressão destacada foi usada em sentido:",
+          "correct": "conotativo, pois significa agir com realismo."
+        }
+      ]
+    },
+    {
+      "theme": "Metáfora, metonímia, prosopopeia, antítese e pleonasmo",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-352",
+          "topic": "Efeito de sentido",
+          "stem": "Leia: “Com o novo protocolo, a equipe ganhou uma bússola para decidir em situações de incerteza.” A imagem de “bússola” produz sentido porque:",
+          "correct": "transfere a função concreta de orientar percursos para a função abstrata de orientar decisões."
+        },
+        {
+          "id": "portugues-760",
+          "topic": "Leitura expressiva",
+          "stem": "Em “O arquivo reúne cem Machado de Assis”, o contexto de catalogação permite interpretar o nome do autor como:",
+          "correct": "designação de exemplares de suas obras, por uma relação de autoria."
+        },
+        {
+          "id": "portugues-765",
+          "topic": "Leitura expressiva",
+          "stem": "Em qual frase a prosopopeia se distingue mais diretamente da simples nomeação convencional de partes de objetos?",
+          "correct": "A noite aconselhou o viajante a esperar."
+        },
+        {
+          "id": "portugues-775",
+          "topic": "Leitura expressiva",
+          "stem": "Em “Havia esperança no discurso e desalento nos rostos”, o emprego de ideias opostas em relação a dois aspectos da situação exemplifica:",
+          "correct": "antítese, pelo contraste entre esperança e desalento."
+        },
+        {
+          "id": "portugues-790",
+          "topic": "Leitura expressiva",
+          "stem": "Leia: “Naquela hora, nada me bastava: queria ver, ver com meus próprios olhos”. O contexto favorece classificar o reforço final como:",
+          "correct": "pleonasmo expressivo, associado à insistência do enunciador em testemunhar."
+        }
+      ]
+    },
+    {
+      "theme": "Sinonímia e antonímia",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-679",
+          "topic": "Sinonímia",
+          "stem": "No contexto “a medida foi célere”, a palavra “célere” pode ser substituída, sem alterar o sentido principal, por:",
+          "correct": "rápida."
+        },
+        {
+          "id": "portugues-684",
+          "topic": "Antonímia",
+          "stem": "O antônimo mais adequado de “provisório” é:",
+          "correct": "definitivo."
+        }
+      ]
+    },
+    {
+      "theme": "Pontuação: ponto, ponto e vírgula, dois-pontos, exclamação e interrogação",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-31",
+          "topic": "Ponto final",
+          "stem": "Em comunicado com duas ações sucessivas, assinale a alternativa em que o ponto final separa adequadamente períodos autônomos:",
+          "correct": "A reunião foi encerrada. Em seguida, a ata foi assinada."
+        },
+        {
+          "id": "portugues-039",
+          "topic": "Pontuação - ponto e vírgula",
+          "stem": "Na organização de uma enumeração complexa em ata, assinale a alternativa em que o ponto e vírgula é empregado adequadamente:",
+          "correct": "Foram convocados Ana, farmacêutica; Bruno, enfermeiro; e Carlos, médico."
+        },
+        {
+          "id": "portugues-609",
+          "topic": "Dois-pontos",
+          "stem": "Os dois-pontos estão corretamente empregados em:",
+          "correct": "A coordenadora fez um pedido: que todos revisassem o material."
+        },
+        {
+          "id": "portugues-624",
+          "topic": "Ponto e vírgula",
+          "stem": "O ponto e vírgula é adequado em:",
+          "correct": "Os candidatos do turno da manhã aguardaram; os do turno da tarde foram chamados depois."
+        },
+        {
+          "id": "portugues-634",
+          "topic": "Ponto de exclamação",
+          "stem": "Em qual alternativa o ponto de exclamação é adequado ao efeito de sentido pretendido?",
+          "correct": "Que resultado excelente alcançou a equipe!"
+        },
+        {
+          "id": "portugues-644",
+          "topic": "Ponto de interrogação",
+          "stem": "Em qual alternativa o ponto de interrogação foi empregado corretamente?",
+          "correct": "Qual documento deve ser apresentado no atendimento?"
+        },
+        {
+          "id": "portugues-036",
+          "topic": "Pontuação - vírgula",
+          "stem": "Assinale a alternativa cuja pontuação isola corretamente informação intercalada sem comprometer a estrutura sintática do período:",
+          "correct": "A equipe, após conferir os lotes, liberou os produtos."
+        }
+      ]
+    },
+    {
+      "theme": "Redação oficial, tratamento e correspondência",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-346",
+          "topic": "Regência verbal e crase",
+          "stem": "Assinale a alternativa correta conforme a norma-padrão quanto a crase antes de pronome de tratamento.",
+          "correct": "O ofício foi dirigido a Vossa Senhoria com os esclarecimentos solicitados."
+        },
+        {
+          "id": "portugues-858",
+          "topic": "Formas de tratamento",
+          "stem": "No quadro tradicional de tratamentos do Manual de Redação da Presidência da República, 3ª edição de 2018, a forma apresentada para dirigir-se a ministro de Estado é:",
+          "correct": "Vossa Excelência."
+        },
+        {
+          "id": "portugues-878",
+          "topic": "Correspondência oficial",
+          "stem": "A finalidade principal de um ofício é:",
+          "correct": "comunicar assunto de caráter oficial entre órgãos ou autoridades."
+        },
+        {
+          "id": "portugues-883",
+          "topic": "Correspondência oficial",
+          "stem": "Em redação oficial, a linguagem deve priorizar:",
+          "correct": "clareza, impessoalidade e concisão."
+        }
+      ]
+    },
+    {
+      "theme": "Compreensão e interpretação",
+      "status": "present",
+      "witnesses": [
+        {
+          "id": "portugues-001",
+          "topic": "Interpretação de texto - ideia central",
+          "stem": "Leia o excerto de uma nota técnica dirigida a usuários de um serviço público:\n\n‘A precisão da orientação não basta quando o destinatário não consegue relacioná-la à sua própria situação. Por isso, explicar pressupõe verificar a compreensão e ajustar a linguagem, sem simplificar indevidamente a informação.’\n\nA ideia central do texto é:",
+          "correct": "A comunicação eficaz combina precisão técnica, adaptação da linguagem e verificação da compreensão."
+        },
+        {
+          "id": "portugues-002",
+          "topic": "Interpretação de texto - inferência",
+          "stem": "Um relatório de estoque informa que o gasto mensal permaneceu dentro da previsão orçamentária. No mesmo período, medicamentos essenciais faltaram e diversos itens venceram sem utilização. A partir dessas informações, é possível inferir que:",
+          "correct": "O controle financeiro, isoladamente, não assegurou uma gestão eficiente do estoque."
+        },
+        {
+          "id": "portugues-005",
+          "topic": "Interpretação de texto - tese e argumento",
+          "stem": "Leia:\n\n‘Comparações de produtividade exigem cautela. Unidades que atendem casos mais complexos podem registrar menos procedimentos e, ainda assim, produzir resultados mais relevantes. Assim, números isolados não esgotam a avaliação do serviço.’\n\nA tese e o argumento que a sustenta são, respectivamente:",
+          "correct": "Indicadores exigem contexto; número de procedimentos não revela, por si só, o benefício clínico produzido."
+        }
+      ]
+    }
+  ],
+  "areas": [
+    [
+      "Sintaxe e período composto",
+      127
+    ],
+    [
+      "Semântica e significação",
+      78
+    ],
+    [
+      "Pontuação",
+      69
+    ],
+    [
+      "Classes de palavras",
+      67
+    ],
+    [
+      "Interpretação de texto",
+      59
+    ],
+    [
+      "Coesão e coerência",
+      53
+    ],
+    [
+      "Concordância",
+      53
+    ],
+    [
+      "Redação oficial",
+      52
+    ],
+    [
+      "Formação de palavras",
+      51
+    ],
+    [
+      "Regência e crase",
+      50
+    ],
+    [
+      "Figuras de linguagem e estilo",
+      48
+    ],
+    [
+      "Colocação pronominal",
+      45
+    ],
+    [
+      "Tipologia e gêneros textuais",
+      43
+    ],
+    [
+      "Ortografia e acentuação",
+      41
+    ],
+    [
+      "Conectivos e relações lógico-discursivas",
+      41
+    ],
+    [
+      "Leitura inferencial e argumentação",
+      41
+    ],
+    [
+      "Concordância ideológica",
+      10
+    ],
+    [
+      "Flexões nominais e verbais",
+      10
+    ],
+    [
+      "Formas de tratamento",
+      10
+    ],
+    [
+      "Correspondência oficial",
+      10
+    ],
+    [
+      "Concordância e regência",
+      9
+    ],
+    [
+      "Crase",
+      6
+    ],
+    [
+      "Reescrita",
+      4
+    ],
+    [
+      "Ortografia",
+      3
+    ],
+    [
+      "Acentuação gráfica",
+      3
+    ],
+    [
+      "Concordância verbal",
+      2
+    ],
+    [
+      "Regência",
+      2
+    ],
+    [
+      "Coesão referencial",
+      1
+    ],
+    [
+      "Coesão sequencial",
+      1
+    ],
+    [
+      "Coerência textual",
+      1
+    ],
+    [
+      "Intertextualidade",
+      1
+    ],
+    [
+      "Modalização",
+      1
+    ],
+    [
+      "Regência verbal",
+      1
+    ],
+    [
+      "Regência nominal",
+      1
+    ],
+    [
+      "Funções da linguagem",
+      1
+    ],
+    [
+      "Registros de linguagem",
+      1
+    ],
+    [
+      "Vocabulário",
+      1
+    ],
+    [
+      "Dicionários e verbetes",
+      1
+    ],
+    [
+      "Questão integrada",
+      1
+    ],
+    [
+      "Semântica verbal",
+      1
+    ]
+  ],
+  "limits": [
+    "Cobertura indica presença de temas, não equivalência de profundidade nem previsão de incidência em prova.",
+    "Triagem estrutural e de padrões sobre 1.000 itens; revisão editorial dos 408 planejados mais 43 achados. Não houve nova resolução independente das 1.000 neste fechamento.",
+    "O edital original integral de farmacêutico não está disponível neste fechamento; não se certifica sua cobertura literal integral.",
+    "Não há validação psicométrica nem promessa de dificuldade idêntica ou erro zero. Há itens básicos e itens de análise/inferência."
+  ],
+  "sources": [
+    "https://funag.gov.br/manual/index.php?title=V%C3%ADrgula",
+    "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+    "https://funag.gov.br/manual/index.php?title=Coloca%C3%A7%C3%A3o_pronominal",
+    "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
+  ],
+  "verification": "Verificacao_Portugues_Fechamento_2026-12-04.json"
+}

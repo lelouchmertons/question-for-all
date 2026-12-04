@@ -1,5 +1,5 @@
 PORTUGUÊS — RETOQUES, LOTE 7
-04/12/2026 | 50 questões reescritas e validadas; publicação pendente
+04/12/2026 | 50 questões reescritas, publicadas e verificadas na Vercel
 
 NÚMEROS
 735, 737, 738, 740, 742, 743, 745, 747, 748, 750, 752, 753, 754, 755, 757, 758, 760, 762, 763, 765, 767, 768, 770, 772, 773, 775, 777, 778, 780, 782, 783, 785, 787, 788, 790, 792, 793, 795, 797, 798, 800, 802, 804, 805, 807, 810, 812, 815, 817, 820.
@@ -30,3 +30,6 @@ PLANEJAMENTO
 
 LIMITES
 Não houve nova resolução integral dos 650 itens fora dos sete lotes reescritos, revisão por segundo especialista ou avaliação psicométrica de dificuldade.
+
+PUBLICAÇÃO
+Commit 54bd110. Página, app 289, banco 282, módulo do lote 7 e service worker: HTTP 200 e conteúdo igual ao build local após normalizar quebras de linha.

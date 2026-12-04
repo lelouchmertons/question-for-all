@@ -41,3 +41,6 @@ Triagem estrutural e de padrões sobre as 1.000; leitura dirigida de casos e fam
 
 EXECUÇÃO ATUALIZADA — 04/12/2026
 Lote 1 de 50 publicado e conferido na Vercel (0c3c589). Restam seis lotes de 50 e o último de 58: sete lotes, 358 itens.
+
+LOTE 2 PUBLICADO — 04/12/2026
+50 questões reescritas, validadas e conferidas em produção (9da50ab). Restam 308 itens em seis lotes: cinco de 50 e o último de 58.

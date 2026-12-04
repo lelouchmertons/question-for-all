@@ -1,5 +1,5 @@
 PORTUGUÊS — RETOQUES, LOTE 2
-04/12/2026 | Validação concluída; publicação pendente
+04/12/2026 | Publicado e verificado na Vercel
 
 ENTREGA
 50 questões reescritas: 308, 313, 318, 323, 328, 333, 338, 343, 348, 352, 354, 355, 357, 359, 360, 362, 364, 365, 367, 369, 370, 372, 374, 375, 377, 379, 380, 382, 383, 384, 385, 387, 389, 390, 392, 394, 395, 397, 399, 400, 402, 403, 404, 405, 407, 408, 409, 410, 412, 413.
@@ -26,3 +26,6 @@ Dois dos oito lotes implementados. Restam 308 itens em seis lotes: cinco de 50 e
 
 LIMITES
 Revisão autoral e documental, sem resolução por segundo especialista ou medição psicométrica da dificuldade. Não é auditoria integral nova dos demais 900 itens.
+
+PUBLICAÇÃO
+Commit 9da50ab. Página, app 284, banco 277, módulo do lote 2 e service worker: HTTP 200, conteúdo igual ao build local após normalizar quebras de linha.

@@ -1865,7 +1865,8 @@
           "area": "Colocação pronominal",
           "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
         }
-      ]
+      ],
+      "status": "validated_pending_publication"
     },
     {
       "lot": 7,
@@ -2756,12 +2757,11 @@
     }
   ],
   "executionRule": "Sete lotes de 50 e último de 58; um lote completo por comando.",
-  "status": "lot5_published",
+  "status": "lot6_validated",
   "remaining": {
-    "lots": 3,
-    "items": 158,
+    "lots": 2,
+    "items": 108,
     "distribution": [
-      50,
       50,
       58
     ]

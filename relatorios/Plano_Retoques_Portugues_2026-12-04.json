@@ -1557,7 +1557,8 @@
           "area": "Tipologia e gêneros textuais",
           "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
         }
-      ]
+      ],
+      "status": "validated_pending_publication"
     },
     {
       "lot": 6,
@@ -2754,12 +2755,11 @@
     }
   ],
   "executionRule": "Sete lotes de 50 e último de 58; um lote completo por comando.",
-  "status": "lot4_published",
+  "status": "lot5_validated",
   "remaining": {
-    "lots": 4,
-    "items": 208,
+    "lots": 3,
+    "items": 158,
     "distribution": [
-      50,
       50,
       50,
       58

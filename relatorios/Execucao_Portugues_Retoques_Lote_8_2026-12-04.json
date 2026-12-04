@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "lot": 8,
-  "status": "validated_pending_publication",
+  "status": "published_and_live_verified",
   "baseline": "1541a7c",
   "count": 58,
   "ids": [
@@ -111,5 +111,10 @@
   ],
   "checks": "Verificacao_Portugues_Fechamento_2026-12-04.json",
   "finalReport": "Fechamento_Portugues_2026-12-04.json",
-  "remainingLots": 0
+  "remainingLots": 0,
+  "publication": {
+    "commit": "970fedd",
+    "report": "Publicacao_Portugues_Retoques_Lote_8_2026-12-04.json",
+    "verifiedFiles": 6
+  }
 }

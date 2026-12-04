@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "status": "validated_pending_publication",
+  "status": "published_and_live_verified",
   "plannedLots": 8,
   "plannedRewrites": 408,
   "additionalRewrites": 43,
@@ -586,5 +586,10 @@
     "https://funag.gov.br/manual/index.php?title=Coloca%C3%A7%C3%A3o_pronominal",
     "https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-da-republica"
   ],
-  "verification": "Verificacao_Portugues_Fechamento_2026-12-04.json"
+  "verification": "Verificacao_Portugues_Fechamento_2026-12-04.json",
+  "publication": {
+    "commit": "970fedd",
+    "report": "Publicacao_Portugues_Retoques_Lote_8_2026-12-04.json",
+    "verifiedFiles": 6
+  }
 }

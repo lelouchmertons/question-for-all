@@ -62,3 +62,5 @@ LOTE 7 PUBLICADO — 04/12/2026
 
 FECHAMENTO DO LOTE 8 — 04/12/2026
 58 itens concluídos; os 408 previstos estão implementados. Mais 43 reparos identificados na conferência final foram resolvidos no próprio fechamento, sem nono lote. Restam zero lotes. Conferência técnica passou; publicação registrada separadamente. Ver Fechamento_Portugues_2026-12-04.txt e Verificacao_Portugues_Fechamento_2026-12-04.json.
+
+PUBLICADO E CONFERIDO — commit 970fedd. Seis arquivos em produção responderam HTTP 200 e corresponderam ao conteúdo local validado. Oito lotes encerrados; nenhum lote pendente deste plano.

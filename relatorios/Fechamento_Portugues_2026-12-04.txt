@@ -82,3 +82,5 @@ https://www.gov.br/pt-br/servicos/consultar-o-manual-de-redacao-da-presidencia-d
 Publicação será registrada em Publicacao_Portugues_Retoques_Lote_8_2026-12-04.json.
 
 Testemunhas complementares: vírgula 36; ênclise 717; silepse de gênero 962; silepse de número 965.
+
+PUBLICADO E CONFERIDO — commit 970fedd. Seis arquivos em produção responderam HTTP 200 e corresponderam ao conteúdo local validado. Oito lotes encerrados; nenhum lote pendente deste plano.

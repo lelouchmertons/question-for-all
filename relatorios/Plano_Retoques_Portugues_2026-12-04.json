@@ -633,7 +633,8 @@
           "area": "Sintaxe e período composto",
           "reason": "Distratores genéricos ou pistas metalinguísticas — revisar o item resultante"
         }
-      ]
+      ],
+      "status": "validated_pending_publication"
     },
     {
       "lot": 3,
@@ -2748,9 +2749,17 @@
     }
   ],
   "executionRule": "Sete lotes de 50 e último de 58; um lote completo por comando.",
-  "status": "lot1_published",
+  "status": "lot2_validated",
   "remaining": {
-    "lots": 7,
-    "items": 358
+    "lots": 6,
+    "items": 308,
+    "distribution": [
+      50,
+      50,
+      50,
+      50,
+      50,
+      58
+    ]
   }
 }

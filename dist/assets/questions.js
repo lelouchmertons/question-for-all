@@ -1,3 +1,4 @@
+import {portuguesRetoquesLote2} from './portugues-retoques-lote2.js?v=1';
 import {portuguesRetoquesLote1} from './portugues-retoques-lote1.js?v=1';
 import {aplicarComplemento344Lote1} from './farmacia-complemento-344-lote1.js?v=1';
 import {aplicarComplemento344Lote2} from './farmacia-complemento-344-lote2.js?v=2';
@@ -23861,3 +23862,8 @@ const portuguesRetoquesL1 = new Map(portuguesRetoquesLote1.map(q=>[q.id,q]));
 if(portuguesRetoquesL1.size!==50)throw new Error('Lote 1 de Português deve conter 50 IDs únicos.');
 questionBank.questions=questionBank.questions.map(q=>portuguesRetoquesL1.get(q.id)||q);
 questionBank.review.portuguesRetoques20261204Lote1={date:'2026-12-04',count:50,ids:[...portuguesRetoquesL1.keys()],contentVersion:'portugues-retoques-20261204-l1'};
+
+const portuguesRetoquesL2=new Map(portuguesRetoquesLote2.map(q=>[q.id,q]));
+if(portuguesRetoquesL2.size!==50)throw new Error('Lote 2 de Português deve conter 50 IDs únicos.');
+questionBank.questions=questionBank.questions.map(q=>portuguesRetoquesL2.get(q.id)||q);
+questionBank.review.portuguesRetoques20261204Lote2={date:'2026-12-04',count:50,ids:[...portuguesRetoquesL2.keys()],contentVersion:'portugues-retoques-20261204-l2'};

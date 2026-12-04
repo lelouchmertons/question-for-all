@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "lot": 5,
-  "status": "validated_pending_publication",
+  "status": "published_and_live_verified",
   "baseline": "ac610ca",
   "count": 50,
   "ids": [
@@ -176,5 +176,38 @@
     ],
     "limits": "Não houve nova auditoria integral dos outros 750 itens fora dos cinco lotes reescritos, revisão por segundo especialista ou medição empírica de dificuldade."
   },
-  "progress": "IDs e números preservados; versões novas não herdam respostas antigas, que permanecem armazenadas."
+  "progress": "IDs e números preservados; versões novas não herdam respostas antigas, que permanecem armazenadas.",
+  "publication": {
+    "contentCommit": "089e803",
+    "date": "2026-12-04",
+    "site": "https://question-for-all.vercel.app/",
+    "verified": true,
+    "files": [
+      {
+        "match": true,
+        "status": 200,
+        "path": ""
+      },
+      {
+        "match": true,
+        "status": 200,
+        "path": "assets/app.js?v=287"
+      },
+      {
+        "match": true,
+        "status": 200,
+        "path": "assets/questions.js?v=280"
+      },
+      {
+        "match": true,
+        "status": 200,
+        "path": "assets/portugues-retoques-lote5.js?v=1"
+      },
+      {
+        "match": true,
+        "status": 200,
+        "path": "sw.js"
+      }
+    ]
+  }
 }

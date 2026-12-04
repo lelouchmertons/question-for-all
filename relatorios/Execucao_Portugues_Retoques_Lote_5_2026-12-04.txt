@@ -1,5 +1,5 @@
 PORTUGUÊS — RETOQUES, LOTE 5
-04/12/2026 | 50 questões reescritas e validadas; publicação pendente
+04/12/2026 | 50 questões reescritas, publicadas e verificadas na Vercel
 
 NÚMEROS
 549, 550, 552, 554, 555, 557, 560, 562, 565, 567, 570, 572, 575, 577, 580, 582, 585, 586, 587, 590, 591, 592, 595, 596, 597, 600, 602, 603, 604, 605, 607, 608, 610, 612, 613, 615, 617, 618, 620, 622, 623, 625, 627, 628, 630, 632, 633, 635, 637, 638.
@@ -31,3 +31,6 @@ PLANEJAMENTO
 
 LIMITES
 Não houve nova auditoria integral dos outros 750 itens fora dos cinco lotes reescritos, revisão por segundo especialista ou medição empírica de dificuldade.
+
+PUBLICAÇÃO
+Commit 089e803. Página, app 287, banco 280, módulo do lote 5 e service worker: HTTP 200 e conteúdo igual ao build local após normalizar quebras de linha.

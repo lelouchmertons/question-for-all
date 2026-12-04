@@ -50,3 +50,6 @@ LOTE 3 PUBLICADO — 04/12/2026
 
 LOTE 4 PUBLICADO — 04/12/2026
 50 questões reescritas, validadas e conferidas em produção (5ad0d02). Total da reforma: 200. Restam 208 itens em quatro lotes: três de 50 e o último de 58.
+
+LOTE 5 PUBLICADO — 04/12/2026
+50 questões reescritas, validadas e conferidas em produção (089e803). Total da reforma: 250. Restam 158 itens em três lotes: dois de 50 e o último de 58.

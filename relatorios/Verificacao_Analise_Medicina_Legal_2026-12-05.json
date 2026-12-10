@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-05",
+  "status": "passed",
+  "subjectCount": 350,
+  "allIdsClassifiedOnce": true,
+  "interventions": 332,
+  "uniqueInterventions": true,
+  "maintained": 18,
+  "localAdjustments": 183,
+  "substitutions": 149,
+  "lots": [
+    50,
+    50,
+    50,
+    33,
+    50,
+    50,
+    49
+  ],
+  "reallocatedWithinSubstitutions": 68,
+  "totalsBeforeAndAfter": 350,
+  "contentHashMatches": true,
+  "siteModified": false,
+  "otherSubjectsAnalyzedThisTurn": false,
+  "intermediateEstimateCorrected": true,
+  "note": "Verificação do manifesto, não certificação clínica ou psicométrica. Os 35 fundamentos com ajuste de forma foram contados como intervenção."
+}

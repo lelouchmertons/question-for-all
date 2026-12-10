@@ -927,7 +927,8 @@
         190,
         191
       ],
-      "status": "planned_not_implemented"
+      "status": "completed",
+      "executionDate": "2026-12-10"
     },
     {
       "lot": 6,
@@ -21069,10 +21070,10 @@
   ],
   "scope": "Somente Medicina Legal. O site, os gabaritos e as demais matérias não foram alterados. Esta proposta substitui apenas a linha de Medicina Legal no dimensionamento de 04/12.",
   "execution": {
-    "completedLots": 4,
-    "implementedLots": 4,
-    "remainingLots": 3,
-    "remainingInterventions": 149,
+    "completedLots": 5,
+    "implementedLots": 5,
+    "remainingLots": 2,
+    "remainingInterventions": 99,
     "lastCompletedDate": "2026-12-10"
   }
 }

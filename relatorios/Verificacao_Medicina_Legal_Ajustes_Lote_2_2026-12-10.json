@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-10",
+  "baseline": "10eb7de",
+  "status": "passed",
+  "siteTotal": 5350,
+  "medicalTotal": 350,
+  "reviewed": 50,
+  "changed": 50,
+  "stemPreserved": 11,
+  "stemAdjusted": 39,
+  "otherQuestionsUnchanged": 5300,
+  "duplicateCompleteItems": [],
+  "answerDistribution": {
+    "A": 13,
+    "B": 11,
+    "C": 11,
+    "D": 6,
+    "E": 9
+  },
+  "maxEqualAnswerRun": 2,
+  "longCorrectAlertsInLot": [],
+  "progressCases": 250,
+  "oldRecordsPreserved": true,
+  "newVersionsDoNotInheritOldAnswers": true,
+  "appLogicUnchanged": true,
+  "cacheVersion": 309,
+  "bankVersion": 285,
+  "appVersion": 292,
+  "remainingLots": 5,
+  "remainingInterventions": 232,
+  "limits": "Verificação estrutural e leitura editorial do lote; não mede dificuldade psicométrica nem certifica acerto clínico independente exaustivo."
+}

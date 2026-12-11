@@ -4407,12 +4407,11 @@
   "remaining": {
     "initialCandidateLotsRemaining": 0,
     "provisionalItemsNotYetRead": 0,
-    "remainingEditorialItems": 84,
+    "remainingEditorialItems": 34,
     "complementaryDistribution": [
-      50,
       34
     ],
-    "completedDirectedLot": 3,
+    "completedDirectedLot": 4,
     "report": "Constitucional_Pendencias_Dirigidas_2026-12-11.json"
   }
 }

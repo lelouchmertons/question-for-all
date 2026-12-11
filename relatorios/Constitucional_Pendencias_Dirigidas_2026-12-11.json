@@ -3,7 +3,7 @@
   "subjectId": "direito-constitucional",
   "auditedProvisional": 159,
   "initialCandidateRewrites": 91,
-  "remainingEditorialItems": 84,
+  "remainingEditorialItems": 34,
   "method": "União por ID dos achados dos 159 provisórios lidos nos dois lotes. A seleção inicial de 91 não representava aprovação dos outros 159. Não são novos erros de gabarito nem reescrita total automática.",
   "distribution": [
     50,
@@ -329,7 +329,7 @@
     },
     {
       "lot": 4,
-      "status": "planned",
+      "status": "implemented_verified_pending_publication",
       "count": 50,
       "items": [
         {
@@ -632,7 +632,11 @@
           "finding": "Livre escolha do valor e equiparação a plano privado são distratores remotos para equilíbrio atuarial.",
           "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
         }
-      ]
+      ],
+      "result": {
+        "count": 50,
+        "verification": "Verificacao_Constitucional_Dirigidos_Lote_4_2026-12-11.json"
+      }
     },
     {
       "lot": 5,
@@ -848,9 +852,8 @@
   ],
   "closure": "Após os reparos, reler os itens alterados e cruzar cobertura do recorte do edital. Não adicionar lote por pontuação automatizada isolada.",
   "remainingDistribution": [
-    50,
     34
   ],
-  "completedEditorialItems": 50,
+  "completedEditorialItems": 100,
   "originalEditorialItems": 134
 }

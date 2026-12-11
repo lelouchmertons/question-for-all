@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-11",
+  "baseline": "0f48998",
+  "status": "passed",
+  "siteTotal": 5350,
+  "constitutionalTotal": 250,
+  "changed": 50,
+  "otherQuestionsUnchanged": 5300,
+  "originalIdsNumbersTopicsAndAreasPreserved": true,
+  "distribution": {
+    "A": 13,
+    "B": 7,
+    "C": 9,
+    "D": 9,
+    "E": 12
+  },
+  "maxEqualAnswerRun": 2,
+  "exactDuplicateCompleteItems": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "progressCases": 250,
+  "oldRecordsPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "appLogicUnchanged": true,
+  "bankVersion": 300,
+  "appVersion": 307,
+  "cacheVersion": 324,
+  "remainingEditorialItems": 34,
+  "remainingLotSizes": [
+    34
+  ],
+  "editorial": {
+    "individualLegalBasis": true,
+    "individualRationales": 250,
+    "specificDistractorRationales": 200,
+    "noAutomaticOptionPadding": true,
+    "secondReadingImprovedDistractors": [
+      134,
+      135,
+      152,
+      155,
+      160,
+      165,
+      168,
+      172,
+      177,
+      181,
+      186,
+      190,
+      191
+    ],
+    "sourceCutoff": "2026-12-11",
+    "calculationsReviewed": [
+      119,
+      126,
+      162
+    ],
+    "legalDistinctions": [
+      "ilicitude de obtenção versus contraditório",
+      "segurança coletiva versus representação associativa",
+      "proteção objetiva da gestante",
+      "suspensão superveniente versus revogação e invalidade originária",
+      "função de confiança versus cargo em comissão",
+      "afastamento por mandato versus exoneração",
+      "avaliação especial versus avaliação periódica"
+    ]
+  },
+  "limits": "Revisão jurídica e editorial dos 50 itens e verificações da integração. A igualdade textual não demonstra, sozinha, ausência de repetição semântica. Nível superior e plausibilidade são avaliações editoriais, sem certificação psicométrica. Os 34 itens do último lote continuam pendentes."
+}

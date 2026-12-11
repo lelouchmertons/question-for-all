@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-10",
+  "contentCommit": "e58b810",
+  "status": "published_and_live_verified",
+  "site": "https://question-for-all.vercel.app/",
+  "files": [
+    "index.html",
+    "assets/app.js?v=301",
+    "assets/questions.js?v=294",
+    "assets/ingles-ajustes-lote4.js?v=1",
+    "sw.js"
+  ],
+  "allHttp200": true,
+  "allMatchLocalIgnoringLineEndings": true,
+  "englishTotal": 300,
+  "replacedInThisLot": 50,
+  "totalReplacedInThisPlan": 200,
+  "remainingLots": 2
+}

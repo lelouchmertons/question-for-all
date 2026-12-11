@@ -5933,7 +5933,7 @@
     {
       "lot": 4,
       "count": 50,
-      "status": "implemented_verified_pending_publication",
+      "status": "published_verified",
       "source": "Conferencia_Penal_Preservados_2026-12-11.json",
       "items": [
         {
@@ -6341,6 +6341,11 @@
         "rewritten": 50,
         "report": "Autoria_Penal_Ajustes_Lote_4_2026-12-11.json",
         "verification": "Verificacao_Penal_Ajustes_Lote_4_2026-12-11.json"
+      },
+      "publication": {
+        "commit": "2fab7b6",
+        "report": "Publicacao_Penal_Ajustes_Lote_4_2026-12-11.json",
+        "site": "https://question-for-all.vercel.app/"
       }
     },
     {
@@ -6562,43 +6567,43 @@
     {
       "id": "direito-penal-005",
       "number": 5,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Ultratividade repetida com três distratores artificiais; trocar por distinção entre expiração da lei e mudança real da valoração penal."
     },
     {
       "id": "direito-penal-009",
       "number": 9,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Duas exclusões absolutas e exigência fictícia de cartório; testar possibilidade efetiva de agir e fonte de garantia."
     },
     {
       "id": "direito-penal-011",
       "number": 11,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Efeito do art. 15 entre alternativas de consumação sem resultado e atipicidade mesmo de outro delito; reconstruir caso e consequências residuais."
     },
     {
       "id": "direito-penal-014",
       "number": 14,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Enunciado já declara a impossibilidade absoluta e a opção a repete; criar distinção entre ineficácia relativa e absoluta."
     },
     {
       "id": "direito-penal-015",
       "number": 15,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Quatro respostas elimináveis por ausência de dolo direto ou exclusões universais; exigir análise do assentimento ao resultado."
     },
     {
       "id": "direito-penal-018",
       "number": 18,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Erro inevitável contraposto a agravamento, contravenção e irrelevância; testar diferença entre ignorar a lei e erro inevitável sobre ilicitude."
     },
     {
       "id": "direito-penal-019",
       "number": 19,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Coação respondida com vítima ou ninguém como responsáveis; delimitar coação moral versus física e culpabilidade."
     },
     {
@@ -6610,37 +6615,37 @@
     {
       "id": "direito-penal-022",
       "number": 22,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Vários quantificadores artificiais; confrontar agressão iminente, defesa de terceiro e excesso sem repetir a definição."
     },
     {
       "id": "direito-penal-027",
       "number": 27,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Correta curta entre referências a investigação e regulamento; delimitar ofensividade material sem confundir descriminalização."
     },
     {
       "id": "direito-penal-028",
       "number": 28,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Vingança e diversão como preenchimento de alternativas; explorar dever legal de enfrentar perigo e seus limites."
     },
     {
       "id": "direito-penal-029",
       "number": 29,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Completar seu ou de outrem não exige aplicação; distinguir agressão já encerrada de agressão atual ou iminente."
     },
     {
       "id": "direito-penal-030",
       "number": 30,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Enumeração de justificantes pode ser mais útil com confronto entre erro permissivo e justificante real."
     },
     {
       "id": "direito-penal-032",
       "number": 32,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Prisão legal identificada apenas pelo nome; comparar dever do agente público e exercício facultativo pelo particular."
     },
     {
@@ -6658,19 +6663,19 @@
     {
       "id": "direito-penal-035",
       "number": 35,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Repete menoridade e contém isenção de qualquer consequência; testar aferição temporal sem duplicar a questão 24."
     },
     {
       "id": "direito-penal-036",
       "number": 36,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Conceito de inimputabilidade recitado com respostas de iter criminis; avaliar necessidade de vínculo entre doença e incapacidade no momento relevante."
     },
     {
       "id": "direito-penal-037",
       "number": 37,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Alternativa de pena de morte e conversão em contravenção inviabilizam distratores; reconstruir capacidade parcial e efeito legal."
     },
     {
@@ -6682,13 +6687,13 @@
     {
       "id": "direito-penal-039",
       "number": 39,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Quatro exclusões incompatíveis com embriaguez comum; testar imputabilidade sem responsabilidade objetiva pelo resultado."
     },
     {
       "id": "direito-penal-041",
       "number": 41,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Coator entre vítima, policial e juiz é trivial; delimitar ordem hierárquica manifestamente ilegal em contraste com coação moral."
     },
     {
@@ -6700,67 +6705,67 @@
     {
       "id": "direito-penal-043",
       "number": 43,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Repete questão 18; dar objetivo próprio ao erro evitável ou consciência potencial, com alternativas reais."
     },
     {
       "id": "direito-penal-044",
       "number": 44,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Frações entre extinção e aumento sem caso; aplicar redução do erro evitável com cálculo definido."
     },
     {
       "id": "direito-penal-045",
       "number": 45,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Distratores processuais e civis desconexos; usar erro determinado por terceiro, previsto no art. 20, § 2º."
     },
     {
       "id": "direito-penal-046",
       "number": 46,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "O nome erro sobre a pessoa já aparece no enunciado; aplicar as qualidades da vítima visada em caso delimitado."
     },
     {
       "id": "direito-penal-047",
       "number": 47,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Completar culpabilidade entre condição econômica e preferência de pena é insuficiente; delimitar contribuição e vínculo subjetivo."
     },
     {
       "id": "direito-penal-048",
       "number": 48,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Perdão da vítima e metade obrigatória são distratores artificiais; distinguir participação acessória e papel de autoria."
     },
     {
       "id": "direito-penal-049",
       "number": 49,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "A própria definição fornece o rótulo; aplicar participação em crime menos grave e previsibilidade do resultado."
     },
     {
       "id": "direito-penal-081",
       "number": 81,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "O tipo é recitado entre crimes distantes; testar revelação profissional, justa causa e potencial de dano."
     },
     {
       "id": "direito-penal-082",
       "number": 82,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Identificação repetida de furto com opção em qualquer contexto; dar objetivo de consumação ou objeto alheio sem redundância."
     },
     {
       "id": "direito-penal-084",
       "number": 84,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Pergunta chama expressamente o meio de dado qualificante e pede seu nome; aplicar obstáculo versus a própria coisa."
     },
     {
       "id": "direito-penal-085",
       "number": 85,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Definição longa termina no nome roubo; testar redução de resistência por meio diverso da violência imediata."
     },
     {
@@ -6772,49 +6777,49 @@
     {
       "id": "direito-penal-087",
       "number": 87,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Transcrição de extorsão pede seu nome; usar finalidade de vantagem devida e distinguir a figura indicada."
     },
     {
       "id": "direito-penal-088",
       "number": 88,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Apropriação recitada, repetindo casos de posse inicial; testar a exigência de intenção de assenhoramento e mero atraso."
     },
     {
       "id": "direito-penal-089",
       "number": 89,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Nome do estelionato após transcrição com necessariamente no distrator; testar posição do terceiro enganado e prejuízo."
     },
     {
       "id": "direito-penal-090",
       "number": 90,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Dano culposo sem tipo comum como alternativa e simples repetição; usar receptação imprópria por influir em terceiro de boa-fé."
     },
     {
       "id": "direito-penal-091",
       "number": 91,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Culpa oposta a dolo de matar e motivo torpe; testar os verbos da receptação culposa e limite de sua previsão."
     },
     {
       "id": "direito-penal-092",
       "number": 92,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Definição de dano entre nomes de outros tipos; testar inutilizar sem destruir e relevância do dolo."
     },
     {
       "id": "direito-penal-093",
       "number": 93,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Inclui mecanismo de segurança como exigência atual do art. 154-A, retirada da redação em 2021; também está indevidamente classificado como patrimônio."
     },
     {
       "id": "direito-penal-094",
       "number": 94,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Dois distratores fora da dinâmica e quantificador absoluto; aplicar fraude instrumental para subtração."
     },
     {
@@ -6826,7 +6831,7 @@
     {
       "id": "direito-penal-097",
       "number": 97,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Mistura coisa recebida por erro do caput com coisa achada do parágrafo único, II, e não informa os quinze dias."
     },
     {
@@ -6838,43 +6843,43 @@
     {
       "id": "direito-penal-099",
       "number": 99,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "A pergunta negativa admite também A: prejuízo não cria ilícito penal em qualquer circunstância. Reconstruir para resposta única."
     },
     {
       "id": "direito-penal-101",
       "number": 101,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Majorante do repouso noturno foi alterada para metade pela Lei 15.397/2026; a chave antiga de um terço está desatualizada."
     },
     {
       "id": "direito-penal-103",
       "number": 103,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Energia equiparada repete a questão 83 recém-revisada; dar objetivo diferente no campo de subtração de bens."
     },
     {
       "id": "direito-penal-104",
       "number": 104,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Falta logo depois, necessário à modalidade imprópria; também duplica a questão 105."
     },
     {
       "id": "direito-penal-106",
       "number": 106,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "O nome da extorsão mediante sequestro vem após sua definição; explorar condição de resgate e vítima diversa do pagador."
     },
     {
       "id": "direito-penal-107",
       "number": 107,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Transferência sob ameaça repete 125 e 217 antigos; aprofundar restrição de liberdade no art. 158, § 3º."
     },
     {
       "id": "direito-penal-108",
       "number": 108,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "O fato é alteração de limites do art. 161, caput, mas a explicação cita § 1º, I, relativo a águas."
     },
     {
@@ -6898,13 +6903,13 @@
     {
       "id": "direito-penal-121",
       "number": 121,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Propriedade imaterial não integra as rubricas expressas do edital apresentado; realocar a síntese periférica conforme prioridade do plano, sem apagar patrimônio."
     },
     {
       "id": "direito-penal-122",
       "number": 122,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Cita como vigente art. 185 revogado desde 2003 e cria falsa oposição geral ao art. 307; substituir o exercício, não só a referência."
     },
     {
@@ -6952,7 +6957,7 @@
     {
       "id": "direito-penal-159",
       "number": 159,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Não explicita funcionário autorizado, elementar do art. 313-A; reconstruir o caso com sujeitos e finalidade definidos."
     },
     {
@@ -7030,7 +7035,7 @@
     {
       "id": "direito-penal-174",
       "number": 174,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Referência isolada ao art. 326 não delimita a hipótese atual de sigilo de proposta em processo licitatório do art. 337-J; atualizar caso e fonte sem afirmar revogação expressa inexistente."
     },
     {
@@ -7078,7 +7083,7 @@
     {
       "id": "direito-penal-183",
       "number": 183,
-      "status": "repaired_pending_publication",
+      "status": "repaired_published_verified",
       "finding": "Mistura concorrência e hasta sem delimitar o regime atual; substituir pergunta de bem jurídico por caso de processo licitatório do art. 337-I."
     },
     {
@@ -7162,7 +7167,7 @@
   },
   "notes": "Os 150 candidatos iniciais foram publicados. A leitura dos 100 provisórios está concluída: 25 mantidos como base e 75 reparos confirmados, dos quais 50 implementados neste lote e 25 pendentes no lote 5.",
   "completedCandidateQuestions": 150,
-  "nextAction": "Publicar e verificar lote 4; no próximo comando aplicar os 25 reparos já identificados no lote 5.",
+  "nextAction": "No próximo comando, aplicar lote 5 com os 25 reparos já identificados; depois verificar o fechamento de Direito Penal.",
   "preservationReview": {
     "read": 100,
     "preserved": 25,

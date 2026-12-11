@@ -1,0 +1,48 @@
+{
+  "site": "https://question-for-all.vercel.app/",
+  "checks": [
+    {
+      "status": 200,
+      "path": "",
+      "matchesLocal": true
+    },
+    {
+      "status": 200,
+      "path": "assets/app.js?v=312",
+      "matchesLocal": true
+    },
+    {
+      "status": 200,
+      "path": "assets/questions.js?v=305",
+      "matchesLocal": true
+    },
+    {
+      "status": 200,
+      "path": "assets/penal-ajustes-lote4.js?v=1",
+      "matchesLocal": true
+    },
+    {
+      "status": 200,
+      "path": "assets/penal-ajustes-lote3.js?v=1",
+      "matchesLocal": true
+    },
+    {
+      "status": 200,
+      "path": "assets/penal-ajustes-lote2.js?v=1",
+      "matchesLocal": true
+    },
+    {
+      "status": 200,
+      "path": "assets/penal-ajustes-lote1.js?v=1",
+      "matchesLocal": true
+    },
+    {
+      "status": 200,
+      "path": "sw.js",
+      "matchesLocal": true
+    }
+  ],
+  "verified": true,
+  "date": "2026-12-11",
+  "commit": "2fab7b6"
+}

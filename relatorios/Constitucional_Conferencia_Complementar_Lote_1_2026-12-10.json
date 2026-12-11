@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-10",
+  "read": 80,
+  "scope": "Leitura integral dos 80 registros previstos para conferência neste lote; não é auditoria dos outros 79.",
+  "retained": 8,
+  "normativeCorrected": 2,
+  "editorialAttention": 71,
+  "conclusion": "A seleção inicial de 91 não pode ser tratada como total definitivo de retoques. Os itens de preservação provisória contêm alternativas frágeis. Os achados abaixo não são 70 novos erros de gabarito nem exigência automática de reescrita integral: precisam de reparo proporcional ao achado. Dimensionar a etapa complementar após a leitura dos 79 restantes, sem alterar silenciosamente o tamanho dos lotes.",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm",
+    "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm"
+  ],
+  "items": [
+    {
+      "id": "administracao-publica-011",
+      "number": 2,
+      "decision": "preserve",
+      "finding": "Classificação textual válida: quatro alternativas permitem comparar fundamento, objetivo e princípio internacional; manter como item de base."
+    },
+    {
+      "id": "administracao-publica-023",
+      "number": 14,
+      "decision": "editorial_repair_needed",
+      "finding": "O próprio enunciado praticamente recita o mandado de segurança; ação popular obrigatória e reclamação como único meio são descartes artificiais."
+    },
+    {
+      "id": "administracao-publica-025",
+      "number": 16,
+      "decision": "editorial_repair_needed",
+      "finding": "A descrição recita a injunção; a opção de segurança sem direito líquido e certo enfraquece a comparação entre remédios."
+    },
+    {
+      "id": "direito-constitucional-023",
+      "number": 23,
+      "decision": "editorial_repair_needed",
+      "finding": "Partidos, autarquias, Ministério Público e Judiciário são usados como entes federativos, tornando a seleção trivial."
+    },
+    {
+      "id": "direito-constitucional-027",
+      "number": 27,
+      "decision": "editorial_repair_needed",
+      "finding": "Eliminação de todas as garantias e exigência de prova documental completa para investigar são erros excessivamente ostensivos."
+    },
+    {
+      "id": "direito-constitucional-029",
+      "number": 29,
+      "decision": "editorial_repair_needed",
+      "finding": "Religião oficial e alcance limitado a religiões de representação nacional reduzem a plausibilidade dos distratores."
+    },
+    {
+      "id": "direito-constitucional-031",
+      "number": 31,
+      "decision": "editorial_repair_needed",
+      "finding": "A correta concentra seis direitos; extradição como direito social e as qualificações exclusivo/único facilitam descarte."
+    },
+    {
+      "id": "direito-constitucional-033",
+      "number": 33,
+      "decision": "preserve",
+      "finding": "Reserva de nato corretamente delimitada; alternativas usam cargos reais e confundem ministro em geral com STF. Preservar o item de identificação."
+    },
+    {
+      "id": "direito-constitucional-035",
+      "number": 35,
+      "decision": "editorial_repair_needed",
+      "finding": "Filiação mínima de dez anos e organização paramilitar concorrem com uma correta composta; aproximar as condições partidárias comparadas."
+    },
+    {
+      "id": "direito-constitucional-038",
+      "number": 38,
+      "decision": "preserve",
+      "finding": "Distinções entre norma geral, suplementação e efeito da lei superveniente estão presentes; manter, sem alegar dificuldade uniforme."
+    },
+    {
+      "id": "direito-constitucional-041",
+      "number": 41,
+      "decision": "editorial_repair_needed",
+      "finding": "Moeda municipal, estado de sítio municipal e representação internacional tornam a identificação do serviço local excessivamente fácil."
+    },
+    {
+      "id": "direito-constitucional-044",
+      "number": 44,
+      "decision": "preserve",
+      "finding": "Teto geral expressamente distinguido de subtetos; cinco referências remuneratórias institucionais, sem erro jurídico identificado."
+    },
+    {
+      "id": "direito-constitucional-046",
+      "number": 46,
+      "decision": "editorial_repair_needed",
+      "finding": "Avaliação informal, decreto independente de processo e discordância da chefia são distratores fracos; a expressão entre outras evita falsa exaustividade."
+    },
+    {
+      "id": "direito-constitucional-049",
+      "number": 49,
+      "decision": "editorial_repair_needed",
+      "finding": "Contrastes entre corporações são superficiais; explicitar ressalvas da apuração federal e evitar impressão de exclusividade geral do policiamento ostensivo."
+    },
+    {
+      "id": "direito-constitucional-052",
+      "number": 52,
+      "decision": "editorial_repair_needed",
+      "finding": "Somente exercício direto e delegação permanente são descartes ostensivos; há proximidade excessiva com a questão 1."
+    },
+    {
+      "id": "direito-constitucional-059",
+      "number": 59,
+      "decision": "editorial_repair_needed",
+      "finding": "Forças Armadas e competência de Estados/Municípios são distratores remotos para finalidade constitucional; comparar categorias próximas."
+    },
+    {
+      "id": "direito-constitucional-062",
+      "number": 62,
+      "decision": "editorial_repair_needed",
+      "finding": "Nacionalidade portuguesa equiparada e residência de quinze anos tornam o contraste de nacionalidade originária muito simples."
+    },
+    {
+      "id": "direito-constitucional-065",
+      "number": 65,
+      "decision": "editorial_repair_needed",
+      "finding": "Uma resposta muito curta sintetiza a regra; exceção apenas para países sul-americanos é distrator artificial."
+    },
+    {
+      "id": "direito-constitucional-067",
+      "number": 67,
+      "decision": "preserve",
+      "finding": "Mantém distinção relevante entre naturalização lusófona e extraordinária; requisito constitucional e gabarito corretos."
+    },
+    {
+      "id": "direito-constitucional-069",
+      "number": 69,
+      "decision": "editorial_repair_needed",
+      "finding": "Reserva de nato é pertinente, mas repete reconhecimento de um cargo sem explorar condições como faz o novo item 63."
+    },
+    {
+      "id": "direito-constitucional-072",
+      "number": 72,
+      "decision": "editorial_repair_needed",
+      "finding": "A correta é regra relevante; cargo comissionado e ausência de renda pouco disputam com as hipóteses constitucionais próximas."
+    },
+    {
+      "id": "direito-constitucional-074",
+      "number": 74,
+      "decision": "editorial_repair_needed",
+      "finding": "Ausência de domicílio e exercício prévio de mandato são distratores fracos; converter em comparação de requisitos de candidatura."
+    },
+    {
+      "id": "direito-constitucional-076",
+      "number": 76,
+      "decision": "preserve",
+      "finding": "Item numérico de base: todas as idades são próximas de mínimos constitucionais reais; regra e gabarito adequados."
+    },
+    {
+      "id": "direito-constitucional-078",
+      "number": 78,
+      "decision": "editorial_repair_needed",
+      "finding": "Veto popular automático e consulta a conselho em toda lei são construções artificiais; comparar efeitos de instrumentos reais."
+    },
+    {
+      "id": "direito-constitucional-081",
+      "number": 81,
+      "decision": "editorial_repair_needed",
+      "finding": "Autarquias com personalidade internacional e subordinação ao DF tornam reconhecimento da lista pouco discriminante."
+    },
+    {
+      "id": "direito-constitucional-083",
+      "number": 83,
+      "decision": "editorial_repair_needed",
+      "finding": "Quatro distratores repetem regime exclusivo em matérias concorrentes; isso cria pista verbal, apesar do gabarito correto."
+    },
+    {
+      "id": "direito-constitucional-086",
+      "number": 86,
+      "decision": "editorial_repair_needed",
+      "finding": "Município legislar sobre segurança nacional ou relações internacionais torna o reconhecimento de interesse local trivial."
+    },
+    {
+      "id": "direito-constitucional-089",
+      "number": 89,
+      "decision": "editorial_repair_needed",
+      "finding": "Autorização anual da União e política monetária não são dúvidas plausíveis sobre competência residual."
+    },
+    {
+      "id": "direito-constitucional-092",
+      "number": 92,
+      "decision": "editorial_repair_needed",
+      "finding": "A identificação da polícia judiciária federal usa quatro órgãos muito distantes; aproximar atribuições de investigação e execução."
+    },
+    {
+      "id": "direito-constitucional-094",
+      "number": 94,
+      "decision": "editorial_repair_needed",
+      "finding": "Perícia médico-legal e polícia federal como alternativas à PM simplificam a seleção; comparar funções com condições."
+    },
+    {
+      "id": "direito-constitucional-096",
+      "number": 96,
+      "decision": "normative_corrected",
+      "finding": "A destinação e a explicação ainda traziam só rodovias; atualizar para policiamento ostensivo de rodovias, ferrovias e hidrovias federais, ressalvadas competências das Forças Armadas (EC 142/2026)."
+    },
+    {
+      "id": "direito-constitucional-098",
+      "number": 98,
+      "decision": "editorial_repair_needed",
+      "finding": "A literalidade do § 8º continua válida; fronteiras, unidades militares e instalações diplomáticas tornam a alternativa óbvia."
+    },
+    {
+      "id": "direito-constitucional-105",
+      "number": 105,
+      "decision": "editorial_repair_needed",
+      "finding": "Quatro negações amplas ao acesso à Justiça dispensam análise real; a base normativa está correta."
+    },
+    {
+      "id": "direito-constitucional-108",
+      "number": 108,
+      "decision": "editorial_repair_needed",
+      "finding": "Pena sem processo e culpa de todo investigado são exclusões óbvias; conservar cautela sobre requisitos legais e jurisprudenciais."
+    },
+    {
+      "id": "direito-constitucional-113",
+      "number": 113,
+      "decision": "editorial_repair_needed",
+      "finding": "Habeas data está corretamente identificado, mas ação popular necessariamente e reclamação sem Judiciário são distratores artificiais."
+    },
+    {
+      "id": "direito-constitucional-120",
+      "number": 120,
+      "decision": "editorial_repair_needed",
+      "finding": "Quatro negativas improváveis de proteção à gestante contrastam com resposta muito mais completa; precisa reconstruir alternativas."
+    },
+    {
+      "id": "direito-constitucional-126",
+      "number": 126,
+      "decision": "editorial_repair_needed",
+      "finding": "Adicional de férias é pertinente; opções de valor sobre salário mínimo e livre fixação pelo empregador são fracas."
+    },
+    {
+      "id": "direito-constitucional-128",
+      "number": 128,
+      "decision": "editorial_repair_needed",
+      "finding": "Obrigatoriedade de participação sindical para contratação e dissolução administrativa facilitam o descarte; aproximar situações de liberdade sindical."
+    },
+    {
+      "id": "direito-constitucional-131",
+      "number": 131,
+      "decision": "editorial_repair_needed",
+      "finding": "Completar a frase com nos termos da Constituição exige pouca operação intelectual e tem quatro restrições artificiais."
+    },
+    {
+      "id": "direito-constitucional-133",
+      "number": 133,
+      "decision": "preserve",
+      "finding": "Distinção pertinente entre censura/licença e responsabilidade posterior, em alternativas que enfrentam direitos próximos. Preservar como item de base."
+    },
+    {
+      "id": "direito-constitucional-135",
+      "number": 135,
+      "decision": "editorial_repair_needed",
+      "finding": "Função social é cobrada por lacuna, com lucro obrigatório e autorização anual como distratores artificiais."
+    },
+    {
+      "id": "direito-constitucional-137",
+      "number": 137,
+      "decision": "editorial_repair_needed",
+      "finding": "Diretoria reservada a natos e proibição de finalidade lícita não são disputas plausíveis sobre liberdade associativa."
+    },
+    {
+      "id": "direito-constitucional-140",
+      "number": 140,
+      "decision": "editorial_repair_needed",
+      "finding": "Todos os filiados comparecerem e associação ter natureza sindical tornam fácil completar a expressão judicial/extrajudicial."
+    },
+    {
+      "id": "direito-constitucional-142",
+      "number": 142,
+      "decision": "editorial_repair_needed",
+      "finding": "Retroatividade benéfica é pertinente, mas os erros se limitam a agravar pena e repercussão social; exigir aplicação temporal concreta."
+    },
+    {
+      "id": "direito-constitucional-146",
+      "number": 146,
+      "decision": "editorial_repair_needed",
+      "finding": "Renda do condenado e profissão da vítima são critérios remotos; reformular a comparação das condições de execução."
+    },
+    {
+      "id": "direito-constitucional-149",
+      "number": 149,
+      "decision": "editorial_repair_needed",
+      "finding": "As quatro opções restringem ostensivamente direitos do preso, sem disputa real com a correta."
+    },
+    {
+      "id": "direito-constitucional-152",
+      "number": 152,
+      "decision": "editorial_repair_needed",
+      "finding": "Competência municipal de declarar guerra e atribuição do Judiciário são distratores remotos."
+    },
+    {
+      "id": "direito-constitucional-154",
+      "number": 154,
+      "decision": "editorial_repair_needed",
+      "finding": "Revogar a Constituição e delegação municipal tornam trivial a competência legislativa plena estadual."
+    },
+    {
+      "id": "direito-constitucional-157",
+      "number": 157,
+      "decision": "editorial_repair_needed",
+      "finding": "Ministério Público municipal integrante da Câmara e Presidente delegado criam alternativas artificiais de controle."
+    },
+    {
+      "id": "direito-constitucional-160",
+      "number": 160,
+      "decision": "editorial_repair_needed",
+      "finding": "Divergência política e conveniência arrecadatória tornam a única hipótese legítima excessivamente destacada."
+    },
+    {
+      "id": "direito-constitucional-162",
+      "number": 162,
+      "decision": "editorial_repair_needed",
+      "finding": "Quórum do Congresso para lei orgânica e maioria da população não competem com quóruns reais da Câmara."
+    },
+    {
+      "id": "direito-constitucional-165",
+      "number": 165,
+      "decision": "editorial_repair_needed",
+      "finding": "Moeda estadual, guerra e subordinação dos Municípios são distratores remotos para competência residual."
+    },
+    {
+      "id": "direito-constitucional-167",
+      "number": 167,
+      "decision": "editorial_repair_needed",
+      "finding": "Parentes em cargo efetivo e contratação verbal tornam demasiado fácil a identificação de cargo em comissão."
+    },
+    {
+      "id": "direito-constitucional-169",
+      "number": 169,
+      "decision": "editorial_repair_needed",
+      "finding": "Jurisdição e policiamento ostensivo são alternativas muito distantes de funções de confiança; melhorar a proximidade entre atribuições."
+    },
+    {
+      "id": "direito-constitucional-172",
+      "number": 172,
+      "decision": "editorial_repair_needed",
+      "finding": "Acordo individual e resolução sem publicação fragilizam a seleção de lei específica; explorar iniciativa e revisão/remuneração."
+    },
+    {
+      "id": "direito-constitucional-174",
+      "number": 174,
+      "decision": "normative_corrected_editorial_attention",
+      "finding": "Gabarito sobre dois professores permanece correto, mas a explicação precisa refletir professor com outro de qualquer natureza (EC 138/2025); os distratores ainda merecem aproximação editorial."
+    },
+    {
+      "id": "direito-constitucional-176",
+      "number": 176,
+      "decision": "editorial_repair_needed",
+      "finding": "Condenação penal prévia e afastamento total de responsabilidade facilitam a seleção do regresso por dolo ou culpa."
+    },
+    {
+      "id": "direito-constitucional-178",
+      "number": 178,
+      "decision": "preserve",
+      "finding": "Boa distinção entre promoção pessoal e informação institucional, custo, finalidade e prestação de contas; preservar."
+    },
+    {
+      "id": "direito-constitucional-181",
+      "number": 181,
+      "decision": "editorial_repair_needed",
+      "finding": "Pede decorar o número do artigo e concorre com artigos remotos; substituir a operação por análise do conselho, não mera numeração."
+    },
+    {
+      "id": "direito-constitucional-184",
+      "number": 184,
+      "decision": "editorial_repair_needed",
+      "finding": "Transferência automática para outro Município e exoneração definitiva tornam a opção constitucional destacada."
+    },
+    {
+      "id": "direito-constitucional-186",
+      "number": 186,
+      "decision": "editorial_repair_needed",
+      "finding": "Vínculos de terceirização, mandato e comissão simplificam a identificação do efetivo; falta explorar avaliação especial na aplicação da estabilidade."
+    },
+    {
+      "id": "direito-constitucional-191",
+      "number": 191,
+      "decision": "editorial_repair_needed",
+      "finding": "Livre escolha do valor e equiparação a plano privado são distratores remotos para equilíbrio atuarial."
+    },
+    {
+      "id": "direito-constitucional-194",
+      "number": 194,
+      "decision": "editorial_repair_needed",
+      "finding": "Mandato bienal e empresa privada sem fiscalização tornam a identificação da carreira específica trivial."
+    },
+    {
+      "id": "direito-constitucional-196",
+      "number": 196,
+      "decision": "editorial_repair_needed",
+      "finding": "A lacuna admissão compete com exoneração automática e substituição por terceirizados, sem análise de acesso e reserva."
+    },
+    {
+      "id": "direito-constitucional-198",
+      "number": 198,
+      "decision": "editorial_repair_needed",
+      "finding": "Dispensa de processo e extinção automática de responsabilidade são distratores fracos para independência das instâncias."
+    },
+    {
+      "id": "direito-constitucional-203",
+      "number": 203,
+      "decision": "editorial_repair_needed",
+      "finding": "Regra de prazo relevante, mas prorrogação indefinida e fixação exclusiva pelo Judiciário facilitam a escolha."
+    },
+    {
+      "id": "direito-constitucional-206",
+      "number": 206,
+      "decision": "editorial_repair_needed",
+      "finding": "Autorização verbal e mesmo ente não concorrem bem com compatibilidade; precisar que teto se aplica conforme regime constitucional/jurisprudencial de cada vínculo."
+    },
+    {
+      "id": "direito-constitucional-212",
+      "number": 212,
+      "decision": "editorial_repair_needed",
+      "finding": "Judiciário substituir o Legislativo e Município como único suplementador são distratores artificiais."
+    },
+    {
+      "id": "direito-constitucional-217",
+      "number": 217,
+      "decision": "editorial_repair_needed",
+      "finding": "O fato aponta diretamente à PF, concorrendo com bombeiros e polícia penal; distinguir competência e ressalvas em situação menos guiada."
+    },
+    {
+      "id": "direito-constitucional-224",
+      "number": 224,
+      "decision": "editorial_repair_needed",
+      "finding": "Todas as erradas propõem violações flagrantes em oposição à eficiência; reconstruir escolhas de gestão igualmente defensáveis à primeira leitura."
+    },
+    {
+      "id": "direito-constitucional-227",
+      "number": 227,
+      "decision": "editorial_repair_needed",
+      "finding": "Completar com violação compete com proteção regular e utilização lícita; baixo poder discriminante por contraste verbal."
+    },
+    {
+      "id": "direito-constitucional-230",
+      "number": 230,
+      "decision": "editorial_repair_needed",
+      "finding": "Completar com direito é trivial; alternativas de ato legislativo sem controle e interesse exclusivo criam pistas."
+    },
+    {
+      "id": "direito-constitucional-232",
+      "number": 232,
+      "decision": "editorial_repair_needed",
+      "finding": "Identificação do juiz natural válida, mas sigilo absoluto e convencimento sem fundamentação são distratores fracos."
+    },
+    {
+      "id": "direito-constitucional-236",
+      "number": 236,
+      "decision": "editorial_repair_needed",
+      "finding": "Estágio probatório e investigação sem prisão são remotos para amamentação; exigir aplicação de garantia com condições."
+    },
+    {
+      "id": "direito-constitucional-238",
+      "number": 238,
+      "decision": "editorial_repair_needed",
+      "finding": "Custódia por suspeita e execução sem devido processo facilitam completar a regra de liberdade provisória."
+    },
+    {
+      "id": "direito-constitucional-240",
+      "number": 240,
+      "decision": "editorial_repair_needed",
+      "finding": "A alternativa sentença é a única fonte jurisdicional entre denúncia, portaria, investigação e ato administrativo."
+    },
+    {
+      "id": "direito-constitucional-242",
+      "number": 242,
+      "decision": "editorial_repair_needed",
+      "finding": "Todos os distratores restringem ou substituem ostensivamente a PF; melhorar convivência de atribuições sem exclusões artificiais."
+    },
+    {
+      "id": "direito-constitucional-244",
+      "number": 244,
+      "decision": "editorial_repair_needed",
+      "finding": "Substituição por empresas e suspensão de direitos ordinária não disputam seriamente com eficiência."
+    },
+    {
+      "id": "direito-constitucional-247",
+      "number": 247,
+      "decision": "editorial_repair_needed",
+      "finding": "A única negativa sobre polícia judiciária se destaca entre quatro permissões genéricas; reformular o comando e a simetria."
+    },
+    {
+      "id": "direito-constitucional-249",
+      "number": 249,
+      "decision": "editorial_repair_needed",
+      "finding": "Tortura é a única conduta ilícita entre quatro atribuições regulares; não exige domínio do desenho de segurança pública."
+    }
+  ],
+  "normativeCorrections": [
+    {
+      "question": {
+        "id": "direito-constitucional-096",
+        "subjectId": "direito-constitucional",
+        "number": 96,
+        "topic": "Segurança pública",
+        "area": "Segurança pública",
+        "stem": "Na redação constitucional vigente após a EC 142/2026, a Polícia Rodoviária Federal continua sendo órgão permanente da União, estruturado em carreira. Quanto à sua destinação ordinária, o art. 144, § 2º, prevê:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "policiamento ostensivo das rodovias, ferrovias e hidrovias federais, na forma da lei, ressalvadas as competências das Forças Armadas."
+          },
+          {
+            "letter": "B",
+            "text": "policiamento ostensivo das rodovias federais, com atribuição ferroviária mantida em órgão federal policial constitucionalmente distinto."
+          },
+          {
+            "letter": "C",
+            "text": "policiamento ostensivo das vias municipais e estaduais de circulação regional, mediante assunção automática da competência local."
+          },
+          {
+            "letter": "D",
+            "text": "apuração das infrações federais com exclusividade, substituindo a função de polícia judiciária da União exercida pela Polícia Federal."
+          },
+          {
+            "letter": "E",
+            "text": "policiamento das rodovias e ferrovias federais, com exclusão das hidrovias e transferência de sua fiscalização aos Estados."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A EC 142/2026 alterou o art. 144, § 2º: a PRF exerce policiamento ostensivo das rodovias, ferrovias e hidrovias federais, na forma da lei e ressalvadas competências das Forças Armadas. A emenda revogou a referência autônoma à polícia ferroviária federal no inciso III e no § 3º. Não lhe transferiu a exclusividade de polícia judiciária da União.",
+        "contentVersion": "constitucional-ajustes-20261210-n1"
+      },
+      "decision": "normative_replace",
+      "legalBasis": "CF, art. 144, § 2º; EC 142/2026, arts. 1º, 5º e 6º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "A EC 142/2026 alterou o art. 144, § 2º: a PRF exerce policiamento ostensivo das rodovias, ferrovias e hidrovias federais, na forma da lei e ressalvadas competências das Forças Armadas. A emenda revogou a referência autônoma à polícia ferroviária federal no inciso III e no § 3º. Não lhe transferiu a exclusividade de polícia judiciária da União."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Ignora a ampliação da PRF e a revogação da previsão autônoma de polícia ferroviária federal."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "O § 2º não transfere automaticamente vias estaduais e municipais à competência ordinária da PRF."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A função exclusiva de polícia judiciária da União permanece da Polícia Federal, não da PRF."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "O texto atual também inclui as hidrovias federais no policiamento ostensivo da PRF."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-constitucional-174",
+        "subjectId": "direito-constitucional",
+        "number": 174,
+        "topic": "Administração Pública na Constituição",
+        "area": "Acumulação de cargos",
+        "stem": "É vedada a acumulação remunerada de cargos públicos, exceto, havendo compatibilidade de horários, a de:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "três cargos técnicos ou científicos."
+          },
+          {
+            "letter": "B",
+            "text": "cargo de magistrado e cargo de delegado de polícia."
+          },
+          {
+            "letter": "C",
+            "text": "cargo de prefeito e cargo de governador."
+          },
+          {
+            "letter": "D",
+            "text": "dois cargos de professor."
+          },
+          {
+            "letter": "E",
+            "text": "dois cargos privativos de advogado público."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O art. 37, XVI, a, permite dois cargos de professor, com compatibilidade de horários e observância do regime constitucional do teto. Desde a EC 138/2025, a alínea b também permite um cargo de professor com outro de qualquer natureza, não apenas técnico ou científico. A alínea c contempla dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas.",
+        "contentVersion": "constitucional-ajustes-20261210-n1"
+      },
+      "decision": "normative_explanation_correction",
+      "legalBasis": "CF, art. 37, XVI; EC 138/2025",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A exceção constitucional não admite a acumulação geral de três cargos técnicos ou científicos."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A combinação de magistrado e delegado não se enquadra nas exceções de acumulação propostas."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A Constituição não admite exercício simultâneo dos mandatos de prefeito e governador."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "O art. 37, XVI, a, permite dois cargos de professor, com compatibilidade de horários e observância do regime constitucional do teto. Desde a EC 138/2025, a alínea b também permite um cargo de professor com outro de qualquer natureza, não apenas técnico ou científico. A alínea c contempla dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Dois cargos privativos de advogado público não constituem a exceção constitucional de dois professores."
+        }
+      ]
+    }
+  ]
+}

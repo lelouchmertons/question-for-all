@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-10",
+  "baseline": "b109a23",
+  "status": "passed",
+  "siteTotal": 5350,
+  "constitutionalTotal": 250,
+  "plannedRewrites": 50,
+  "additionalNormativeCorrections": 2,
+  "changed": 52,
+  "otherQuestionsUnchanged": 5298,
+  "duplicateCompleteConstitutionalItems": 0,
+  "distribution": {
+    "A": 9,
+    "B": 8,
+    "C": 9,
+    "D": 13,
+    "E": 11
+  },
+  "maxEqualAnswerRun": 3,
+  "longCorrectComparedWithAllDistractors": [],
+  "progressCases": 260,
+  "oldRecordsPreserved": true,
+  "rewrittenQuestionsDoNotInheritOldAnswers": true,
+  "appLogicUnchanged": true,
+  "cacheVersion": 321,
+  "bankVersion": 297,
+  "appVersion": 304,
+  "nextPlannedLot": 41,
+  "preservationChecksRead": 80,
+  "additionalEditorialFindings": 71,
+  "editorialReview": {
+    "selfContained": true,
+    "individualLegalBasis": true,
+    "individualDistractorReasons": 208,
+    "noAutomaticOptionPadding": true,
+    "constitutionalCutoff": "2026-12-10"
+  },
+  "limits": "Integração e revisão jurídica/editorial dos 52 itens alterados; leitura dos 80 itens de conferência do lote. Os achados editoriais fora das 50 substituições foram registrados, não corrigidos em silêncio nem aprovados. Restam o lote 2 e a conferência dos outros 79 preservados provisoriamente. Não é certificação psicométrica nem encerramento da matéria."
+}

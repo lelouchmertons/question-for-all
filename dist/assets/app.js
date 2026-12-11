@@ -1,5 +1,5 @@
 import {migratePortugueseAnswerLayouts} from './portugues-fechamento-final.js?v=1';
-import { questionBank } from "./questions.js?v=296";
+import { questionBank } from "./questions.js?v=297";
 import { progressKey, progressRecord } from "./progress-identity.js?v=1";
 
 const STORAGE_KEY = "caderno330-progress-v1";

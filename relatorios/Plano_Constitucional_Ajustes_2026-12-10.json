@@ -1,0 +1,4396 @@
+{
+  "date": "2026-12-10",
+  "baseline": "b109a23",
+  "sourcePlan": "Plano_Retoques_Restantes_2026-12-04.json",
+  "subjectId": "direito-constitucional",
+  "total": 250,
+  "selected": 91,
+  "preserveProvisionally": 159,
+  "lots": [
+    {
+      "lot": 1,
+      "status": "implemented_verified_pending_publication",
+      "count": 50,
+      "items": [
+        {
+          "id": "direito-constitucional-151",
+          "number": 151,
+          "topic": "Organização do Estado",
+          "area": "Competências federativas",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote.",
+            "terminology_scope_risk: Identificar como competência material da União do art. 21, I e distingui-la da competência legislativa privativa do art. 22, evitando a nomenclatura solta privativa."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 85
+              },
+              {
+                "letter": "B",
+                "characters": 56
+              },
+              {
+                "letter": "C",
+                "characters": 51
+              },
+              {
+                "letter": "D",
+                "characters": 70
+              },
+              {
+                "letter": "E",
+                "characters": 48
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 20
+          },
+          "concreteFinding": true
+        },
+        {
+          "id": "direito-constitucional-187",
+          "number": 187,
+          "topic": "Administração Pública na Constituição",
+          "area": "Estabilidade",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote.",
+            "scope_correction: Delimitar a cobrança ao art. 41 §1º e não apresentar a lista como exaustiva de toda hipótese constitucional de perda do cargo, diante do art. 169 §4º."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 67
+              },
+              {
+                "letter": "B",
+                "characters": 105
+              },
+              {
+                "letter": "C",
+                "characters": 44
+              },
+              {
+                "letter": "D",
+                "characters": 34
+              },
+              {
+                "letter": "E",
+                "characters": 67
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 25
+          },
+          "concreteFinding": true
+        },
+        {
+          "id": "direito-constitucional-188",
+          "number": 188,
+          "topic": "Administração Pública na Constituição",
+          "area": "Estabilidade",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente.",
+            "missing_legal_condition: As consequências enunciadas para o eventual ocupante da vaga dependem de ele ser estável, condição do CF 41 §2º ausente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 55
+              },
+              {
+                "letter": "B",
+                "characters": 49
+              },
+              {
+                "letter": "C",
+                "characters": 135
+              },
+              {
+                "letter": "D",
+                "characters": 55
+              },
+              {
+                "letter": "E",
+                "characters": 72
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 18
+          },
+          "concreteFinding": true
+        },
+        {
+          "id": "administracao-publica-010",
+          "number": 1,
+          "topic": "Princípios fundamentais",
+          "area": "Forma de Estado e soberania popular",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 69
+              },
+              {
+                "letter": "B",
+                "characters": 56
+              },
+              {
+                "letter": "C",
+                "characters": 52
+              },
+              {
+                "letter": "D",
+                "characters": 53
+              },
+              {
+                "letter": "E",
+                "characters": 52
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 30
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-012",
+          "number": 3,
+          "topic": "Princípios fundamentais",
+          "area": "Objetivos fundamentais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 40
+              },
+              {
+                "letter": "B",
+                "characters": 54
+              },
+              {
+                "letter": "C",
+                "characters": 55
+              },
+              {
+                "letter": "D",
+                "characters": 37
+              },
+              {
+                "letter": "E",
+                "characters": 32
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 20
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-013",
+          "number": 4,
+          "topic": "Princípios fundamentais",
+          "area": "Separação dos Poderes",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 66
+              },
+              {
+                "letter": "B",
+                "characters": 68
+              },
+              {
+                "letter": "C",
+                "characters": 79
+              },
+              {
+                "letter": "D",
+                "characters": 73
+              },
+              {
+                "letter": "E",
+                "characters": 66
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 23
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-014",
+          "number": 5,
+          "topic": "Princípios fundamentais",
+          "area": "Relações internacionais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 37
+              },
+              {
+                "letter": "B",
+                "characters": 40
+              },
+              {
+                "letter": "C",
+                "characters": 34
+              },
+              {
+                "letter": "D",
+                "characters": 37
+              },
+              {
+                "letter": "E",
+                "characters": 49
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 28
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-015",
+          "number": 6,
+          "topic": "Direitos fundamentais",
+          "area": "Legalidade",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 86
+              },
+              {
+                "letter": "B",
+                "characters": 56
+              },
+              {
+                "letter": "C",
+                "characters": 59
+              },
+              {
+                "letter": "D",
+                "characters": 48
+              },
+              {
+                "letter": "E",
+                "characters": 58
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 24
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-016",
+          "number": 7,
+          "topic": "Direitos fundamentais",
+          "area": "Liberdade de expressão",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente.",
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 43
+              },
+              {
+                "letter": "B",
+                "characters": 156
+              },
+              {
+                "letter": "C",
+                "characters": 74
+              },
+              {
+                "letter": "D",
+                "characters": 52
+              },
+              {
+                "letter": "E",
+                "characters": 51
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 27
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-017",
+          "number": 8,
+          "topic": "Direitos fundamentais",
+          "area": "Inviolabilidade domiciliar",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 67
+              },
+              {
+                "letter": "B",
+                "characters": 49
+              },
+              {
+                "letter": "C",
+                "characters": 103
+              },
+              {
+                "letter": "D",
+                "characters": 52
+              },
+              {
+                "letter": "E",
+                "characters": 57
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 26
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-018",
+          "number": 9,
+          "topic": "Direitos fundamentais",
+          "area": "Direito de reunião",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 28
+              },
+              {
+                "letter": "B",
+                "characters": 46
+              },
+              {
+                "letter": "C",
+                "characters": 38
+              },
+              {
+                "letter": "D",
+                "characters": 66
+              },
+              {
+                "letter": "E",
+                "characters": 47
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 27
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-019",
+          "number": 10,
+          "topic": "Direitos fundamentais",
+          "area": "Liberdade de associação",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 64
+              },
+              {
+                "letter": "B",
+                "characters": 64
+              },
+              {
+                "letter": "C",
+                "characters": 59
+              },
+              {
+                "letter": "D",
+                "characters": 60
+              },
+              {
+                "letter": "E",
+                "characters": 84
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 29
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-020",
+          "number": 11,
+          "topic": "Direitos fundamentais",
+          "area": "Acesso à informação",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 126
+              },
+              {
+                "letter": "B",
+                "characters": 49
+              },
+              {
+                "letter": "C",
+                "characters": 42
+              },
+              {
+                "letter": "D",
+                "characters": 47
+              },
+              {
+                "letter": "E",
+                "characters": 55
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 28
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-021",
+          "number": 12,
+          "topic": "Direitos fundamentais",
+          "area": "Direito de petição e certidões",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 61
+              },
+              {
+                "letter": "B",
+                "characters": 91
+              },
+              {
+                "letter": "C",
+                "characters": 46
+              },
+              {
+                "letter": "D",
+                "characters": 50
+              },
+              {
+                "letter": "E",
+                "characters": 41
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 28
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-026",
+          "number": 17,
+          "topic": "Remédios constitucionais",
+          "area": "Ação popular",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 49
+              },
+              {
+                "letter": "B",
+                "characters": 76
+              },
+              {
+                "letter": "C",
+                "characters": 35
+              },
+              {
+                "letter": "D",
+                "characters": 37
+              },
+              {
+                "letter": "E",
+                "characters": 20
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 26
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-027",
+          "number": 18,
+          "topic": "Direitos fundamentais",
+          "area": "Proteção de dados",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 43
+              },
+              {
+                "letter": "B",
+                "characters": 47
+              },
+              {
+                "letter": "C",
+                "characters": 60
+              },
+              {
+                "letter": "D",
+                "characters": 64
+              },
+              {
+                "letter": "E",
+                "characters": 48
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 33
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-028",
+          "number": 19,
+          "topic": "Nacionalidade",
+          "area": "Brasileiro nato",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 39
+              },
+              {
+                "letter": "B",
+                "characters": 52
+              },
+              {
+                "letter": "C",
+                "characters": 59
+              },
+              {
+                "letter": "D",
+                "characters": 16
+              },
+              {
+                "letter": "E",
+                "characters": 56
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 27
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-029",
+          "number": 20,
+          "topic": "Nacionalidade",
+          "area": "Brasileiro naturalizado",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 71
+              },
+              {
+                "letter": "B",
+                "characters": 63
+              },
+              {
+                "letter": "C",
+                "characters": 67
+              },
+              {
+                "letter": "D",
+                "characters": 67
+              },
+              {
+                "letter": "E",
+                "characters": 141
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 32
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "administracao-publica-030",
+          "number": 21,
+          "topic": "Direitos políticos",
+          "area": "Voto facultativo",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 86
+              },
+              {
+                "letter": "B",
+                "characters": 33
+              },
+              {
+                "letter": "C",
+                "characters": 32
+              },
+              {
+                "letter": "D",
+                "characters": 60
+              },
+              {
+                "letter": "E",
+                "characters": 62
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 29
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-025",
+          "number": 25,
+          "topic": "Direitos fundamentais",
+          "area": "Devido processo e defesa",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 33
+              },
+              {
+                "letter": "B",
+                "characters": 59
+              },
+              {
+                "letter": "C",
+                "characters": 41
+              },
+              {
+                "letter": "D",
+                "characters": 45
+              },
+              {
+                "letter": "E",
+                "characters": 99
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 29
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-026",
+          "number": 26,
+          "topic": "Direitos fundamentais - devido processo legal",
+          "area": "Direitos e garantias fundamentais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 70
+              },
+              {
+                "letter": "B",
+                "characters": 113
+              },
+              {
+                "letter": "C",
+                "characters": 89
+              },
+              {
+                "letter": "D",
+                "characters": 105
+              },
+              {
+                "letter": "E",
+                "characters": 106
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 42
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-036",
+          "number": 36,
+          "topic": "Organização do Estado - competência privativa da União",
+          "area": "Organização do Estado",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 56
+              },
+              {
+                "letter": "B",
+                "characters": 84
+              },
+              {
+                "letter": "C",
+                "characters": 85
+              },
+              {
+                "letter": "D",
+                "characters": 91
+              },
+              {
+                "letter": "E",
+                "characters": 103
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 35
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-040",
+          "number": 40,
+          "topic": "Organização do Estado - intervenção federal",
+          "area": "Organização do Estado",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 88
+              },
+              {
+                "letter": "B",
+                "characters": 86
+              },
+              {
+                "letter": "C",
+                "characters": 92
+              },
+              {
+                "letter": "D",
+                "characters": 37
+              },
+              {
+                "letter": "E",
+                "characters": 107
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 24
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-042",
+          "number": 42,
+          "topic": "Administração Pública na Constituição - alcance do art. 37",
+          "area": "Administração Pública e servidores",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 100
+              },
+              {
+                "letter": "B",
+                "characters": 123
+              },
+              {
+                "letter": "C",
+                "characters": 126
+              },
+              {
+                "letter": "D",
+                "characters": 109
+              },
+              {
+                "letter": "E",
+                "characters": 103
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 4,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 36
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-047",
+          "number": 47,
+          "topic": "Administração Pública - contratação temporária",
+          "area": "Administração Pública e servidores",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 93
+              },
+              {
+                "letter": "B",
+                "characters": 93
+              },
+              {
+                "letter": "C",
+                "characters": 94
+              },
+              {
+                "letter": "D",
+                "characters": 90
+              },
+              {
+                "letter": "E",
+                "characters": 101
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 31
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-050",
+          "number": 50,
+          "topic": "Segurança pública - guardas municipais",
+          "area": "Segurança pública",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 68
+              },
+              {
+                "letter": "B",
+                "characters": 95
+              },
+              {
+                "letter": "C",
+                "characters": 82
+              },
+              {
+                "letter": "D",
+                "characters": 105
+              },
+              {
+                "letter": "E",
+                "characters": 102
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 39
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-053",
+          "number": 53,
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 65
+              },
+              {
+                "letter": "B",
+                "characters": 92
+              },
+              {
+                "letter": "C",
+                "characters": 45
+              },
+              {
+                "letter": "D",
+                "characters": 72
+              },
+              {
+                "letter": "E",
+                "characters": 57
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 21
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-054",
+          "number": 54,
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 73
+              },
+              {
+                "letter": "B",
+                "characters": 89
+              },
+              {
+                "letter": "C",
+                "characters": 65
+              },
+              {
+                "letter": "D",
+                "characters": 33
+              },
+              {
+                "letter": "E",
+                "characters": 46
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 27
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-055",
+          "number": 55,
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 77
+              },
+              {
+                "letter": "B",
+                "characters": 81
+              },
+              {
+                "letter": "C",
+                "characters": 82
+              },
+              {
+                "letter": "D",
+                "characters": 78
+              },
+              {
+                "letter": "E",
+                "characters": 73
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 18
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-056",
+          "number": 56,
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 50
+              },
+              {
+                "letter": "B",
+                "characters": 65
+              },
+              {
+                "letter": "C",
+                "characters": 57
+              },
+              {
+                "letter": "D",
+                "characters": 66
+              },
+              {
+                "letter": "E",
+                "characters": 71
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 26
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-058",
+          "number": 58,
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 80
+              },
+              {
+                "letter": "B",
+                "characters": 86
+              },
+              {
+                "letter": "C",
+                "characters": 80
+              },
+              {
+                "letter": "D",
+                "characters": 69
+              },
+              {
+                "letter": "E",
+                "characters": 71
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 24
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-060",
+          "number": 60,
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 59
+              },
+              {
+                "letter": "B",
+                "characters": 56
+              },
+              {
+                "letter": "C",
+                "characters": 48
+              },
+              {
+                "letter": "D",
+                "characters": 29
+              },
+              {
+                "letter": "E",
+                "characters": 27
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 23
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-063",
+          "number": 63,
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 24
+              },
+              {
+                "letter": "B",
+                "characters": 29
+              },
+              {
+                "letter": "C",
+                "characters": 61
+              },
+              {
+                "letter": "D",
+                "characters": 27
+              },
+              {
+                "letter": "E",
+                "characters": 31
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 37
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-070",
+          "number": 70,
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 50
+              },
+              {
+                "letter": "B",
+                "characters": 55
+              },
+              {
+                "letter": "C",
+                "characters": 65
+              },
+              {
+                "letter": "D",
+                "characters": 46
+              },
+              {
+                "letter": "E",
+                "characters": 95
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 21
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-080",
+          "number": 80,
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 67
+              },
+              {
+                "letter": "B",
+                "characters": 43
+              },
+              {
+                "letter": "C",
+                "characters": 40
+              },
+              {
+                "letter": "D",
+                "characters": 44
+              },
+              {
+                "letter": "E",
+                "characters": 73
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 23
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-084",
+          "number": 84,
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 44
+              },
+              {
+                "letter": "B",
+                "characters": 45
+              },
+              {
+                "letter": "C",
+                "characters": 33
+              },
+              {
+                "letter": "D",
+                "characters": 90
+              },
+              {
+                "letter": "E",
+                "characters": 47
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 25
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-088",
+          "number": 88,
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 82
+              },
+              {
+                "letter": "B",
+                "characters": 72
+              },
+              {
+                "letter": "C",
+                "characters": 139
+              },
+              {
+                "letter": "D",
+                "characters": 77
+              },
+              {
+                "letter": "E",
+                "characters": 70
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 25
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-090",
+          "number": 90,
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 57
+              },
+              {
+                "letter": "B",
+                "characters": 54
+              },
+              {
+                "letter": "C",
+                "characters": 54
+              },
+              {
+                "letter": "D",
+                "characters": 50
+              },
+              {
+                "letter": "E",
+                "characters": 17
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 19
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-099",
+          "number": 99,
+          "topic": "Segurança pública",
+          "area": "Segurança pública",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 70
+              },
+              {
+                "letter": "B",
+                "characters": 61
+              },
+              {
+                "letter": "C",
+                "characters": 71
+              },
+              {
+                "letter": "D",
+                "characters": 148
+              },
+              {
+                "letter": "E",
+                "characters": 61
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 28
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-100",
+          "number": 100,
+          "topic": "Segurança pública",
+          "area": "Segurança pública",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 56
+              },
+              {
+                "letter": "B",
+                "characters": 48
+              },
+              {
+                "letter": "C",
+                "characters": 55
+              },
+              {
+                "letter": "D",
+                "characters": 41
+              },
+              {
+                "letter": "E",
+                "characters": 40
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 22
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-101",
+          "number": 101,
+          "topic": "Direitos fundamentais",
+          "area": "Igualdade material",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 139
+              },
+              {
+                "letter": "B",
+                "characters": 64
+              },
+              {
+                "letter": "C",
+                "characters": 71
+              },
+              {
+                "letter": "D",
+                "characters": 63
+              },
+              {
+                "letter": "E",
+                "characters": 54
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 25
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-102",
+          "number": 102,
+          "topic": "Direitos fundamentais",
+          "area": "Liberdade religiosa",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 60
+              },
+              {
+                "letter": "B",
+                "characters": 133
+              },
+              {
+                "letter": "C",
+                "characters": 39
+              },
+              {
+                "letter": "D",
+                "characters": 63
+              },
+              {
+                "letter": "E",
+                "characters": 31
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 33
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-103",
+          "number": 103,
+          "topic": "Direitos fundamentais",
+          "area": "Sigilo das comunicações",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 70
+              },
+              {
+                "letter": "B",
+                "characters": 72
+              },
+              {
+                "letter": "C",
+                "characters": 159
+              },
+              {
+                "letter": "D",
+                "characters": 50
+              },
+              {
+                "letter": "E",
+                "characters": 45
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 26
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-106",
+          "number": 106,
+          "topic": "Direitos fundamentais",
+          "area": "Juiz natural",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 95
+              },
+              {
+                "letter": "B",
+                "characters": 21
+              },
+              {
+                "letter": "C",
+                "characters": 26
+              },
+              {
+                "letter": "D",
+                "characters": 25
+              },
+              {
+                "letter": "E",
+                "characters": 45
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 28
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-109",
+          "number": 109,
+          "topic": "Direitos fundamentais",
+          "area": "Prisão",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 53
+              },
+              {
+                "letter": "B",
+                "characters": 53
+              },
+              {
+                "letter": "C",
+                "characters": 52
+              },
+              {
+                "letter": "D",
+                "characters": 159
+              },
+              {
+                "letter": "E",
+                "characters": 48
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 25
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-110",
+          "number": 110,
+          "topic": "Direitos fundamentais",
+          "area": "Direitos do preso",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 47
+              },
+              {
+                "letter": "B",
+                "characters": 42
+              },
+              {
+                "letter": "C",
+                "characters": 46
+              },
+              {
+                "letter": "D",
+                "characters": 45
+              },
+              {
+                "letter": "E",
+                "characters": 107
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 39
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-112",
+          "number": 112,
+          "topic": "Remédios constitucionais",
+          "area": "Ação popular",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 55
+              },
+              {
+                "letter": "B",
+                "characters": 89
+              },
+              {
+                "letter": "C",
+                "characters": 30
+              },
+              {
+                "letter": "D",
+                "characters": 58
+              },
+              {
+                "letter": "E",
+                "characters": 32
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 4,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 28
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-114",
+          "number": 114,
+          "topic": "Direitos fundamentais",
+          "area": "Tratados de direitos humanos",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 33
+              },
+              {
+                "letter": "B",
+                "characters": 46
+              },
+              {
+                "letter": "C",
+                "characters": 39
+              },
+              {
+                "letter": "D",
+                "characters": 40
+              },
+              {
+                "letter": "E",
+                "characters": 33
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 24
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-115",
+          "number": 115,
+          "topic": "Direitos sociais",
+          "area": "Direitos sociais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote.",
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 50
+              },
+              {
+                "letter": "B",
+                "characters": 48
+              },
+              {
+                "letter": "C",
+                "characters": 41
+              },
+              {
+                "letter": "D",
+                "characters": 46
+              },
+              {
+                "letter": "E",
+                "characters": 97
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 24
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-116",
+          "number": 116,
+          "topic": "Direitos sociais",
+          "area": "Proteção contra despedida",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 79
+              },
+              {
+                "letter": "B",
+                "characters": 22
+              },
+              {
+                "letter": "C",
+                "characters": 32
+              },
+              {
+                "letter": "D",
+                "characters": 43
+              },
+              {
+                "letter": "E",
+                "characters": 28
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 1,
+            "explanationWords": 25
+          },
+          "concreteFinding": false
+        }
+      ],
+      "preservationChecks": [
+        {
+          "id": "administracao-publica-011",
+          "number": 2,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "administracao-publica-023",
+          "number": 14,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "administracao-publica-025",
+          "number": 16,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-023",
+          "number": 23,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-027",
+          "number": 27,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-029",
+          "number": 29,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-031",
+          "number": 31,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-033",
+          "number": 33,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-035",
+          "number": 35,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-038",
+          "number": 38,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-041",
+          "number": 41,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-044",
+          "number": 44,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-046",
+          "number": 46,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-049",
+          "number": 49,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-052",
+          "number": 52,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-059",
+          "number": 59,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-062",
+          "number": 62,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-065",
+          "number": 65,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-067",
+          "number": 67,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-069",
+          "number": 69,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-072",
+          "number": 72,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-074",
+          "number": 74,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-076",
+          "number": 76,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-078",
+          "number": 78,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-081",
+          "number": 81,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-083",
+          "number": 83,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-086",
+          "number": 86,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-089",
+          "number": 89,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-092",
+          "number": 92,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-094",
+          "number": 94,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-096",
+          "number": 96,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-098",
+          "number": 98,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-105",
+          "number": 105,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-108",
+          "number": 108,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-113",
+          "number": 113,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-120",
+          "number": 120,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-126",
+          "number": 126,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-128",
+          "number": 128,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-131",
+          "number": 131,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-133",
+          "number": 133,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-135",
+          "number": 135,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-137",
+          "number": 137,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-140",
+          "number": 140,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-142",
+          "number": 142,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-146",
+          "number": 146,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-149",
+          "number": 149,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-152",
+          "number": 152,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-154",
+          "number": 154,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-157",
+          "number": 157,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-160",
+          "number": 160,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-162",
+          "number": 162,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-165",
+          "number": 165,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-167",
+          "number": 167,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-169",
+          "number": 169,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-172",
+          "number": 172,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-174",
+          "number": 174,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-176",
+          "number": 176,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-178",
+          "number": 178,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-181",
+          "number": 181,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-184",
+          "number": 184,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-186",
+          "number": 186,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-191",
+          "number": 191,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-194",
+          "number": 194,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-196",
+          "number": 196,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-198",
+          "number": 198,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-203",
+          "number": 203,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-206",
+          "number": 206,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-212",
+          "number": 212,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-217",
+          "number": 217,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-224",
+          "number": 224,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-227",
+          "number": 227,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-230",
+          "number": 230,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-232",
+          "number": 232,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-236",
+          "number": 236,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-238",
+          "number": 238,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-240",
+          "number": 240,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-242",
+          "number": 242,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-244",
+          "number": 244,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-247",
+          "number": 247,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-249",
+          "number": 249,
+          "decision": "preserve_provisionally_verify_before_closure"
+        }
+      ],
+      "result": {
+        "rewritten": 50,
+        "normativeCorrectionsOutsideManifest": 2,
+        "preservationChecksRead": 80,
+        "editorialAttention": 71,
+        "report": "Constitucional_Conferencia_Complementar_Lote_1_2026-12-10.json"
+      }
+    },
+    {
+      "lot": 2,
+      "status": "planned",
+      "count": 41,
+      "items": [
+        {
+          "id": "direito-constitucional-117",
+          "number": 117,
+          "topic": "Direitos sociais",
+          "area": "Salário mínimo",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 48
+              },
+              {
+                "letter": "B",
+                "characters": 128
+              },
+              {
+                "letter": "C",
+                "characters": 65
+              },
+              {
+                "letter": "D",
+                "characters": 50
+              },
+              {
+                "letter": "E",
+                "characters": 69
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 31
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-118",
+          "number": 118,
+          "topic": "Direitos sociais",
+          "area": "Jornada de trabalho",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 43
+              },
+              {
+                "letter": "B",
+                "characters": 48
+              },
+              {
+                "letter": "C",
+                "characters": 126
+              },
+              {
+                "letter": "D",
+                "characters": 43
+              },
+              {
+                "letter": "E",
+                "characters": 54
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 31
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-121",
+          "number": 121,
+          "topic": "Direitos sociais",
+          "area": "Liberdade sindical",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 143
+              },
+              {
+                "letter": "B",
+                "characters": 46
+              },
+              {
+                "letter": "C",
+                "characters": 68
+              },
+              {
+                "letter": "D",
+                "characters": 62
+              },
+              {
+                "letter": "E",
+                "characters": 49
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 31
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-122",
+          "number": 122,
+          "topic": "Direitos sociais",
+          "area": "Direito de greve",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 41
+              },
+              {
+                "letter": "B",
+                "characters": 115
+              },
+              {
+                "letter": "C",
+                "characters": 52
+              },
+              {
+                "letter": "D",
+                "characters": 69
+              },
+              {
+                "letter": "E",
+                "characters": 41
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 27
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-124",
+          "number": 124,
+          "topic": "Direitos sociais",
+          "area": "Saúde",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 46
+              },
+              {
+                "letter": "B",
+                "characters": 38
+              },
+              {
+                "letter": "C",
+                "characters": 60
+              },
+              {
+                "letter": "D",
+                "characters": 154
+              },
+              {
+                "letter": "E",
+                "characters": 42
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 30
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-125",
+          "number": 125,
+          "topic": "Direitos sociais",
+          "area": "Educação",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 74
+              },
+              {
+                "letter": "B",
+                "characters": 67
+              },
+              {
+                "letter": "C",
+                "characters": 53
+              },
+              {
+                "letter": "D",
+                "characters": 58
+              },
+              {
+                "letter": "E",
+                "characters": 167
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 1,
+            "explanationWords": 29
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-130",
+          "number": 130,
+          "topic": "Direitos sociais",
+          "area": "Direitos sociais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 54
+              },
+              {
+                "letter": "B",
+                "characters": 58
+              },
+              {
+                "letter": "C",
+                "characters": 57
+              },
+              {
+                "letter": "D",
+                "characters": 31
+              },
+              {
+                "letter": "E",
+                "characters": 29
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 22
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-138",
+          "number": 138,
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Reunião e associação",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 78
+              },
+              {
+                "letter": "B",
+                "characters": 68
+              },
+              {
+                "letter": "C",
+                "characters": 129
+              },
+              {
+                "letter": "D",
+                "characters": 50
+              },
+              {
+                "letter": "E",
+                "characters": 65
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 20
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-143",
+          "number": 143,
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias penais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 37
+              },
+              {
+                "letter": "B",
+                "characters": 49
+              },
+              {
+                "letter": "C",
+                "characters": 99
+              },
+              {
+                "letter": "D",
+                "characters": 47
+              },
+              {
+                "letter": "E",
+                "characters": 47
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 17
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-145",
+          "number": 145,
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias penais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 56
+              },
+              {
+                "letter": "B",
+                "characters": 54
+              },
+              {
+                "letter": "C",
+                "characters": 60
+              },
+              {
+                "letter": "D",
+                "characters": 46
+              },
+              {
+                "letter": "E",
+                "characters": 48
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 1,
+            "explanationWords": 24
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-148",
+          "number": 148,
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias processuais penais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 59
+              },
+              {
+                "letter": "B",
+                "characters": 61
+              },
+              {
+                "letter": "C",
+                "characters": 69
+              },
+              {
+                "letter": "D",
+                "characters": 55
+              },
+              {
+                "letter": "E",
+                "characters": 64
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 18
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-156",
+          "number": 156,
+          "topic": "Organização do Estado",
+          "area": "Competências federativas",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 75
+              },
+              {
+                "letter": "B",
+                "characters": 43
+              },
+              {
+                "letter": "C",
+                "characters": 36
+              },
+              {
+                "letter": "D",
+                "characters": 43
+              },
+              {
+                "letter": "E",
+                "characters": 27
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 20
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-158",
+          "number": 158,
+          "topic": "Organização do Estado",
+          "area": "Competências federativas",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 69
+              },
+              {
+                "letter": "B",
+                "characters": 46
+              },
+              {
+                "letter": "C",
+                "characters": 116
+              },
+              {
+                "letter": "D",
+                "characters": 46
+              },
+              {
+                "letter": "E",
+                "characters": 33
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 28
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-163",
+          "number": 163,
+          "topic": "Organização do Estado",
+          "area": "Competências federativas",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 59
+              },
+              {
+                "letter": "B",
+                "characters": 55
+              },
+              {
+                "letter": "C",
+                "characters": 117
+              },
+              {
+                "letter": "D",
+                "characters": 52
+              },
+              {
+                "letter": "E",
+                "characters": 52
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 21
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-170",
+          "number": 170,
+          "topic": "Administração Pública na Constituição",
+          "area": "Concurso público",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 58
+              },
+              {
+                "letter": "B",
+                "characters": 33
+              },
+              {
+                "letter": "C",
+                "characters": 60
+              },
+              {
+                "letter": "D",
+                "characters": 32
+              },
+              {
+                "letter": "E",
+                "characters": 14
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 16
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-180",
+          "number": 180,
+          "topic": "Administração Pública na Constituição",
+          "area": "Controle e responsabilidade",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 54
+              },
+              {
+                "letter": "B",
+                "characters": 55
+              },
+              {
+                "letter": "C",
+                "characters": 60
+              },
+              {
+                "letter": "D",
+                "characters": 47
+              },
+              {
+                "letter": "E",
+                "characters": 38
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 19
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-182",
+          "number": 182,
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 46
+              },
+              {
+                "letter": "B",
+                "characters": 98
+              },
+              {
+                "letter": "C",
+                "characters": 55
+              },
+              {
+                "letter": "D",
+                "characters": 41
+              },
+              {
+                "letter": "E",
+                "characters": 52
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 22
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-189",
+          "number": 189,
+          "topic": "Administração Pública na Constituição",
+          "area": "Estabilidade",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 45
+              },
+              {
+                "letter": "B",
+                "characters": 54
+              },
+              {
+                "letter": "C",
+                "characters": 49
+              },
+              {
+                "letter": "D",
+                "characters": 117
+              },
+              {
+                "letter": "E",
+                "characters": 58
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 1,
+            "explanationWords": 17
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-192",
+          "number": 192,
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente.",
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 74
+              },
+              {
+                "letter": "B",
+                "characters": 140
+              },
+              {
+                "letter": "C",
+                "characters": 63
+              },
+              {
+                "letter": "D",
+                "characters": 48
+              },
+              {
+                "letter": "E",
+                "characters": 57
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 24
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-200",
+          "number": 200,
+          "topic": "Administração Pública na Constituição",
+          "area": "Princípios administrativos",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 13
+              },
+              {
+                "letter": "B",
+                "characters": 19
+              },
+              {
+                "letter": "C",
+                "characters": 17
+              },
+              {
+                "letter": "D",
+                "characters": 31
+              },
+              {
+                "letter": "E",
+                "characters": 12
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 1,
+            "explanationWords": 20
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-201",
+          "number": 201,
+          "topic": "Administração Pública",
+          "area": "Princípios constitucionais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 111
+              },
+              {
+                "letter": "B",
+                "characters": 58
+              },
+              {
+                "letter": "C",
+                "characters": 57
+              },
+              {
+                "letter": "D",
+                "characters": 50
+              },
+              {
+                "letter": "E",
+                "characters": 33
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 30
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-202",
+          "number": 202,
+          "topic": "Administração Pública",
+          "area": "Concurso público",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 39
+              },
+              {
+                "letter": "B",
+                "characters": 167
+              },
+              {
+                "letter": "C",
+                "characters": 34
+              },
+              {
+                "letter": "D",
+                "characters": 60
+              },
+              {
+                "letter": "E",
+                "characters": 67
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 29
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-204",
+          "number": 204,
+          "topic": "Administração Pública",
+          "area": "Funções de confiança",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 45
+              },
+              {
+                "letter": "B",
+                "characters": 43
+              },
+              {
+                "letter": "C",
+                "characters": 44
+              },
+              {
+                "letter": "D",
+                "characters": 111
+              },
+              {
+                "letter": "E",
+                "characters": 30
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 29
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-207",
+          "number": 207,
+          "topic": "Administração Pública",
+          "area": "Responsabilidade civil do Estado",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 53
+              },
+              {
+                "letter": "B",
+                "characters": 102
+              },
+              {
+                "letter": "C",
+                "characters": 45
+              },
+              {
+                "letter": "D",
+                "characters": 43
+              },
+              {
+                "letter": "E",
+                "characters": 37
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 31
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-208",
+          "number": 208,
+          "topic": "Administração Pública",
+          "area": "Improbidade",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 34
+              },
+              {
+                "letter": "B",
+                "characters": 43
+              },
+              {
+                "letter": "C",
+                "characters": 148
+              },
+              {
+                "letter": "D",
+                "characters": 34
+              },
+              {
+                "letter": "E",
+                "characters": 46
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 30
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-210",
+          "number": 210,
+          "topic": "Competências federativas",
+          "area": "Competência legislativa privativa",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 16
+              },
+              {
+                "letter": "B",
+                "characters": 33
+              },
+              {
+                "letter": "C",
+                "characters": 56
+              },
+              {
+                "letter": "D",
+                "characters": 40
+              },
+              {
+                "letter": "E",
+                "characters": 14
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 30
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-211",
+          "number": 211,
+          "topic": "Competências federativas",
+          "area": "Competência comum",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 108
+              },
+              {
+                "letter": "B",
+                "characters": 51
+              },
+              {
+                "letter": "C",
+                "characters": 51
+              },
+              {
+                "letter": "D",
+                "characters": 34
+              },
+              {
+                "letter": "E",
+                "characters": 53
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 26
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-213",
+          "number": 213,
+          "topic": "Competências federativas",
+          "area": "Competência municipal",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 46
+              },
+              {
+                "letter": "B",
+                "characters": 56
+              },
+              {
+                "letter": "C",
+                "characters": 120
+              },
+              {
+                "letter": "D",
+                "characters": 68
+              },
+              {
+                "letter": "E",
+                "characters": 36
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 27
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-215",
+          "number": 215,
+          "topic": "Competências federativas",
+          "area": "Intervenção federal",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 67
+              },
+              {
+                "letter": "B",
+                "characters": 64
+              },
+              {
+                "letter": "C",
+                "characters": 46
+              },
+              {
+                "letter": "D",
+                "characters": 30
+              },
+              {
+                "letter": "E",
+                "characters": 144
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 34
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-216",
+          "number": 216,
+          "topic": "Segurança pública",
+          "area": "Finalidade",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 143
+              },
+              {
+                "letter": "B",
+                "characters": 39
+              },
+              {
+                "letter": "C",
+                "characters": 34
+              },
+              {
+                "letter": "D",
+                "characters": 38
+              },
+              {
+                "letter": "E",
+                "characters": 44
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 29
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-219",
+          "number": 219,
+          "topic": "Segurança pública",
+          "area": "Polícias civis",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 35
+              },
+              {
+                "letter": "B",
+                "characters": 37
+              },
+              {
+                "letter": "C",
+                "characters": 31
+              },
+              {
+                "letter": "D",
+                "characters": 63
+              },
+              {
+                "letter": "E",
+                "characters": 32
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 2,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 32
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-220",
+          "number": 220,
+          "topic": "Segurança pública",
+          "area": "Polícias militares",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote.",
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 38
+              },
+              {
+                "letter": "B",
+                "characters": 56
+              },
+              {
+                "letter": "C",
+                "characters": 39
+              },
+              {
+                "letter": "D",
+                "characters": 59
+              },
+              {
+                "letter": "E",
+                "characters": 131
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 36
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-221",
+          "number": 221,
+          "topic": "Segurança pública",
+          "area": "Guardas municipais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 139
+              },
+              {
+                "letter": "B",
+                "characters": 61
+              },
+              {
+                "letter": "C",
+                "characters": 54
+              },
+              {
+                "letter": "D",
+                "characters": 47
+              },
+              {
+                "letter": "E",
+                "characters": 58
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 24
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-222",
+          "number": 222,
+          "topic": "Segurança pública",
+          "area": "Polícia penal",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 30
+              },
+              {
+                "letter": "B",
+                "characters": 136
+              },
+              {
+                "letter": "C",
+                "characters": 34
+              },
+              {
+                "letter": "D",
+                "characters": 46
+              },
+              {
+                "letter": "E",
+                "characters": 32
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 25
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-223",
+          "number": 223,
+          "topic": "Administração Pública",
+          "area": "Publicidade e transparência",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 40
+              },
+              {
+                "letter": "B",
+                "characters": 37
+              },
+              {
+                "letter": "C",
+                "characters": 120
+              },
+              {
+                "letter": "D",
+                "characters": 32
+              },
+              {
+                "letter": "E",
+                "characters": 62
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 31
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-225",
+          "number": 225,
+          "topic": "Administração Pública",
+          "area": "Acesso a cargos públicos",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente.",
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 28
+              },
+              {
+                "letter": "B",
+                "characters": 36
+              },
+              {
+                "letter": "C",
+                "characters": 42
+              },
+              {
+                "letter": "D",
+                "characters": 45
+              },
+              {
+                "letter": "E",
+                "characters": 90
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 4,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 35
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-228",
+          "number": 228,
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 45
+              },
+              {
+                "letter": "B",
+                "characters": 49
+              },
+              {
+                "letter": "C",
+                "characters": 5
+              },
+              {
+                "letter": "D",
+                "characters": 35
+              },
+              {
+                "letter": "E",
+                "characters": 47
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 20
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-233",
+          "number": 233,
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 68
+              },
+              {
+                "letter": "B",
+                "characters": 42
+              },
+              {
+                "letter": "C",
+                "characters": 123
+              },
+              {
+                "letter": "D",
+                "characters": 48
+              },
+              {
+                "letter": "E",
+                "characters": 61
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 1,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 18
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-235",
+          "number": 235,
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 23
+              },
+              {
+                "letter": "B",
+                "characters": 6
+              },
+              {
+                "letter": "C",
+                "characters": 42
+              },
+              {
+                "letter": "D",
+                "characters": 56
+              },
+              {
+                "letter": "E",
+                "characters": 9
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 25
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-246",
+          "number": 246,
+          "topic": "Segurança pública",
+          "area": "Segurança pública",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Triagem: correta com mais de 60 caracteres e >1,65× o maior distrator; conferir pista visual, não alongar opções artificialmente.",
+            "Triagem: pelo menos três distratores com termos excludentes; verificar se funcionam como pista, preservando quantificadores logicamente necessários."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 92
+              },
+              {
+                "letter": "B",
+                "characters": 43
+              },
+              {
+                "letter": "C",
+                "characters": 52
+              },
+              {
+                "letter": "D",
+                "characters": 47
+              },
+              {
+                "letter": "E",
+                "characters": 43
+              }
+            ],
+            "correctMuchLonger": true,
+            "exclusionWrongCount": 3,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 21
+          },
+          "concreteFinding": false
+        },
+        {
+          "id": "direito-constitucional-250",
+          "number": 250,
+          "topic": "Segurança pública",
+          "area": "Segurança pública",
+          "decision": "review_and_repair_if_required",
+          "reasons": [
+            "Item incluído por leitura dirigida: revisar escopo, proximidade conceitual das opções, pistas e operação intelectual; decisão final exige nova resolução no lote."
+          ],
+          "signals": {
+            "lengths": [
+              {
+                "letter": "A",
+                "characters": 60
+              },
+              {
+                "letter": "B",
+                "characters": 56
+              },
+              {
+                "letter": "C",
+                "characters": 54
+              },
+              {
+                "letter": "D",
+                "characters": 60
+              },
+              {
+                "letter": "E",
+                "characters": 66
+              }
+            ],
+            "correctMuchLonger": false,
+            "exclusionWrongCount": 0,
+            "implausibilityWrongCount": 0,
+            "explanationWords": 21
+          },
+          "concreteFinding": false
+        }
+      ],
+      "preservationChecks": [
+        {
+          "id": "administracao-publica-022",
+          "number": 13,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "administracao-publica-024",
+          "number": 15,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "administracao-publica-031",
+          "number": 22,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-024",
+          "number": 24,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-028",
+          "number": 28,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-030",
+          "number": 30,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-032",
+          "number": 32,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-034",
+          "number": 34,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-037",
+          "number": 37,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-039",
+          "number": 39,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-043",
+          "number": 43,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-045",
+          "number": 45,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-048",
+          "number": 48,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-051",
+          "number": 51,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-057",
+          "number": 57,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-061",
+          "number": 61,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-064",
+          "number": 64,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-066",
+          "number": 66,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-068",
+          "number": 68,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-071",
+          "number": 71,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-073",
+          "number": 73,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-075",
+          "number": 75,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-077",
+          "number": 77,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-079",
+          "number": 79,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-082",
+          "number": 82,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-085",
+          "number": 85,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-087",
+          "number": 87,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-091",
+          "number": 91,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-093",
+          "number": 93,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-095",
+          "number": 95,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-097",
+          "number": 97,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-104",
+          "number": 104,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-107",
+          "number": 107,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-111",
+          "number": 111,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-119",
+          "number": 119,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-123",
+          "number": 123,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-127",
+          "number": 127,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-129",
+          "number": 129,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-132",
+          "number": 132,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-134",
+          "number": 134,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-136",
+          "number": 136,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-139",
+          "number": 139,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-141",
+          "number": 141,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-144",
+          "number": 144,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-147",
+          "number": 147,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-150",
+          "number": 150,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-153",
+          "number": 153,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-155",
+          "number": 155,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-159",
+          "number": 159,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-161",
+          "number": 161,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-164",
+          "number": 164,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-166",
+          "number": 166,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-168",
+          "number": 168,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-171",
+          "number": 171,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-173",
+          "number": 173,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-175",
+          "number": 175,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-177",
+          "number": 177,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-179",
+          "number": 179,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-183",
+          "number": 183,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-185",
+          "number": 185,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-190",
+          "number": 190,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-193",
+          "number": 193,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-195",
+          "number": 195,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-197",
+          "number": 197,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-199",
+          "number": 199,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-205",
+          "number": 205,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-209",
+          "number": 209,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-214",
+          "number": 214,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-218",
+          "number": 218,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-226",
+          "number": 226,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-229",
+          "number": 229,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-231",
+          "number": 231,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-234",
+          "number": 234,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-237",
+          "number": 237,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-239",
+          "number": 239,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-241",
+          "number": 241,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-243",
+          "number": 243,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-245",
+          "number": 245,
+          "decision": "preserve_provisionally_verify_before_closure"
+        },
+        {
+          "id": "direito-constitucional-248",
+          "number": 248,
+          "decision": "preserve_provisionally_verify_before_closure"
+        }
+      ]
+    }
+  ],
+  "notes": "Triagem é seleção para leitura, não diagnóstico automático de erro. A auditoria dos itens provisoriamente preservados deve ser documentada separadamente. Alterações normativas detectadas fora dos lotes devem ser registradas por ID.",
+  "remaining": {
+    "nextPlannedLot": 41,
+    "provisionalItemsNotYetRead": 79,
+    "editorialFindingsFromFirst80": 71,
+    "finalAdditionalLotCount": "not_determined_before_reading_remaining_79"
+  }
+}

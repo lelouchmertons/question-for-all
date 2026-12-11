@@ -1,3 +1,4 @@
+import {medicinaLegalAjustesLote7} from './medicina-legal-ajustes-lote7.js?v=1';
 import {medicinaLegalAjustesLote6} from './medicina-legal-ajustes-lote6.js?v=1';
 import {medicinaLegalAjustesLote5} from './medicina-legal-ajustes-lote5.js?v=1';
 import {medicinaLegalAjustesLote4} from './medicina-legal-ajustes-lote4.js?v=1';
@@ -23943,3 +23944,8 @@ const medicinaLegalAjustesL6 = new Map(medicinaLegalAjustesLote6.map(q=>[q.id,q]
 if(medicinaLegalAjustesL6.size!==50)throw new Error('Lote 6 de Medicina Legal deve conter 50 IDs.');
 questionBank.questions=questionBank.questions.map(q=>medicinaLegalAjustesL6.get(q.id)||q);
 questionBank.review.medicinaLegalAjustes20261210Lote6={date:'2026-12-10',count:50,ids:[...medicinaLegalAjustesL6.keys()],contentVersion:'medicina-legal-ajustes-20261210-l6'};
+
+const medicinaLegalAjustesL7 = new Map(medicinaLegalAjustesLote7.map(q=>[q.id,q]));
+if(medicinaLegalAjustesL7.size!==49)throw new Error('Lote 7 de Medicina Legal deve conter 49 IDs.');
+questionBank.questions=questionBank.questions.map(q=>medicinaLegalAjustesL7.get(q.id)||q);
+questionBank.review.medicinaLegalAjustes20261210Lote7={date:'2026-12-10',count:49,ids:[...medicinaLegalAjustesL7.keys()],contentVersion:'medicina-legal-ajustes-20261210-l7'};

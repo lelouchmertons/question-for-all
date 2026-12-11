@@ -21070,10 +21070,10 @@
   ],
   "scope": "Somente Medicina Legal. O site, os gabaritos e as demais matérias não foram alterados. Esta proposta substitui apenas a linha de Medicina Legal no dimensionamento de 04/12.",
   "execution": {
-    "completedLots": 6,
-    "implementedLots": 6,
-    "remainingLots": 1,
-    "remainingInterventions": 49,
+    "completedLots": 7,
+    "implementedLots": 7,
+    "remainingLots": 0,
+    "remainingInterventions": 0,
     "lastCompletedDate": "2026-12-10"
   }
 }

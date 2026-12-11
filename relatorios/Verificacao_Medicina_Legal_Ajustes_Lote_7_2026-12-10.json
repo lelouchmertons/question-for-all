@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-10",
+  "baseline": "dbb2054",
+  "status": "passed",
+  "siteTotal": 5350,
+  "medicalLegalTotal": 350,
+  "reviewed": 49,
+  "changed": 49,
+  "otherQuestionsUnchanged": 5301,
+  "duplicateCompleteItems": 0,
+  "answerDistribution": {
+    "A": 11,
+    "B": 12,
+    "C": 12,
+    "D": 6,
+    "E": 8
+  },
+  "maxEqualAnswerRun": 3,
+  "optionLengthRatioMax": 1.404,
+  "optionsAbove1_55": 0,
+  "progressCases": 245,
+  "oldRecordsPreserved": true,
+  "newVersionsDoNotInheritOldAnswers": true,
+  "appLogicUnchanged": true,
+  "cacheVersion": 314,
+  "bankVersion": 290,
+  "appVersion": 297,
+  "areaDistribution": {
+    "Tanatologia Forense": 4,
+    "Identificação médico-legal": 7,
+    "Agentes físicos não mecânicos": 2,
+    "Traumatologia Forense": 23,
+    "Fundamentos médico-legais": 4,
+    "Asfixiologia Forense": 9
+  },
+  "allSevenLotsCompleted": true,
+  "remainingLots": 0,
+  "limits": "Verificação estrutural e editorial da integração e dos itens do lote, com distribuição do gabarito, extensão das alternativas, duplicatas, racionalização dos distratores e preservação do progresso. Não mede dificuldade psicométrica nem substitui validação médico-legal independente exaustiva."
+}

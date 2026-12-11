@@ -24,3 +24,5 @@ App preservado em sua lógica; referências e cache atualizados. Conferência de
 LIMITES
 Nível de concurso superior é avaliação editorial de operação intelectual, domínio e plausibilidade. Existem fundamentos e itens de interpretação mais exigente. Não houve aplicação a candidatos para medir dificuldade/discriminação nem resolução cega por segunda pessoa das 300. Não há garantia de dificuldade uniforme ou erro zero.
 A presença de testemunhas comprova cobertura do recorte fornecido; não significa mesma profundidade em cada microtema ou previsão de incidência da banca.
+
+PUBLICAÇÃO CONFERIDA: commit 18f95a8; onze arquivos em produção retornaram HTTP 200 e corresponderam aos arquivos locais validados. Seis lotes encerrados.

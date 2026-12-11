@@ -13,7 +13,7 @@
   "lots": [
     {
       "lot": 3,
-      "status": "implemented_verified_pending_publication",
+      "status": "published_verified",
       "count": 50,
       "items": [
         {
@@ -320,6 +320,11 @@
       "result": {
         "count": 50,
         "verification": "Verificacao_Constitucional_Dirigidos_Lote_3_2026-12-11.json"
+      },
+      "publication": {
+        "commit": "3292e41",
+        "report": "Publicacao_Constitucional_Dirigidos_Lote_3_2026-12-11.json",
+        "url": "https://question-for-all.vercel.app/"
       }
     },
     {

@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-11",
+  "completedCurrentRound": [
+    {
+      "subject": "Inglês",
+      "report": "Fechamento_Ingles_2026-12-10.txt"
+    },
+    {
+      "subject": "Direito Constitucional",
+      "report": "Fechamento_Constitucional_2026-12-11.json"
+    },
+    {
+      "subject": "Direito Penal",
+      "report": "Fechamento_Penal_Ajustes_2026-12-11.json"
+    }
+  ],
+  "remaining": [
+    {
+      "subject": "Direito Administrativo",
+      "total": 300,
+      "candidateLots": [
+        50,
+        50,
+        50
+      ],
+      "candidateQuestions": 150,
+      "provisionalChecks": 100,
+      "activeLot": 1,
+      "completedCandidateLots": 1,
+      "completedQuestions": 50,
+      "nextLot": 2,
+      "currentPublication": "pending"
+    },
+    {
+      "subject": "Direito Processual Penal",
+      "total": 300,
+      "candidateLots": [
+        50,
+        50,
+        50,
+        50,
+        39
+      ],
+      "candidateQuestions": 239,
+      "provisionalChecks": 61
+    }
+  ],
+  "limits": "As quantidades são reservas de conferência da triagem anterior, não contagem definitiva de questões erradas. As demais matérias não são reabertas neste roteiro."
+}

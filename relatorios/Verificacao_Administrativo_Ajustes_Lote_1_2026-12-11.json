@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-11",
+  "baseline": "d0043df",
+  "status": "passed",
+  "changed": 50,
+  "siteTotal": 5350,
+  "administrativoTotal": 300,
+  "otherQuestionsUnchanged": 5300,
+  "allIdsNumbersTopicsAreasPreserved": true,
+  "classificationChanges": [],
+  "distribution": {
+    "A": 10,
+    "B": 10,
+    "C": 8,
+    "D": 11,
+    "E": 11
+  },
+  "maxEqualAnswerRun": 3,
+  "maxEqualAnswerRunByQuestionNumber": 3,
+  "exactDuplicateCompleteItems": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "markerCheck": "Unicode-aware boundaries avoid treating método as todo.",
+  "historyCases": 250,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 50,
+  "individualRationales": 250,
+  "specificDistractorReasons": 200,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+      "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=ARE&incidente=4652910&numeroTema=1199",
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+      "https://portal.stf.jus.br/jurisprudenciarepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4255687&numeroProcesso=693456&numeroTema=531",
+      "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1227",
+      "https://scon.stj.jus.br/SCON/sumanot/toc.jsp?livre=%40num%3D%27525%27"
+    ],
+    "confirmedAmbiguityRepairs": [
+      1,
+      120,
+      190
+    ],
+    "precision": [
+      "Administração como sujeitos versus atividade, explicitamente separados.",
+      "Lei 9.784/1999 delimitada ao âmbito federal e à função administrativa dos outros Poderes.",
+      "Decisão: trinta dias após instrução e prorrogação motivada por igual prazo.",
+      "Acesso parcial e divulgação ativa distintos.",
+      "Competência: delegação sem hierarquia, proibição de delegar recurso e avocação temporária em questões próprias.",
+      "Greve: desconto e compensação por acordo, afastada a exceção de conduta ilícita estatal.",
+      "Cargos administrativos e ajuste recíproco de nepotismo, afastada controvérsia dos cargos políticos.",
+      "Presunção, imperatividade, exigibilidade e execução direta não equiparadas.",
+      "Regresso exige dolo ou culpa, distinto da responsabilidade objetiva perante a vítima."
+    ]
+  },
+  "overlapTriage": {
+    "method": "Jaccard de palavras com quatro ou mais letras: indício de proximidade, não prova de independência semântica.",
+    "mostSimilarPairs": [
+      {
+        "a": 100,
+        "b": 127,
+        "jaccard": 0.18421052631578946
+      },
+      {
+        "a": 11,
+        "b": 287,
+        "jaccard": 0.1724137931034483
+      },
+      {
+        "a": 41,
+        "b": 118,
+        "jaccard": 0.16
+      },
+      {
+        "a": 24,
+        "b": 97,
+        "jaccard": 0.15625
+      },
+      {
+        "a": 7,
+        "b": 41,
+        "jaccard": 0.15384615384615385
+      },
+      {
+        "a": 26,
+        "b": 265,
+        "jaccard": 0.15384615384615385
+      },
+      {
+        "a": 7,
+        "b": 271,
+        "jaccard": 0.15151515151515152
+      },
+      {
+        "a": 130,
+        "b": 282,
+        "jaccard": 0.15151515151515152
+      },
+      {
+        "a": 10,
+        "b": 286,
+        "jaccard": 0.14285714285714285
+      },
+      {
+        "a": 19,
+        "b": 257,
+        "jaccard": 0.14285714285714285
+      }
+    ]
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 307,
+  "appVersion": 314,
+  "cacheVersion": 331,
+  "remaining": {
+    "candidateLots": 3,
+    "candidateQuestions": 150,
+    "provisionalItemsNotYetRead": 100
+  },
+  "limits": "Primeiro lote apenas: 150 candidatos ainda pendentes de leitura individual e 100 itens preservados provisoriamente sem conferência de fechamento atual. As contagens da triagem não são número definitivo de erros. Não certifica dificuldade psicométrica uniforme ou erro zero."
+}

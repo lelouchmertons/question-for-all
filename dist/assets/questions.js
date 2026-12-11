@@ -1,3 +1,4 @@
+import {administrativoAjustesLote1} from './administrativo-ajustes-lote1.js?v=1';
 import {penalAjustesLote5} from './penal-ajustes-lote5.js?v=1';
 import {penalAjustesLote4} from './penal-ajustes-lote4.js?v=1';
 import {penalAjustesLote1} from './penal-ajustes-lote1.js?v=1';
@@ -24054,3 +24055,8 @@ const penalAjustesL5=new Map(penalAjustesLote5.map(q=>[q.id,q]));
 if(penalAjustesL5.size!==26)throw new Error('Fechamento de Penal deve conter 25 IDs previstos e uma correção incidental.');
 questionBank.questions=questionBank.questions.map(q=>penalAjustesL5.get(q.id)||q);
 questionBank.review.penalAjustesLote5={date:'2026-12-11',count:26,planned:25,incidental:1,ids:[...penalAjustesL5.keys()],contentVersion:'penal-ajustes-20261211-l5'};
+
+const administrativoAjustesL1=new Map(administrativoAjustesLote1.map(q=>[q.id,q]));
+if(administrativoAjustesL1.size!==50)throw new Error('Lote 1 de Administrativo deve conter 50 IDs.');
+questionBank.questions=questionBank.questions.map(q=>administrativoAjustesL1.get(q.id)||q);
+questionBank.review.administrativoAjustesLote1={date:'2026-12-11',count:50,ids:[...administrativoAjustesL1.keys()],contentVersion:'administrativo-ajustes-20261211-l1'};

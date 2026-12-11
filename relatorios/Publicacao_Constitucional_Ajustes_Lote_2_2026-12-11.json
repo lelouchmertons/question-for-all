@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "status": "live_verified",
+  "contentCommit": "f8a82f4",
+  "url": "https://question-for-all.vercel.app/",
+  "checks": [
+    {
+      "path": "",
+      "status": 200,
+      "contentMatchesLocal": true
+    },
+    {
+      "path": "assets/app.js?v=305",
+      "status": 200,
+      "contentMatchesLocal": true
+    },
+    {
+      "path": "assets/questions.js?v=298",
+      "status": 200,
+      "contentMatchesLocal": true
+    },
+    {
+      "path": "assets/constitucional-ajustes-lote2.js?v=1",
+      "status": 200,
+      "contentMatchesLocal": true
+    },
+    {
+      "path": "assets/constitucional-correcao-normativa-l2.js?v=1",
+      "status": 200,
+      "contentMatchesLocal": true
+    },
+    {
+      "path": "sw.js",
+      "status": 200,
+      "contentMatchesLocal": true
+    }
+  ],
+  "method": "GET HTTPS dos seis arquivos de produção, comparados com conteúdo local normalizando apenas finais de linha.",
+  "plannedRewrites": 41,
+  "incidentalCorrections": 5,
+  "bankCount": 5350,
+  "subjectCount": 250,
+  "remainingEditorialItems": 134,
+  "remainingLotSizes": [
+    50,
+    50,
+    34
+  ],
+  "limits": "Confirmação dos arquivos servidos pelo Vercel, sem inspeção visual interativa. Matéria ainda possui os retoques dirigidos discriminados por ID."
+}

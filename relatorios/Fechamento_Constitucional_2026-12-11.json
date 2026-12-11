@@ -1,0 +1,3502 @@
+{
+  "date": "2026-12-11",
+  "baseline": "b109a23",
+  "status": "completed_pending_live_verification",
+  "scope": "Fechamento dos cinco lotes constitucionais e dos achados complementares efetivamente registrados; não é certificação psicométrica.",
+  "siteTotal": 5350,
+  "constitutionalTotal": 250,
+  "uniqueQuestionsChanged": 228,
+  "questionsPreserved": 22,
+  "otherSubjectQuestionsUnchanged": 5100,
+  "initialSelected": 91,
+  "directedEditorialItems": 134,
+  "additionalNormativeOnlyNumbers": [
+    96,
+    97,
+    248
+  ],
+  "closureRefinementNumber": 173,
+  "closureRefinementOverlapsDirectedSelection": true,
+  "countsNotAddedTwice": true,
+  "newQuestions": 0,
+  "renumberedQuestions": 0,
+  "allIdsNumbersTopicsAreasPreserved": true,
+  "unresolvedMappedFindings": 0,
+  "pendingLots": [],
+  "finalRecords": [
+    {
+      "id": "direito-constitucional-151",
+      "number": 151,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 21, I, e 22, parágrafo único"
+    },
+    {
+      "id": "direito-constitucional-187",
+      "number": 187,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 41, §§ 1º e 4º; art. 169, § 4º"
+    },
+    {
+      "id": "direito-constitucional-188",
+      "number": 188,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 41, § 2º"
+    },
+    {
+      "id": "administracao-publica-010",
+      "number": 1,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 1º, parágrafo único"
+    },
+    {
+      "id": "administracao-publica-012",
+      "number": 3,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 1º, 3º e 4º"
+    },
+    {
+      "id": "administracao-publica-013",
+      "number": 4,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 2º e 5º, XXXV"
+    },
+    {
+      "id": "administracao-publica-014",
+      "number": 5,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 4º, III, IV, VI e VII"
+    },
+    {
+      "id": "administracao-publica-015",
+      "number": 6,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, II"
+    },
+    {
+      "id": "administracao-publica-016",
+      "number": 7,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, IV, V e IX"
+    },
+    {
+      "id": "administracao-publica-017",
+      "number": 8,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, XI"
+    },
+    {
+      "id": "administracao-publica-018",
+      "number": 9,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, XVI; STF, Tema 855"
+    },
+    {
+      "id": "administracao-publica-019",
+      "number": 10,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, XIX"
+    },
+    {
+      "id": "administracao-publica-020",
+      "number": 11,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, X e XXXIII"
+    },
+    {
+      "id": "administracao-publica-021",
+      "number": 12,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, XXXIV"
+    },
+    {
+      "id": "administracao-publica-026",
+      "number": 17,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, LXXIII"
+    },
+    {
+      "id": "administracao-publica-027",
+      "number": 18,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, LXXIX"
+    },
+    {
+      "id": "administracao-publica-028",
+      "number": 19,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 12, I, c"
+    },
+    {
+      "id": "administracao-publica-029",
+      "number": 20,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, LI"
+    },
+    {
+      "id": "administracao-publica-030",
+      "number": 21,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 14, §§ 1º, II, a e c, e 4º"
+    },
+    {
+      "id": "direito-constitucional-025",
+      "number": 25,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, LIV e LV"
+    },
+    {
+      "id": "direito-constitucional-026",
+      "number": 26,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, LV; STF, Súmula Vinculante 5"
+    },
+    {
+      "id": "direito-constitucional-036",
+      "number": 36,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 22, I e parágrafo único"
+    },
+    {
+      "id": "direito-constitucional-040",
+      "number": 40,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 34, VI, e 36, II"
+    },
+    {
+      "id": "direito-constitucional-042",
+      "number": 42,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 37, caput"
+    },
+    {
+      "id": "direito-constitucional-047",
+      "number": 47,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 37, II e IX; STF, Tema 612"
+    },
+    {
+      "id": "direito-constitucional-050",
+      "number": 50,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 144, §§ 8º-A e 8º-B; EC 142/2026, arts. 1º e 6º"
+    },
+    {
+      "id": "direito-constitucional-053",
+      "number": 53,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 3º, II e IV"
+    },
+    {
+      "id": "direito-constitucional-054",
+      "number": 54,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 4º, II e IX"
+    },
+    {
+      "id": "direito-constitucional-055",
+      "number": 55,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 2º e 49, X"
+    },
+    {
+      "id": "direito-constitucional-056",
+      "number": 56,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 1º, caput, e 18, caput"
+    },
+    {
+      "id": "direito-constitucional-058",
+      "number": 58,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 4º, parágrafo único"
+    },
+    {
+      "id": "direito-constitucional-060",
+      "number": 60,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 1º, III, e 4º, VIII e X"
+    },
+    {
+      "id": "direito-constitucional-063",
+      "number": 63,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 12, §§ 2º e 3º"
+    },
+    {
+      "id": "direito-constitucional-070",
+      "number": 70,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 12, II, b"
+    },
+    {
+      "id": "direito-constitucional-080",
+      "number": 80,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 15, III e III-A; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-084",
+      "number": 84,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 23, II, e 24, XII"
+    },
+    {
+      "id": "direito-constitucional-088",
+      "number": 88,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 18, § 4º"
+    },
+    {
+      "id": "direito-constitucional-090",
+      "number": 90,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 18, §§ 2º e 3º"
+    },
+    {
+      "id": "direito-constitucional-099",
+      "number": 99,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 39, § 4º, e 144, § 9º"
+    },
+    {
+      "id": "direito-constitucional-100",
+      "number": 100,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 144, § 5º-A, e 144-B; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-101",
+      "number": 101,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, arts. 3º, III e IV, e 5º, caput"
+    },
+    {
+      "id": "direito-constitucional-102",
+      "number": 102,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, VIII"
+    },
+    {
+      "id": "direito-constitucional-103",
+      "number": 103,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, XII"
+    },
+    {
+      "id": "direito-constitucional-106",
+      "number": 106,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, XXXVII e LIII"
+    },
+    {
+      "id": "direito-constitucional-109",
+      "number": 109,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, LXI e LXV"
+    },
+    {
+      "id": "direito-constitucional-110",
+      "number": 110,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, LXII e LXIII"
+    },
+    {
+      "id": "direito-constitucional-112",
+      "number": 112,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, LXXIII"
+    },
+    {
+      "id": "direito-constitucional-114",
+      "number": 114,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 5º, § 3º"
+    },
+    {
+      "id": "direito-constitucional-115",
+      "number": 115,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 6º, caput, e art. 5º"
+    },
+    {
+      "id": "direito-constitucional-116",
+      "number": 116,
+      "version": "constitucional-ajustes-20261210-l1",
+      "legalBasis": "CF, art. 7º, I, II e III"
+    },
+    {
+      "id": "direito-constitucional-096",
+      "number": 96,
+      "version": "constitucional-ajustes-20261210-n1",
+      "legalBasis": "CF, art. 144, § 2º; EC 142/2026, arts. 1º, 5º e 6º"
+    },
+    {
+      "id": "direito-constitucional-174",
+      "number": 174,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, XVI, a"
+    },
+    {
+      "id": "direito-constitucional-117",
+      "number": 117,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 7º, IV"
+    },
+    {
+      "id": "direito-constitucional-118",
+      "number": 118,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 7º, XIII"
+    },
+    {
+      "id": "direito-constitucional-121",
+      "number": 121,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 8º, I e II"
+    },
+    {
+      "id": "direito-constitucional-122",
+      "number": 122,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 9º, caput e §§ 1º e 2º"
+    },
+    {
+      "id": "direito-constitucional-124",
+      "number": 124,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 196"
+    },
+    {
+      "id": "direito-constitucional-125",
+      "number": 125,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 206, I e II"
+    },
+    {
+      "id": "direito-constitucional-130",
+      "number": 130,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 10"
+    },
+    {
+      "id": "direito-constitucional-138",
+      "number": 138,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 5º, XVI"
+    },
+    {
+      "id": "direito-constitucional-143",
+      "number": 143,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 5º, XLII a XLIV"
+    },
+    {
+      "id": "direito-constitucional-145",
+      "number": 145,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 5º, XLV"
+    },
+    {
+      "id": "direito-constitucional-148",
+      "number": 148,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 5º, LXII"
+    },
+    {
+      "id": "direito-constitucional-156",
+      "number": 156,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 30, V"
+    },
+    {
+      "id": "direito-constitucional-158",
+      "number": 158,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 31, §§ 1º e 2º"
+    },
+    {
+      "id": "direito-constitucional-163",
+      "number": 163,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 25, § 3º"
+    },
+    {
+      "id": "direito-constitucional-170",
+      "number": 170,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 37, III"
+    },
+    {
+      "id": "direito-constitucional-180",
+      "number": 180,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 37, § 5º; STF, Temas 897 e 899"
+    },
+    {
+      "id": "direito-constitucional-182",
+      "number": 182,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 39, § 2º"
+    },
+    {
+      "id": "direito-constitucional-189",
+      "number": 189,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 41, § 3º"
+    },
+    {
+      "id": "direito-constitucional-192",
+      "number": 192,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 37, § 10"
+    },
+    {
+      "id": "direito-constitucional-200",
+      "number": 200,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, arts. 37, caput, e 5º, XXXIII"
+    },
+    {
+      "id": "direito-constitucional-201",
+      "number": 201,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 37, § 1º"
+    },
+    {
+      "id": "direito-constitucional-202",
+      "number": 202,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 37, II"
+    },
+    {
+      "id": "direito-constitucional-204",
+      "number": 204,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 37, V"
+    },
+    {
+      "id": "direito-constitucional-207",
+      "number": 207,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 37, § 6º"
+    },
+    {
+      "id": "direito-constitucional-208",
+      "number": 208,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 37, § 4º"
+    },
+    {
+      "id": "direito-constitucional-210",
+      "number": 210,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, arts. 22, I e parágrafo único, e 30, I e II"
+    },
+    {
+      "id": "direito-constitucional-211",
+      "number": 211,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, arts. 23, III, e 24, VII"
+    },
+    {
+      "id": "direito-constitucional-213",
+      "number": 213,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 30, I e II; STF, Súmula Vinculante 38"
+    },
+    {
+      "id": "direito-constitucional-215",
+      "number": 215,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 34, V, b"
+    },
+    {
+      "id": "direito-constitucional-216",
+      "number": 216,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, arts. 144, caput, e 144-A; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-219",
+      "number": 219,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 144, § 4º"
+    },
+    {
+      "id": "direito-constitucional-220",
+      "number": 220,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 144, § 5º"
+    },
+    {
+      "id": "direito-constitucional-221",
+      "number": 221,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 144, §§ 8º-A, III, e 8º-B; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-222",
+      "number": 222,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 144-B, I e III; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-223",
+      "number": 223,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, arts. 37, caput, e 5º, X; STF, Tema 483"
+    },
+    {
+      "id": "direito-constitucional-225",
+      "number": 225,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, arts. 37, I, e 12, § 3º"
+    },
+    {
+      "id": "direito-constitucional-228",
+      "number": 228,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 5º, XV"
+    },
+    {
+      "id": "direito-constitucional-233",
+      "number": 233,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 5º, XXXVIII"
+    },
+    {
+      "id": "direito-constitucional-235",
+      "number": 235,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 5º, XLVI e XLVII"
+    },
+    {
+      "id": "direito-constitucional-246",
+      "number": 246,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 144, § 10"
+    },
+    {
+      "id": "direito-constitucional-250",
+      "number": 250,
+      "version": "constitucional-ajustes-20261211-l2",
+      "legalBasis": "CF, art. 144, §§ 1º, IV, 2º e 5º; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-043",
+      "number": 43,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 37, XVI, b; EC 138/2025"
+    },
+    {
+      "id": "direito-constitucional-175",
+      "number": 175,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, XVI, c"
+    },
+    {
+      "id": "direito-constitucional-185",
+      "number": 185,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 38, II e III"
+    },
+    {
+      "id": "direito-constitucional-097",
+      "number": 97,
+      "version": "constitucional-ajustes-20261211-n2",
+      "legalBasis": "CF, art. 144, § 2º; EC 142/2026, arts. 1º e 5º"
+    },
+    {
+      "id": "direito-constitucional-248",
+      "number": 248,
+      "version": "constitucional-ajustes-20261211-n2",
+      "legalBasis": "CF, art. 37, II, e art. 144, § 5º-A; EC 104/2019, art. 4º"
+    },
+    {
+      "id": "administracao-publica-023",
+      "number": 14,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 5º, LXIX e LXXI"
+    },
+    {
+      "id": "administracao-publica-024",
+      "number": 15,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 5º, LXXII; Lei 9.507/1997, arts. 7º e 8º"
+    },
+    {
+      "id": "administracao-publica-025",
+      "number": 16,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 5º, LXXI; Lei 13.300/2016, art. 2º"
+    },
+    {
+      "id": "administracao-publica-031",
+      "number": 22,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 14, § 3º, VI, b e c"
+    },
+    {
+      "id": "direito-constitucional-023",
+      "number": 23,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 18, caput e § 2º"
+    },
+    {
+      "id": "direito-constitucional-024",
+      "number": 24,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 30, I e II"
+    },
+    {
+      "id": "direito-constitucional-027",
+      "number": 27,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 5º, LVII e LXI"
+    },
+    {
+      "id": "direito-constitucional-028",
+      "number": 28,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 5º, IV e V"
+    },
+    {
+      "id": "direito-constitucional-029",
+      "number": 29,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 5º, VI e VII"
+    },
+    {
+      "id": "direito-constitucional-030",
+      "number": 30,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 5º, X, XXXIII e LXXIX"
+    },
+    {
+      "id": "direito-constitucional-031",
+      "number": 31,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 6º, caput"
+    },
+    {
+      "id": "direito-constitucional-034",
+      "number": 34,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 14, § 1º"
+    },
+    {
+      "id": "direito-constitucional-035",
+      "number": 35,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 17, I a IV"
+    },
+    {
+      "id": "direito-constitucional-037",
+      "number": 37,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, arts. 23, II, e 24, XIV"
+    },
+    {
+      "id": "direito-constitucional-039",
+      "number": 39,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 32, caput e § 1º"
+    },
+    {
+      "id": "direito-constitucional-041",
+      "number": 41,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 30, V"
+    },
+    {
+      "id": "direito-constitucional-046",
+      "number": 46,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 41, § 1º, II"
+    },
+    {
+      "id": "direito-constitucional-048",
+      "number": 48,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 144, caput e § 7º; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-049",
+      "number": 49,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 144, § 1º, I, b; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-051",
+      "number": 51,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, arts. 1º, 3º e 4º"
+    },
+    {
+      "id": "direito-constitucional-052",
+      "number": 52,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, arts. 1º, parágrafo único, e 14; Lei 9.709/1998, art. 2º"
+    },
+    {
+      "id": "direito-constitucional-057",
+      "number": 57,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 3º, IV"
+    },
+    {
+      "id": "direito-constitucional-059",
+      "number": 59,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 3º, III"
+    },
+    {
+      "id": "direito-constitucional-062",
+      "number": 62,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 12, I, b e c"
+    },
+    {
+      "id": "direito-constitucional-064",
+      "number": 64,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 5º, LI"
+    },
+    {
+      "id": "direito-constitucional-065",
+      "number": 65,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, arts. 5º, LI, e 12, § 4º; EC 131/2023"
+    },
+    {
+      "id": "direito-constitucional-066",
+      "number": 66,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 12, §§ 2º e 3º"
+    },
+    {
+      "id": "direito-constitucional-068",
+      "number": 68,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 12, § 1º"
+    },
+    {
+      "id": "direito-constitucional-069",
+      "number": 69,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 12, § 3º, III e IV"
+    },
+    {
+      "id": "direito-constitucional-071",
+      "number": 71,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 14, § 1º"
+    },
+    {
+      "id": "direito-constitucional-072",
+      "number": 72,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 14, §§ 1º e 2º"
+    },
+    {
+      "id": "direito-constitucional-074",
+      "number": 74,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 14, § 3º"
+    },
+    {
+      "id": "direito-constitucional-075",
+      "number": 75,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 14, §§ 1º, II, a, e 4º"
+    },
+    {
+      "id": "direito-constitucional-077",
+      "number": 77,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 17, II"
+    },
+    {
+      "id": "direito-constitucional-078",
+      "number": 78,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, arts. 14, III, e 61, § 2º"
+    },
+    {
+      "id": "direito-constitucional-079",
+      "number": 79,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 14, §§ 10 e 11"
+    },
+    {
+      "id": "direito-constitucional-081",
+      "number": 81,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, arts. 1º, caput, e 18, caput"
+    },
+    {
+      "id": "direito-constitucional-082",
+      "number": 82,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 32, caput"
+    },
+    {
+      "id": "direito-constitucional-083",
+      "number": 83,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, arts. 22, I, e 24, XI"
+    },
+    {
+      "id": "direito-constitucional-085",
+      "number": 85,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 24, §§ 1º e 2º"
+    },
+    {
+      "id": "direito-constitucional-086",
+      "number": 86,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 30, I e II; STF, Tema 145"
+    },
+    {
+      "id": "direito-constitucional-089",
+      "number": 89,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 25, § 1º"
+    },
+    {
+      "id": "direito-constitucional-091",
+      "number": 91,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 144-A, II a IV; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-092",
+      "number": 92,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 144, § 1º, IV"
+    },
+    {
+      "id": "direito-constitucional-094",
+      "number": 94,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 144, §§ 2º, 5º e 8º-A; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-095",
+      "number": 95,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 144, § 5º"
+    },
+    {
+      "id": "direito-constitucional-098",
+      "number": 98,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 144, § 8º; STF, Tema 656"
+    },
+    {
+      "id": "direito-constitucional-104",
+      "number": 104,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 5º, V"
+    },
+    {
+      "id": "direito-constitucional-105",
+      "number": 105,
+      "version": "constitucional-dirigidos-20261211-l3",
+      "legalBasis": "CF, art. 5º, XXXV"
+    },
+    {
+      "id": "direito-constitucional-107",
+      "number": 107,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, LVI"
+    },
+    {
+      "id": "direito-constitucional-108",
+      "number": 108,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, LVII; STF, Tema 22"
+    },
+    {
+      "id": "direito-constitucional-111",
+      "number": 111,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, LXX; STF, Súmulas 629 e 630"
+    },
+    {
+      "id": "direito-constitucional-113",
+      "number": 113,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, LXXII; Lei 9.507/1997, art. 1º, parágrafo único"
+    },
+    {
+      "id": "direito-constitucional-119",
+      "number": 119,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 7º, XVI"
+    },
+    {
+      "id": "direito-constitucional-120",
+      "number": 120,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "ADCT, art. 10, II, b; STF, Tema 497"
+    },
+    {
+      "id": "direito-constitucional-123",
+      "number": 123,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, arts. 194, 196, 201 e 203"
+    },
+    {
+      "id": "direito-constitucional-126",
+      "number": 126,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 7º, XVII"
+    },
+    {
+      "id": "direito-constitucional-128",
+      "number": 128,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 8º, V"
+    },
+    {
+      "id": "direito-constitucional-129",
+      "number": 129,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 9º, caput e § 2º"
+    },
+    {
+      "id": "direito-constitucional-131",
+      "number": 131,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, I, e art. 7º, XVIII a XX"
+    },
+    {
+      "id": "direito-constitucional-132",
+      "number": 132,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, VIII"
+    },
+    {
+      "id": "direito-constitucional-134",
+      "number": 134,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, XIII"
+    },
+    {
+      "id": "direito-constitucional-135",
+      "number": 135,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, XXII e XXIII"
+    },
+    {
+      "id": "direito-constitucional-137",
+      "number": 137,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, XVII a XIX"
+    },
+    {
+      "id": "direito-constitucional-140",
+      "number": 140,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, XXI e LXX; STF, Súmula 629"
+    },
+    {
+      "id": "direito-constitucional-141",
+      "number": 141,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, XXXIX"
+    },
+    {
+      "id": "direito-constitucional-142",
+      "number": 142,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, XL; Código Penal, art. 2º, parágrafo único"
+    },
+    {
+      "id": "direito-constitucional-146",
+      "number": 146,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, XLVIII"
+    },
+    {
+      "id": "direito-constitucional-149",
+      "number": 149,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, LXIII e LXIV"
+    },
+    {
+      "id": "direito-constitucional-150",
+      "number": 150,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 5º, LXV e LXVI"
+    },
+    {
+      "id": "direito-constitucional-152",
+      "number": 152,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, arts. 21, II, 49, II, e 84, XIX e XX"
+    },
+    {
+      "id": "direito-constitucional-153",
+      "number": 153,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 23, VI e parágrafo único"
+    },
+    {
+      "id": "direito-constitucional-154",
+      "number": 154,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 24, §§ 2º e 3º"
+    },
+    {
+      "id": "direito-constitucional-155",
+      "number": 155,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 24, § 4º"
+    },
+    {
+      "id": "direito-constitucional-157",
+      "number": 157,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 31, caput e § 1º"
+    },
+    {
+      "id": "direito-constitucional-159",
+      "number": 159,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 31, § 3º"
+    },
+    {
+      "id": "direito-constitucional-160",
+      "number": 160,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, arts. 34, IV, e 36, I"
+    },
+    {
+      "id": "direito-constitucional-161",
+      "number": 161,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 35, I"
+    },
+    {
+      "id": "direito-constitucional-162",
+      "number": 162,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 29, caput"
+    },
+    {
+      "id": "direito-constitucional-165",
+      "number": 165,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, arts. 22, I, e 25, § 1º"
+    },
+    {
+      "id": "direito-constitucional-166",
+      "number": 166,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, caput"
+    },
+    {
+      "id": "direito-constitucional-167",
+      "number": 167,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, II e V"
+    },
+    {
+      "id": "direito-constitucional-168",
+      "number": 168,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, V"
+    },
+    {
+      "id": "direito-constitucional-169",
+      "number": 169,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, II e V; STF, Tema 1010"
+    },
+    {
+      "id": "direito-constitucional-171",
+      "number": 171,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, IV"
+    },
+    {
+      "id": "direito-constitucional-172",
+      "number": 172,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, X"
+    },
+    {
+      "id": "direito-constitucional-173",
+      "number": 173,
+      "version": "constitucional-fechamento-20261211",
+      "legalBasis": "CF, art. 37, XI"
+    },
+    {
+      "id": "direito-constitucional-176",
+      "number": 176,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, § 6º"
+    },
+    {
+      "id": "direito-constitucional-177",
+      "number": 177,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, § 4º"
+    },
+    {
+      "id": "direito-constitucional-179",
+      "number": 179,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 37, § 3º, I a III"
+    },
+    {
+      "id": "direito-constitucional-181",
+      "number": 181,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 39, caput"
+    },
+    {
+      "id": "direito-constitucional-183",
+      "number": 183,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 38, I e III"
+    },
+    {
+      "id": "direito-constitucional-184",
+      "number": 184,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 38, II"
+    },
+    {
+      "id": "direito-constitucional-186",
+      "number": 186,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 41, caput e § 4º"
+    },
+    {
+      "id": "direito-constitucional-190",
+      "number": 190,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 41, § 4º"
+    },
+    {
+      "id": "direito-constitucional-191",
+      "number": 191,
+      "version": "constitucional-dirigidos-20261211-l4",
+      "legalBasis": "CF, art. 40, caput"
+    },
+    {
+      "id": "direito-constitucional-193",
+      "number": 193,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, XVIII"
+    },
+    {
+      "id": "direito-constitucional-194",
+      "number": 194,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, XXII"
+    },
+    {
+      "id": "direito-constitucional-195",
+      "number": 195,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, § 8º"
+    },
+    {
+      "id": "direito-constitucional-196",
+      "number": 196,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, II e VIII"
+    },
+    {
+      "id": "direito-constitucional-197",
+      "number": 197,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, IX; STF, Tema 612"
+    },
+    {
+      "id": "direito-constitucional-198",
+      "number": 198,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, § 4º"
+    },
+    {
+      "id": "direito-constitucional-199",
+      "number": 199,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, caput e § 1º"
+    },
+    {
+      "id": "direito-constitucional-203",
+      "number": 203,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, III"
+    },
+    {
+      "id": "direito-constitucional-205",
+      "number": 205,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, II e IX; STF, Tema 612"
+    },
+    {
+      "id": "direito-constitucional-206",
+      "number": 206,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, XI e XVI; STF, Temas 377 e 384"
+    },
+    {
+      "id": "direito-constitucional-209",
+      "number": 209,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 21, I e II"
+    },
+    {
+      "id": "direito-constitucional-212",
+      "number": 212,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, arts. 22, parágrafo único, e 24, §§ 1º e 2º"
+    },
+    {
+      "id": "direito-constitucional-214",
+      "number": 214,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 32, caput"
+    },
+    {
+      "id": "direito-constitucional-217",
+      "number": 217,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 144, § 1º, I, a; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-218",
+      "number": 218,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 144, § 2º-A, II; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-224",
+      "number": 224,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 37, caput"
+    },
+    {
+      "id": "direito-constitucional-226",
+      "number": 226,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, V"
+    },
+    {
+      "id": "direito-constitucional-227",
+      "number": 227,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, X"
+    },
+    {
+      "id": "direito-constitucional-229",
+      "number": 229,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, XXXIII"
+    },
+    {
+      "id": "direito-constitucional-230",
+      "number": 230,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, XXXV"
+    },
+    {
+      "id": "direito-constitucional-231",
+      "number": 231,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, XXXVI; LINDB, art. 6º"
+    },
+    {
+      "id": "direito-constitucional-232",
+      "number": 232,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, XXXVII e LIII"
+    },
+    {
+      "id": "direito-constitucional-234",
+      "number": 234,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, XLII e XLIV"
+    },
+    {
+      "id": "direito-constitucional-236",
+      "number": 236,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, L"
+    },
+    {
+      "id": "direito-constitucional-237",
+      "number": 237,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, LXIII"
+    },
+    {
+      "id": "direito-constitucional-238",
+      "number": 238,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, LXVI; CPP, art. 321"
+    },
+    {
+      "id": "direito-constitucional-239",
+      "number": 239,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, LXXIV"
+    },
+    {
+      "id": "direito-constitucional-240",
+      "number": 240,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, LXXV"
+    },
+    {
+      "id": "direito-constitucional-241",
+      "number": 241,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 144, § 1º, I, a; EC 142/2026"
+    },
+    {
+      "id": "direito-constitucional-242",
+      "number": 242,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 144, § 1º, II"
+    },
+    {
+      "id": "direito-constitucional-244",
+      "number": 244,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 144, § 7º"
+    },
+    {
+      "id": "direito-constitucional-245",
+      "number": 245,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, arts. 39, §§ 1º, 4º e 8º, e 144, § 9º"
+    },
+    {
+      "id": "direito-constitucional-247",
+      "number": 247,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 144, § 8º-B; EC 142/2026; STF, Tema 656"
+    },
+    {
+      "id": "direito-constitucional-249",
+      "number": 249,
+      "version": "constitucional-dirigidos-20261211-l5",
+      "legalBasis": "CF, art. 5º, III e XLIII"
+    }
+  ],
+  "preservedItems": [
+    {
+      "id": "administracao-publica-011",
+      "number": 2,
+      "decision": "preserve",
+      "finding": "Classificação textual válida: quatro alternativas permitem comparar fundamento, objetivo e princípio internacional; manter como item de base."
+    },
+    {
+      "id": "direito-constitucional-033",
+      "number": 33,
+      "decision": "preserve",
+      "finding": "Reserva de nato corretamente delimitada; alternativas usam cargos reais e confundem ministro em geral com STF. Preservar o item de identificação."
+    },
+    {
+      "id": "direito-constitucional-038",
+      "number": 38,
+      "decision": "preserve",
+      "finding": "Distinções entre norma geral, suplementação e efeito da lei superveniente estão presentes; manter, sem alegar dificuldade uniforme."
+    },
+    {
+      "id": "direito-constitucional-044",
+      "number": 44,
+      "decision": "preserve",
+      "finding": "Teto geral expressamente distinguido de subtetos; cinco referências remuneratórias institucionais, sem erro jurídico identificado."
+    },
+    {
+      "id": "direito-constitucional-067",
+      "number": 67,
+      "decision": "preserve",
+      "finding": "Mantém distinção relevante entre naturalização lusófona e extraordinária; requisito constitucional e gabarito corretos."
+    },
+    {
+      "id": "direito-constitucional-076",
+      "number": 76,
+      "decision": "preserve",
+      "finding": "Item numérico de base: todas as idades são próximas de mínimos constitucionais reais; regra e gabarito adequados."
+    },
+    {
+      "id": "direito-constitucional-133",
+      "number": 133,
+      "decision": "preserve",
+      "finding": "Distinção pertinente entre censura/licença e responsabilidade posterior, em alternativas que enfrentam direitos próximos. Preservar como item de base."
+    },
+    {
+      "id": "direito-constitucional-178",
+      "number": 178,
+      "decision": "preserve",
+      "finding": "Boa distinção entre promoção pessoal e informação institucional, custo, finalidade e prestação de contas; preservar."
+    },
+    {
+      "id": "administracao-publica-022",
+      "number": 13,
+      "decision": "preserve",
+      "finding": "Caso autossuficiente de ameaça à locomoção; cinco remédios reais. Pode permanecer como item de aplicação básica, sem confundir dificuldade básica com erro."
+    },
+    {
+      "id": "direito-constitucional-032",
+      "number": 32,
+      "decision": "preserve",
+      "finding": "Distingue nacionalidade originária por serviço ao Brasil das exigências de registro e opção; gabarito delimitado corretamente."
+    },
+    {
+      "id": "direito-constitucional-045",
+      "number": 45,
+      "decision": "preserve",
+      "finding": "Alternativas usam vínculos reais de acesso; manter como reconhecimento de estabilidade efetiva, com aprofundamento já feito nos itens 187 e 189."
+    },
+    {
+      "id": "direito-constitucional-061",
+      "number": 61,
+      "decision": "preserve",
+      "finding": "Regra de nascimento no Brasil e exceção de serviço ao país de origem expressamente delimitadas; manter como item de base."
+    },
+    {
+      "id": "direito-constitucional-073",
+      "number": 73,
+      "decision": "preserve",
+      "finding": "Distingue hipóteses reais de voto facultativo e alistamento vedado; manter a identificação básica."
+    },
+    {
+      "id": "direito-constitucional-087",
+      "number": 87,
+      "decision": "preserve",
+      "finding": "Bens federais por domínio e curso de água interestadual estão corretamente delimitados; manter o reconhecimento patrimonial."
+    },
+    {
+      "id": "direito-constitucional-093",
+      "number": 93,
+      "decision": "preserve",
+      "finding": "Cinco atribuições institucionais reais e exceção militar expressa; manter como item de identificação de competência."
+    },
+    {
+      "id": "direito-constitucional-127",
+      "number": 127,
+      "decision": "preserve",
+      "finding": "Prazos concorrentes e distinção entre mínimo constitucional e programa ampliado são úteis; preservar."
+    },
+    {
+      "id": "direito-constitucional-136",
+      "number": 136,
+      "decision": "preserve",
+      "finding": "Distingue requisição com indenização posterior, desapropriação e autorização prévia; preservar como identificação de institutos."
+    },
+    {
+      "id": "direito-constitucional-139",
+      "number": 139,
+      "decision": "preserve",
+      "finding": "Medidas compulsórias e trânsito em julgado estão corretamente diferenciados; manter."
+    },
+    {
+      "id": "direito-constitucional-144",
+      "number": 144,
+      "decision": "preserve",
+      "finding": "Regra de racismo testada por contraste entre crimes reais; manter como referência constitucional de base."
+    },
+    {
+      "id": "direito-constitucional-147",
+      "number": 147,
+      "decision": "preserve",
+      "finding": "Marcos processuais efetivos comparados para presunção de inocência; regra e resposta corretas."
+    },
+    {
+      "id": "direito-constitucional-164",
+      "number": 164,
+      "decision": "preserve",
+      "finding": "Vedação específica de medida provisória corretamente confrontada com prestação e concessão; preservar."
+    },
+    {
+      "id": "direito-constitucional-243",
+      "number": 243,
+      "decision": "preserve",
+      "finding": "Contrasta crimes de competência estadual com exceção militar de maneira pertinente e sucinta; preservar."
+    }
+  ],
+  "distribution": [
+    {
+      "name": "Princípios fundamentais",
+      "count": 15,
+      "percentage": 6,
+      "indicativeTarget": 25,
+      "targetDifference": -10,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "name": "Direitos e garantias fundamentais, sociais e políticos",
+      "count": 99,
+      "percentage": 39.6,
+      "indicativeTarget": 80,
+      "targetDifference": 19,
+      "numbers": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        21,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        34,
+        35,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240
+      ]
+    },
+    {
+      "name": "Nacionalidade",
+      "count": 14,
+      "percentage": 5.6,
+      "indicativeTarget": 25,
+      "targetDifference": -11,
+      "numbers": [
+        19,
+        20,
+        32,
+        33,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "name": "Organização do Estado e competências federativas",
+      "count": 40,
+      "percentage": 16,
+      "indicativeTarget": 55,
+      "targetDifference": -15,
+      "numbers": [
+        23,
+        24,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215
+      ]
+    },
+    {
+      "name": "Administração Pública e servidores",
+      "count": 52,
+      "percentage": 20.8,
+      "indicativeTarget": 45,
+      "targetDifference": 7,
+      "numbers": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        223,
+        224,
+        225
+      ]
+    },
+    {
+      "name": "Segurança Pública",
+      "count": 30,
+      "percentage": 12,
+      "indicativeTarget": 20,
+      "targetDifference": 10,
+      "numbers": [
+        48,
+        49,
+        50,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250
+      ]
+    }
+  ],
+  "distributionAssessment": "As cotas iniciais eram indicativas e não foram atingidas. A distribuição real acima foi mantida nesta revisão editorial; não representa frequência empírica de uma banca. Há presença dos seis macroblocos do edital informado. Não foi feita redistribuição silenciosa nem prometida cobertura exaustiva de todo artigo.",
+  "coverage": [
+    {
+      "topic": "Fundamentos, objetivos, soberania popular, Poderes e relações internacionais",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 1,
+          "id": "administracao-publica-010",
+          "topic": "Princípios fundamentais",
+          "area": "Forma de Estado e soberania popular"
+        },
+        {
+          "number": 2,
+          "id": "administracao-publica-011",
+          "topic": "Princípios fundamentais",
+          "area": "Fundamentos da República"
+        },
+        {
+          "number": 3,
+          "id": "administracao-publica-012",
+          "topic": "Princípios fundamentais",
+          "area": "Objetivos fundamentais"
+        },
+        {
+          "number": 4,
+          "id": "administracao-publica-013",
+          "topic": "Princípios fundamentais",
+          "area": "Separação dos Poderes"
+        },
+        {
+          "number": 5,
+          "id": "administracao-publica-014",
+          "topic": "Princípios fundamentais",
+          "area": "Relações internacionais"
+        },
+        {
+          "number": 51,
+          "id": "direito-constitucional-051",
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais"
+        },
+        {
+          "number": 52,
+          "id": "direito-constitucional-052",
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais"
+        },
+        {
+          "number": 53,
+          "id": "direito-constitucional-053",
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais"
+        },
+        {
+          "number": 54,
+          "id": "direito-constitucional-054",
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais"
+        },
+        {
+          "number": 55,
+          "id": "direito-constitucional-055",
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais"
+        },
+        {
+          "number": 57,
+          "id": "direito-constitucional-057",
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais"
+        },
+        {
+          "number": 58,
+          "id": "direito-constitucional-058",
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais"
+        },
+        {
+          "number": 59,
+          "id": "direito-constitucional-059",
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais"
+        },
+        {
+          "number": 60,
+          "id": "direito-constitucional-060",
+          "topic": "Princípios fundamentais",
+          "area": "Princípios fundamentais"
+        }
+      ]
+    },
+    {
+      "topic": "Igualdade e legalidade",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 6,
+          "id": "administracao-publica-015",
+          "topic": "Direitos fundamentais",
+          "area": "Legalidade"
+        },
+        {
+          "number": 101,
+          "id": "direito-constitucional-101",
+          "topic": "Direitos fundamentais",
+          "area": "Igualdade material"
+        },
+        {
+          "number": 131,
+          "id": "direito-constitucional-131",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Igualdade e liberdade"
+        }
+      ]
+    },
+    {
+      "topic": "Consciência, religião, expressão e resposta",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 7,
+          "id": "administracao-publica-016",
+          "topic": "Direitos fundamentais",
+          "area": "Liberdade de expressão"
+        },
+        {
+          "number": 28,
+          "id": "direito-constitucional-028",
+          "topic": "Direitos fundamentais - liberdade de expressão",
+          "area": "Direitos e garantias fundamentais"
+        },
+        {
+          "number": 29,
+          "id": "direito-constitucional-029",
+          "topic": "Direitos fundamentais - liberdade religiosa",
+          "area": "Direitos e garantias fundamentais"
+        },
+        {
+          "number": 102,
+          "id": "direito-constitucional-102",
+          "topic": "Direitos fundamentais",
+          "area": "Liberdade religiosa"
+        },
+        {
+          "number": 104,
+          "id": "direito-constitucional-104",
+          "topic": "Direitos fundamentais",
+          "area": "Direito de resposta"
+        },
+        {
+          "number": 132,
+          "id": "direito-constitucional-132",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Igualdade e liberdade"
+        },
+        {
+          "number": 133,
+          "id": "direito-constitucional-133",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Igualdade e liberdade"
+        },
+        {
+          "number": 226,
+          "id": "direito-constitucional-226",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        }
+      ]
+    },
+    {
+      "topic": "Inviolabilidade domiciliar, reunião e associação",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 8,
+          "id": "administracao-publica-017",
+          "topic": "Direitos fundamentais",
+          "area": "Inviolabilidade domiciliar"
+        },
+        {
+          "number": 9,
+          "id": "administracao-publica-018",
+          "topic": "Direitos fundamentais",
+          "area": "Direito de reunião"
+        },
+        {
+          "number": 10,
+          "id": "administracao-publica-019",
+          "topic": "Direitos fundamentais",
+          "area": "Liberdade de associação"
+        },
+        {
+          "number": 137,
+          "id": "direito-constitucional-137",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Igualdade e liberdade"
+        },
+        {
+          "number": 138,
+          "id": "direito-constitucional-138",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Reunião e associação"
+        },
+        {
+          "number": 139,
+          "id": "direito-constitucional-139",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Reunião e associação"
+        },
+        {
+          "number": 140,
+          "id": "direito-constitucional-140",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Reunião e associação"
+        }
+      ]
+    },
+    {
+      "topic": "Propriedade, intimidade, informação e dados pessoais",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 11,
+          "id": "administracao-publica-020",
+          "topic": "Direitos fundamentais",
+          "area": "Acesso à informação"
+        },
+        {
+          "number": 18,
+          "id": "administracao-publica-027",
+          "topic": "Direitos fundamentais",
+          "area": "Proteção de dados"
+        },
+        {
+          "number": 30,
+          "id": "direito-constitucional-030",
+          "topic": "Direitos fundamentais - proteção de dados pessoais",
+          "area": "Direitos e garantias fundamentais"
+        },
+        {
+          "number": 135,
+          "id": "direito-constitucional-135",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Propriedade"
+        },
+        {
+          "number": 136,
+          "id": "direito-constitucional-136",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Propriedade"
+        },
+        {
+          "number": 227,
+          "id": "direito-constitucional-227",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        },
+        {
+          "number": 229,
+          "id": "direito-constitucional-229",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        }
+      ]
+    },
+    {
+      "topic": "Petição e remédios constitucionais",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 12,
+          "id": "administracao-publica-021",
+          "topic": "Direitos fundamentais",
+          "area": "Direito de petição e certidões"
+        },
+        {
+          "number": 13,
+          "id": "administracao-publica-022",
+          "topic": "Remédios constitucionais",
+          "area": "Habeas corpus"
+        },
+        {
+          "number": 14,
+          "id": "administracao-publica-023",
+          "topic": "Remédios constitucionais",
+          "area": "Mandado de segurança"
+        },
+        {
+          "number": 15,
+          "id": "administracao-publica-024",
+          "topic": "Remédios constitucionais",
+          "area": "Habeas data"
+        },
+        {
+          "number": 16,
+          "id": "administracao-publica-025",
+          "topic": "Remédios constitucionais",
+          "area": "Mandado de injunção"
+        },
+        {
+          "number": 17,
+          "id": "administracao-publica-026",
+          "topic": "Remédios constitucionais",
+          "area": "Ação popular"
+        },
+        {
+          "number": 111,
+          "id": "direito-constitucional-111",
+          "topic": "Remédios constitucionais",
+          "area": "Mandado de segurança coletivo"
+        },
+        {
+          "number": 112,
+          "id": "direito-constitucional-112",
+          "topic": "Remédios constitucionais",
+          "area": "Ação popular"
+        },
+        {
+          "number": 113,
+          "id": "direito-constitucional-113",
+          "topic": "Remédios constitucionais",
+          "area": "Habeas data"
+        }
+      ]
+    },
+    {
+      "topic": "Acesso à Justiça, juiz natural, defesa, prova e presunção de inocência",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 25,
+          "id": "direito-constitucional-025",
+          "topic": "Direitos fundamentais",
+          "area": "Devido processo e defesa"
+        },
+        {
+          "number": 26,
+          "id": "direito-constitucional-026",
+          "topic": "Direitos fundamentais - devido processo legal",
+          "area": "Direitos e garantias fundamentais"
+        },
+        {
+          "number": 27,
+          "id": "direito-constitucional-027",
+          "topic": "Direitos fundamentais - presunção de inocência",
+          "area": "Direitos e garantias fundamentais"
+        },
+        {
+          "number": 105,
+          "id": "direito-constitucional-105",
+          "topic": "Direitos fundamentais",
+          "area": "Acesso à justiça"
+        },
+        {
+          "number": 106,
+          "id": "direito-constitucional-106",
+          "topic": "Direitos fundamentais",
+          "area": "Juiz natural"
+        },
+        {
+          "number": 107,
+          "id": "direito-constitucional-107",
+          "topic": "Direitos fundamentais",
+          "area": "Provas ilícitas"
+        },
+        {
+          "number": 108,
+          "id": "direito-constitucional-108",
+          "topic": "Direitos fundamentais",
+          "area": "Presunção de inocência"
+        },
+        {
+          "number": 147,
+          "id": "direito-constitucional-147",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias processuais penais"
+        },
+        {
+          "number": 230,
+          "id": "direito-constitucional-230",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        },
+        {
+          "number": 232,
+          "id": "direito-constitucional-232",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        }
+      ]
+    },
+    {
+      "topic": "Garantias penais, prisão, liberdade e assistência jurídica",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 109,
+          "id": "direito-constitucional-109",
+          "topic": "Direitos fundamentais",
+          "area": "Prisão"
+        },
+        {
+          "number": 110,
+          "id": "direito-constitucional-110",
+          "topic": "Direitos fundamentais",
+          "area": "Direitos do preso"
+        },
+        {
+          "number": 141,
+          "id": "direito-constitucional-141",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias penais"
+        },
+        {
+          "number": 142,
+          "id": "direito-constitucional-142",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias penais"
+        },
+        {
+          "number": 143,
+          "id": "direito-constitucional-143",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias penais"
+        },
+        {
+          "number": 144,
+          "id": "direito-constitucional-144",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias penais"
+        },
+        {
+          "number": 145,
+          "id": "direito-constitucional-145",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias penais"
+        },
+        {
+          "number": 146,
+          "id": "direito-constitucional-146",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias penais"
+        },
+        {
+          "number": 148,
+          "id": "direito-constitucional-148",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias processuais penais"
+        },
+        {
+          "number": 149,
+          "id": "direito-constitucional-149",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias processuais penais"
+        },
+        {
+          "number": 150,
+          "id": "direito-constitucional-150",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Garantias processuais penais"
+        },
+        {
+          "number": 233,
+          "id": "direito-constitucional-233",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        },
+        {
+          "number": 234,
+          "id": "direito-constitucional-234",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        },
+        {
+          "number": 235,
+          "id": "direito-constitucional-235",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        },
+        {
+          "number": 236,
+          "id": "direito-constitucional-236",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        },
+        {
+          "number": 237,
+          "id": "direito-constitucional-237",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        },
+        {
+          "number": 238,
+          "id": "direito-constitucional-238",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        },
+        {
+          "number": 239,
+          "id": "direito-constitucional-239",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        },
+        {
+          "number": 240,
+          "id": "direito-constitucional-240",
+          "topic": "Direitos e garantias fundamentais",
+          "area": "Direitos individuais"
+        },
+        {
+          "number": 249,
+          "id": "direito-constitucional-249",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        }
+      ]
+    },
+    {
+      "topic": "Tratados de direitos humanos",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 114,
+          "id": "direito-constitucional-114",
+          "topic": "Direitos fundamentais",
+          "area": "Tratados de direitos humanos"
+        }
+      ]
+    },
+    {
+      "topic": "Direitos sociais",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 115,
+          "id": "direito-constitucional-115",
+          "topic": "Direitos sociais",
+          "area": "Direitos sociais"
+        },
+        {
+          "number": 116,
+          "id": "direito-constitucional-116",
+          "topic": "Direitos sociais",
+          "area": "Proteção contra despedida"
+        },
+        {
+          "number": 117,
+          "id": "direito-constitucional-117",
+          "topic": "Direitos sociais",
+          "area": "Salário mínimo"
+        },
+        {
+          "number": 118,
+          "id": "direito-constitucional-118",
+          "topic": "Direitos sociais",
+          "area": "Jornada de trabalho"
+        },
+        {
+          "number": 119,
+          "id": "direito-constitucional-119",
+          "topic": "Direitos sociais",
+          "area": "Serviço extraordinário"
+        },
+        {
+          "number": 120,
+          "id": "direito-constitucional-120",
+          "topic": "Direitos sociais",
+          "area": "Proteção à maternidade"
+        },
+        {
+          "number": 121,
+          "id": "direito-constitucional-121",
+          "topic": "Direitos sociais",
+          "area": "Liberdade sindical"
+        },
+        {
+          "number": 122,
+          "id": "direito-constitucional-122",
+          "topic": "Direitos sociais",
+          "area": "Direito de greve"
+        },
+        {
+          "number": 123,
+          "id": "direito-constitucional-123",
+          "topic": "Direitos sociais",
+          "area": "Seguridade social"
+        },
+        {
+          "number": 124,
+          "id": "direito-constitucional-124",
+          "topic": "Direitos sociais",
+          "area": "Saúde"
+        },
+        {
+          "number": 125,
+          "id": "direito-constitucional-125",
+          "topic": "Direitos sociais",
+          "area": "Educação"
+        },
+        {
+          "number": 126,
+          "id": "direito-constitucional-126",
+          "topic": "Direitos sociais",
+          "area": "Direitos sociais"
+        },
+        {
+          "number": 127,
+          "id": "direito-constitucional-127",
+          "topic": "Direitos sociais",
+          "area": "Direitos sociais"
+        },
+        {
+          "number": 128,
+          "id": "direito-constitucional-128",
+          "topic": "Direitos sociais",
+          "area": "Direitos sociais"
+        },
+        {
+          "number": 129,
+          "id": "direito-constitucional-129",
+          "topic": "Direitos sociais",
+          "area": "Direitos sociais"
+        },
+        {
+          "number": 130,
+          "id": "direito-constitucional-130",
+          "topic": "Direitos sociais",
+          "area": "Direitos sociais"
+        }
+      ]
+    },
+    {
+      "topic": "Direitos políticos, elegibilidade e partidos",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 21,
+          "id": "administracao-publica-030",
+          "topic": "Direitos políticos",
+          "area": "Voto facultativo"
+        },
+        {
+          "number": 22,
+          "id": "administracao-publica-031",
+          "topic": "Direitos políticos",
+          "area": "Elegibilidade"
+        },
+        {
+          "number": 34,
+          "id": "direito-constitucional-034",
+          "topic": "Direitos políticos - alistamento e voto",
+          "area": "Direitos políticos"
+        },
+        {
+          "number": 35,
+          "id": "direito-constitucional-035",
+          "topic": "Partidos políticos - autonomia e limites",
+          "area": "Partidos políticos"
+        },
+        {
+          "number": 71,
+          "id": "direito-constitucional-071",
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos"
+        },
+        {
+          "number": 72,
+          "id": "direito-constitucional-072",
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos"
+        },
+        {
+          "number": 73,
+          "id": "direito-constitucional-073",
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos"
+        },
+        {
+          "number": 74,
+          "id": "direito-constitucional-074",
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos"
+        },
+        {
+          "number": 75,
+          "id": "direito-constitucional-075",
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos"
+        },
+        {
+          "number": 76,
+          "id": "direito-constitucional-076",
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos"
+        },
+        {
+          "number": 77,
+          "id": "direito-constitucional-077",
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos"
+        },
+        {
+          "number": 78,
+          "id": "direito-constitucional-078",
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos"
+        },
+        {
+          "number": 79,
+          "id": "direito-constitucional-079",
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos"
+        },
+        {
+          "number": 80,
+          "id": "direito-constitucional-080",
+          "topic": "Direitos políticos",
+          "area": "Direitos políticos"
+        }
+      ]
+    },
+    {
+      "topic": "Nacionalidade originária e naturalização",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 19,
+          "id": "administracao-publica-028",
+          "topic": "Nacionalidade",
+          "area": "Brasileiro nato"
+        },
+        {
+          "number": 32,
+          "id": "direito-constitucional-032",
+          "topic": "Nacionalidade - brasileiro nato",
+          "area": "Nacionalidade"
+        },
+        {
+          "number": 61,
+          "id": "direito-constitucional-061",
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade"
+        },
+        {
+          "number": 62,
+          "id": "direito-constitucional-062",
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade"
+        },
+        {
+          "number": 67,
+          "id": "direito-constitucional-067",
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade"
+        },
+        {
+          "number": 70,
+          "id": "direito-constitucional-070",
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade"
+        }
+      ]
+    },
+    {
+      "topic": "Cargos privativos, portugueses, extradição e perda de nacionalidade",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 20,
+          "id": "administracao-publica-029",
+          "topic": "Nacionalidade",
+          "area": "Brasileiro naturalizado"
+        },
+        {
+          "number": 33,
+          "id": "direito-constitucional-033",
+          "topic": "Nacionalidade - cargos privativos de brasileiro nato",
+          "area": "Nacionalidade"
+        },
+        {
+          "number": 63,
+          "id": "direito-constitucional-063",
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade"
+        },
+        {
+          "number": 64,
+          "id": "direito-constitucional-064",
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade"
+        },
+        {
+          "number": 65,
+          "id": "direito-constitucional-065",
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade"
+        },
+        {
+          "number": 66,
+          "id": "direito-constitucional-066",
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade"
+        },
+        {
+          "number": 68,
+          "id": "direito-constitucional-068",
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade"
+        },
+        {
+          "number": 69,
+          "id": "direito-constitucional-069",
+          "topic": "Nacionalidade",
+          "area": "Nacionalidade"
+        }
+      ]
+    },
+    {
+      "topic": "Entes federativos, Distrito Federal e territórios",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 23,
+          "id": "direito-constitucional-023",
+          "topic": "Organização do Estado",
+          "area": "Entes federativos"
+        },
+        {
+          "number": 39,
+          "id": "direito-constitucional-039",
+          "topic": "Organização do Estado - Distrito Federal",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 81,
+          "id": "direito-constitucional-081",
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 82,
+          "id": "direito-constitucional-082",
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 90,
+          "id": "direito-constitucional-090",
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 214,
+          "id": "direito-constitucional-214",
+          "topic": "Competências federativas",
+          "area": "Distrito Federal"
+        }
+      ]
+    },
+    {
+      "topic": "Competências materiais da União, comuns e legislativas privativas",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 36,
+          "id": "direito-constitucional-036",
+          "topic": "Organização do Estado - competência privativa da União",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 37,
+          "id": "direito-constitucional-037",
+          "topic": "Organização do Estado - competência comum",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 83,
+          "id": "direito-constitucional-083",
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 84,
+          "id": "direito-constitucional-084",
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 151,
+          "id": "direito-constitucional-151",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 152,
+          "id": "direito-constitucional-152",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 153,
+          "id": "direito-constitucional-153",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 209,
+          "id": "direito-constitucional-209",
+          "topic": "Competências federativas",
+          "area": "Competência material da União"
+        },
+        {
+          "number": 210,
+          "id": "direito-constitucional-210",
+          "topic": "Competências federativas",
+          "area": "Competência legislativa privativa"
+        },
+        {
+          "number": 211,
+          "id": "direito-constitucional-211",
+          "topic": "Competências federativas",
+          "area": "Competência comum"
+        }
+      ]
+    },
+    {
+      "topic": "Competência concorrente e suplementação",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 38,
+          "id": "direito-constitucional-038",
+          "topic": "Organização do Estado - competência legislativa concorrente",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 85,
+          "id": "direito-constitucional-085",
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 154,
+          "id": "direito-constitucional-154",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 155,
+          "id": "direito-constitucional-155",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 212,
+          "id": "direito-constitucional-212",
+          "topic": "Competências federativas",
+          "area": "Competência concorrente"
+        }
+      ]
+    },
+    {
+      "topic": "Municípios, competência local, criação, controle e organização",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 24,
+          "id": "direito-constitucional-024",
+          "topic": "Organização do Estado",
+          "area": "Competência municipal"
+        },
+        {
+          "number": 41,
+          "id": "direito-constitucional-041",
+          "topic": "Organização do Estado - serviços públicos locais",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 86,
+          "id": "direito-constitucional-086",
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 88,
+          "id": "direito-constitucional-088",
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 156,
+          "id": "direito-constitucional-156",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 157,
+          "id": "direito-constitucional-157",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 158,
+          "id": "direito-constitucional-158",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 159,
+          "id": "direito-constitucional-159",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 162,
+          "id": "direito-constitucional-162",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 213,
+          "id": "direito-constitucional-213",
+          "topic": "Competências federativas",
+          "area": "Competência municipal"
+        }
+      ]
+    },
+    {
+      "topic": "Estados, gás canalizado e regiões metropolitanas",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 89,
+          "id": "direito-constitucional-089",
+          "topic": "Organização do Estado",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 163,
+          "id": "direito-constitucional-163",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 164,
+          "id": "direito-constitucional-164",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 165,
+          "id": "direito-constitucional-165",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        }
+      ]
+    },
+    {
+      "topic": "Intervenção",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 40,
+          "id": "direito-constitucional-040",
+          "topic": "Organização do Estado - intervenção federal",
+          "area": "Organização do Estado"
+        },
+        {
+          "number": 160,
+          "id": "direito-constitucional-160",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 161,
+          "id": "direito-constitucional-161",
+          "topic": "Organização do Estado",
+          "area": "Competências federativas"
+        },
+        {
+          "number": 215,
+          "id": "direito-constitucional-215",
+          "topic": "Competências federativas",
+          "area": "Intervenção federal"
+        }
+      ]
+    },
+    {
+      "topic": "Princípios administrativos e publicidade",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 42,
+          "id": "direito-constitucional-042",
+          "topic": "Administração Pública na Constituição - alcance do art. 37",
+          "area": "Administração Pública e servidores"
+        },
+        {
+          "number": 166,
+          "id": "direito-constitucional-166",
+          "topic": "Administração Pública na Constituição",
+          "area": "Princípios administrativos"
+        },
+        {
+          "number": 199,
+          "id": "direito-constitucional-199",
+          "topic": "Administração Pública na Constituição",
+          "area": "Princípios administrativos"
+        },
+        {
+          "number": 200,
+          "id": "direito-constitucional-200",
+          "topic": "Administração Pública na Constituição",
+          "area": "Princípios administrativos"
+        },
+        {
+          "number": 201,
+          "id": "direito-constitucional-201",
+          "topic": "Administração Pública",
+          "area": "Princípios constitucionais"
+        },
+        {
+          "number": 224,
+          "id": "direito-constitucional-224",
+          "topic": "Administração Pública",
+          "area": "Eficiência"
+        }
+      ]
+    },
+    {
+      "topic": "Acesso a cargos, reserva de vagas e concurso",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 167,
+          "id": "direito-constitucional-167",
+          "topic": "Administração Pública na Constituição",
+          "area": "Acesso a cargos públicos"
+        },
+        {
+          "number": 168,
+          "id": "direito-constitucional-168",
+          "topic": "Administração Pública na Constituição",
+          "area": "Acesso a cargos públicos"
+        },
+        {
+          "number": 169,
+          "id": "direito-constitucional-169",
+          "topic": "Administração Pública na Constituição",
+          "area": "Acesso a cargos públicos"
+        },
+        {
+          "number": 170,
+          "id": "direito-constitucional-170",
+          "topic": "Administração Pública na Constituição",
+          "area": "Concurso público"
+        },
+        {
+          "number": 171,
+          "id": "direito-constitucional-171",
+          "topic": "Administração Pública na Constituição",
+          "area": "Concurso público"
+        },
+        {
+          "number": 196,
+          "id": "direito-constitucional-196",
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos"
+        },
+        {
+          "number": 202,
+          "id": "direito-constitucional-202",
+          "topic": "Administração Pública",
+          "area": "Concurso público"
+        },
+        {
+          "number": 203,
+          "id": "direito-constitucional-203",
+          "topic": "Administração Pública",
+          "area": "Prazo de validade"
+        },
+        {
+          "number": 204,
+          "id": "direito-constitucional-204",
+          "topic": "Administração Pública",
+          "area": "Funções de confiança"
+        },
+        {
+          "number": 225,
+          "id": "direito-constitucional-225",
+          "topic": "Administração Pública",
+          "area": "Acesso a cargos públicos"
+        }
+      ]
+    },
+    {
+      "topic": "Contratação temporária",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 47,
+          "id": "direito-constitucional-047",
+          "topic": "Administração Pública - contratação temporária",
+          "area": "Administração Pública e servidores"
+        },
+        {
+          "number": 197,
+          "id": "direito-constitucional-197",
+          "topic": "Administração Pública na Constituição",
+          "area": "Contratação temporária"
+        },
+        {
+          "number": 205,
+          "id": "direito-constitucional-205",
+          "topic": "Administração Pública",
+          "area": "Contratação temporária"
+        }
+      ]
+    },
+    {
+      "topic": "Remuneração, teto, subteto e acumulação",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 43,
+          "id": "direito-constitucional-043",
+          "topic": "Servidores públicos - acumulação remunerada de cargos",
+          "area": "Administração Pública e servidores"
+        },
+        {
+          "number": 44,
+          "id": "direito-constitucional-044",
+          "topic": "Servidores públicos - teto remuneratório",
+          "area": "Administração Pública e servidores"
+        },
+        {
+          "number": 172,
+          "id": "direito-constitucional-172",
+          "topic": "Administração Pública na Constituição",
+          "area": "Remuneração"
+        },
+        {
+          "number": 173,
+          "id": "direito-constitucional-173",
+          "topic": "Administração Pública na Constituição",
+          "area": "Remuneração"
+        },
+        {
+          "number": 174,
+          "id": "direito-constitucional-174",
+          "topic": "Administração Pública na Constituição",
+          "area": "Acumulação de cargos"
+        },
+        {
+          "number": 175,
+          "id": "direito-constitucional-175",
+          "topic": "Administração Pública na Constituição",
+          "area": "Acumulação de cargos"
+        },
+        {
+          "number": 206,
+          "id": "direito-constitucional-206",
+          "topic": "Administração Pública",
+          "area": "Acumulação remunerada"
+        }
+      ]
+    },
+    {
+      "topic": "Responsabilidade, improbidade e prescrição",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 176,
+          "id": "direito-constitucional-176",
+          "topic": "Administração Pública na Constituição",
+          "area": "Responsabilidade civil do Estado"
+        },
+        {
+          "number": 177,
+          "id": "direito-constitucional-177",
+          "topic": "Administração Pública na Constituição",
+          "area": "Improbidade e moralidade"
+        },
+        {
+          "number": 180,
+          "id": "direito-constitucional-180",
+          "topic": "Administração Pública na Constituição",
+          "area": "Controle e responsabilidade"
+        },
+        {
+          "number": 198,
+          "id": "direito-constitucional-198",
+          "topic": "Administração Pública na Constituição",
+          "area": "Controle e responsabilidade"
+        },
+        {
+          "number": 207,
+          "id": "direito-constitucional-207",
+          "topic": "Administração Pública",
+          "area": "Responsabilidade civil do Estado"
+        },
+        {
+          "number": 208,
+          "id": "direito-constitucional-208",
+          "topic": "Administração Pública",
+          "area": "Improbidade"
+        }
+      ]
+    },
+    {
+      "topic": "Usuários de serviços, informações e participação",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 178,
+          "id": "direito-constitucional-178",
+          "topic": "Administração Pública na Constituição",
+          "area": "Publicidade e controle"
+        },
+        {
+          "number": 179,
+          "id": "direito-constitucional-179",
+          "topic": "Administração Pública na Constituição",
+          "area": "Acesso à informação"
+        },
+        {
+          "number": 223,
+          "id": "direito-constitucional-223",
+          "topic": "Administração Pública",
+          "area": "Publicidade e transparência"
+        }
+      ]
+    },
+    {
+      "topic": "Política remuneratória, escolas e mandato eletivo",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 181,
+          "id": "direito-constitucional-181",
+          "topic": "Administração Pública na Constituição",
+          "area": "Planejamento de pessoal"
+        },
+        {
+          "number": 182,
+          "id": "direito-constitucional-182",
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos"
+        },
+        {
+          "number": 183,
+          "id": "direito-constitucional-183",
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos"
+        },
+        {
+          "number": 184,
+          "id": "direito-constitucional-184",
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos"
+        },
+        {
+          "number": 185,
+          "id": "direito-constitucional-185",
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos"
+        }
+      ]
+    },
+    {
+      "topic": "Estabilidade, perda do cargo e previdência",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 45,
+          "id": "direito-constitucional-045",
+          "topic": "Servidores públicos - estabilidade",
+          "area": "Administração Pública e servidores"
+        },
+        {
+          "number": 186,
+          "id": "direito-constitucional-186",
+          "topic": "Administração Pública na Constituição",
+          "area": "Estabilidade"
+        },
+        {
+          "number": 187,
+          "id": "direito-constitucional-187",
+          "topic": "Administração Pública na Constituição",
+          "area": "Estabilidade"
+        },
+        {
+          "number": 188,
+          "id": "direito-constitucional-188",
+          "topic": "Administração Pública na Constituição",
+          "area": "Estabilidade"
+        },
+        {
+          "number": 189,
+          "id": "direito-constitucional-189",
+          "topic": "Administração Pública na Constituição",
+          "area": "Estabilidade"
+        },
+        {
+          "number": 190,
+          "id": "direito-constitucional-190",
+          "topic": "Administração Pública na Constituição",
+          "area": "Estabilidade"
+        },
+        {
+          "number": 191,
+          "id": "direito-constitucional-191",
+          "topic": "Administração Pública na Constituição",
+          "area": "Regime previdenciário"
+        },
+        {
+          "number": 192,
+          "id": "direito-constitucional-192",
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos"
+        }
+      ]
+    },
+    {
+      "topic": "Administração fazendária e autonomia por contrato",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 193,
+          "id": "direito-constitucional-193",
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos"
+        },
+        {
+          "number": 194,
+          "id": "direito-constitucional-194",
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos"
+        },
+        {
+          "number": 195,
+          "id": "direito-constitucional-195",
+          "topic": "Administração Pública na Constituição",
+          "area": "Servidores públicos"
+        }
+      ]
+    },
+    {
+      "topic": "Finalidades e cooperação em Segurança Pública",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 48,
+          "id": "direito-constitucional-048",
+          "topic": "Segurança pública - conceito constitucional",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 91,
+          "id": "direito-constitucional-091",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 216,
+          "id": "direito-constitucional-216",
+          "topic": "Segurança pública",
+          "area": "Finalidade"
+        }
+      ]
+    },
+    {
+      "topic": "Polícia Federal e ressalvas de competência",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 49,
+          "id": "direito-constitucional-049",
+          "topic": "Segurança pública - Polícia Federal",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 92,
+          "id": "direito-constitucional-092",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 217,
+          "id": "direito-constitucional-217",
+          "topic": "Segurança pública",
+          "area": "Polícia Federal"
+        },
+        {
+          "number": 241,
+          "id": "direito-constitucional-241",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 242,
+          "id": "direito-constitucional-242",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        }
+      ]
+    },
+    {
+      "topic": "PRF, organização policial e cooperação autorizada",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 96,
+          "id": "direito-constitucional-096",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 97,
+          "id": "direito-constitucional-097",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 218,
+          "id": "direito-constitucional-218",
+          "topic": "Segurança pública",
+          "area": "Polícia Rodoviária Federal"
+        },
+        {
+          "number": 244,
+          "id": "direito-constitucional-244",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        }
+      ]
+    },
+    {
+      "topic": "Polícias civis, militares e bombeiros",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 93,
+          "id": "direito-constitucional-093",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 94,
+          "id": "direito-constitucional-094",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 95,
+          "id": "direito-constitucional-095",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 219,
+          "id": "direito-constitucional-219",
+          "topic": "Segurança pública",
+          "area": "Polícias civis"
+        },
+        {
+          "number": 220,
+          "id": "direito-constitucional-220",
+          "topic": "Segurança pública",
+          "area": "Polícias militares"
+        },
+        {
+          "number": 243,
+          "id": "direito-constitucional-243",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        }
+      ]
+    },
+    {
+      "topic": "Guardas e polícias municipais",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 50,
+          "id": "direito-constitucional-050",
+          "topic": "Segurança pública - guardas municipais",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 98,
+          "id": "direito-constitucional-098",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 221,
+          "id": "direito-constitucional-221",
+          "topic": "Segurança pública",
+          "area": "Guardas municipais"
+        },
+        {
+          "number": 247,
+          "id": "direito-constitucional-247",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        }
+      ]
+    },
+    {
+      "topic": "Polícias penais, trânsito e subsídio",
+      "status": "present",
+      "anchors": [
+        {
+          "number": 99,
+          "id": "direito-constitucional-099",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 100,
+          "id": "direito-constitucional-100",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 222,
+          "id": "direito-constitucional-222",
+          "topic": "Segurança pública",
+          "area": "Polícia penal"
+        },
+        {
+          "number": 245,
+          "id": "direito-constitucional-245",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 246,
+          "id": "direito-constitucional-246",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        },
+        {
+          "number": 248,
+          "id": "direito-constitucional-248",
+          "topic": "Segurança pública",
+          "area": "Segurança pública"
+        }
+      ]
+    }
+  ],
+  "verification": "Verificacao_Constitucional_Dirigidos_Lote_5_2026-12-11.json",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm",
+    "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=3874667&numeroProcesso=612975&numeroTema=377",
+    "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4144344&numeroTema=612"
+  ],
+  "limits": [
+    "Presença temática é demonstrada por questões identificadas; não prova domínio de todo subdispositivo ou de edital futuro.",
+    "A leitura editorial e jurídica não permite garantir dificuldade uniforme ou desempenho em ampla concorrência.",
+    "Os 22 itens preservados foram relidos e mantidos como questões de base, sem erro jurídico identificado nesta conferência.",
+    "Conclui apenas o planejamento constitucional desta revisão; não declara encerradas revisões pendentes de outras matérias."
+  ]
+}

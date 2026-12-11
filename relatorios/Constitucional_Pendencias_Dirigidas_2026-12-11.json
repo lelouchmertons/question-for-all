@@ -3,7 +3,7 @@
   "subjectId": "direito-constitucional",
   "auditedProvisional": 159,
   "initialCandidateRewrites": 91,
-  "remainingEditorialItems": 34,
+  "remainingEditorialItems": 0,
   "method": "União por ID dos achados dos 159 provisórios lidos nos dois lotes. A seleção inicial de 91 não representava aprovação dos outros 159. Não são novos erros de gabarito nem reescrita total automática.",
   "distribution": [
     50,
@@ -645,7 +645,7 @@
     },
     {
       "lot": 5,
-      "status": "planned",
+      "status": "implemented_verified_pending_publication",
       "count": 34,
       "items": [
         {
@@ -852,13 +852,16 @@
           "finding": "Tortura é a única conduta ilícita entre quatro atribuições regulares; não exige domínio do desenho de segurança pública.",
           "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
         }
-      ]
+      ],
+      "result": {
+        "count": 34,
+        "verification": "Verificacao_Constitucional_Dirigidos_Lote_5_2026-12-11.json"
+      }
     }
   ],
   "closure": "Após os reparos, reler os itens alterados e cruzar cobertura do recorte do edital. Não adicionar lote por pontuação automatizada isolada.",
-  "remainingDistribution": [
-    34
-  ],
-  "completedEditorialItems": 100,
-  "originalEditorialItems": 134
+  "remainingDistribution": [],
+  "completedEditorialItems": 134,
+  "originalEditorialItems": 134,
+  "status": "editorial_items_completed_pending_live_verification"
 }

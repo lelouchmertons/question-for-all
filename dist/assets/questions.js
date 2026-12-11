@@ -1,6 +1,8 @@
 import {constitucionalAjustesLote1} from './constitucional-ajustes-lote1.js?v=1';
 import {constitucionalDirigidosLote3} from './constitucional-dirigidos-lote3.js?v=1';
 import {constitucionalDirigidosLote4} from './constitucional-dirigidos-lote4.js?v=1';
+import {constitucionalDirigidosLote5} from './constitucional-dirigidos-lote5.js?v=1';
+import {constitucionalFechamentoPontual} from './constitucional-fechamento-pontual.js?v=1';
 import {constitucionalAjustesLote2} from './constitucional-ajustes-lote2.js?v=1';
 import {constitucionalCorrecaoNormativaL2} from './constitucional-correcao-normativa-l2.js?v=1';
 import {constitucionalCorrecaoNormativaL1} from './constitucional-correcao-normativa-l1.js?v=1';
@@ -24017,3 +24019,11 @@ const constitucionalDirigidosL4=new Map(constitucionalDirigidosLote4.map(q=>[q.i
 if(constitucionalDirigidosL4.size!==50)throw new Error('Lote dirigido 4 de Constitucional deve conter 50 IDs.');
 questionBank.questions=questionBank.questions.map(q=>constitucionalDirigidosL4.get(q.id)||q);
 questionBank.review.constitucionalDirigidosLote4={date:'2026-12-11',count:50,ids:[...constitucionalDirigidosL4.keys()],contentVersion:'constitucional-dirigidos-20261211-l4'};
+const constitucionalDirigidosL5=new Map(constitucionalDirigidosLote5.map(q=>[q.id,q]));
+if(constitucionalDirigidosL5.size!==34)throw new Error('Lote dirigido 5 de Constitucional deve conter 34 IDs.');
+questionBank.questions=questionBank.questions.map(q=>constitucionalDirigidosL5.get(q.id)||q);
+questionBank.review.constitucionalDirigidosLote5={date:'2026-12-11',count:34,ids:[...constitucionalDirigidosL5.keys()],contentVersion:'constitucional-dirigidos-20261211-l5'};
+const constitucionalFechamento=new Map(constitucionalFechamentoPontual.map(q=>[q.id,q]));
+if(constitucionalFechamento.size!==1)throw new Error('Refinamento de fechamento deve conter 1 ID.');
+questionBank.questions=questionBank.questions.map(q=>constitucionalFechamento.get(q.id)||q);
+questionBank.review.constitucionalFechamento={date:'2026-12-11',count:1,ids:[...constitucionalFechamento.keys()],contentVersion:'constitucional-fechamento-20261211'};

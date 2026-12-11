@@ -1,0 +1,1685 @@
+{
+  "date": "2026-12-10",
+  "scope": "Recorte de Língua Inglesa de Perito fornecido pelo usuário; desdobramento em 53 habilidades.",
+  "status": "witnesses_present",
+  "rows": [
+    {
+      "topic": "Compreensão e interpretação",
+      "operation": "Comparar informações, inferir dentro do alcance e sintetizar a passagem.",
+      "witnesses": [
+        {
+          "id": "ingles-101",
+          "sourceNumber": 101,
+          "displayNumber": 32,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Comparação entre grupos"
+        },
+        {
+          "id": "ingles-105",
+          "sourceNumber": 105,
+          "displayNumber": 6,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Função de ressalva avaliativa"
+        },
+        {
+          "id": "ingles-252",
+          "sourceNumber": 252,
+          "displayNumber": 1,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Argumento central e exemplo"
+        },
+        {
+          "id": "ingles-256",
+          "sourceNumber": 256,
+          "displayNumber": 26,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Convergência entre duas passagens"
+        },
+        {
+          "id": "ingles-297",
+          "sourceNumber": 297,
+          "displayNumber": 29,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Documento comprobatório e pergunta específica"
+        },
+        {
+          "id": "ingles-300",
+          "sourceNumber": 300,
+          "displayNumber": 31,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Síntese de informação e limites"
+        }
+      ]
+    },
+    {
+      "topic": "Vocabulário geral, formal, técnico e científico",
+      "operation": "Interpretar significado e limites de termos nos contextos fornecidos.",
+      "witnesses": [
+        {
+          "id": "ingles-002",
+          "sourceNumber": 2,
+          "displayNumber": 97,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Assistance e distinção de obrigações"
+        },
+        {
+          "id": "ingles-010",
+          "sourceNumber": 10,
+          "displayNumber": 103,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Comprehensive e compreensível"
+        },
+        {
+          "id": "ingles-147",
+          "sourceNumber": 147,
+          "displayNumber": 123,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Deemed e juízo atribuído"
+        },
+        {
+          "id": "ingles-169",
+          "sourceNumber": 169,
+          "displayNumber": 127,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Purported e distanciamento"
+        },
+        {
+          "id": "ingles-246",
+          "sourceNumber": 246,
+          "displayNumber": 134,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Baseline e referência comparativa"
+        },
+        {
+          "id": "ingles-249",
+          "sourceNumber": 249,
+          "displayNumber": 137,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Limitation e invalidade total"
+        }
+      ]
+    },
+    {
+      "topic": "Classes de palavras",
+      "operation": "Distinguir função de substantivo, adjetivo, advérbio e auxiliar.",
+      "witnesses": [
+        {
+          "id": "ingles-021",
+          "sourceNumber": 21,
+          "displayNumber": 151,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Advérbio e escopo"
+        },
+        {
+          "id": "ingles-022",
+          "sourceNumber": 22,
+          "displayNumber": 152,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Adjetivo, advérbio e complemento"
+        },
+        {
+          "id": "ingles-023",
+          "sourceNumber": 23,
+          "displayNumber": 153,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Nominalização e autoria"
+        },
+        {
+          "id": "ingles-228",
+          "sourceNumber": 228,
+          "displayNumber": 141,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Likely e construção de probabilidade"
+        }
+      ]
+    },
+    {
+      "topic": "Flexões nominais",
+      "operation": "Não contável e plurais analyses/criteria em construção formal.",
+      "witnesses": [
+        {
+          "id": "ingles-203",
+          "sourceNumber": 203,
+          "displayNumber": 146,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Referência específica e substantivo de massa"
+        },
+        {
+          "id": "ingles-271",
+          "sourceNumber": 271,
+          "displayNumber": 149,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Plurais eruditos e concordância"
+        }
+      ]
+    },
+    {
+      "topic": "Flexões verbais",
+      "operation": "Concordar o verbo com o núcleo do sujeito, não com termo interveniente.",
+      "witnesses": [
+        {
+          "id": "ingles-222",
+          "sourceNumber": 222,
+          "displayNumber": 162,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Each e núcleo do sujeito"
+        },
+        {
+          "id": "ingles-272",
+          "sourceNumber": 272,
+          "displayNumber": 150,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Sujeito complexo e flexão verbal"
+        },
+        {
+          "id": "ingles-271",
+          "sourceNumber": 271,
+          "displayNumber": 149,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Plurais eruditos e concordância"
+        }
+      ]
+    },
+    {
+      "topic": "Pronomes pessoais",
+      "operation": "Forma objetiva e identificação do destinatário na coordenação.",
+      "witnesses": [
+        {
+          "id": "ingles-026",
+          "sourceNumber": 26,
+          "displayNumber": 70,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Referente ambíguo"
+        },
+        {
+          "id": "ingles-273",
+          "sourceNumber": 273,
+          "displayNumber": 171,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Forma objetiva em coordenação"
+        }
+      ]
+    },
+    {
+      "topic": "Pronomes e determinantes possessivos",
+      "operation": "Resolver propriedade e uso de their com referência explicitada.",
+      "witnesses": [
+        {
+          "id": "ingles-027",
+          "sourceNumber": 27,
+          "displayNumber": 71,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Their e referência ao grupo"
+        },
+        {
+          "id": "ingles-029",
+          "sourceNumber": 29,
+          "displayNumber": 72,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Singular they e identidade não especificada"
+        }
+      ]
+    },
+    {
+      "topic": "Demonstrativos",
+      "operation": "Distinguir retomada nominal e resumo de proposição.",
+      "witnesses": [
+        {
+          "id": "ingles-254",
+          "sourceNumber": 254,
+          "displayNumber": 73,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Retomada de prática"
+        },
+        {
+          "id": "ingles-274",
+          "sourceNumber": 274,
+          "displayNumber": 74,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "This e these em resumo"
+        }
+      ]
+    },
+    {
+      "topic": "Indefinidos e quantificação",
+      "operation": "Interpretar neither, each e negação parcial.",
+      "witnesses": [
+        {
+          "id": "ingles-030",
+          "sourceNumber": 30,
+          "displayNumber": 169,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Neither e extensão da negativa"
+        },
+        {
+          "id": "ingles-224",
+          "sourceNumber": 224,
+          "displayNumber": 160,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Neither e escopo de both"
+        },
+        {
+          "id": "ingles-260",
+          "sourceNumber": 260,
+          "displayNumber": 296,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Negação e quantificador universal"
+        }
+      ]
+    },
+    {
+      "topic": "Pronomes relativos",
+      "operation": "Restrição, preposição com whom e posse com whose.",
+      "witnesses": [
+        {
+          "id": "ingles-028",
+          "sourceNumber": 28,
+          "displayNumber": 170,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Orações relativas e restrição"
+        },
+        {
+          "id": "ingles-212",
+          "sourceNumber": 212,
+          "displayNumber": 280,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Preposição anteposta e whom"
+        },
+        {
+          "id": "ingles-215",
+          "sourceNumber": 215,
+          "displayNumber": 283,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Whose com antecedente não humano"
+        }
+      ]
+    },
+    {
+      "topic": "Adjetivos e advérbios",
+      "operation": "Classe, posição e escopo; hard/hardly e late/lately.",
+      "witnesses": [
+        {
+          "id": "ingles-022",
+          "sourceNumber": 22,
+          "displayNumber": 152,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Adjetivo, advérbio e complemento"
+        },
+        {
+          "id": "ingles-226",
+          "sourceNumber": 226,
+          "displayNumber": 139,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Hard e hardly"
+        },
+        {
+          "id": "ingles-227",
+          "sourceNumber": 227,
+          "displayNumber": 140,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Escopo de nearly"
+        },
+        {
+          "id": "ingles-228",
+          "sourceNumber": 228,
+          "displayNumber": 141,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Likely e construção de probabilidade"
+        },
+        {
+          "id": "ingles-229",
+          "sourceNumber": 229,
+          "displayNumber": 142,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Late e lately"
+        },
+        {
+          "id": "ingles-230",
+          "sourceNumber": 230,
+          "displayNumber": 143,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Partially e escopo da verificação"
+        }
+      ]
+    },
+    {
+      "topic": "Comparativos",
+      "operation": "Comparação, quantidades e limites da inferência comparativa.",
+      "witnesses": [
+        {
+          "id": "ingles-031",
+          "sourceNumber": 31,
+          "displayNumber": 154,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Comparação: linha de base"
+        },
+        {
+          "id": "ingles-033",
+          "sourceNumber": 33,
+          "displayNumber": 156,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Fewer e less em estruturas paralelas"
+        },
+        {
+          "id": "ingles-034",
+          "sourceNumber": 34,
+          "displayNumber": 157,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "No more than e limite"
+        },
+        {
+          "id": "ingles-035",
+          "sourceNumber": 35,
+          "displayNumber": 158,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Comparativo correlativo e associação"
+        },
+        {
+          "id": "ingles-275",
+          "sourceNumber": 275,
+          "displayNumber": 159,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "As... as e alcance comparativo"
+        }
+      ]
+    },
+    {
+      "topic": "Superlativos",
+      "operation": "Preservar o universo de comparação de most accurate.",
+      "witnesses": [
+        {
+          "id": "ingles-032",
+          "sourceNumber": 32,
+          "displayNumber": 155,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Superlativo e universo de comparação"
+        }
+      ]
+    },
+    {
+      "topic": "Preposições",
+      "operation": "Regência, prazo, temperatura, local e relativo preposicionado.",
+      "witnesses": [
+        {
+          "id": "ingles-036",
+          "sourceNumber": 36,
+          "displayNumber": 165,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Depend on e whether"
+        },
+        {
+          "id": "ingles-037",
+          "sourceNumber": 37,
+          "displayNumber": 166,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Responsible for e responsible to"
+        },
+        {
+          "id": "ingles-038",
+          "sourceNumber": 38,
+          "displayNumber": 167,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "At, within e by"
+        },
+        {
+          "id": "ingles-039",
+          "sourceNumber": 39,
+          "displayNumber": 168,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Refer to e referência documental"
+        },
+        {
+          "id": "ingles-212",
+          "sourceNumber": 212,
+          "displayNumber": 280,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Preposição anteposta e whom"
+        },
+        {
+          "id": "ingles-213",
+          "sourceNumber": 213,
+          "displayNumber": 281,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Where e função locativa"
+        }
+      ]
+    },
+    {
+      "topic": "Conjunções coordenativas",
+      "operation": "Requisitos cumulativos com and e negativa coordenada neither/nor.",
+      "witnesses": [
+        {
+          "id": "ingles-080",
+          "sourceNumber": 80,
+          "displayNumber": 231,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Provided that e condição conjunta"
+        },
+        {
+          "id": "ingles-258",
+          "sourceNumber": 258,
+          "displayNumber": 90,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Neither... nor e conjunto de negativas"
+        }
+      ]
+    },
+    {
+      "topic": "Conjunções subordinativas",
+      "operation": "Causa, concessão e condição sem inversão de sentido.",
+      "witnesses": [
+        {
+          "id": "ingles-025",
+          "sourceNumber": 25,
+          "displayNumber": 256,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Because, although e causalidade"
+        },
+        {
+          "id": "ingles-042",
+          "sourceNumber": 42,
+          "displayNumber": 258,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Concessão e limitação de alcance"
+        },
+        {
+          "id": "ingles-077",
+          "sourceNumber": 77,
+          "displayNumber": 228,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "First conditional e requisito adicional"
+        },
+        {
+          "id": "ingles-160",
+          "sourceNumber": 160,
+          "displayNumber": 16,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Despite e concessão"
+        },
+        {
+          "id": "ingles-231",
+          "sourceNumber": 231,
+          "displayNumber": 269,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Although e even if"
+        }
+      ]
+    },
+    {
+      "topic": "Presente simples",
+      "operation": "Rotina e concordância no presente.",
+      "witnesses": [
+        {
+          "id": "ingles-051",
+          "sourceNumber": 51,
+          "displayNumber": 196,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Presente habitual e mudança temporária"
+        },
+        {
+          "id": "ingles-261",
+          "sourceNumber": 261,
+          "displayNumber": 209,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Presente simples e arranjo temporário"
+        },
+        {
+          "id": "ingles-272",
+          "sourceNumber": 272,
+          "displayNumber": 150,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Sujeito complexo e flexão verbal"
+        }
+      ]
+    },
+    {
+      "topic": "Passado simples",
+      "operation": "Eventos em período passado fechado e alteração apenas de voz.",
+      "witnesses": [
+        {
+          "id": "ingles-053",
+          "sourceNumber": 53,
+          "displayNumber": 198,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Passado fechado e relevância atual"
+        },
+        {
+          "id": "ingles-239",
+          "sourceNumber": 239,
+          "displayNumber": 225,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Agente explícito e informação omitida"
+        }
+      ]
+    },
+    {
+      "topic": "Futuro simples",
+      "operation": "Consequência futura e evento futuro posterior a uma atividade.",
+      "witnesses": [
+        {
+          "id": "ingles-024",
+          "sourceNumber": 24,
+          "displayNumber": 213,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Will: previsão e condição"
+        },
+        {
+          "id": "ingles-099",
+          "sourceNumber": 99,
+          "displayNumber": 233,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Inversão condicional com should"
+        },
+        {
+          "id": "ingles-262",
+          "sourceNumber": 262,
+          "displayNumber": 210,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Futuro simples e futuro contínuo"
+        }
+      ]
+    },
+    {
+      "topic": "Presente contínuo",
+      "operation": "Atividade em curso e situação temporária.",
+      "witnesses": [
+        {
+          "id": "ingles-051",
+          "sourceNumber": 51,
+          "displayNumber": 196,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Presente habitual e mudança temporária"
+        },
+        {
+          "id": "ingles-052",
+          "sourceNumber": 52,
+          "displayNumber": 197,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Progressivo e conclusão"
+        },
+        {
+          "id": "ingles-237",
+          "sourceNumber": 237,
+          "displayNumber": 223,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Passiva e aspecto progressivo"
+        }
+      ]
+    },
+    {
+      "topic": "Passado contínuo",
+      "operation": "Atividade em andamento, simultaneidade e marco interruptor.",
+      "witnesses": [
+        {
+          "id": "ingles-058",
+          "sourceNumber": 58,
+          "displayNumber": 203,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Passado contínuo e evento interruptor"
+        },
+        {
+          "id": "ingles-263",
+          "sourceNumber": 263,
+          "displayNumber": 211,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Passado contínuo e simultaneidade"
+        }
+      ]
+    },
+    {
+      "topic": "Futuro contínuo",
+      "operation": "Atividade em curso num marco futuro, sem inferir conclusão.",
+      "witnesses": [
+        {
+          "id": "ingles-059",
+          "sourceNumber": 59,
+          "displayNumber": 204,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Futuro contínuo e momento de observação"
+        },
+        {
+          "id": "ingles-262",
+          "sourceNumber": 262,
+          "displayNumber": 210,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Futuro simples e futuro contínuo"
+        }
+      ]
+    },
+    {
+      "topic": "Present perfect",
+      "operation": "Período aberto e estado que alcança o presente.",
+      "witnesses": [
+        {
+          "id": "ingles-054",
+          "sourceNumber": 54,
+          "displayNumber": 199,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Present perfect e limite da inferência"
+        },
+        {
+          "id": "ingles-264",
+          "sourceNumber": 264,
+          "displayNumber": 212,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Perfect presente e referência passada"
+        }
+      ]
+    },
+    {
+      "topic": "Past perfect",
+      "operation": "Anterioridade e duração até um marco passado.",
+      "witnesses": [
+        {
+          "id": "ingles-055",
+          "sourceNumber": 55,
+          "displayNumber": 200,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Past perfect e anterioridade"
+        },
+        {
+          "id": "ingles-094",
+          "sourceNumber": 94,
+          "displayNumber": 206,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Sequência relatada e anterioridade"
+        },
+        {
+          "id": "ingles-264",
+          "sourceNumber": 264,
+          "displayNumber": 212,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Perfect presente e referência passada"
+        }
+      ]
+    },
+    {
+      "topic": "Modal can",
+      "operation": "Capacidade atual, contrastada com capacidade geral passada.",
+      "witnesses": [
+        {
+          "id": "ingles-266",
+          "sourceNumber": 266,
+          "displayNumber": 192,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Can/could e capacidade em tempos distintos"
+        }
+      ]
+    },
+    {
+      "topic": "Modal could",
+      "operation": "Capacidade hipotética e capacidade geral passada.",
+      "witnesses": [
+        {
+          "id": "ingles-242",
+          "sourceNumber": 242,
+          "displayNumber": 238,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Hipótese remota presente"
+        },
+        {
+          "id": "ingles-266",
+          "sourceNumber": 266,
+          "displayNumber": 192,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Can/could e capacidade em tempos distintos"
+        }
+      ]
+    },
+    {
+      "topic": "Modal may",
+      "operation": "Possibilidade epistêmica e seu contraste com permissão.",
+      "witnesses": [
+        {
+          "id": "ingles-064",
+          "sourceNumber": 64,
+          "displayNumber": 190,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Possibilidade e inferência passada"
+        },
+        {
+          "id": "ingles-267",
+          "sourceNumber": 267,
+          "displayNumber": 193,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "May not e possibilidade negativa"
+        }
+      ]
+    },
+    {
+      "topic": "Modal might",
+      "operation": "Explicação possível e parcial, sem causalidade integral demonstrada.",
+      "witnesses": [
+        {
+          "id": "ingles-191",
+          "sourceNumber": 191,
+          "displayNumber": 66,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Indicadores distintos e hipótese concorrente"
+        }
+      ]
+    },
+    {
+      "topic": "Modal must",
+      "operation": "Obrigação versus dedução, inclusive sobre passado.",
+      "witnesses": [
+        {
+          "id": "ingles-061",
+          "sourceNumber": 61,
+          "displayNumber": 187,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Obrigação e dedução com must"
+        },
+        {
+          "id": "ingles-269",
+          "sourceNumber": 269,
+          "displayNumber": 195,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Must have e dedução retrospectiva"
+        }
+      ]
+    },
+    {
+      "topic": "Modal shall",
+      "operation": "Sugestão inclusiva e força normativa explicitada.",
+      "witnesses": [
+        {
+          "id": "ingles-091",
+          "sourceNumber": 91,
+          "displayNumber": 287,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Let’s e sugestão inclusiva"
+        },
+        {
+          "id": "ingles-268",
+          "sourceNumber": 268,
+          "displayNumber": 194,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Shall em instrução normativa"
+        }
+      ]
+    },
+    {
+      "topic": "Modal should",
+      "operation": "Recomendação e avaliação de prática passada não cumprida.",
+      "witnesses": [
+        {
+          "id": "ingles-062",
+          "sourceNumber": 62,
+          "displayNumber": 188,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Should e ought: recomendação"
+        },
+        {
+          "id": "ingles-236",
+          "sourceNumber": 236,
+          "displayNumber": 222,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Passiva com modal e perfect"
+        }
+      ]
+    },
+    {
+      "topic": "Modal will",
+      "operation": "Referência futura e consequência em condição aberta.",
+      "witnesses": [
+        {
+          "id": "ingles-024",
+          "sourceNumber": 24,
+          "displayNumber": 213,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Will: previsão e condição"
+        },
+        {
+          "id": "ingles-099",
+          "sourceNumber": 99,
+          "displayNumber": 233,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Inversão condicional com should"
+        },
+        {
+          "id": "ingles-262",
+          "sourceNumber": 262,
+          "displayNumber": 210,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Futuro simples e futuro contínuo"
+        }
+      ]
+    },
+    {
+      "topic": "Modal would",
+      "operation": "Futuro do passado, hábito passado e consequência contrafactual.",
+      "witnesses": [
+        {
+          "id": "ingles-060",
+          "sourceNumber": 60,
+          "displayNumber": 274,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Futuro do passado e realização"
+        },
+        {
+          "id": "ingles-270",
+          "sourceNumber": 270,
+          "displayNumber": 214,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Would e hábito passado"
+        },
+        {
+          "id": "ingles-282",
+          "sourceNumber": 282,
+          "displayNumber": 235,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Condição presente e consequência passada"
+        }
+      ]
+    },
+    {
+      "topic": "Voz ativa e passiva",
+      "operation": "Preservar paciente, agente disponível, modalidade e cronologia.",
+      "witnesses": [
+        {
+          "id": "ingles-066",
+          "sourceNumber": 66,
+          "displayNumber": 215,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Passiva e preservação de agente"
+        },
+        {
+          "id": "ingles-098",
+          "sourceNumber": 98,
+          "displayNumber": 220,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Passiva de relato e atribuição"
+        },
+        {
+          "id": "ingles-237",
+          "sourceNumber": 237,
+          "displayNumber": 223,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Passiva e aspecto progressivo"
+        },
+        {
+          "id": "ingles-238",
+          "sourceNumber": 238,
+          "displayNumber": 224,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Futuro perfeito passivo e referência"
+        },
+        {
+          "id": "ingles-239",
+          "sourceNumber": 239,
+          "displayNumber": 225,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Agente explícito e informação omitida"
+        },
+        {
+          "id": "ingles-240",
+          "sourceNumber": 240,
+          "displayNumber": 226,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Perfect infinitive passivo e relato"
+        },
+        {
+          "id": "ingles-265",
+          "sourceNumber": 265,
+          "displayNumber": 221,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Passiva concluída e processo em curso"
+        }
+      ]
+    },
+    {
+      "topic": "Imperativo",
+      "operation": "Interpretar instrução, ordem, negação, prazo e exceção.",
+      "witnesses": [
+        {
+          "id": "ingles-071",
+          "sourceNumber": 71,
+          "displayNumber": 182,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Imperativo e condição de execução"
+        },
+        {
+          "id": "ingles-072",
+          "sourceNumber": 72,
+          "displayNumber": 183,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Negação e coordenação"
+        },
+        {
+          "id": "ingles-073",
+          "sourceNumber": 73,
+          "displayNumber": 184,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "By e until em instruções"
+        },
+        {
+          "id": "ingles-074",
+          "sourceNumber": 74,
+          "displayNumber": 185,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Unless e exceção autorizada"
+        },
+        {
+          "id": "ingles-075",
+          "sourceNumber": 75,
+          "displayNumber": 186,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Imperativo e foco da informação"
+        }
+      ]
+    },
+    {
+      "topic": "Zero conditional",
+      "operation": "Regra habitual aplicada a condição descrita.",
+      "witnesses": [
+        {
+          "id": "ingles-076",
+          "sourceNumber": 76,
+          "displayNumber": 227,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Regra habitual e aplicação ao caso"
+        },
+        {
+          "id": "ingles-244",
+          "sourceNumber": 244,
+          "displayNumber": 242,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Zero conditional e procedimento habitual"
+        }
+      ]
+    },
+    {
+      "topic": "First conditional",
+      "operation": "Condição futura aberta e requisitos adicionais.",
+      "witnesses": [
+        {
+          "id": "ingles-077",
+          "sourceNumber": 77,
+          "displayNumber": 228,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "First conditional e requisito adicional"
+        },
+        {
+          "id": "ingles-241",
+          "sourceNumber": 241,
+          "displayNumber": 236,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Condição futura aberta"
+        }
+      ]
+    },
+    {
+      "topic": "Second conditional",
+      "operation": "Hipótese remota no presente, sem declarar impossibilidade.",
+      "witnesses": [
+        {
+          "id": "ingles-078",
+          "sourceNumber": 78,
+          "displayNumber": 229,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Would e distância hipotética"
+        },
+        {
+          "id": "ingles-242",
+          "sourceNumber": 242,
+          "displayNumber": 238,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Hipótese remota presente"
+        }
+      ]
+    },
+    {
+      "topic": "Third conditional",
+      "operation": "Alternativa passada contrafactual.",
+      "witnesses": [
+        {
+          "id": "ingles-079",
+          "sourceNumber": 79,
+          "displayNumber": 230,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Contrafactual e interpretação de fatos"
+        },
+        {
+          "id": "ingles-097",
+          "sourceNumber": 97,
+          "displayNumber": 232,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "But for e contrafactual passado"
+        },
+        {
+          "id": "ingles-243",
+          "sourceNumber": 243,
+          "displayNumber": 240,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Passado contrafactual"
+        }
+      ]
+    },
+    {
+      "topic": "Condicionais mistas",
+      "operation": "Distinguir condição passada/efeito presente e traço presente/ato passado.",
+      "witnesses": [
+        {
+          "id": "ingles-245",
+          "sourceNumber": 245,
+          "displayNumber": 243,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Condicional mista e referência temporal"
+        },
+        {
+          "id": "ingles-282",
+          "sourceNumber": 282,
+          "displayNumber": 235,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Condição presente e consequência passada"
+        }
+      ]
+    },
+    {
+      "topic": "Phrasal verbs frequentes",
+      "operation": "Distinguir sentidos contextuais, polissemia e combinações de partículas.",
+      "witnesses": [
+        {
+          "id": "ingles-081",
+          "sourceNumber": 81,
+          "displayNumber": 250,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Put off e adiamento"
+        },
+        {
+          "id": "ingles-082",
+          "sourceNumber": 82,
+          "displayNumber": 251,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Look into e estágio investigativo"
+        },
+        {
+          "id": "ingles-083",
+          "sourceNumber": 83,
+          "displayNumber": 252,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Break down e decomposição de dados"
+        },
+        {
+          "id": "ingles-084",
+          "sourceNumber": 84,
+          "displayNumber": 253,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Carry out e carry over"
+        },
+        {
+          "id": "ingles-085",
+          "sourceNumber": 85,
+          "displayNumber": 254,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Point out e rule out"
+        },
+        {
+          "id": "ingles-100",
+          "sourceNumber": 100,
+          "displayNumber": 255,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Set up e set out"
+        },
+        {
+          "id": "ingles-276",
+          "sourceNumber": 276,
+          "displayNumber": 244,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Hold up: atraso ou sustentação"
+        },
+        {
+          "id": "ingles-277",
+          "sourceNumber": 277,
+          "displayNumber": 245,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Follow up e continuidade de ação"
+        },
+        {
+          "id": "ingles-278",
+          "sourceNumber": 278,
+          "displayNumber": 246,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Draw on e draw up"
+        },
+        {
+          "id": "ingles-279",
+          "sourceNumber": 279,
+          "displayNumber": 247,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Phase out e gradualidade"
+        },
+        {
+          "id": "ingles-280",
+          "sourceNumber": 280,
+          "displayNumber": 248,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Take over e continuidade do objeto"
+        }
+      ]
+    },
+    {
+      "topic": "Formação de sentenças",
+      "operation": "Nominalização, inversão, finitude e agente de oração participial.",
+      "witnesses": [
+        {
+          "id": "ingles-023",
+          "sourceNumber": 23,
+          "displayNumber": 153,
+          "area": "Classes, flexões, pronomes e complementação",
+          "questionTopic": "Nominalização e autoria"
+        },
+        {
+          "id": "ingles-049",
+          "sourceNumber": 49,
+          "displayNumber": 297,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Inversão após expressão negativa"
+        },
+        {
+          "id": "ingles-093",
+          "sourceNumber": 93,
+          "displayNumber": 205,
+          "area": "Verbos: tempos, modais, vozes e instruções",
+          "questionTopic": "Since e oração passiva"
+        },
+        {
+          "id": "ingles-293",
+          "sourceNumber": 293,
+          "displayNumber": 298,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Oração participial e agente compartilhado"
+        }
+      ]
+    },
+    {
+      "topic": "Ordem das palavras",
+      "operation": "Inversão da principal, ordem indireta e relativo com preposição.",
+      "witnesses": [
+        {
+          "id": "ingles-049",
+          "sourceNumber": 49,
+          "displayNumber": 297,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Inversão após expressão negativa"
+        },
+        {
+          "id": "ingles-086",
+          "sourceNumber": 86,
+          "displayNumber": 275,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Pergunta indireta e ordem declarativa"
+        },
+        {
+          "id": "ingles-212",
+          "sourceNumber": 212,
+          "displayNumber": 280,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Preposição anteposta e whom"
+        },
+        {
+          "id": "ingles-292",
+          "sourceNumber": 292,
+          "displayNumber": 278,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Pergunta indireta com whether"
+        },
+        {
+          "id": "ingles-293",
+          "sourceNumber": 293,
+          "displayNumber": 298,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Oração participial e agente compartilhado"
+        }
+      ]
+    },
+    {
+      "topic": "Conectores lógico-textuais",
+      "operation": "Causa, contraste, premissa, adição e ligação entre argumentos.",
+      "witnesses": [
+        {
+          "id": "ingles-041",
+          "sourceNumber": 41,
+          "displayNumber": 257,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Therefore e inferência"
+        },
+        {
+          "id": "ingles-042",
+          "sourceNumber": 42,
+          "displayNumber": 258,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Concessão e limitação de alcance"
+        },
+        {
+          "id": "ingles-044",
+          "sourceNumber": 44,
+          "displayNumber": 260,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Whereas e contraste"
+        },
+        {
+          "id": "ingles-160",
+          "sourceNumber": 160,
+          "displayNumber": 16,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Despite e concessão"
+        },
+        {
+          "id": "ingles-231",
+          "sourceNumber": 231,
+          "displayNumber": 269,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Although e even if"
+        },
+        {
+          "id": "ingles-232",
+          "sourceNumber": 232,
+          "displayNumber": 270,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Therefore e premissa implícita"
+        },
+        {
+          "id": "ingles-233",
+          "sourceNumber": 233,
+          "displayNumber": 271,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Since causal e since temporal"
+        },
+        {
+          "id": "ingles-234",
+          "sourceNumber": 234,
+          "displayNumber": 272,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Nevertheless e evidência contrária à expectativa"
+        },
+        {
+          "id": "ingles-235",
+          "sourceNumber": 235,
+          "displayNumber": 22,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "In addition e passo argumentativo"
+        },
+        {
+          "id": "ingles-294",
+          "sourceNumber": 294,
+          "displayNumber": 4,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Encadeamento e natureza do desacordo"
+        }
+      ]
+    },
+    {
+      "topic": "Discurso direto e indireto",
+      "operation": "Declaração, pergunta, ordem negativa, negação atribuída e backshift.",
+      "witnesses": [
+        {
+          "id": "ingles-060",
+          "sourceNumber": 60,
+          "displayNumber": 274,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Futuro do passado e realização"
+        },
+        {
+          "id": "ingles-086",
+          "sourceNumber": 86,
+          "displayNumber": 275,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Pergunta indireta e ordem declarativa"
+        },
+        {
+          "id": "ingles-087",
+          "sourceNumber": 87,
+          "displayNumber": 276,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Ordem negativa e destinatário"
+        },
+        {
+          "id": "ingles-291",
+          "sourceNumber": 291,
+          "displayNumber": 277,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Deny doing e conteúdo da negativa"
+        },
+        {
+          "id": "ingles-292",
+          "sourceNumber": 292,
+          "displayNumber": 278,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Pergunta indireta com whether"
+        }
+      ]
+    },
+    {
+      "topic": "Question tags",
+      "operation": "Auxiliar, pronome, polaridade negativa e sugestão com let’s.",
+      "witnesses": [
+        {
+          "id": "ingles-088",
+          "sourceNumber": 88,
+          "displayNumber": 284,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Auxiliar da passiva e sujeito"
+        },
+        {
+          "id": "ingles-089",
+          "sourceNumber": 89,
+          "displayNumber": 285,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Never e polaridade"
+        },
+        {
+          "id": "ingles-090",
+          "sourceNumber": 90,
+          "displayNumber": 286,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Nobody e referência pronominal"
+        },
+        {
+          "id": "ingles-091",
+          "sourceNumber": 91,
+          "displayNumber": 287,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Let’s e sugestão inclusiva"
+        },
+        {
+          "id": "ingles-092",
+          "sourceNumber": 92,
+          "displayNumber": 288,
+          "area": "Sintaxe, conectores e discurso",
+          "questionTopic": "Hardly any e polaridade"
+        }
+      ]
+    },
+    {
+      "topic": "Sinonímia contextual",
+      "operation": "Reformular significado sem acrescentar certeza ou preferência.",
+      "witnesses": [
+        {
+          "id": "ingles-147",
+          "sourceNumber": 147,
+          "displayNumber": 123,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Deemed e juízo atribuído"
+        },
+        {
+          "id": "ingles-169",
+          "sourceNumber": 169,
+          "displayNumber": 127,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Purported e distanciamento"
+        },
+        {
+          "id": "ingles-289",
+          "sourceNumber": 289,
+          "displayNumber": 120,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Feasible e desirable"
+        }
+      ]
+    },
+    {
+      "topic": "Antonímia contextual",
+      "operation": "Distinguir aumento de queda e tentative de definitive.",
+      "witnesses": [
+        {
+          "id": "ingles-016",
+          "sourceNumber": 16,
+          "displayNumber": 85,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Increase: valor e taxa"
+        },
+        {
+          "id": "ingles-288",
+          "sourceNumber": 288,
+          "displayNumber": 118,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Antônimo de tentative no contexto"
+        }
+      ]
+    },
+    {
+      "topic": "Cognatos",
+      "operation": "Preservar pertinência no cognato relevant/relevante.",
+      "witnesses": [
+        {
+          "id": "ingles-286",
+          "sourceNumber": 286,
+          "displayNumber": 116,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Cognato e pertinência"
+        }
+      ]
+    },
+    {
+      "topic": "Falsos cognatos",
+      "operation": "Distinguir eventually, actually, comprehensive, sensible e pretend.",
+      "witnesses": [
+        {
+          "id": "ingles-006",
+          "sourceNumber": 6,
+          "displayNumber": 100,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Eventually e sequência temporal"
+        },
+        {
+          "id": "ingles-007",
+          "sourceNumber": 7,
+          "displayNumber": 101,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Actually e correção de expectativa"
+        },
+        {
+          "id": "ingles-010",
+          "sourceNumber": 10,
+          "displayNumber": 103,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Comprehensive e compreensível"
+        },
+        {
+          "id": "ingles-287",
+          "sourceNumber": 287,
+          "displayNumber": 117,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Falso cognato sensible"
+        },
+        {
+          "id": "ingles-290",
+          "sourceNumber": 290,
+          "displayNumber": 121,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Falso cognato pretend"
+        }
+      ]
+    },
+    {
+      "topic": "Dedução de significado pelo contexto",
+      "operation": "Selecionar acepção pelo complemento e relações da passagem.",
+      "witnesses": [
+        {
+          "id": "ingles-009",
+          "sourceNumber": 9,
+          "displayNumber": 102,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Library em contexto técnico"
+        },
+        {
+          "id": "ingles-010",
+          "sourceNumber": 10,
+          "displayNumber": 103,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Comprehensive e compreensível"
+        },
+        {
+          "id": "ingles-276",
+          "sourceNumber": 276,
+          "displayNumber": 244,
+          "area": "Condicionais e verbos multifrasais",
+          "questionTopic": "Hold up: atraso ou sustentação"
+        },
+        {
+          "id": "ingles-287",
+          "sourceNumber": 287,
+          "displayNumber": 117,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Falso cognato sensible"
+        },
+        {
+          "id": "ingles-289",
+          "sourceNumber": 289,
+          "displayNumber": 120,
+          "area": "Vocabulário e semântica",
+          "questionTopic": "Feasible e desirable"
+        }
+      ]
+    },
+    {
+      "topic": "Coesão textual",
+      "operation": "Resolver referentes, former/latter, demonstrativos e elipse com so.",
+      "witnesses": [
+        {
+          "id": "ingles-103",
+          "sourceNumber": 103,
+          "displayNumber": 76,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Them e posição sintática"
+        },
+        {
+          "id": "ingles-118",
+          "sourceNumber": 118,
+          "displayNumber": 77,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Former, latter e contraste"
+        },
+        {
+          "id": "ingles-148",
+          "sourceNumber": 148,
+          "displayNumber": 79,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "This e ligação entre versões"
+        },
+        {
+          "id": "ingles-254",
+          "sourceNumber": 254,
+          "displayNumber": 73,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Retomada de prática"
+        },
+        {
+          "id": "ingles-274",
+          "sourceNumber": 274,
+          "displayNumber": 74,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "This e these em resumo"
+        },
+        {
+          "id": "ingles-295",
+          "sourceNumber": 295,
+          "displayNumber": 75,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "So did e did so"
+        }
+      ]
+    },
+    {
+      "topic": "Coerência textual",
+      "operation": "Reconstruir argumento, escolher título, relacionar falas e sintetizar.",
+      "witnesses": [
+        {
+          "id": "ingles-105",
+          "sourceNumber": 105,
+          "displayNumber": 6,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Função de ressalva avaliativa"
+        },
+        {
+          "id": "ingles-252",
+          "sourceNumber": 252,
+          "displayNumber": 1,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Argumento central e exemplo"
+        },
+        {
+          "id": "ingles-255",
+          "sourceNumber": 255,
+          "displayNumber": 2,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Título e relação entre ideias"
+        },
+        {
+          "id": "ingles-256",
+          "sourceNumber": 256,
+          "displayNumber": 26,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Convergência entre duas passagens"
+        },
+        {
+          "id": "ingles-294",
+          "sourceNumber": 294,
+          "displayNumber": 4,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Encadeamento e natureza do desacordo"
+        },
+        {
+          "id": "ingles-300",
+          "sourceNumber": 300,
+          "displayNumber": 31,
+          "area": "Compreensão, interpretação e reescrita",
+          "questionTopic": "Síntese de informação e limites"
+        }
+      ]
+    }
+  ],
+  "primaryDistribution": [
+    {
+      "area": "Compreensão, interpretação e reescrita",
+      "count": 95,
+      "first": 1,
+      "last": 95,
+      "initialTarget": 95,
+      "difference": 0
+    },
+    {
+      "area": "Vocabulário e semântica",
+      "count": 43,
+      "first": 96,
+      "last": 138,
+      "initialTarget": 45,
+      "difference": -2
+    },
+    {
+      "area": "Classes, flexões, pronomes e complementação",
+      "count": 38,
+      "first": 139,
+      "last": 176,
+      "initialTarget": 35,
+      "difference": 3
+    },
+    {
+      "area": "Verbos: tempos, modais, vozes e instruções",
+      "count": 50,
+      "first": 177,
+      "last": 226,
+      "initialTarget": 50,
+      "difference": 0
+    },
+    {
+      "area": "Condicionais e verbos multifrasais",
+      "count": 29,
+      "first": 227,
+      "last": 255,
+      "initialTarget": 35,
+      "difference": -6
+    },
+    {
+      "area": "Sintaxe, conectores e discurso",
+      "count": 45,
+      "first": 256,
+      "last": 300,
+      "initialTarget": 40,
+      "difference": 5
+    }
+  ],
+  "limits": "As testemunhas foram selecionadas por leitura do exercício; não são todas as questões de cada habilidade. Grupos primários não excluem habilidades secundárias. As metas iniciais eram editoriais; os desvios finais estão explicitados, sem pretensão de frequência empírica de banca."
+}

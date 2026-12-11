@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-10",
+  "baseline": "61ab171",
+  "status": "passed",
+  "siteTotal": 5350,
+  "englishTotal": 300,
+  "contentChangedThisLot": 50,
+  "previousEnglishContentsPreserved": 250,
+  "otherSubjectRecordsUnchanged": 5050,
+  "contentVersionsApplied": 300,
+  "authorshipRecordsVerified": 300,
+  "individualDistractorReasons": 1200,
+  "duplicateEnglishStems": 0,
+  "duplicateCompleteEnglishItems": 0,
+  "repeatedWrongOptionSets": [],
+  "distribution": {
+    "A": 59,
+    "B": 68,
+    "C": 60,
+    "D": 54,
+    "E": 59
+  },
+  "lotDistributions": [
+    {
+      "A": 13,
+      "B": 7,
+      "C": 9,
+      "D": 10,
+      "E": 11
+    },
+    {
+      "A": 9,
+      "B": 11,
+      "C": 13,
+      "D": 9,
+      "E": 8
+    },
+    {
+      "A": 11,
+      "B": 12,
+      "C": 7,
+      "D": 10,
+      "E": 10
+    },
+    {
+      "A": 7,
+      "B": 12,
+      "C": 12,
+      "D": 8,
+      "E": 11
+    },
+    {
+      "A": 9,
+      "B": 13,
+      "C": 10,
+      "D": 8,
+      "E": 10
+    },
+    {
+      "A": 10,
+      "B": 13,
+      "C": 9,
+      "D": 9,
+      "E": 9
+    }
+  ],
+  "maxEqualAnswerRunAfterGrouping": 3,
+  "periodicAgreement": {
+    "5": 0.26101694915254237,
+    "10": 0.1793103448275862,
+    "25": 0.20727272727272728,
+    "50": 0.224
+  },
+  "longCorrectComparedWithAllDistractors": [],
+  "preservedProgressCases": 1250,
+  "replacedProgressCases": 250,
+  "oldRecordsPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "layoutIdempotent": true,
+  "groupedDisplayNumbers": true,
+  "coverageRows": 53,
+  "appLogicUnchanged": true,
+  "cacheVersion": 320,
+  "bankVersion": 296,
+  "appVersion": 303,
+  "completedLots": 6,
+  "remainingLots": 0,
+  "primaryDistribution": [
+    {
+      "area": "Compreensão, interpretação e reescrita",
+      "count": 95,
+      "first": 1,
+      "last": 95,
+      "initialTarget": 95,
+      "difference": 0
+    },
+    {
+      "area": "Vocabulário e semântica",
+      "count": 43,
+      "first": 96,
+      "last": 138,
+      "initialTarget": 45,
+      "difference": -2
+    },
+    {
+      "area": "Classes, flexões, pronomes e complementação",
+      "count": 38,
+      "first": 139,
+      "last": 176,
+      "initialTarget": 35,
+      "difference": 3
+    },
+    {
+      "area": "Verbos: tempos, modais, vozes e instruções",
+      "count": 50,
+      "first": 177,
+      "last": 226,
+      "initialTarget": 50,
+      "difference": 0
+    },
+    {
+      "area": "Condicionais e verbos multifrasais",
+      "count": 29,
+      "first": 227,
+      "last": 255,
+      "initialTarget": 35,
+      "difference": -6
+    },
+    {
+      "area": "Sintaxe, conectores e discurso",
+      "count": 45,
+      "first": 256,
+      "last": 300,
+      "initialTarget": 40,
+      "difference": 5
+    }
+  ],
+  "limits": "Checagem estrutural integral e confronto dos 300 conteúdos com as autorias dos seis lotes. Revisão editorial de sentido e distratores em cada lote e matriz de cobertura por testemunhas. Não é aplicação psicométrica, resolução cega por segunda pessoa nem garantia de dificuldade uniforme ou ausência absoluta de erro."
+}

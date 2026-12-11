@@ -4,10 +4,10 @@
   "subjectId": "ingles",
   "total": 300,
   "plannedBatches": 6,
-  "completedBatches": 5,
-  "remainingBatches": 1,
-  "remainingCandidates": 50,
-  "meaning": "Lotes de decisão editorial: manter, corrigir ou substituir cada candidato. Os lotes 1–5 substituíram 250 itens; o lote restante depende de leitura individual e inclui o fechamento previsto.",
+  "completedBatches": 6,
+  "remainingBatches": 0,
+  "remainingCandidates": 0,
+  "meaning": "Seis lotes concluídos com 300 substituições. Fechamento inclui matriz de cobertura e agrupamento dos números de exibição por habilidade, mantendo IDs e identidade do progresso das versões já revistas. Metas iniciais e distribuição efetiva são comparadas no relatório final.",
   "targets": [
     [
       "Leitura, inferência e propósito",
@@ -9853,7 +9853,7 @@
     },
     {
       "lot": 6,
-      "status": "planned",
+      "status": "completed",
       "count": 50,
       "items": [
         {
@@ -11810,5 +11810,59 @@
       "preservationChecks": []
     }
   ],
-  "limits": "Nível superior é avaliação editorial de habilidades e distratores; sem aplicação psicométrica. Preservar IDs e versionar mudanças materiais."
+  "limits": "Nível superior é avaliação editorial de habilidades e distratores; sem aplicação psicométrica. Preservar IDs e versionar mudanças materiais.",
+  "status": "completed",
+  "actualPrimaryDistribution": [
+    {
+      "area": "Compreensão, interpretação e reescrita",
+      "count": 95,
+      "first": 1,
+      "last": 95,
+      "initialTarget": 95,
+      "difference": 0
+    },
+    {
+      "area": "Vocabulário e semântica",
+      "count": 43,
+      "first": 96,
+      "last": 138,
+      "initialTarget": 45,
+      "difference": -2
+    },
+    {
+      "area": "Classes, flexões, pronomes e complementação",
+      "count": 38,
+      "first": 139,
+      "last": 176,
+      "initialTarget": 35,
+      "difference": 3
+    },
+    {
+      "area": "Verbos: tempos, modais, vozes e instruções",
+      "count": 50,
+      "first": 177,
+      "last": 226,
+      "initialTarget": 50,
+      "difference": 0
+    },
+    {
+      "area": "Condicionais e verbos multifrasais",
+      "count": 29,
+      "first": 227,
+      "last": 255,
+      "initialTarget": 35,
+      "difference": -6
+    },
+    {
+      "area": "Sintaxe, conectores e discurso",
+      "count": 45,
+      "first": 256,
+      "last": 300,
+      "initialTarget": 40,
+      "difference": 5
+    }
+  ],
+  "coverageMatrix": "Matriz_Cobertura_Ingles_Fechamento_2026-12-10.json",
+  "displayNumberMapping": "Organizacao_Ingles_Fechamento_2026-12-10.json",
+  "distributionNote": "As metas editoriais iniciais não foram atingidas exatamente em quatro grupos; desvios -2, +3, -6 e +5 estão registrados. A classificação primária segue a habilidade efetivamente cobrada; não é contagem de todas as habilidades secundárias nem estimativa empírica de frequência."
 }

@@ -1,0 +1,26 @@
+FECHAMENTO DA REFORMA DE INGLÊS — 10/12/2026
+
+Seis lotes concluídos, 300 substituições; 300 questões de Inglês e 5.350 no banco. Nenhum lote pendente deste plano.
+O lote 6 contém os 50 IDs de origem 251–300. A numeração de exibição foi agrupada por habilidade; consulte o mapa por ID para os números finais. Os 250 conteúdos já revisados foram preservados neste fechamento; os 5.050 registros das outras matérias ficaram iguais.
+
+ORGANIZAÇÃO
+1–95: Compreensão, interpretação e reescrita (95).
+96–138: Vocabulário e semântica (43).
+139–176: Classes, flexões, pronomes e complementação (38).
+177–226: Verbos: tempos, modais, vozes e instruções (50).
+227–255: Condicionais e verbos multifrasais (29).
+256–300: Sintaxe, conectores e discurso (45).
+As metas originais eram 95/45/35/50/35/40; a distribuição executada é 95/43/38/50/29/45. São objetivos principais, não contagem de todos os temas secundários. Os desvios são explícitos; não houve criação de um sétimo lote para igualar quotas.
+
+COBERTURA
+A matriz contém 53 habilidades desdobradas do recorte de Inglês de Perito e IDs de questões que as cobram, com os números de exibição finais. Inclui classes e flexões, pronomes, comparação, preposições, conjunções, presente/passado/futuro simples e contínuos, present/past perfect, os nove modais listados, vozes, imperativo, quatro condicionais, phrasal verbs, sintaxe e ordem, conectores, discurso, tags, sinonímia/antonímia, cognatos/falsos cognatos, significado contextual, coesão e coerência.
+
+VERIFICAÇÃO
+Os 300 conteúdos carregados correspondem às autorias, com 1.200 razões específicas para os distratores. Nenhum enunciado ou conjunto completo duplicado e nenhum conjunto de quatro distratores idêntico entre itens foram detectados. A checagem automática não certifica inexistência de semelhanças pedagógicas.
+Gabarito final: {"A":59,"B":68,"C":60,"D":54,"E":59}. Maior sequência de letras iguais após agrupamento: 3. Sem ciclo determinístico de letras detectado nos períodos verificados.
+Foram aprovados 1.250 casos de preservação das respostas dos 250 conteúdos anteriores e 250 de isolamento das versões substituídas. O agrupamento é idempotente; IDs, ordem das alternativas, chaves e versões dos 250 permanecem iguais. Registros antigos não são apagados.
+App preservado em sua lógica; referências e cache atualizados. Conferência de produção é registrada separadamente.
+
+LIMITES
+Nível de concurso superior é avaliação editorial de operação intelectual, domínio e plausibilidade. Existem fundamentos e itens de interpretação mais exigente. Não houve aplicação a candidatos para medir dificuldade/discriminação nem resolução cega por segunda pessoa das 300. Não há garantia de dificuldade uniforme ou erro zero.
+A presença de testemunhas comprova cobertura do recorte fornecido; não significa mesma profundidade em cada microtema ou previsão de incidência da banca.

@@ -1,0 +1,2146 @@
+{
+  "date": "2026-12-10",
+  "ranges": [
+    {
+      "area": "Compreensão, interpretação e reescrita",
+      "count": 95,
+      "first": 1,
+      "last": 95
+    },
+    {
+      "area": "Vocabulário e semântica",
+      "count": 43,
+      "first": 96,
+      "last": 138
+    },
+    {
+      "area": "Classes, flexões, pronomes e complementação",
+      "count": 38,
+      "first": 139,
+      "last": 176
+    },
+    {
+      "area": "Verbos: tempos, modais, vozes e instruções",
+      "count": 50,
+      "first": 177,
+      "last": 226
+    },
+    {
+      "area": "Condicionais e verbos multifrasais",
+      "count": 29,
+      "first": 227,
+      "last": 255
+    },
+    {
+      "area": "Sintaxe, conectores e discurso",
+      "count": 45,
+      "first": 256,
+      "last": 300
+    }
+  ],
+  "mapping": [
+    {
+      "id": "ingles-252",
+      "oldNumber": 18,
+      "number": 1,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-255",
+      "oldNumber": 19,
+      "number": 2,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-259",
+      "oldNumber": 20,
+      "number": 3,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-294",
+      "oldNumber": 21,
+      "number": 4,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-299",
+      "oldNumber": 22,
+      "number": 5,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-105",
+      "oldNumber": 105,
+      "number": 6,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-110",
+      "oldNumber": 110,
+      "number": 7,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-112",
+      "oldNumber": 112,
+      "number": 8,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-119",
+      "oldNumber": 119,
+      "number": 9,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-125",
+      "oldNumber": 125,
+      "number": 10,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-130",
+      "oldNumber": 130,
+      "number": 11,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-134",
+      "oldNumber": 134,
+      "number": 12,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-139",
+      "oldNumber": 139,
+      "number": 13,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-145",
+      "oldNumber": 145,
+      "number": 14,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-153",
+      "oldNumber": 153,
+      "number": 15,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-160",
+      "oldNumber": 160,
+      "number": 16,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-165",
+      "oldNumber": 165,
+      "number": 17,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-167",
+      "oldNumber": 167,
+      "number": 18,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-180",
+      "oldNumber": 180,
+      "number": 19,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-190",
+      "oldNumber": 190,
+      "number": 20,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-195",
+      "oldNumber": 195,
+      "number": 21,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-235",
+      "oldNumber": 235,
+      "number": 22,
+      "oldArea": "Coesão e organização textual",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-005",
+      "oldNumber": 5,
+      "number": 23,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-251",
+      "oldNumber": 62,
+      "number": 24,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-253",
+      "oldNumber": 63,
+      "number": 25,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-256",
+      "oldNumber": 64,
+      "number": 26,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-257",
+      "oldNumber": 65,
+      "number": 27,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-296",
+      "oldNumber": 66,
+      "number": 28,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-297",
+      "oldNumber": 67,
+      "number": 29,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-298",
+      "oldNumber": 68,
+      "number": 30,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-300",
+      "oldNumber": 69,
+      "number": 31,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-101",
+      "oldNumber": 101,
+      "number": 32,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-104",
+      "oldNumber": 104,
+      "number": 33,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-106",
+      "oldNumber": 106,
+      "number": 34,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-108",
+      "oldNumber": 108,
+      "number": 35,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-111",
+      "oldNumber": 111,
+      "number": 36,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-114",
+      "oldNumber": 114,
+      "number": 37,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-115",
+      "oldNumber": 115,
+      "number": 38,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-116",
+      "oldNumber": 116,
+      "number": 39,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-121",
+      "oldNumber": 121,
+      "number": 40,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-123",
+      "oldNumber": 123,
+      "number": 41,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-124",
+      "oldNumber": 124,
+      "number": 42,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-126",
+      "oldNumber": 126,
+      "number": 43,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-129",
+      "oldNumber": 129,
+      "number": 44,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-131",
+      "oldNumber": 131,
+      "number": 45,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-132",
+      "oldNumber": 132,
+      "number": 46,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-136",
+      "oldNumber": 136,
+      "number": 47,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-138",
+      "oldNumber": 138,
+      "number": 48,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-140",
+      "oldNumber": 140,
+      "number": 49,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-141",
+      "oldNumber": 141,
+      "number": 50,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-142",
+      "oldNumber": 142,
+      "number": 51,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-146",
+      "oldNumber": 146,
+      "number": 52,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-150",
+      "oldNumber": 150,
+      "number": 53,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-151",
+      "oldNumber": 151,
+      "number": 54,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-155",
+      "oldNumber": 155,
+      "number": 55,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-156",
+      "oldNumber": 156,
+      "number": 56,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-159",
+      "oldNumber": 159,
+      "number": 57,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-161",
+      "oldNumber": 161,
+      "number": 58,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-164",
+      "oldNumber": 164,
+      "number": 59,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-166",
+      "oldNumber": 166,
+      "number": 60,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-172",
+      "oldNumber": 172,
+      "number": 61,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-176",
+      "oldNumber": 176,
+      "number": 62,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-181",
+      "oldNumber": 181,
+      "number": 63,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-184",
+      "oldNumber": 184,
+      "number": 64,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-186",
+      "oldNumber": 186,
+      "number": 65,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-191",
+      "oldNumber": 191,
+      "number": 66,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-192",
+      "oldNumber": 192,
+      "number": 67,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-196",
+      "oldNumber": 196,
+      "number": 68,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-200",
+      "oldNumber": 200,
+      "number": 69,
+      "oldArea": "Leitura e inferência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-026",
+      "oldNumber": 26,
+      "number": 70,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-027",
+      "oldNumber": 27,
+      "number": 71,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-029",
+      "oldNumber": 29,
+      "number": 72,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-254",
+      "oldNumber": 82,
+      "number": 73,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-274",
+      "oldNumber": 83,
+      "number": 74,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-295",
+      "oldNumber": 84,
+      "number": 75,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-103",
+      "oldNumber": 103,
+      "number": 76,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-118",
+      "oldNumber": 118,
+      "number": 77,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-128",
+      "oldNumber": 128,
+      "number": 78,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-148",
+      "oldNumber": 148,
+      "number": 79,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-158",
+      "oldNumber": 158,
+      "number": 80,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-173",
+      "oldNumber": 173,
+      "number": 81,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-183",
+      "oldNumber": 183,
+      "number": 82,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-188",
+      "oldNumber": 188,
+      "number": 83,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-193",
+      "oldNumber": 193,
+      "number": 84,
+      "oldArea": "Pronomes e referência",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-016",
+      "oldNumber": 16,
+      "number": 85,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-017",
+      "oldNumber": 17,
+      "number": 86,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-018",
+      "oldNumber": 18,
+      "number": 87,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-019",
+      "oldNumber": 19,
+      "number": 88,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-020",
+      "oldNumber": 20,
+      "number": 89,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-258",
+      "oldNumber": 95,
+      "number": 90,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-120",
+      "oldNumber": 120,
+      "number": 91,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-135",
+      "oldNumber": 135,
+      "number": 92,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-168",
+      "oldNumber": 168,
+      "number": 93,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-175",
+      "oldNumber": 175,
+      "number": 94,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-179",
+      "oldNumber": 179,
+      "number": 95,
+      "oldArea": "Semântica e reescrita",
+      "area": "Compreensão, interpretação e reescrita"
+    },
+    {
+      "id": "ingles-001",
+      "oldNumber": 1,
+      "number": 96,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-002",
+      "oldNumber": 2,
+      "number": 97,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-003",
+      "oldNumber": 3,
+      "number": 98,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-004",
+      "oldNumber": 4,
+      "number": 99,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-006",
+      "oldNumber": 6,
+      "number": 100,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-007",
+      "oldNumber": 7,
+      "number": 101,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-009",
+      "oldNumber": 9,
+      "number": 102,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-010",
+      "oldNumber": 10,
+      "number": 103,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-011",
+      "oldNumber": 11,
+      "number": 104,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-012",
+      "oldNumber": 12,
+      "number": 105,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-013",
+      "oldNumber": 13,
+      "number": 106,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-014",
+      "oldNumber": 14,
+      "number": 107,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-015",
+      "oldNumber": 15,
+      "number": 108,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-102",
+      "oldNumber": 102,
+      "number": 109,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-107",
+      "oldNumber": 107,
+      "number": 110,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-113",
+      "oldNumber": 113,
+      "number": 111,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-117",
+      "oldNumber": 117,
+      "number": 112,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-122",
+      "oldNumber": 122,
+      "number": 113,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-127",
+      "oldNumber": 127,
+      "number": 114,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-133",
+      "oldNumber": 133,
+      "number": 115,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-286",
+      "oldNumber": 134,
+      "number": 116,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-287",
+      "oldNumber": 135,
+      "number": 117,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-288",
+      "oldNumber": 136,
+      "number": 118,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-137",
+      "oldNumber": 137,
+      "number": 119,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-289",
+      "oldNumber": 137,
+      "number": 120,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-290",
+      "oldNumber": 138,
+      "number": 121,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-143",
+      "oldNumber": 143,
+      "number": 122,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-147",
+      "oldNumber": 147,
+      "number": 123,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-152",
+      "oldNumber": 152,
+      "number": 124,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-157",
+      "oldNumber": 157,
+      "number": 125,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-162",
+      "oldNumber": 162,
+      "number": 126,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-169",
+      "oldNumber": 169,
+      "number": 127,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-171",
+      "oldNumber": 171,
+      "number": 128,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-177",
+      "oldNumber": 177,
+      "number": 129,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-182",
+      "oldNumber": 182,
+      "number": 130,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-187",
+      "oldNumber": 187,
+      "number": 131,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-194",
+      "oldNumber": 194,
+      "number": 132,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-197",
+      "oldNumber": 197,
+      "number": 133,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-246",
+      "oldNumber": 246,
+      "number": 134,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-247",
+      "oldNumber": 247,
+      "number": 135,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-248",
+      "oldNumber": 248,
+      "number": 136,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-249",
+      "oldNumber": 249,
+      "number": 137,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-250",
+      "oldNumber": 250,
+      "number": 138,
+      "oldArea": "Vocabulário contextual",
+      "area": "Vocabulário e semântica"
+    },
+    {
+      "id": "ingles-226",
+      "oldNumber": 226,
+      "number": 139,
+      "oldArea": "Adjetivos e advérbios",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-227",
+      "oldNumber": 227,
+      "number": 140,
+      "oldArea": "Adjetivos e advérbios",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-228",
+      "oldNumber": 228,
+      "number": 141,
+      "oldArea": "Adjetivos e advérbios",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-229",
+      "oldNumber": 229,
+      "number": 142,
+      "oldArea": "Adjetivos e advérbios",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-230",
+      "oldNumber": 230,
+      "number": 143,
+      "oldArea": "Adjetivos e advérbios",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-201",
+      "oldNumber": 201,
+      "number": 144,
+      "oldArea": "Artigos e referência",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-202",
+      "oldNumber": 202,
+      "number": 145,
+      "oldArea": "Artigos e referência",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-203",
+      "oldNumber": 203,
+      "number": 146,
+      "oldArea": "Artigos e referência",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-204",
+      "oldNumber": 204,
+      "number": 147,
+      "oldArea": "Artigos e referência",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-205",
+      "oldNumber": 205,
+      "number": 148,
+      "oldArea": "Artigos e referência",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-271",
+      "oldNumber": 149,
+      "number": 149,
+      "oldArea": "Classes e flexões",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-272",
+      "oldNumber": 150,
+      "number": 150,
+      "oldArea": "Classes e flexões",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-021",
+      "oldNumber": 21,
+      "number": 151,
+      "oldArea": "Classes e relações sintáticas",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-022",
+      "oldNumber": 22,
+      "number": 152,
+      "oldArea": "Classes e relações sintáticas",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-023",
+      "oldNumber": 23,
+      "number": 153,
+      "oldArea": "Classes e relações sintáticas",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-031",
+      "oldNumber": 31,
+      "number": 154,
+      "oldArea": "Comparação e quantificação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-032",
+      "oldNumber": 32,
+      "number": 155,
+      "oldArea": "Comparação e quantificação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-033",
+      "oldNumber": 33,
+      "number": 156,
+      "oldArea": "Comparação e quantificação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-034",
+      "oldNumber": 34,
+      "number": 157,
+      "oldArea": "Comparação e quantificação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-035",
+      "oldNumber": 35,
+      "number": 158,
+      "oldArea": "Comparação e quantificação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-275",
+      "oldNumber": 159,
+      "number": 159,
+      "oldArea": "Comparação e quantificação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-224",
+      "oldNumber": 224,
+      "number": 160,
+      "oldArea": "Concordância e quantificação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-221",
+      "oldNumber": 221,
+      "number": 161,
+      "oldArea": "Concordância e variação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-222",
+      "oldNumber": 222,
+      "number": 162,
+      "oldArea": "Concordância e variação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-223",
+      "oldNumber": 223,
+      "number": 163,
+      "oldArea": "Concordância e variação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-225",
+      "oldNumber": 225,
+      "number": 164,
+      "oldArea": "Concordância e variação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-036",
+      "oldNumber": 36,
+      "number": 165,
+      "oldArea": "Preposições e complementação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-037",
+      "oldNumber": 37,
+      "number": 166,
+      "oldArea": "Preposições e complementação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-038",
+      "oldNumber": 38,
+      "number": 167,
+      "oldArea": "Preposições e complementação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-039",
+      "oldNumber": 39,
+      "number": 168,
+      "oldArea": "Preposições e complementação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-030",
+      "oldNumber": 30,
+      "number": 169,
+      "oldArea": "Pronomes e quantificação",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-028",
+      "oldNumber": 28,
+      "number": 170,
+      "oldArea": "Pronomes e relações sintáticas",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-273",
+      "oldNumber": 171,
+      "number": 171,
+      "oldArea": "Pronomes e relações sintáticas",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-206",
+      "oldNumber": 206,
+      "number": 172,
+      "oldArea": "Quantificação e substantivos",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-207",
+      "oldNumber": 207,
+      "number": 173,
+      "oldArea": "Quantificação e substantivos",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-208",
+      "oldNumber": 208,
+      "number": 174,
+      "oldArea": "Quantificação e substantivos",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-209",
+      "oldNumber": 209,
+      "number": 175,
+      "oldArea": "Quantificação e substantivos",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-210",
+      "oldNumber": 210,
+      "number": 176,
+      "oldArea": "Quantificação e substantivos",
+      "area": "Classes, flexões, pronomes e complementação"
+    },
+    {
+      "id": "ingles-216",
+      "oldNumber": 216,
+      "number": 177,
+      "oldArea": "Infinitivo e gerúndio",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-217",
+      "oldNumber": 217,
+      "number": 178,
+      "oldArea": "Infinitivo e gerúndio",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-218",
+      "oldNumber": 218,
+      "number": 179,
+      "oldArea": "Infinitivo e gerúndio",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-219",
+      "oldNumber": 219,
+      "number": 180,
+      "oldArea": "Infinitivo e gerúndio",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-220",
+      "oldNumber": 220,
+      "number": 181,
+      "oldArea": "Infinitivo e gerúndio",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-071",
+      "oldNumber": 71,
+      "number": 182,
+      "oldArea": "Instruções e escopo",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-072",
+      "oldNumber": 72,
+      "number": 183,
+      "oldArea": "Instruções e escopo",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-073",
+      "oldNumber": 73,
+      "number": 184,
+      "oldArea": "Instruções e escopo",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-074",
+      "oldNumber": 74,
+      "number": 185,
+      "oldArea": "Instruções e escopo",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-075",
+      "oldNumber": 75,
+      "number": 186,
+      "oldArea": "Instruções e escopo",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-061",
+      "oldNumber": 61,
+      "number": 187,
+      "oldArea": "Modalidade e evidência",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-062",
+      "oldNumber": 62,
+      "number": 188,
+      "oldArea": "Modalidade e evidência",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-063",
+      "oldNumber": 63,
+      "number": 189,
+      "oldArea": "Modalidade e evidência",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-064",
+      "oldNumber": 64,
+      "number": 190,
+      "oldArea": "Modalidade e evidência",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-065",
+      "oldNumber": 65,
+      "number": 191,
+      "oldArea": "Modalidade e evidência",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-266",
+      "oldNumber": 192,
+      "number": 192,
+      "oldArea": "Modalidade e evidência",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-267",
+      "oldNumber": 193,
+      "number": 193,
+      "oldArea": "Modalidade e evidência",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-268",
+      "oldNumber": 194,
+      "number": 194,
+      "oldArea": "Modalidade e evidência",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-269",
+      "oldNumber": 195,
+      "number": 195,
+      "oldArea": "Modalidade e evidência",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-051",
+      "oldNumber": 51,
+      "number": 196,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-052",
+      "oldNumber": 52,
+      "number": 197,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-053",
+      "oldNumber": 53,
+      "number": 198,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-054",
+      "oldNumber": 54,
+      "number": 199,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-055",
+      "oldNumber": 55,
+      "number": 200,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-056",
+      "oldNumber": 56,
+      "number": 201,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-057",
+      "oldNumber": 57,
+      "number": 202,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-058",
+      "oldNumber": 58,
+      "number": 203,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-059",
+      "oldNumber": 59,
+      "number": 204,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-093",
+      "oldNumber": 93,
+      "number": 205,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-094",
+      "oldNumber": 94,
+      "number": 206,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-095",
+      "oldNumber": 95,
+      "number": 207,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-096",
+      "oldNumber": 96,
+      "number": 208,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-261",
+      "oldNumber": 209,
+      "number": 209,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-262",
+      "oldNumber": 210,
+      "number": 210,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-263",
+      "oldNumber": 211,
+      "number": 211,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-264",
+      "oldNumber": 212,
+      "number": 212,
+      "oldArea": "Tempos e aspecto",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-024",
+      "oldNumber": 24,
+      "number": 213,
+      "oldArea": "Tempos e modalidade",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-270",
+      "oldNumber": 214,
+      "number": 214,
+      "oldArea": "Tempos e modalidade",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-066",
+      "oldNumber": 66,
+      "number": 215,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-067",
+      "oldNumber": 67,
+      "number": 216,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-068",
+      "oldNumber": 68,
+      "number": 217,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-069",
+      "oldNumber": 69,
+      "number": 218,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-070",
+      "oldNumber": 70,
+      "number": 219,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-098",
+      "oldNumber": 98,
+      "number": 220,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-265",
+      "oldNumber": 226,
+      "number": 221,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-236",
+      "oldNumber": 236,
+      "number": 222,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-237",
+      "oldNumber": 237,
+      "number": 223,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-238",
+      "oldNumber": 238,
+      "number": 224,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-239",
+      "oldNumber": 239,
+      "number": 225,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-240",
+      "oldNumber": 240,
+      "number": 226,
+      "oldArea": "Voz e foco informacional",
+      "area": "Verbos: tempos, modais, vozes e instruções"
+    },
+    {
+      "id": "ingles-076",
+      "oldNumber": 76,
+      "number": 227,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-077",
+      "oldNumber": 77,
+      "number": 228,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-078",
+      "oldNumber": 78,
+      "number": 229,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-079",
+      "oldNumber": 79,
+      "number": 230,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-080",
+      "oldNumber": 80,
+      "number": 231,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-097",
+      "oldNumber": 97,
+      "number": 232,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-099",
+      "oldNumber": 99,
+      "number": 233,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-281",
+      "oldNumber": 239,
+      "number": 234,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-282",
+      "oldNumber": 240,
+      "number": 235,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-241",
+      "oldNumber": 241,
+      "number": 236,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-283",
+      "oldNumber": 241,
+      "number": 237,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-242",
+      "oldNumber": 242,
+      "number": 238,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-284",
+      "oldNumber": 242,
+      "number": 239,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-243",
+      "oldNumber": 243,
+      "number": 240,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-285",
+      "oldNumber": 243,
+      "number": 241,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-244",
+      "oldNumber": 244,
+      "number": 242,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-245",
+      "oldNumber": 245,
+      "number": 243,
+      "oldArea": "Condicionais",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-276",
+      "oldNumber": 244,
+      "number": 244,
+      "oldArea": "Phrasal verbs",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-277",
+      "oldNumber": 245,
+      "number": 245,
+      "oldArea": "Phrasal verbs",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-278",
+      "oldNumber": 246,
+      "number": 246,
+      "oldArea": "Phrasal verbs",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-279",
+      "oldNumber": 247,
+      "number": 247,
+      "oldArea": "Phrasal verbs",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-280",
+      "oldNumber": 248,
+      "number": 248,
+      "oldArea": "Phrasal verbs",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-008",
+      "oldNumber": 8,
+      "number": 249,
+      "oldArea": "Vocabulário contextual",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-081",
+      "oldNumber": 81,
+      "number": 250,
+      "oldArea": "Vocabulário contextual",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-082",
+      "oldNumber": 82,
+      "number": 251,
+      "oldArea": "Vocabulário contextual",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-083",
+      "oldNumber": 83,
+      "number": 252,
+      "oldArea": "Vocabulário contextual",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-084",
+      "oldNumber": 84,
+      "number": 253,
+      "oldArea": "Vocabulário contextual",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-085",
+      "oldNumber": 85,
+      "number": 254,
+      "oldArea": "Vocabulário contextual",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-100",
+      "oldNumber": 100,
+      "number": 255,
+      "oldArea": "Vocabulário contextual",
+      "area": "Condicionais e verbos multifrasais"
+    },
+    {
+      "id": "ingles-025",
+      "oldNumber": 25,
+      "number": 256,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-041",
+      "oldNumber": 41,
+      "number": 257,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-042",
+      "oldNumber": 42,
+      "number": 258,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-043",
+      "oldNumber": 43,
+      "number": 259,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-044",
+      "oldNumber": 44,
+      "number": 260,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-045",
+      "oldNumber": 45,
+      "number": 261,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-046",
+      "oldNumber": 46,
+      "number": 262,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-047",
+      "oldNumber": 47,
+      "number": 263,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-048",
+      "oldNumber": 48,
+      "number": 264,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-050",
+      "oldNumber": 50,
+      "number": 265,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-109",
+      "oldNumber": 109,
+      "number": 266,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-178",
+      "oldNumber": 178,
+      "number": 267,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-199",
+      "oldNumber": 199,
+      "number": 268,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-231",
+      "oldNumber": 231,
+      "number": 269,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-232",
+      "oldNumber": 232,
+      "number": 270,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-233",
+      "oldNumber": 233,
+      "number": 271,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-234",
+      "oldNumber": 234,
+      "number": 272,
+      "oldArea": "Conectores e coesão",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-040",
+      "oldNumber": 40,
+      "number": 273,
+      "oldArea": "Conectores e relações sintáticas",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-060",
+      "oldNumber": 60,
+      "number": 274,
+      "oldArea": "Discurso relatado",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-086",
+      "oldNumber": 86,
+      "number": 275,
+      "oldArea": "Discurso relatado",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-087",
+      "oldNumber": 87,
+      "number": 276,
+      "oldArea": "Discurso relatado",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-291",
+      "oldNumber": 277,
+      "number": 277,
+      "oldArea": "Discurso relatado",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-292",
+      "oldNumber": 278,
+      "number": 278,
+      "oldArea": "Discurso relatado",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-211",
+      "oldNumber": 211,
+      "number": 279,
+      "oldArea": "Orações relativas",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-212",
+      "oldNumber": 212,
+      "number": 280,
+      "oldArea": "Orações relativas",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-213",
+      "oldNumber": 213,
+      "number": 281,
+      "oldArea": "Orações relativas",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-214",
+      "oldNumber": 214,
+      "number": 282,
+      "oldArea": "Orações relativas",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-215",
+      "oldNumber": 215,
+      "number": 283,
+      "oldArea": "Orações relativas",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-088",
+      "oldNumber": 88,
+      "number": 284,
+      "oldArea": "Question tags",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-089",
+      "oldNumber": 89,
+      "number": 285,
+      "oldArea": "Question tags",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-090",
+      "oldNumber": 90,
+      "number": 286,
+      "oldArea": "Question tags",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-091",
+      "oldNumber": 91,
+      "number": 287,
+      "oldArea": "Question tags",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-092",
+      "oldNumber": 92,
+      "number": 288,
+      "oldArea": "Question tags",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-144",
+      "oldNumber": 144,
+      "number": 289,
+      "oldArea": "Sintaxe e escopo",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-154",
+      "oldNumber": 154,
+      "number": 290,
+      "oldArea": "Sintaxe e escopo",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-163",
+      "oldNumber": 163,
+      "number": 291,
+      "oldArea": "Sintaxe e escopo",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-170",
+      "oldNumber": 170,
+      "number": 292,
+      "oldArea": "Sintaxe e escopo",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-174",
+      "oldNumber": 174,
+      "number": 293,
+      "oldArea": "Sintaxe e escopo",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-185",
+      "oldNumber": 185,
+      "number": 294,
+      "oldArea": "Sintaxe e escopo",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-189",
+      "oldNumber": 189,
+      "number": 295,
+      "oldArea": "Sintaxe e escopo",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-260",
+      "oldNumber": 296,
+      "number": 296,
+      "oldArea": "Sintaxe e escopo",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-049",
+      "oldNumber": 49,
+      "number": 297,
+      "oldArea": "Sintaxe e ordem",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-293",
+      "oldNumber": 298,
+      "number": 298,
+      "oldArea": "Sintaxe e ordem",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-149",
+      "oldNumber": 149,
+      "number": 299,
+      "oldArea": "Sintaxe e reescrita",
+      "area": "Sintaxe, conectores e discurso"
+    },
+    {
+      "id": "ingles-198",
+      "oldNumber": 198,
+      "number": 300,
+      "oldArea": "Sintaxe e reescrita",
+      "area": "Sintaxe, conectores e discurso"
+    }
+  ],
+  "idsStable": true,
+  "answerOrderUnchangedByLayout": true,
+  "progressIdentityUnchangedByLayout": true
+}

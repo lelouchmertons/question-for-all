@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "status": "live_verified",
+  "contentCommit": "2005224",
+  "url": "https://question-for-all.vercel.app/",
+  "checks": [
+    {
+      "path": "",
+      "status": 200,
+      "contentMatchesLocal": true
+    },
+    {
+      "path": "assets/app.js?v=307",
+      "status": 200,
+      "contentMatchesLocal": true
+    },
+    {
+      "path": "assets/questions.js?v=300",
+      "status": 200,
+      "contentMatchesLocal": true
+    },
+    {
+      "path": "assets/constitucional-dirigidos-lote4.js?v=1",
+      "status": 200,
+      "contentMatchesLocal": true
+    },
+    {
+      "path": "sw.js",
+      "status": 200,
+      "contentMatchesLocal": true
+    }
+  ],
+  "method": "GET HTTPS de cinco arquivos de produção, comparados ao conteúdo local normalizando apenas finais de linha.",
+  "changed": 50,
+  "bankCount": 5350,
+  "subjectCount": 250,
+  "remainingEditorialItems": 34,
+  "remainingLotSizes": [
+    34
+  ],
+  "limits": "Confirmação dos arquivos de produção, sem inspeção visual interativa nem encerramento dos 34 itens pendentes."
+}

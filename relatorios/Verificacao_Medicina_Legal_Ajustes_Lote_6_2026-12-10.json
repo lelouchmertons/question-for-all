@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "baseline": "9f47022",
+  "status": "passed",
+  "siteTotal": 5350,
+  "medicalLegalTotal": 350,
+  "reviewed": 50,
+  "changed": 50,
+  "otherQuestionsUnchanged": 5300,
+  "duplicateCompleteItems": 0,
+  "answerDistribution": {
+    "A": 10,
+    "B": 11,
+    "C": 11,
+    "D": 9,
+    "E": 9
+  },
+  "maxEqualAnswerRun": 2,
+  "optionLengthRatioMax": 1.3582089552238805,
+  "progressCases": 250,
+  "oldRecordsPreserved": true,
+  "newVersionsDoNotInheritOldAnswers": true,
+  "appLogicUnchanged": true,
+  "cacheVersion": 313,
+  "bankVersion": 289,
+  "appVersion": 296,
+  "tanatologyReplacements": 46,
+  "remainingLots": 1,
+  "remainingInterventions": 49,
+  "limits": "Verificação estrutural e editorial do lote, incluindo aderência aos IDs planejados, distribuição do gabarito, paralelismo de extensão, duplicatas e preservação do progresso. Não mede dificuldade psicométrica nem substitui validação médico-legal independente exaustiva."
+}

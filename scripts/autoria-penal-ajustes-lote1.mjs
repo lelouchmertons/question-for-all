@@ -1,6 +1,12 @@
 import fs from 'node:fs';
 import {randomInt} from 'node:crypto';
-import {questionBank} from '../dist/assets/questions.js';
+import {execFileSync} from 'node:child_process';
+import {pathToFileURL} from 'node:url';
+const temp='dist/assets/.penal-autoria-l1-baseline.mjs';
+if(fs.existsSync(temp))throw Error('Arquivo temporário já existe');
+fs.writeFileSync(temp,execFileSync('git',['show','fec7a59:dist/assets/questions.js'],{encoding:'utf8',maxBuffer:25*1024*1024}));
+let questionBank;
+try{({questionBank}=await import(pathToFileURL(process.cwd()+'/'+temp)));}finally{fs.unlinkSync(temp);}
 const rows=[];
 const add=(n,basis,finding,stem,options,explanation,reasons,classification)=>rows.push({n,basis,finding,stem,options,explanation,reasons,classification});
 add(1,'Decreto-Lei 3.914/1941, art. 1º','Todos os distratores antigos eram estranhos à distinção entre crime e contravenção.',
@@ -654,8 +660,8 @@ add(120,'CP, arts. 171, § 2º, III, e 179','O cenário antigo era defraudação
 'O art. 179 prevê expressamente a figura penal, além de possíveis efeitos civis.'
 ]);
 
-const sourcePlan=JSON.parse(fs.readFileSync('relatorios/Pendencias_Ingles_Direitos_2026-12-10.json'));
-const sourceSubject=sourcePlan.subjects.find(s=>s.subjectId==='direito-penal');
+const ownedPlanPath='relatorios/Plano_Penal_Ajustes_2026-12-11.json';
+const sourceSubject=fs.existsSync(ownedPlanPath)?JSON.parse(fs.readFileSync(ownedPlanPath)):JSON.parse(fs.readFileSync('relatorios/Pendencias_Ingles_Direitos_2026-12-10.json')).subjects.find(s=>s.subjectId==='direito-penal');
 const expected=sourceSubject.lots[0].items;
 if(rows.length!==50||new Set(rows.map(r=>r.n)).size!==50||expected.some(x=>!rows.some(r=>r.n===x.number)))throw Error('Divergência dos 50 itens previstos');
 const previous=new Map(questionBank.questions.filter(q=>q.subjectId==='direito-penal').map(q=>[q.number,q]));

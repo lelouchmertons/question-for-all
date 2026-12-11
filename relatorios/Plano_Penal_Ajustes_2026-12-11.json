@@ -18,7 +18,7 @@
     {
       "lot": 1,
       "count": 50,
-      "status": "implemented_verified_pending_publication",
+      "status": "published_verified",
       "items": [
         {
           "id": "direito-penal-120",
@@ -1980,6 +1980,11 @@
         "rewritten": 50,
         "report": "Autoria_Penal_Ajustes_Lote_1_2026-12-11.json",
         "verification": "Verificacao_Penal_Ajustes_Lote_1_2026-12-11.json"
+      },
+      "publication": {
+        "commit": "b8b804a",
+        "site": "https://question-for-all.vercel.app/",
+        "report": "Publicacao_Penal_Ajustes_Lote_1_2026-12-11.json"
       }
     },
     {

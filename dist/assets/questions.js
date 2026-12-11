@@ -1,3 +1,4 @@
+import {inglesAjustesLote2} from './ingles-ajustes-lote2.js?v=1';
 import {inglesAjustesLote1} from './ingles-ajustes-lote1.js?v=1';
 import {medicinaLegalAjustesLote7} from './medicina-legal-ajustes-lote7.js?v=1';
 import {medicinaLegalAjustesLote6} from './medicina-legal-ajustes-lote6.js?v=1';
@@ -23955,3 +23956,8 @@ const inglesAjustesL1=new Map(inglesAjustesLote1.map(q=>[q.id,q]));
 if(inglesAjustesL1.size!==50)throw new Error('Lote 1 de Inglês deve conter 50 IDs.');
 questionBank.questions=questionBank.questions.map(q=>inglesAjustesL1.get(q.id)||q);
 questionBank.review.inglesAjustes20261210Lote1={date:'2026-12-10',count:50,ids:[...inglesAjustesL1.keys()],contentVersion:'ingles-ajustes-20261210-l1'};
+
+const inglesAjustesL2=new Map(inglesAjustesLote2.map(q=>[q.id,q]));
+if(inglesAjustesL2.size!==50)throw new Error('Lote 2 de Inglês deve conter 50 IDs.');
+questionBank.questions=questionBank.questions.map(q=>inglesAjustesL2.get(q.id)||q);
+questionBank.review.inglesAjustes20261210Lote2={date:'2026-12-10',count:50,ids:[...inglesAjustesL2.keys()],contentVersion:'ingles-ajustes-20261210-l2'};

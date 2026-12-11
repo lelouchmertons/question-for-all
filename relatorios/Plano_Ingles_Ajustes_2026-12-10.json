@@ -4,10 +4,10 @@
   "subjectId": "ingles",
   "total": 300,
   "plannedBatches": 6,
-  "completedBatches": 1,
-  "remainingBatches": 5,
-  "remainingCandidates": 250,
-  "meaning": "Lotes de decisão editorial: manter, corrigir ou substituir cada candidato. O primeiro lote decidiu substituir os 50. Não há promessa de reescrever os 300.",
+  "completedBatches": 2,
+  "remainingBatches": 4,
+  "remainingCandidates": 200,
+  "meaning": "Lotes de decisão editorial: manter, corrigir ou substituir cada candidato. Os lotes 1 e 2 substituíram 100 itens; os restantes dependem de leitura individual.",
   "targets": [
     [
       "Leitura, inferência e propósito",
@@ -2010,7 +2010,7 @@
     },
     {
       "lot": 2,
-      "status": "planned",
+      "status": "completed",
       "count": 50,
       "items": [
         {

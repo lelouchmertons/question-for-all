@@ -6,7 +6,7 @@
   "total": 250,
   "selected": 150,
   "provisionallyPreserved": 100,
-  "status": "selected_lots_implemented_pending_publication_and_preservation_review",
+  "status": "selected_lots_published_pending_preservation_review",
   "priorities": [
     "Corrigir a classificação da questão 120 e revisar a explicação inteira.",
     "Ampliar punibilidade: não há questão cujo tópico seja punibilidade, e suas quatro ocorrências textuais são incidentais. Nenhuma ocorrência textual de prescrição/decadência nesta matéria.",
@@ -3964,7 +3964,7 @@
     {
       "lot": 3,
       "count": 50,
-      "status": "implemented_verified_pending_publication",
+      "status": "published_verified",
       "items": [
         {
           "id": "direito-penal-201",
@@ -5923,6 +5923,11 @@
         "rewritten": 50,
         "report": "Autoria_Penal_Ajustes_Lote_3_2026-12-11.json",
         "verification": "Verificacao_Penal_Ajustes_Lote_3_2026-12-11.json"
+      },
+      "publication": {
+        "commit": "875f0cf",
+        "site": "https://question-for-all.vercel.app/",
+        "report": "Publicacao_Penal_Ajustes_Lote_3_2026-12-11.json"
       }
     }
   ],
@@ -6434,5 +6439,6 @@
     "provisionalItemsNotYetRead": 100
   },
   "notes": "Candidatos de triagem não são automaticamente erros jurídicos. O primeiro lote contém 50 decisões de reescrita após leitura. Demais lotes e os 100 itens provisoriamente preservados ainda não foram revalidados nesta etapa. A inclusão de punibilidade e feminicídio começa no lote 1 e será conferida na cobertura final; não se promete cobertura integral a partir de uma questão por tema.",
-  "completedCandidateQuestions": 100
+  "completedCandidateQuestions": 150,
+  "nextAction": "Conferir individualmente os 100 itens provisoriamente preservados e registrar decisões antes de declarar encerrada a matéria."
 }

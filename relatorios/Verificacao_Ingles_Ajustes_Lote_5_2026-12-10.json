@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "baseline": "89a9930",
+  "status": "passed",
+  "siteTotal": 5350,
+  "englishTotal": 300,
+  "changed": 50,
+  "otherQuestionsUnchanged": 5300,
+  "duplicateCompleteEnglishItems": 0,
+  "distribution": {
+    "A": 9,
+    "B": 13,
+    "C": 10,
+    "D": 8,
+    "E": 10
+  },
+  "maxEqualAnswerRun": 3,
+  "longCorrectComparedWithAllDistractors": [],
+  "progressCases": 250,
+  "oldRecordsPreserved": true,
+  "rewrittenQuestionsDoNotInheritOldAnswers": true,
+  "appLogicUnchanged": true,
+  "cacheVersion": 319,
+  "bankVersion": 295,
+  "appVersion": 302,
+  "remainingBatches": 1,
+  "remainingCandidates": 50,
+  "editorialReview": {
+    "variantAndTimeExplicit": true,
+    "eachQuestionSelfContained": true,
+    "originalTexts": true,
+    "individualDistractorReasons": 200,
+    "noAutomaticOptionPadding": true
+  },
+  "limits": "Verificação estrutural da integração e revisão editorial do lote. Não é validação psicométrica nem nova certificação das 300 questões. Famílias e ciclos de letras dos itens ainda não tratados permanecem para os próximos lotes."
+}

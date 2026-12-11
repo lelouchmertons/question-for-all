@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-11",
+  "baseline": "aa96ed1",
+  "status": "passed",
+  "changed": 50,
+  "siteTotal": 5350,
+  "penalTotal": 250,
+  "otherQuestionsUnchanged": 5300,
+  "allIdsNumbersPreserved": true,
+  "classificationChanges": [
+    211,
+    216,
+    217,
+    226,
+    247,
+    248,
+    249,
+    250
+  ],
+  "previousTwoLotsUnchangedAndMatchAuthorReports": true,
+  "distribution": {
+    "A": 10,
+    "B": 8,
+    "C": 10,
+    "D": 11,
+    "E": 11
+  },
+  "maxEqualAnswerRun": 3,
+  "exactDuplicateCompleteItems": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "historyCases": 250,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 50,
+  "individualRationales": 250,
+  "specificDistractorReasons": 200,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "secondReading": [
+      "Distratores de troca de tipos incompatíveis substituídos por erros concretos de requisito, alcance ou consequência legal.",
+      "Comandos e explicações sem referências de edição ou dependência de outro exercício.",
+      "Alternativas sem o padrão lexical sempre/nunca/qualquer/todo/toda/necessariamente nos distratores deste lote.",
+      "Comparação com os objetivos dos dois lotes anteriores para não repetir simples identificação de nomes."
+    ],
+    "coverageObjectives": [
+      {
+        "number": 211,
+        "objective": "Comunicação de elementares conhecidas no feminicídio."
+      },
+      {
+        "number": 216,
+        "objective": "Coisa recebida por erro, distinta da posse contratual."
+      },
+      {
+        "number": 217,
+        "objective": "Consumação da extorsão mediante sequestro."
+      },
+      {
+        "number": 226,
+        "objective": "Sinal identificador e extensão a reboque."
+      },
+      {
+        "number": 247,
+        "objective": "Peculato culposo exige crime de outrem."
+      },
+      {
+        "number": 248,
+        "objective": "Morte do agente e efeitos pessoais."
+      },
+      {
+        "number": 249,
+        "objective": "Indulto e efeitos secundários."
+      },
+      {
+        "number": 250,
+        "objective": "Perdão do ofendido e aceitação."
+      }
+    ],
+    "precision": [
+      {
+        "number": 204,
+        "point": "Separação de nexo causal e elemento subjetivo; complicação normal não é evento autônomo."
+      },
+      {
+        "number": 222,
+        "point": "Retirada hipótese fiscal indeterminada e delimitação do fazer inserir do art. 299."
+      },
+      {
+        "number": 238,
+        "point": "Ordem verbal com requisitos definidos; afastadas regras especiais e direito de recusa."
+      },
+      {
+        "number": 244,
+        "point": "Dados corretos alterados para vantagem no art. 313-A, sem opção que junta tipos distintos."
+      }
+    ],
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=05%2F03%2F2025&num_registro=202402451153",
+      "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=%40NUM%3D%2717%27",
+      "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=08%2F09%2F2025&num_registro=202404396401",
+      "https://www.stj.jus.br/websecstj/cgi/revista/REJ.exe/ITA?dt=20180615&formato=PDF&nreg=201304143200&seq=1720451&tipo=0",
+      "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?b=SUMU&livre=%40NUM%3D%27631%27&p=true&thesaurus=JURIDICO"
+    ]
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 304,
+  "appVersion": 311,
+  "cacheVersion": 328,
+  "remaining": {
+    "plannedCandidateLots": 0,
+    "plannedCandidateQuestions": 0,
+    "provisionalItemsNotYetRead": 100
+  },
+  "limits": "Os três lotes selecionados ficam implementados após publicação. Permanecem 100 itens de preservação provisória sem conferência atual documentada. Não há certificação psicométrica, declaração de nível idêntico ou encerramento da matéria."
+}

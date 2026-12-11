@@ -1,0 +1,3599 @@
+{
+  "date": "2026-12-11",
+  "baseline": "fead1a6",
+  "count": 50,
+  "sourceReview": "Conferencia_Penal_Preservados_2026-12-11.json",
+  "method": "Reparo individual das 50 decisões confirmadas no primeiro lote complementar. Solução legal, quatro razões específicas por item e embaralhamento persistido. Seleção inclui prioridades normativas e resposta múltipla; não deriva automaticamente de contagem de palavras.",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm",
+    "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=%40num%3D567",
+    "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?b=SUMU&livre=%40NUM%3D%2718%27&p=true&thesaurus=JURIDICO",
+    "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?b=SUMU&livre=%40NUM%3D%27511%27&p=true&thesaurus=JURIDICO"
+  ],
+  "normativeCutoff": "2026-12-11",
+  "classificationChanges": [
+    {
+      "number": 93,
+      "previous": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Violação de dispositivo informático"
+      },
+      "current": {
+        "topic": "Crimes contra a pessoa",
+        "area": "Invasão de dispositivo informático"
+      }
+    },
+    {
+      "number": 121,
+      "previous": {
+        "topic": "Crimes contra a propriedade imaterial",
+        "area": "Direitos autorais"
+      },
+      "current": {
+        "topic": "Punibilidade",
+        "area": "Renúncia e indenização civil"
+      }
+    },
+    {
+      "number": 122,
+      "previous": {
+        "topic": "Crimes contra a propriedade imaterial",
+        "area": "Usurpação de nome"
+      },
+      "current": {
+        "topic": "Punibilidade",
+        "area": "Perdão judicial e reincidência"
+      }
+    },
+    {
+      "number": 174,
+      "previous": {
+        "topic": "Crimes contra a Administração Pública",
+        "area": "Violação de sigilo de proposta"
+      },
+      "current": {
+        "topic": "Crimes contra a Administração Pública",
+        "area": "Violação de sigilo em licitação"
+      }
+    },
+    {
+      "number": 183,
+      "previous": {
+        "topic": "Crimes praticados por particular contra a Administração",
+        "area": "Impedimento ou perturbação de concorrência"
+      },
+      "current": {
+        "topic": "Crimes contra a Administração Pública",
+        "area": "Perturbação de processo licitatório"
+      }
+    },
+    {
+      "number": 103,
+      "previous": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Objeto material do furto"
+      },
+      "current": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Subtração de coisa comum"
+      }
+    },
+    {
+      "number": 107,
+      "previous": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Extorsão"
+      },
+      "current": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Extorsão com restrição da liberdade"
+      }
+    }
+  ],
+  "limits": "Restam 25 reparos identificados no lote 5. A revisão dos 100 foi concluída, mas não a execução de todas as correções. Não certifica uniformidade psicométrica.",
+  "items": [
+    {
+      "question": {
+        "id": "direito-penal-093",
+        "subjectId": "direito-penal",
+        "number": 93,
+        "topic": "Crimes contra a pessoa",
+        "area": "Invasão de dispositivo informático",
+        "stem": "Agente invade dolosamente dispositivo de uso alheio para obter dados sem autorização do usuário. Os demais elementos do tipo estão provados, mas não havia mecanismo de segurança a ser rompido. Pela redação vigente do art. 154-A:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a falta de proteção presume autorização tácita, dispensada a análise da vontade do usuário e da finalidade do agente."
+          },
+          {
+            "letter": "B",
+            "text": "a ausência de senha impede o crime, porque o mecanismo de segurança continua como elementar expressa do caput."
+          },
+          {
+            "letter": "C",
+            "text": "a propriedade do aparelho deve pertencer ao usuário, não bastando invadir dispositivo que ele utiliza legitimamente."
+          },
+          {
+            "letter": "D",
+            "text": "a conexão à internet é indispensável, substituindo a necessidade de autorização do usuário para o acesso."
+          },
+          {
+            "letter": "E",
+            "text": "a ausência desse mecanismo não exclui o tipo, pois a exigência de sua violação deixou de integrar a redação em 2021."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A Lei 14.155/2021 retirou do caput a exigência de violação de mecanismo de segurança e adotou dispositivo de uso alheio. Permanecem a invasão, a finalidade típica e a ausência de autorização exigida pela norma. Ausência de senha não equivale a consentimento nem exige conexão à rede.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Inclui mecanismo de segurança como exigência atual do art. 154-A, retirada da redação em 2021; também está indevidamente classificado como patrimônio.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Violação de dispositivo informático"
+      },
+      "classificationChanged": true,
+      "legalBasis": "CP, art. 154-A; Lei 14.155/2021",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Ausência de barreira não prova consentimento do usuário."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Reproduz requisito da redação anterior à alteração de 2021."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Uso alheio não exige que o usuário seja proprietário do equipamento."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O tipo abrange dispositivo conectado ou não à rede."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "A Lei 14.155/2021 retirou do caput a exigência de violação de mecanismo de segurança e adotou dispositivo de uso alheio. Permanecem a invasão, a finalidade típica e a ausência de autorização exigida pela norma. Ausência de senha não equivale a consentimento nem exige conexão à rede."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-097",
+        "subjectId": "direito-penal",
+        "number": 97,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Apropriação de coisa achada",
+        "stem": "Pessoa encontra joia comprovadamente perdida por terceiro, sabe que não foi abandonada e decide apropriar-se dela. Passam mais de quinze dias sem restituição ao dono ou entrega à autoridade. A hipótese específica é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "furto, porque a descoberta de objeto perdido pressupõe subtração da posse direta de seu dono."
+          },
+          {
+            "letter": "B",
+            "text": "fato atípico, pois a perda da joia transfere a propriedade ao primeiro que a encontra."
+          },
+          {
+            "letter": "C",
+            "text": "receptação culposa, porque a perda transforma o bem em produto de crime antecedente."
+          },
+          {
+            "letter": "D",
+            "text": "apropriação de coisa recebida por erro, porque encontrar bem perdido equivale à entrega equivocada pelo proprietário."
+          },
+          {
+            "letter": "E",
+            "text": "apropriação de coisa achada, distinta da coisa que chega ao poder por erro, caso fortuito ou força da natureza."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O parágrafo único, II, do art. 169 trata da coisa alheia perdida encontrada e não restituída ou entregue à autoridade dentro de quinze dias, com apropriação. O caput cuida de coisa vinda ao poder por erro, caso fortuito ou força da natureza. Perda não é abandono nem prova de origem criminosa.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Mistura coisa recebida por erro do caput com coisa achada do parágrafo único, II, e não informa os quinze dias.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Apropriação de coisa achada"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 169, parágrafo único, II",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não foi descrita retirada da coisa de quem a detinha."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Coisa perdida continua alheia; não é coisa abandonada."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Perda não demonstra crime antecedente."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Confunde a modalidade de coisa achada com o recebimento por erro."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "O parágrafo único, II, do art. 169 trata da coisa alheia perdida encontrada e não restituída ou entregue à autoridade dentro de quinze dias, com apropriação. O caput cuida de coisa vinda ao poder por erro, caso fortuito ou força da natureza. Perda não é abandono nem prova de origem criminosa."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-101",
+        "subjectId": "direito-penal",
+        "number": 101,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Furto noturno",
+        "stem": "Em furto simples praticado depois da entrada em vigor da Lei 15.397/2026, estão comprovadas as condições de repouso noturno e não há causa de afastamento da majorante. Qual consequência corresponde à redação atual do § 1º?",
+        "options": [
+          {
+            "letter": "A",
+            "text": "aumento de um terço, mantida a fração da redação anterior à lei de 2026."
+          },
+          {
+            "letter": "B",
+            "text": "aumento de dois terços, pela equiparação do repouso noturno ao concurso de agentes."
+          },
+          {
+            "letter": "C",
+            "text": "aumento da pena de metade, conforme a fração introduzida pela lei de 2026."
+          },
+          {
+            "letter": "D",
+            "text": "redução de metade, por se tratar de horário em que a vítima não presenciou a subtração."
+          },
+          {
+            "letter": "E",
+            "text": "substituição da pena por multa, por ser o repouso noturno circunstância de privilégio."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A Lei 15.397/2026 alterou o § 1º do art. 155 para aumento de metade. O caso é posterior à sua vigência e delimita furto simples com os requisitos da majorante. Não se aplica retroativamente a fração mais gravosa a fatos anteriores; o exercício fixa a data para evitar essa confusão.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Majorante do repouso noturno foi alterada para metade pela Lei 15.397/2026; a chave antiga de um terço está desatualizada.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Furto noturno"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 155, § 1º; Lei 15.397/2026",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Um terço era a fração anterior, inaplicável ao recorte atual indicado."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Não há a equiparação ou fração proposta no § 1º."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "A Lei 15.397/2026 alterou o § 1º do art. 155 para aumento de metade. O caso é posterior à sua vigência e delimita furto simples com os requisitos da majorante. Não se aplica retroativamente a fração mais gravosa a fatos anteriores; o exercício fixa a data para evitar essa confusão."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A norma estabelece aumento, não redução por ausência da vítima."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Repouso noturno não é privilégio de aplicação exclusiva de multa."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-108",
+        "subjectId": "direito-penal",
+        "number": 108,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Usurpação",
+        "stem": "Para incorporar faixa do terreno vizinho ao próprio imóvel, agente desloca dolosamente o marco divisório. Não há desvio de águas nem subtração de coisa móvel. No âmbito da usurpação, a figura e a referência correspondentes são:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "dano culposo, porque o deslocamento voluntário do marco exclui a finalidade de apropriação do imóvel."
+          },
+          {
+            "letter": "B",
+            "text": "usurpação de águas do § 1º, I, porque deslocar linha divisória equivale a desviar recurso hídrico."
+          },
+          {
+            "letter": "C",
+            "text": "estelionato, mesmo sem engano determinante de disposição patrimonial por outra pessoa."
+          },
+          {
+            "letter": "D",
+            "text": "alteração de limites do caput do art. 161, pela finalidade de apropriar-se de parte de imóvel alheio."
+          },
+          {
+            "letter": "E",
+            "text": "furto do art. 155, porque a alteração da divisa torna móvel a área de terreno incorporada."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O caput do art. 161 trata de suprimir ou deslocar sinal de linha divisória para apropriar-se de imóvel alheio, no todo ou em parte. O § 1º, I, refere-se a desviar ou represar águas alheias. A distinção depende do objeto e da finalidade, sem equiparar alteração de divisa a desvio de água.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "O fato é alteração de limites do art. 161, caput, mas a explicação cita § 1º, I, relativo a águas.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Usurpação"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 161, caput e § 1º, I",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Dolo e finalidade de apropriação foram expressamente fixados."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "O inciso citado cuida de águas, não da alteração da divisa descrita."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não se demonstrou obtenção por erro da vítima."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "O caput do art. 161 trata de suprimir ou deslocar sinal de linha divisória para apropriar-se de imóvel alheio, no todo ou em parte. O § 1º, I, refere-se a desviar ou represar águas alheias. A distinção depende do objeto e da finalidade, sem equiparar alteração de divisa a desvio de água."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Terreno não se torna coisa móvel por mudança do marco."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-121",
+        "subjectId": "direito-penal",
+        "number": 121,
+        "topic": "Punibilidade",
+        "area": "Renúncia e indenização civil",
+        "stem": "Ofendido por crime de ação privada recebe indenização estritamente civil antes da queixa. Não houve composição judicial de juizado, declaração de renúncia ou outro ato incompatível com processar. Quanto ao efeito desse recebimento:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "não há renúncia tácita só por esse fato, conforme a ressalva expressa do art. 104, parágrafo único."
+          },
+          {
+            "letter": "B",
+            "text": "há renúncia tácita, porque a recomposição econômica substitui a manifestação de vontade penal."
+          },
+          {
+            "letter": "C",
+            "text": "há perdão aceito, ainda que não exista ação instaurada ou manifestação de aceitação."
+          },
+          {
+            "letter": "D",
+            "text": "há prescrição, porque o pagamento substitui o decurso dos prazos legais."
+          },
+          {
+            "letter": "E",
+            "text": "a ação se torna pública, porque o interesse penal passa integralmente ao Ministério Público."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O art. 104 ressalva que receber indenização do dano não implica, por si, renúncia tácita. O caso exclui composição civil em juizado e outros atos com efeitos próprios. Não se deve confundir reparação civil isolada com renúncia, perdão ou prescrição.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Propriedade imaterial não integra as rubricas expressas do edital apresentado; realocar a síntese periférica conforme prioridade do plano, sem apagar patrimônio.",
+      "previousClassification": {
+        "topic": "Crimes contra a propriedade imaterial",
+        "area": "Direitos autorais"
+      },
+      "classificationChanged": true,
+      "legalBasis": "CP, art. 104, parágrafo único; ressalva da Lei 9.099/1995",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "O art. 104 ressalva que receber indenização do dano não implica, por si, renúncia tácita. O caso exclui composição civil em juizado e outros atos com efeitos próprios. Não se deve confundir reparação civil isolada com renúncia, perdão ou prescrição."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Contraria a ressalva legal sobre simples recebimento de indenização."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não há perdão processual aceito nas premissas."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Pagamento não equivale ao decurso de prazo prescricional."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A indenização não altera automaticamente a titularidade da ação."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-122",
+        "subjectId": "direito-penal",
+        "number": 122,
+        "topic": "Punibilidade",
+        "area": "Perdão judicial e reincidência",
+        "stem": "Juiz concede perdão judicial em hipótese legalmente autorizada. Em fato posterior, a acusação pretende usar essa decisão como condenação geradora de reincidência. Quanto ao efeito do perdão judicial:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o perdão só afasta reincidência se a vítima também renunciar ao direito de queixa."
+          },
+          {
+            "letter": "B",
+            "text": "a decisão equivale a indulto e conserva indistintamente os mesmos efeitos condenatórios secundários."
+          },
+          {
+            "letter": "C",
+            "text": "o perdão transfere a sanção à esfera civil com valor equivalente à pena de prisão dispensada."
+          },
+          {
+            "letter": "D",
+            "text": "a decisão produz reincidência porque a dispensa de pena preserva, para esse fim, condenação punitiva."
+          },
+          {
+            "letter": "E",
+            "text": "a decisão não é considerada para reincidência, e a Súmula 18 reconhece natureza declaratória de extinção da punibilidade."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O art. 120 determina que a sentença concessiva de perdão judicial não seja considerada para reincidência. A Súmula 18 do STJ a trata como declaratória da extinção da punibilidade, sem efeitos condenatórios. O instituto não se confunde com perdão do ofendido ou indulto.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Cita como vigente art. 185 revogado desde 2003 e cria falsa oposição geral ao art. 307; substituir o exercício, não só a referência.",
+      "previousClassification": {
+        "topic": "Crimes contra a propriedade imaterial",
+        "area": "Usurpação de nome"
+      },
+      "classificationChanged": true,
+      "legalBasis": "CP, arts. 107, IX, e 120; STJ, Súmula 18",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Perdão judicial não depende de renúncia da vítima para esse efeito."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Indulto e perdão judicial têm disciplinas distintas quanto aos efeitos."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não há conversão automática da pena dispensada em indenização equivalente."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A conclusão contraria diretamente o art. 120."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "O art. 120 determina que a sentença concessiva de perdão judicial não seja considerada para reincidência. A Súmula 18 do STJ a trata como declaratória da extinção da punibilidade, sem efeitos condenatórios. O instituto não se confunde com perdão do ofendido ou indulto."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-159",
+        "subjectId": "direito-penal",
+        "number": 159,
+        "topic": "Crimes contra a Administração Pública",
+        "area": "Inserção de dados falsos",
+        "stem": "Funcionário autorizado a operar sistema público facilita conscientemente a inserção de dados falsos por terceiro para criar vantagem indevida. Ele não digita os dados, mas sua facilitação e a finalidade estão provadas. No art. 313-A:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a ausência de digitação pessoal exclui o tipo, reservado ao autor material do preenchimento."
+          },
+          {
+            "letter": "B",
+            "text": "facilitar a inserção também integra o tipo, observada a qualidade de funcionário autorizado e a finalidade específica."
+          },
+          {
+            "letter": "C",
+            "text": "a autorização de operação legitima a facilitação mesmo quando voltada à vantagem indevida."
+          },
+          {
+            "letter": "D",
+            "text": "a falsidade só pode ser tratada pelo art. 313-B, ainda que não se tenha alterado programa ou sistema."
+          },
+          {
+            "letter": "E",
+            "text": "a finalidade indevida dispensa provar a qualidade funcional exigida para a modalidade indicada."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O art. 313-A abrange inserir ou facilitar inserção de dados falsos, além das demais condutas ali previstas. Exige funcionário autorizado e finalidade típica, fixados no caso. Não se limita a digitação pessoal nem transforma autorização operacional em licença para facilitar fraude.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Não explicita funcionário autorizado, elementar do art. 313-A; reconstruir o caso com sujeitos e finalidade definidos.",
+      "previousClassification": {
+        "topic": "Crimes contra a Administração Pública",
+        "area": "Inserção de dados falsos"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 313-A",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Facilitar a inserção é verbo expresso do dispositivo."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "O art. 313-A abrange inserir ou facilitar inserção de dados falsos, além das demais condutas ali previstas. Exige funcionário autorizado e finalidade típica, fixados no caso. Não se limita a digitação pessoal nem transforma autorização operacional em licença para facilitar fraude."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Autorização de acesso não legitima facilitação ilícita."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Alteração de programa do art. 313-B não é o fato descrito."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Finalidade e qualidade funcional são requisitos distintos."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-174",
+        "subjectId": "direito-penal",
+        "number": 174,
+        "topic": "Crimes contra a Administração Pública",
+        "area": "Violação de sigilo em licitação",
+        "stem": "Em pregão atual, agente proporciona dolosamente a terceiro acesso antecipado a proposta que ainda deve permanecer sigilosa. Não se trata de documento já aberto publicamente. A figura específica vigente de violação de sigilo em licitação:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "somente incide se a proposta vencer, porque a derrota elimina retroativamente o acesso indevido."
+          },
+          {
+            "letter": "B",
+            "text": "exige que a proposta seja falsa, tornando a autenticidade do documento causa de exclusão do sigilo."
+          },
+          {
+            "letter": "C",
+            "text": "alcança proposta apresentada em processo licitatório, sem se restringir à modalidade concorrência."
+          },
+          {
+            "letter": "D",
+            "text": "depende de pagamento efetivo pelo acesso, pois gratuidade retira a proteção do segredo licitatório."
+          },
+          {
+            "letter": "E",
+            "text": "exclui o pregão, porque a tutela penal se limita à proposta de concorrência mencionada no texto antigo."
+          }
+        ],
+        "answer": "C",
+        "explanation": "O art. 337-J prevê devassar o sigilo de proposta em processo licitatório ou proporcionar a terceiro ensejo de devassá-lo. O recorte atual não se limita à concorrência. Sigilo da proposta não depende de falsidade, remuneração do acesso ou êxito posterior na adjudicação.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Referência isolada ao art. 326 não delimita a hipótese atual de sigilo de proposta em processo licitatório do art. 337-J; atualizar caso e fonte sem afirmar revogação expressa inexistente.",
+      "previousClassification": {
+        "topic": "Crimes contra a Administração Pública",
+        "area": "Violação de sigilo de proposta"
+      },
+      "classificationChanged": true,
+      "legalBasis": "CP, art. 337-J; Lei 14.133/2021",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Vitória da proposta não é requisito do tipo descrito."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Documento verdadeiro também pode estar sujeito a sigilo."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "O art. 337-J prevê devassar o sigilo de proposta em processo licitatório ou proporcionar a terceiro ensejo de devassá-lo. O recorte atual não se limita à concorrência. Sigilo da proposta não depende de falsidade, remuneração do acesso ou êxito posterior na adjudicação."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Pagamento não é elementar da figura."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A redação atual de processo licitatório abrange o pregão descrito."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-183",
+        "subjectId": "direito-penal",
+        "number": 183,
+        "topic": "Crimes contra a Administração Pública",
+        "area": "Perturbação de processo licitatório",
+        "stem": "Agente perturba dolosamente a realização de ato de processo licitatório. A prova não demonstra intuito de obter vantagem decorrente da adjudicação, mas fixa a perturbação do ato. Ao distinguir os arts. 337-I e 337-F:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a falta do intuito de adjudicação exclui também o art. 337-I, pois os dois tipos têm a mesma finalidade especial."
+          },
+          {
+            "letter": "B",
+            "text": "a perturbação só é típica após assinatura do contrato, porque ato anterior não integra processo protegido."
+          },
+          {
+            "letter": "C",
+            "text": "o fato deve ser tratado como falsidade ideológica, mesmo sem documento ou declaração falsa."
+          },
+          {
+            "letter": "D",
+            "text": "o art. 337-I exige vínculo de funcionário público, não admitindo o agente particular na hipótese."
+          },
+          {
+            "letter": "E",
+            "text": "o art. 337-I contém figura de perturbação do processo, sem exigir o intuito específico de adjudicação previsto no art. 337-F."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O art. 337-I tipifica impedir, perturbar ou fraudar ato de processo licitatório. A finalidade de obter vantagem decorrente da adjudicação integra a figura distinta do art. 337-F e não pode ser acrescentada indistintamente ao primeiro. A tipificação não se reduz à fase posterior do contrato ou à autoria funcional.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Mistura concorrência e hasta sem delimitar o regime atual; substituir pergunta de bem jurídico por caso de processo licitatório do art. 337-I.",
+      "previousClassification": {
+        "topic": "Crimes praticados por particular contra a Administração",
+        "area": "Impedimento ou perturbação de concorrência"
+      },
+      "classificationChanged": true,
+      "legalBasis": "CP, arts. 337-I e 337-F",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Transporta finalidade específica de um tipo para outro."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Atos do processo licitatório anteriores ao contrato também são protegidos."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não foram descritos os pressupostos documentais do art. 299."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O art. 337-I não exige a qualidade funcional proposta."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "O art. 337-I tipifica impedir, perturbar ou fraudar ato de processo licitatório. A finalidade de obter vantagem decorrente da adjudicação integra a figura distinta do art. 337-F e não pode ser acrescentada indistintamente ao primeiro. A tipificação não se reduz à fase posterior do contrato ou à autoria funcional."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-005",
+        "subjectId": "direito-penal",
+        "number": 5,
+        "topic": "Aplicação da lei penal",
+        "area": "Lei temporária e excepcional",
+        "stem": "Fato é praticado durante a vigência de lei penal temporária. Expirado o prazo nela fixado, retorna o regime ordinário menos severo, sem nova lei que reavalie favoravelmente o fato. A defesa alega abolitio pela simples expiração. Nesse recorte:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a ultratividade permite alcançar fatos anteriores à entrada em vigor da lei temporária mais grave."
+          },
+          {
+            "letter": "B",
+            "text": "a expiração equivale a descriminalização e extingue a punibilidade pelo mero término do prazo."
+          },
+          {
+            "letter": "C",
+            "text": "a lei temporária perde validade desde a origem, porque lei penal precisa ter duração indeterminada."
+          },
+          {
+            "letter": "D",
+            "text": "o regime ordinário se aplica pela data da sentença, sem incidência da regra especial do art. 3º."
+          },
+          {
+            "letter": "E",
+            "text": "a lei temporária continua aplicável ao fato de sua vigência, conforme a ultratividade expressa do art. 3º."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O art. 3º preserva a aplicação da lei temporária ao fato praticado durante sua vigência, mesmo após seu prazo. A hipótese distingue expiração programada de nova valoração legislativa benéfica. Essa ultratividade não autoriza retroagir a incriminação ou a disciplina mais grave para fatos anteriores.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Ultratividade repetida com três distratores artificiais; trocar por distinção entre expiração da lei e mudança real da valoração penal.",
+      "previousClassification": {
+        "topic": "Aplicação da lei penal",
+        "area": "Lei temporária e excepcional"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, arts. 2º e 3º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Ultratividade não se confunde com retroatividade agravadora."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Término programado não implica, por si, abolitio."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A duração determinada é admitida pelo art. 3º."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A data da sentença não elimina a regra especial de ultratividade."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "O art. 3º preserva a aplicação da lei temporária ao fato praticado durante sua vigência, mesmo após seu prazo. A hipótese distingue expiração programada de nova valoração legislativa benéfica. Essa ultratividade não autoriza retroagir a incriminação ou a disciplina mais grave para fatos anteriores."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-009",
+        "subjectId": "direito-penal",
+        "number": 9,
+        "topic": "Fato típico",
+        "area": "Omissão imprópria",
+        "stem": "Cuidadora assumiu proteção de criança, mas, quando surge o perigo, fica concretamente impossibilitada de intervir ou pedir auxílio por evento que não provocou. A prova afasta atuação possível e outra omissão anterior relevante. Para imputar resultado por omissão imprópria:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a ausência de parentesco afasta o dever, ainda que a proteção tenha sido validamente assumida."
+          },
+          {
+            "letter": "B",
+            "text": "o resultado cria retroativamente capacidade de agir, porque a obrigação de cuidado é de êxito garantido."
+          },
+          {
+            "letter": "C",
+            "text": "o dever assumido não substitui a possibilidade concreta de agir, requisito ausente nas premissas."
+          },
+          {
+            "letter": "D",
+            "text": "o dever só existe se o contrato tiver registro público, independentemente da proteção efetivamente assumida."
+          },
+          {
+            "letter": "E",
+            "text": "o contrato basta para imputar o resultado, mesmo afastada a possibilidade de agir no caso."
+          }
+        ],
+        "answer": "C",
+        "explanation": "O art. 13, § 2º, exige que o omitente devesse e pudesse agir para evitar o resultado. Assumir responsabilidade pode fundamentar o dever, mas não cria possibilidade de ação inexistente nem responsabilidade objetiva de êxito. O caso afasta também omissão anterior, que exigiria exame próprio.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Duas exclusões absolutas e exigência fictícia de cartório; testar possibilidade efetiva de agir e fonte de garantia.",
+      "previousClassification": {
+        "topic": "Fato típico",
+        "area": "Omissão imprópria"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 13, § 2º, b",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Assunção de proteção não depende de parentesco."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Resultado não demonstra capacidade de ação que foi afastada pela prova."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "O art. 13, § 2º, exige que o omitente devesse e pudesse agir para evitar o resultado. Assumir responsabilidade pode fundamentar o dever, mas não cria possibilidade de ação inexistente nem responsabilidade objetiva de êxito. O caso afasta também omissão anterior, que exigiria exame próprio."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A norma não exige esse registro como fonte exclusiva do dever."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Dever e possibilidade de agir são requisitos distintos."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-011",
+        "subjectId": "direito-penal",
+        "number": 11,
+        "topic": "Iter criminis",
+        "area": "Desistência voluntária",
+        "stem": "Após iniciar execução de delito, agente ouve conselho de amigo e decide livremente parar, embora pudesse continuar. A interrupção evita a consumação e os atos anteriores configuram infração autônoma. A origem externa do conselho:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "afasta responsabilidade pela infração anterior, pois a desistência torna lícito o que já foi praticado."
+          },
+          {
+            "letter": "B",
+            "text": "impõe tentativa, porque a intervenção verbal de amigo torna a interrupção contrária à vontade do agente."
+          },
+          {
+            "letter": "C",
+            "text": "não impede desistência voluntária, pois voluntariedade não exige decisão espontânea sem influência de conselho."
+          },
+          {
+            "letter": "D",
+            "text": "exige arrependimento posterior, porque o agente ouviu o conselho depois de começar a execução."
+          },
+          {
+            "letter": "E",
+            "text": "transforma a execução em preparação, eliminando sua relevância penal antes da desistência."
+          }
+        ],
+        "answer": "C",
+        "explanation": "Desistência voluntária exige decisão livre de não prosseguir, não espontaneidade absoluta. Conselho pode motivá-la se o agente ainda podia continuar e escolheu parar. Pelo art. 15, responde pelos atos anteriores que constituam infração, sem tornar a conduta já praticada lícita ou preparatória.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Efeito do art. 15 entre alternativas de consumação sem resultado e atipicidade mesmo de outro delito; reconstruir caso e consequências residuais.",
+      "previousClassification": {
+        "topic": "Iter criminis",
+        "area": "Desistência voluntária"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 15",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A responsabilidade pelos atos anteriores é preservada."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Conselho aceito livremente não equivale a impedimento externo da execução."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "Desistência voluntária exige decisão livre de não prosseguir, não espontaneidade absoluta. Conselho pode motivá-la se o agente ainda podia continuar e escolheu parar. Pelo art. 15, responde pelos atos anteriores que constituam infração, sem tornar a conduta já praticada lícita ou preparatória."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Arrependimento posterior tem pressupostos distintos de reparar delito consumado."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A desistência não desfaz o início de execução já ocorrido."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-014",
+        "subjectId": "direito-penal",
+        "number": 14,
+        "topic": "Iter criminis",
+        "area": "Crime impossível",
+        "stem": "Furto em estabelecimento com câmeras e vigilantes é impedido durante a execução. A defesa invoca crime impossível apenas pela vigilância. Não há prova de outro obstáculo absolutamente intransponível. Segundo a Súmula 567 do STJ:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a presença de câmeras elimina o caráter alheio da coisa, porque o proprietário mantém controle visual."
+          },
+          {
+            "letter": "B",
+            "text": "a descoberta transforma o fato em desistência voluntária, ainda que o agente tenha sido contido."
+          },
+          {
+            "letter": "C",
+            "text": "monitoramento ou presença de segurança, isoladamente, não tornam impossível a configuração do furto."
+          },
+          {
+            "letter": "D",
+            "text": "a vigilância comprova ineficácia absoluta do meio, dispensada análise da dinâmica da execução."
+          },
+          {
+            "letter": "E",
+            "text": "a intervenção dos seguranças é arrependimento eficaz do agente, por impedir o resultado pretendido."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A Súmula 567 afasta a conclusão automática de crime impossível pela simples existência de monitoramento ou segurança. O art. 17 exige ineficácia absoluta ou impropriedade absoluta. Impedimento concreto da execução não prova, por si, impossibilidade absoluta nem decisão voluntária do autor.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Enunciado já declara a impossibilidade absoluta e a opção a repete; criar distinção entre ineficácia relativa e absoluta.",
+      "previousClassification": {
+        "topic": "Iter criminis",
+        "area": "Crime impossível"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 17; STJ, Súmula 567",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Controle visual não altera a titularidade da coisa."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Contenção por terceiro não é desistência escolhida pelo autor."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "A Súmula 567 afasta a conclusão automática de crime impossível pela simples existência de monitoramento ou segurança. O art. 17 exige ineficácia absoluta ou impropriedade absoluta. Impedimento concreto da execução não prova, por si, impossibilidade absoluta nem decisão voluntária do autor."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A vigilância não comprova sozinha a impossibilidade absoluta."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Impedimento por seguranças não é atuação eficaz voluntária do agente."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-015",
+        "subjectId": "direito-penal",
+        "number": 15,
+        "topic": "Elemento subjetivo",
+        "area": "Dolo eventual",
+        "stem": "Após resultado lesivo em atividade arriscada, a acusação afirma que a gravidade da consequência basta para provar dolo eventual. As provas ainda não esclarecem a atitude do agente perante o risco. Para concluir pela forma eventual de dolo:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "é necessária vontade direta de causar o resultado, como finalidade principal da atividade."
+          },
+          {
+            "letter": "B",
+            "text": "basta a violação objetiva de cuidado, que já equivale à aceitação consciente do resultado."
+          },
+          {
+            "letter": "C",
+            "text": "basta a consequência grave, pois o dolo eventual se define pela intensidade final da lesão."
+          },
+          {
+            "letter": "D",
+            "text": "é necessário demonstrar assunção do risco, sem substituir o elemento subjetivo pela gravidade isolada do resultado."
+          },
+          {
+            "letter": "E",
+            "text": "a falta de esclarecimento permite presumir a modalidade mais grave, até o agente demonstrar culpa."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O art. 18 distingue vontade ou assunção do risco das modalidades culposas. Gravidade do resultado e perigo objetivo são dados de prova, mas não substituem a demonstração do elemento subjetivo. Dolo eventual não exige finalidade direta de causar o resultado nem autoriza inverter a falta de prova contra o acusado.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Quatro respostas elimináveis por ausência de dolo direto ou exclusões universais; exigir análise do assentimento ao resultado.",
+      "previousClassification": {
+        "topic": "Elemento subjetivo",
+        "area": "Dolo eventual"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 18, I e II",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Essa exigência confunde dolo eventual com dolo direto."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Violação de cuidado pode ocorrer sem assunção do risco."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Resultado grave não define sozinho a atitude subjetiva."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "O art. 18 distingue vontade ou assunção do risco das modalidades culposas. Gravidade do resultado e perigo objetivo são dados de prova, mas não substituem a demonstração do elemento subjetivo. Dolo eventual não exige finalidade direta de causar o resultado nem autoriza inverter a falta de prova contra o acusado."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A incerteza probatória não autoriza presumir a imputação mais grave."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-018",
+        "subjectId": "direito-penal",
+        "number": 18,
+        "topic": "Erro de proibição",
+        "area": "Inevitabilidade",
+        "stem": "Acusado alega que nunca havia lido o artigo penal aplicável. A prova, contudo, demonstra que podia alcançar a consciência da ilicitude pelas circunstâncias e por suas condições concretas. A falta de leitura do texto legal:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "determina isenção de pena, porque a consciência da ilicitude exige memorização pessoal da norma escrita."
+          },
+          {
+            "letter": "B",
+            "text": "exclui o dolo como erro de tipo, mesmo estando corretamente percebidos os dados fáticos da conduta."
+          },
+          {
+            "letter": "C",
+            "text": "não basta para erro inevitável, pois conhecer o número ou a redação do artigo não equivale à consciência potencial da ilicitude."
+          },
+          {
+            "letter": "D",
+            "text": "transforma a conduta em contravenção, preservada apenas a menor gravidade subjetiva da infração."
+          },
+          {
+            "letter": "E",
+            "text": "autoriza afastar a lei por desuso individual, desde que o agente declare desconhecer sua publicação."
+          }
+        ],
+        "answer": "C",
+        "explanation": "O art. 21 distingue desconhecimento da lei e erro sobre a ilicitude. A consciência potencial não exige saber o número do artigo. A inevitabilidade deve ser aferida nas circunstâncias concretas; o enunciado fixa possibilidade de alcançar consciência, afastando isenção baseada apenas em nunca ter lido o texto.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Erro inevitável contraposto a agravamento, contravenção e irrelevância; testar diferença entre ignorar a lei e erro inevitável sobre ilicitude.",
+      "previousClassification": {
+        "topic": "Erro de proibição",
+        "area": "Inevitabilidade"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 21 e parágrafo único",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não se exige memorização da legislação para consciência potencial."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "O erro alegado não recai sobre elemento fático do tipo."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "O art. 21 distingue desconhecimento da lei e erro sobre a ilicitude. A consciência potencial não exige saber o número do artigo. A inevitabilidade deve ser aferida nas circunstâncias concretas; o enunciado fixa possibilidade de alcançar consciência, afastando isenção baseada apenas em nunca ter lido o texto."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Não há conversão geral de crime em contravenção por desconhecimento."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Desconhecimento individual não revoga ou afasta a vigência da norma."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-019",
+        "subjectId": "direito-penal",
+        "number": 19,
+        "topic": "Culpabilidade",
+        "area": "Coação irresistível",
+        "stem": "Duas hipóteses são comparadas: na primeira, ameaça irresistível determina a vontade do coagido; na segunda, força física irresistível elimina sua própria atuação voluntária. No modelo analítico predominante, a distinção é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "coação moral afeta a culpabilidade por inexigibilidade; coação física absoluta pode excluir a própria conduta voluntária."
+          },
+          {
+            "letter": "B",
+            "text": "a coação moral constitui justificante real, tornando legítimo o interesse do coator."
+          },
+          {
+            "letter": "C",
+            "text": "a coação moral preserva a pena do coagido e exclui a do autor da ameaça, por ser ele externo à execução."
+          },
+          {
+            "letter": "D",
+            "text": "as duas eliminam a tipicidade por erro sobre elemento constitutivo do tipo."
+          },
+          {
+            "letter": "E",
+            "text": "a coação física apenas reduz a pena, pois a ausência de voluntariedade é irrelevante à conduta."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A coação moral irresistível do art. 22 afasta culpabilidade do coagido por inexigibilidade, sem tornar lícita a pretensão do coator. Na força física absoluta, falta atuação voluntária do instrumento. O contraste impede usar como sinônimos exclusão de conduta, erro de tipo e exclusão de culpabilidade.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Coação respondida com vítima ou ninguém como responsáveis; delimitar coação moral versus física e culpabilidade.",
+      "previousClassification": {
+        "topic": "Culpabilidade",
+        "area": "Coação irresistível"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 22; distinção entre coação moral e física",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "A coação moral irresistível do art. 22 afasta culpabilidade do coagido por inexigibilidade, sem tornar lícita a pretensão do coator. Na força física absoluta, falta atuação voluntária do instrumento. O contraste impede usar como sinônimos exclusão de conduta, erro de tipo e exclusão de culpabilidade."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Exclusão de culpabilidade não legitima a atuação do coator."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "O art. 22 prevê punibilidade do autor da coação, não essa inversão."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Não foi descrito erro sobre a situação fática."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Ausência de conduta voluntária não é simples circunstância de redução."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-022",
+        "subjectId": "direito-penal",
+        "number": 22,
+        "topic": "Ilicitude",
+        "area": "Legítima defesa",
+        "stem": "Para proteger terceiro de agressão injusta iminente, defensor usa o meio necessário disponível de forma moderada. A defesa é eficaz, embora agressor e defensor não utilizem instrumentos iguais. A falta de equivalência material dos instrumentos:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "impede a justificante, pois a lei exige identidade entre o instrumento defensivo e o agressivo."
+          },
+          {
+            "letter": "B",
+            "text": "prova excesso doloso pela diferença entre os instrumentos, sem exame da moderação demonstrada."
+          },
+          {
+            "letter": "C",
+            "text": "afasta defesa de terceiro, reservando meios diferentes à proteção do próprio direito."
+          },
+          {
+            "letter": "D",
+            "text": "não afasta por si legítima defesa; o critério legal é necessidade do meio e moderação de seu uso no caso."
+          },
+          {
+            "letter": "E",
+            "text": "torna a reação estado de necessidade, ainda que exista agressão injusta de pessoa."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O art. 25 exige agressão injusta atual ou iminente e uso moderado dos meios necessários. Não impõe simetria rígida de instrumentos nem reserva esses critérios à defesa própria. A hipótese fixa necessidade e moderação, que não são afastadas apenas pela diferença material entre os meios.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Vários quantificadores artificiais; confrontar agressão iminente, defesa de terceiro e excesso sem repetir a definição.",
+      "previousClassification": {
+        "topic": "Ilicitude",
+        "area": "Legítima defesa"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 25",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A norma não exige instrumentos idênticos."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Diferença de instrumentos não prova excesso em oposição aos fatos fixados."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A legítima defesa também protege direito de terceiro."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "O art. 25 exige agressão injusta atual ou iminente e uso moderado dos meios necessários. Não impõe simetria rígida de instrumentos nem reserva esses critérios à defesa própria. A hipótese fixa necessidade e moderação, que não são afastadas apenas pela diferença material entre os meios."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Agressão injusta e demais requisitos apontam para legítima defesa."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-027",
+        "subjectId": "direito-penal",
+        "number": 27,
+        "topic": "Fato típico",
+        "area": "Tipicidade",
+        "stem": "Em hipótese que admite insignificância, juiz reconhece adequação literal ao tipo, mas afasta a intervenção penal pela ausência de ofensividade material relevante, com fundamentação concreta. A categoria diretamente atingida por essa conclusão é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a ilicitude, como exercício regular de direito a praticar o fato formalmente descrito."
+          },
+          {
+            "letter": "B",
+            "text": "a culpabilidade, pela suposta inexigibilidade de conduta diversa presumida da baixa ofensividade."
+          },
+          {
+            "letter": "C",
+            "text": "a punibilidade por abolitio, já que a decisão individual revoga o tipo penal para fatos futuros."
+          },
+          {
+            "letter": "D",
+            "text": "a tipicidade formal, porque o reconhecimento literal do tipo equivale à ausência de descrição legal."
+          },
+          {
+            "letter": "E",
+            "text": "a tipicidade material, sem afirmar que a lei deixou de incriminar genericamente a conduta."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A insignificância, quando cabível, afasta a tipicidade material diante da ofensividade concretamente irrelevante. Não é revogação da lei, incapacidade mental ou autorização geral para agir. A hipótese fixa fundamentação e cabimento, sem supor que baixo valor, isoladamente, resolva o exame.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Correta curta entre referências a investigação e regulamento; delimitar ofensividade material sem confundir descriminalização.",
+      "previousClassification": {
+        "topic": "Fato típico",
+        "area": "Tipicidade"
+      },
+      "classificationChanged": false,
+      "legalBasis": "Tipicidade formal e material; princípio da insignificância",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não foi reconhecida justificante de exercício de direito."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Baixa ofensividade material não equivale a inexigibilidade de conduta diversa."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Decisão individual não revoga o tipo nem constitui abolitio."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A adequação formal foi reconhecida, não afastada."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "A insignificância, quando cabível, afasta a tipicidade material diante da ofensividade concretamente irrelevante. Não é revogação da lei, incapacidade mental ou autorização geral para agir. A hipótese fixa fundamentação e cabimento, sem supor que baixo valor, isoladamente, resolva o exame."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-028",
+        "subjectId": "direito-penal",
+        "number": 28,
+        "topic": "Ilicitude",
+        "area": "Estado de necessidade",
+        "stem": "Agente tem dever legal de enfrentar perigo e atua dentro dos limites ordinários desse dever. Pretende invocar necessidade apenas para evitar o risco que juridicamente lhe incumbia enfrentar, sem situação extraordinária fora desses limites. O § 1º do art. 24:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "afasta a restrição quando se protege terceiro, reservando o dever de enfrentar à defesa de direito próprio."
+          },
+          {
+            "letter": "B",
+            "text": "impede alegar estado de necessidade por esse fundamento, pois a hipótese fixa dever legal de enfrentar o perigo."
+          },
+          {
+            "letter": "C",
+            "text": "exige reconhecer erro de tipo, ainda que o agente conheça corretamente o perigo e o próprio dever."
+          },
+          {
+            "letter": "D",
+            "text": "transforma o risco ordinário em agressão injusta, autorizando legítima defesa contra a pessoa protegida."
+          },
+          {
+            "letter": "E",
+            "text": "dispensa o dever de enfrentamento quando o agente declara preferência por preservar sua segurança pessoal."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O art. 24, § 1º, ressalva quem tinha dever legal de enfrentar o perigo. O caso delimita risco ordinário dentro desse dever, sem estender a conclusão a sacrifícios fora dos limites jurídicos. Preferência pessoal não elimina a obrigação legal nem converte a situação em agressão injusta ou erro fático.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Vingança e diversão como preenchimento de alternativas; explorar dever legal de enfrentar perigo e seus limites.",
+      "previousClassification": {
+        "topic": "Ilicitude",
+        "area": "Estado de necessidade"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 24, § 1º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A restrição do § 1º não desaparece por estar em jogo direito de terceiro."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "O art. 24, § 1º, ressalva quem tinha dever legal de enfrentar o perigo. O caso delimita risco ordinário dentro desse dever, sem estender a conclusão a sacrifícios fora dos limites jurídicos. Preferência pessoal não elimina a obrigação legal nem converte a situação em agressão injusta ou erro fático."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Conhecimento dos fatos e do dever afasta o erro fático invocado."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Perigo e agressão injusta não se confundem nessa hipótese."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Preferência individual não revoga o dever legal fixado."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-029",
+        "subjectId": "direito-penal",
+        "number": 29,
+        "topic": "Ilicitude",
+        "area": "Legítima defesa",
+        "stem": "Agressão injusta termina e o antigo agressor se afasta, sem ameaça de retomada. Ciente disso, a vítima decide persegui-lo para puni-lo pelo ocorrido. A conduta posterior não integra reação necessária à proteção. Para a legítima defesa:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a reação tardia é legítima defesa por presunção, independentemente de o perigo ter cessado."
+          },
+          {
+            "letter": "B",
+            "text": "a vingança após agressão encerrada não preenche atualidade ou iminência exigidas para a justificante."
+          },
+          {
+            "letter": "C",
+            "text": "a intenção de punir converte a perseguição em estrito cumprimento de dever legal da vítima."
+          },
+          {
+            "letter": "D",
+            "text": "a agressão passada mantém o direito de punição privada até que o autor ofereça reparação."
+          },
+          {
+            "letter": "E",
+            "text": "a injustiça inicial dispensa necessidade e moderação na perseguição posterior."
+          }
+        ],
+        "answer": "B",
+        "explanation": "Legítima defesa repele agressão atual ou iminente, não autoriza retaliação por episódio encerrado. O caso afasta retomada e necessidade de proteção. Reconhecer injustiça anterior não dispensa os demais requisitos nem transfere ao particular poder punitivo estatal.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Completar seu ou de outrem não exige aplicação; distinguir agressão já encerrada de agressão atual ou iminente.",
+      "previousClassification": {
+        "topic": "Ilicitude",
+        "area": "Legítima defesa"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 25",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Cessação comprovada do perigo impede essa presunção."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "Legítima defesa repele agressão atual ou iminente, não autoriza retaliação por episódio encerrado. O caso afasta retomada e necessidade de proteção. Reconhecer injustiça anterior não dispensa os demais requisitos nem transfere ao particular poder punitivo estatal."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Punir o antigo agressor não é dever legal da vítima."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Não há direito geral de punição privada por agressão passada."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A injustiça não elimina necessidade e moderação."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-030",
+        "subjectId": "direito-penal",
+        "number": 30,
+        "topic": "Ilicitude",
+        "area": "Excludentes de ilicitude",
+        "stem": "Por erro sobre a situação de fato plenamente justificado pelas circunstâncias, agente supõe agressão atual que, se existisse, tornaria sua reação legítima. Na realidade, não havia agressão. No recorte do art. 20, § 1º:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a hipótese admite isenção de pena por descriminante putativa fática, sem afirmar existência de legítima defesa real."
+          },
+          {
+            "letter": "B",
+            "text": "a hipótese é arrependimento eficaz, porque a agressão imaginada não se concretizou após a reação."
+          },
+          {
+            "letter": "C",
+            "text": "há legítima defesa real, pois a convicção do agente torna existente a agressão objetivamente ausente."
+          },
+          {
+            "letter": "D",
+            "text": "o erro é irrelevante por recair em justificante, ainda que plenamente justificado pelas circunstâncias."
+          },
+          {
+            "letter": "E",
+            "text": "a lei impõe punição culposa nesse caso mesmo sem culpa na formação do erro ou modalidade culposa prevista."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O § 1º do art. 20 disciplina a suposição, por erro plenamente justificado, de situação fática que legitimaria a ação. A agressão não existiu objetivamente, afastando defesa real. A ressalva de punição culposa exige erro derivado de culpa e previsão de crime culposo, não demonstrados pelas premissas.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Enumeração de justificantes pode ser mais útil com confronto entre erro permissivo e justificante real.",
+      "previousClassification": {
+        "topic": "Ilicitude",
+        "area": "Excludentes de ilicitude"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 20, § 1º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "O § 1º do art. 20 disciplina a suposição, por erro plenamente justificado, de situação fática que legitimaria a ação. A agressão não existiu objetivamente, afastando defesa real. A ressalva de punição culposa exige erro derivado de culpa e previsão de crime culposo, não demonstrados pelas premissas."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Arrependimento eficaz exige outra dinâmica de execução e impedimento de resultado."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Convicção subjetiva não cria agressão real."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A lei atribui efeito expresso ao erro fático justificado."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Punição culposa depende de culpa e de previsão legal."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-032",
+        "subjectId": "direito-penal",
+        "number": 32,
+        "topic": "Ilicitude",
+        "area": "Estrito cumprimento do dever legal",
+        "stem": "Policial e particular realizam, em situações distintas, prisões em flagrante legais e proporcionais. O primeiro cumpre dever funcional; o segundo exerce a faculdade legal de prender. Para diferenciar as justificantes em sua classificação tradicional:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "ambos atuam em legítima defesa, ainda que não haja agressão atual ou iminente no momento da prisão."
+          },
+          {
+            "letter": "B",
+            "text": "a condição de particular torna a prisão crime de cárcere privado, apesar dos requisitos legais comprovados."
+          },
+          {
+            "letter": "C",
+            "text": "ambos cumprem dever legal de prender, pois a faculdade do particular equivale à obrigação funcional do policial."
+          },
+          {
+            "letter": "D",
+            "text": "o particular age em erro de proibição, pois a faculdade do art. 301 não pode justificar restrição da liberdade."
+          },
+          {
+            "letter": "E",
+            "text": "o policial cumpre dever legal e o particular exerce regularmente direito, observados os limites de cada atuação."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O art. 301 do CPP distingue a faculdade de prisão em flagrante por pessoa do povo do dever das autoridades policiais e seus agentes. Na classificação tradicional do art. 23, o caso contrapõe exercício regular de direito e estrito cumprimento de dever. Legalidade e limites permanecem necessários para ambos.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Prisão legal identificada apenas pelo nome; comparar dever do agente público e exercício facultativo pelo particular.",
+      "previousClassification": {
+        "topic": "Ilicitude",
+        "area": "Estrito cumprimento do dever legal"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 23, III; CPP, art. 301",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Prisão legal não é automaticamente reação a agressão atual."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A premissa reconhece prisão legal, não privação arbitrária."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Faculdade e dever funcional não são obrigações idênticas."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Exercer faculdade legal nas condições fixadas não é erro sobre ilicitude."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "O art. 301 do CPP distingue a faculdade de prisão em flagrante por pessoa do povo do dever das autoridades policiais e seus agentes. Na classificação tradicional do art. 23, o caso contrapõe exercício regular de direito e estrito cumprimento de dever. Legalidade e limites permanecem necessários para ambos."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-035",
+        "subjectId": "direito-penal",
+        "number": 35,
+        "topic": "Culpabilidade",
+        "area": "Imputabilidade",
+        "stem": "Emancipado civilmente aos dezesseis anos, adolescente de dezessete pratica conduta prevista como crime. A acusação pretende aplicar pena do Código Penal por sua plena capacidade civil. Para a imputabilidade etária:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a falta de aplicação da pena criminal extingue também a possibilidade de resposta pela legislação especial."
+          },
+          {
+            "letter": "B",
+            "text": "a emancipação autoriza pena criminal reduzida de metade, em substituição às normas especiais."
+          },
+          {
+            "letter": "C",
+            "text": "a inimputabilidade só permanece se a emancipação for revogada antes da sentença penal."
+          },
+          {
+            "letter": "D",
+            "text": "a emancipação civil não antecipa a maioridade penal, permanecendo o regime da legislação especial."
+          },
+          {
+            "letter": "E",
+            "text": "a capacidade civil antecipa a imputabilidade, desde que a emancipação tenha ocorrido por ato dos pais."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A inimputabilidade penal dos menores de dezoito anos não é afastada por emancipação civil. Os arts. 27 do CP e 228 da Constituição remetem à legislação especial. Capacidade civil, gravidade do fato e responsabilidade por ato infracional não se confundem com antecipação da imputabilidade penal.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Repete menoridade e contém isenção de qualquer consequência; testar aferição temporal sem duplicar a questão 24.",
+      "previousClassification": {
+        "topic": "Culpabilidade",
+        "area": "Imputabilidade"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 27; CF, art. 228",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Inimputabilidade penal não elimina a disciplina especial."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Não existe essa troca automática por meia pena criminal."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Persistência da emancipação civil não altera o limite penal de dezoito anos."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "A inimputabilidade penal dos menores de dezoito anos não é afastada por emancipação civil. Os arts. 27 do CP e 228 da Constituição remetem à legislação especial. Capacidade civil, gravidade do fato e responsabilidade por ato infracional não se confundem com antecipação da imputabilidade penal."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A forma de emancipação não altera o limite penal etário."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-036",
+        "subjectId": "direito-penal",
+        "number": 36,
+        "topic": "Culpabilidade",
+        "area": "Imputabilidade",
+        "stem": "Laudo confirma doença mental do acusado, mas também demonstra que, no momento da conduta, ele conservava integralmente compreensão da ilicitude e autodeterminação. Não há outra causa de exclusão. Para a isenção do art. 26:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a capacidade na data do fato é irrelevante se o quadro recebeu nome clínico reconhecido."
+          },
+          {
+            "letter": "B",
+            "text": "a doença torna o fato materialmente impossível, afastando a existência da conduta por inadequação do objeto."
+          },
+          {
+            "letter": "C",
+            "text": "o diagnóstico impõe isenção, porque a doença substitui a investigação da capacidade concreta."
+          },
+          {
+            "letter": "D",
+            "text": "a lei exige incapacidade apenas na data do julgamento, mesmo quando havia plena capacidade durante a conduta."
+          },
+          {
+            "letter": "E",
+            "text": "o diagnóstico isolado não basta, pois é necessário o comprometimento de capacidade exigido no momento do fato."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O art. 26 não adota isenção automática por diagnóstico. Exige que a condição legal torne o agente inteiramente incapaz de entender a ilicitude ou determinar-se conforme esse entendimento ao tempo da ação ou omissão. A hipótese afasta precisamente esse comprometimento, sem negar a existência clínica da doença.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Conceito de inimputabilidade recitado com respostas de iter criminis; avaliar necessidade de vínculo entre doença e incapacidade no momento relevante.",
+      "previousClassification": {
+        "topic": "Culpabilidade",
+        "area": "Imputabilidade"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 26, caput",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A capacidade concreta no momento do fato é central."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Doença e crime impossível têm pressupostos distintos."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A condição clínica não dispensa o requisito de incapacidade."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O marco legal não é apenas a data do julgamento."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "O art. 26 não adota isenção automática por diagnóstico. Exige que a condição legal torne o agente inteiramente incapaz de entender a ilicitude ou determinar-se conforme esse entendimento ao tempo da ação ou omissão. A hipótese afasta precisamente esse comprometimento, sem negar a existência clínica da doença."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-037",
+        "subjectId": "direito-penal",
+        "number": 37,
+        "topic": "Culpabilidade",
+        "area": "Semi-imputabilidade",
+        "stem": "Perturbação de saúde mental reduz a capacidade do agente no momento da ação, sem suprimi-la. O laudo permite concluir que ele não era inteiramente capaz de entendimento ou autodeterminação, na forma legal. O efeito correspondente é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "exclusão da ilicitude, pois a capacidade reduzida torna lícita a ofensa ao bem jurídico."
+          },
+          {
+            "letter": "B",
+            "text": "isenção do caput, porque a mera redução de capacidade equivale juridicamente à sua supressão integral."
+          },
+          {
+            "letter": "C",
+            "text": "redução de um sexto a um terço, fração aplicável ao comprometimento mental parcial do art. 26."
+          },
+          {
+            "letter": "D",
+            "text": "possibilidade de diminuir a pena de um a dois terços, distinguindo essa hipótese da incapacidade inteira do caput."
+          },
+          {
+            "letter": "E",
+            "text": "aumento de metade, por exigir maior prevenção a presença de perturbação mental."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O parágrafo único do art. 26 prevê redução de um a dois terços para o comprometimento parcial nas condições indicadas. A isenção do caput pressupõe incapacidade inteira. Não se confunde a fração com a do erro evitável de proibição, nem o plano da capacidade com a licitude objetiva do fato.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Alternativa de pena de morte e conversão em contravenção inviabilizam distratores; reconstruir capacidade parcial e efeito legal.",
+      "previousClassification": {
+        "topic": "Culpabilidade",
+        "area": "Semi-imputabilidade"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 26, parágrafo único",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Capacidade parcial não constitui justificante."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Redução de capacidade não é incapacidade inteira."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A fração proposta é a do art. 21, não a do art. 26."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "O parágrafo único do art. 26 prevê redução de um a dois terços para o comprometimento parcial nas condições indicadas. A isenção do caput pressupõe incapacidade inteira. Não se confunde a fração com a do erro evitável de proibição, nem o plano da capacidade com a licitude objetiva do fato."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A norma não estabelece essa majorante."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-039",
+        "subjectId": "direito-penal",
+        "number": 39,
+        "topic": "Culpabilidade",
+        "area": "Embriaguez",
+        "stem": "Agente embriaga-se voluntariamente. A acusação reconhece que isso não exclui imputabilidade e pretende, por esse único dado, dispensar prova de dolo ou culpa no resultado posteriormente ocorrido. O raciocínio:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "confunde imputabilidade com elemento subjetivo; manter a primeira não autoriza responsabilidade objetiva pelo resultado."
+          },
+          {
+            "letter": "B",
+            "text": "está correto, pois embriaguez voluntária substitui a demonstração de dolo ou culpa do delito imputado."
+          },
+          {
+            "letter": "C",
+            "text": "deve reconhecer erro de proibição inevitável, pois a embriaguez voluntária impede juridicamente a consciência da ilicitude."
+          },
+          {
+            "letter": "D",
+            "text": "afasta a necessidade de nexo causal, pois o art. 28 torna suficiente a mera sequência temporal."
+          },
+          {
+            "letter": "E",
+            "text": "deve reconhecer dolo direto por presunção, já que consumir álcool prova vontade de causar o resultado posterior."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O art. 28, II, não exclui imputabilidade por embriaguez voluntária ou culposa. Essa regra não dispensa nexo causal, elemento subjetivo e requisitos do crime concreto. Consumo voluntário de álcool não demonstra sozinho desejo do resultado ou cria responsabilidade penal objetiva.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Quatro exclusões incompatíveis com embriaguez comum; testar imputabilidade sem responsabilidade objetiva pelo resultado.",
+      "previousClassification": {
+        "topic": "Culpabilidade",
+        "area": "Embriaguez"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, arts. 18 e 28, II",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "O art. 28, II, não exclui imputabilidade por embriaguez voluntária ou culposa. Essa regra não dispensa nexo causal, elemento subjetivo e requisitos do crime concreto. Consumo voluntário de álcool não demonstra sozinho desejo do resultado ou cria responsabilidade penal objetiva."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A regra de imputabilidade não substitui dolo ou culpa."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Embriaguez voluntária não constitui por si erro inevitável sobre a ilicitude."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A causalidade continua exigida quando pertinente ao tipo."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Vontade de beber não é prova automática de vontade do resultado."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-041",
+        "subjectId": "direito-penal",
+        "number": 41,
+        "topic": "Culpabilidade",
+        "area": "Coação moral irresistível",
+        "stem": "Subordinado público cumpre ordem de superior cuja ilegalidade era manifesta e por ele reconhecida. Não há ameaça irresistível ou outra causa de exclusão. A defesa invoca obediência hierárquica para afastar a culpabilidade. O art. 22:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "exclui a culpabilidade pelo simples vínculo hierárquico, mesmo reconhecida a ilegalidade manifesta."
+          },
+          {
+            "letter": "B",
+            "text": "impõe punir apenas o subordinado e imuniza o emissor, pela execução material ter sido feita por outro."
+          },
+          {
+            "letter": "C",
+            "text": "não concede essa exclusão pela obediência à ordem manifestamente ilegal conhecida, devendo ser examinada a responsabilidade própria."
+          },
+          {
+            "letter": "D",
+            "text": "equipara a ordem reconhecidamente ilegal à coação moral irresistível, dispensada prova da ameaça."
+          },
+          {
+            "letter": "E",
+            "text": "transforma o ato em estrito cumprimento de dever, porque a ordem superior substitui a lei."
+          }
+        ],
+        "answer": "C",
+        "explanation": "A regra do art. 22 exige estrita obediência a ordem não manifestamente ilegal. O caso afasta esse requisito e também coação irresistível. Isso não presume automaticamente todos os elementos do crime do subordinado, mas impede usar a hierarquia como causa de exclusão nas condições indicadas.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Coator entre vítima, policial e juiz é trivial; delimitar ordem hierárquica manifestamente ilegal em contraste com coação moral.",
+      "previousClassification": {
+        "topic": "Culpabilidade",
+        "area": "Coação moral irresistível"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 22",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Hierarquia não basta diante da ilegalidade manifesta conhecida."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A norma não imuniza o emissor da ordem ilícita."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "A regra do art. 22 exige estrita obediência a ordem não manifestamente ilegal. O caso afasta esse requisito e também coação irresistível. Isso não presume automaticamente todos os elementos do crime do subordinado, mas impede usar a hierarquia como causa de exclusão nas condições indicadas."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Obediência e ameaça irresistível não são equivalentes."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Ordem superior não substitui os limites da lei."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-043",
+        "subjectId": "direito-penal",
+        "number": 43,
+        "topic": "Erro",
+        "area": "Erro de proibição",
+        "stem": "Agente percebe corretamente que a agressão terminou. Ainda assim, acredita que o direito permite punição privada logo após seu encerramento e age por essa crença normativa equivocada. Não há erro sobre o que ocorreu. Quanto ao objeto do erro:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "configura legítima defesa real, porque acreditar na autorização torna objetivamente atual a agressão passada."
+          },
+          {
+            "letter": "B",
+            "text": "recai sobre os limites jurídicos da permissão e deve ser examinado como erro sobre ilicitude, não como falsa percepção de agressão atual."
+          },
+          {
+            "letter": "C",
+            "text": "recai sobre elemento fático do tipo, pois conhecer que a agressão acabou equivale a não perceber esse encerramento."
+          },
+          {
+            "letter": "D",
+            "text": "é arrependimento posterior, porque a crença surge após a agressão e antes do processo."
+          },
+          {
+            "letter": "E",
+            "text": "é erro sobre a pessoa, mesmo sem confusão acerca da identidade de quem sofreu a reação."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O agente conhece os fatos, mas erra sobre a existência ou os limites jurídicos de autorização para agir. O exame é do art. 21, com consequências dependentes de evitabilidade. Isso difere de imaginar, por erro fático, agressão que não existia e não gera defesa real apenas pela convicção pessoal.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Repete questão 18; dar objetivo próprio ao erro evitável ou consciência potencial, com alternativas reais.",
+      "previousClassification": {
+        "topic": "Erro",
+        "area": "Erro de proibição"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 21; distinção de erro sobre pressuposto fático de justificante",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Crença jurídica não cria agressão objetivamente atual."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "O agente conhece os fatos, mas erra sobre a existência ou os limites jurídicos de autorização para agir. O exame é do art. 21, com consequências dependentes de evitabilidade. Isso difere de imaginar, por erro fático, agressão que não existia e não gera defesa real apenas pela convicção pessoal."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A premissa afirma percepção correta dos acontecimentos."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A regra do art. 16 não se define por erro normativo posterior a uma agressão."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Não há confusão de identidade da pessoa atingida."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-044",
+        "subjectId": "direito-penal",
+        "number": 44,
+        "topic": "Erro",
+        "area": "Erro de proibição",
+        "stem": "Reconhecido erro evitável sobre a ilicitude, juiz pretende usar o art. 21 para reduzir a pena em metade, sem outra causa de diminuição. A defesa sustenta que a fração deveria pertencer à faixa específica desse artigo. A disciplina legal:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "permite redução de um sexto a um terço, de modo que metade não corresponde à faixa invocada."
+          },
+          {
+            "letter": "B",
+            "text": "prevê aumento de um sexto a um terço, porque a possibilidade de evitar o erro é agravante especial."
+          },
+          {
+            "letter": "C",
+            "text": "estabelece isenção de pena para o erro evitável, igualando-o ao inevitável."
+          },
+          {
+            "letter": "D",
+            "text": "permite redução fixa de metade, sem necessidade de motivar grau de evitabilidade."
+          },
+          {
+            "letter": "E",
+            "text": "permite redução de um a dois terços, incorporando a fração de metade ao art. 21."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O art. 21 prevê isenção para erro inevitável e possível diminuição de um sexto a um terço para o evitável. O recorte afasta outra minorante, impedindo atribuir ao artigo uma redução de metade ou a faixa de um a dois terços própria de outros institutos.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Frações entre extinção e aumento sem caso; aplicar redução do erro evitável com cálculo definido.",
+      "previousClassification": {
+        "topic": "Erro",
+        "area": "Erro de proibição"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 21",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "O art. 21 prevê isenção para erro inevitável e possível diminuição de um sexto a um terço para o evitável. O recorte afasta outra minorante, impedindo atribuir ao artigo uma redução de metade ou a faixa de um a dois terços própria de outros institutos."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A consequência indicada é diminuição, não aumento."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A lei distingue erro evitável e inevitável."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Não há fração fixa de metade nessa regra."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Essa faixa não corresponde à do erro evitável de proibição."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-045",
+        "subjectId": "direito-penal",
+        "number": 45,
+        "topic": "Erro",
+        "area": "Erro de tipo",
+        "stem": "Terceiro engana dolosamente executor sobre a titularidade de um objeto, determinando erro fático plenamente justificável. O executor o retira acreditando ser seu, sem culpa; o terceiro quer a apropriação alheia e provoca a atuação. No recorte do art. 20:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "responde pelo crime o terceiro que determina o erro, sem atribuir dolo ao executor que desconhece justificadamente a circunstância."
+          },
+          {
+            "letter": "B",
+            "text": "a falta de execução física torna atípica a conduta do terceiro que determinou o erro."
+          },
+          {
+            "letter": "C",
+            "text": "ambos devem responder por furto culposo, porque o erro exclui a finalidade de apropriação do terceiro."
+          },
+          {
+            "letter": "D",
+            "text": "o executor responde dolosamente por ter praticado o movimento físico, sendo irrelevante a falsa percepção provocada."
+          },
+          {
+            "letter": "E",
+            "text": "o engano cria legítima defesa objetiva do executor, tornando lícita a finalidade patrimonial do terceiro."
+          }
+        ],
+        "answer": "A",
+        "explanation": "Pelo art. 20, § 2º, responde pelo crime o terceiro que determina o erro. O executor atua sem dolo e, pelas premissas, sem culpa; não se deve imputar-lhe automaticamente o elemento subjetivo do provocador. A execução por intermédio de pessoa em erro não torna atípica a atuação dolosa de quem o produz.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Distratores processuais e civis desconexos; usar erro determinado por terceiro, previsto no art. 20, § 2º.",
+      "previousClassification": {
+        "topic": "Erro",
+        "area": "Erro de tipo"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 20, caput e § 2º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "Pelo art. 20, § 2º, responde pelo crime o terceiro que determina o erro. O executor atua sem dolo e, pelas premissas, sem culpa; não se deve imputar-lhe automaticamente o elemento subjetivo do provocador. A execução por intermédio de pessoa em erro não torna atípica a atuação dolosa de quem o produz."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Determinar o erro tem previsão expressa de responsabilidade."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não se elimina o dolo do provocador nem se cria furto culposo."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Execução física não substitui conhecimento e vontade típicos."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Erro fático e legítima defesa objetiva são institutos distintos."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-046",
+        "subjectId": "direito-penal",
+        "number": 46,
+        "topic": "Erro",
+        "area": "Erro sobre a pessoa",
+        "stem": "Agente pretende ofender determinada pessoa e confunde outra com ela. Sua execução atinge precisamente a pessoa escolhida sob essa falsa identificação, sem desvio do golpe. Para as qualidades pessoais relevantes ao crime, considera-se:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "apenas a pessoa efetivamente atingida, afastando a regra legal referente à vítima visada."
+          },
+          {
+            "letter": "B",
+            "text": "a pessoa atingida como terceiro acidental, por se tratar de erro na execução apesar da falsa identificação."
+          },
+          {
+            "letter": "C",
+            "text": "as qualidades de ambas as pessoas cumulativamente, somando as condições pessoais da visada e da atingida."
+          },
+          {
+            "letter": "D",
+            "text": "a pessoa contra quem queria agir, segundo a regra do erro sobre a pessoa."
+          },
+          {
+            "letter": "E",
+            "text": "ausência de vítima para efeitos penais, porque a identidade errada impede a consumação da ofensa."
+          }
+        ],
+        "answer": "D",
+        "explanation": "No erro sobre a pessoa do art. 20, § 3º, não há isenção e consideram-se as condições ou qualidades da pessoa contra quem se queria praticar o crime. A hipótese distingue falsa identificação do alvo de erro na execução: o ato atingiu a pessoa escolhida, mas ela não era quem o agente supunha.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "O nome erro sobre a pessoa já aparece no enunciado; aplicar as qualidades da vítima visada em caso delimitado.",
+      "previousClassification": {
+        "topic": "Erro",
+        "area": "Erro sobre a pessoa"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 20, § 3º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Contraria o critério legal da pessoa visada."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Não houve desvio executivo, mas erro de identificação."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "O § 3º não manda somar cumulativamente qualidades das duas pessoas."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "No erro sobre a pessoa do art. 20, § 3º, não há isenção e consideram-se as condições ou qualidades da pessoa contra quem se queria praticar o crime. A hipótese distingue falsa identificação do alvo de erro na execução: o ato atingiu a pessoa escolhida, mas ela não era quem o agente supunha."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Erro de identidade não elimina a existência da vítima ou a ofensa."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-047",
+        "subjectId": "direito-penal",
+        "number": 47,
+        "topic": "Concurso de pessoas",
+        "area": "Autoria e participação",
+        "stem": "Duas pessoas contribuem conscientemente para o mesmo crime, com atuação causal e vínculo subjetivo comprovados. O ajuste surge durante a execução, sem combinação escrita ou anterior. Para o concurso de pessoas:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o vínculo subjetivo pode ser substituído pela simples presença de alguém no local, sem contribuição ao fato."
+          },
+          {
+            "letter": "B",
+            "text": "a combinação escrita é requisito legal, de modo que a adesão surgida na execução não permite concurso."
+          },
+          {
+            "letter": "C",
+            "text": "a contribuição só é relevante se ambos executarem pessoalmente o verbo nuclear, afastando participação acessória."
+          },
+          {
+            "letter": "D",
+            "text": "a coincidência de horários torna idênticas as culpabilidades, impedindo individualização entre os envolvidos."
+          },
+          {
+            "letter": "E",
+            "text": "a falta de acordo prévio formal não afasta o concurso, diante da contribuição e adesão conscientes demonstradas."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O art. 29 alcança quem concorre para o crime, na medida de sua culpabilidade. Ajuste formal ou necessariamente anterior não é requisito universal; o caso prova contribuição e adesão consciente. Presença neutra não basta, e diferentes papéis e culpabilidades continuam exigindo individualização.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Completar culpabilidade entre condição econômica e preferência de pena é insuficiente; delimitar contribuição e vínculo subjetivo.",
+      "previousClassification": {
+        "topic": "Concurso de pessoas",
+        "area": "Autoria e participação"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 29",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Presença sem contribuição e vínculo não satisfaz os pressupostos."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A lei não exige instrumento escrito ou ajuste anterior."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A participação não depende de executar pessoalmente o núcleo."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Coincidência temporal não iguala automaticamente as culpabilidades."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "O art. 29 alcança quem concorre para o crime, na medida de sua culpabilidade. Ajuste formal ou necessariamente anterior não é requisito universal; o caso prova contribuição e adesão consciente. Presença neutra não basta, e diferentes papéis e culpabilidades continuam exigindo individualização."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-048",
+        "subjectId": "direito-penal",
+        "number": 48,
+        "topic": "Concurso de pessoas",
+        "area": "Participação de menor importância",
+        "stem": "Participante não executa o verbo nuclear, mas presta contribuição comprovadamente decisiva ao plano criminoso. A defesa pede menor importância apenas por não ter praticado o ato final. Quanto ao § 1º do art. 29:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a ausência de execução do núcleo não demonstra, isoladamente, contribuição de menor importância diante de seu relevo concreto."
+          },
+          {
+            "letter": "B",
+            "text": "a lei fixa redução de metade para o participante que não esteve no local do ato final."
+          },
+          {
+            "letter": "C",
+            "text": "a importância da contribuição deve ser medida apenas pelo valor que o participante recebeu depois."
+          },
+          {
+            "letter": "D",
+            "text": "a minorante dispensa contribuição causal, bastando que a pessoa conhecesse o projeto criminoso."
+          },
+          {
+            "letter": "E",
+            "text": "a participação fora do núcleo impõe a redução, ainda que sua contribuição tenha sido decisiva."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A minorante depende de participação de menor importância, avaliada concretamente. Não executar o núcleo não torna reduzida uma contribuição decisiva. Se reconhecida a hipótese legal, a faixa é de um sexto a um terço; ausência no local, conhecimento neutro e divisão econômica não substituem a análise do papel no fato.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Perdão da vítima e metade obrigatória são distratores artificiais; distinguir participação acessória e papel de autoria.",
+      "previousClassification": {
+        "topic": "Concurso de pessoas",
+        "area": "Participação de menor importância"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 29, § 1º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "A minorante depende de participação de menor importância, avaliada concretamente. Não executar o núcleo não torna reduzida uma contribuição decisiva. Se reconhecida a hipótese legal, a faixa é de um sexto a um terço; ausência no local, conhecimento neutro e divisão econômica não substituem a análise do papel no fato."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A lei não usa essa fração fixa ou critério exclusivo de presença."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Vantagem posterior não é medida exclusiva da contribuição."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Conhecer o projeto sem concorrer para ele não basta."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Confunde papel de participante com menor relevância automática."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-049",
+        "subjectId": "direito-penal",
+        "number": 49,
+        "topic": "Concurso de pessoas",
+        "area": "Cooperação dolosamente distinta",
+        "stem": "Concorrente quis participar de furto, sem aderir a violência ou assumir seu risco. Outro pratica crime mais grave, resultado que era previsível para o primeiro, conforme a prova. Na cooperação dolosamente distinta:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "aplica-se ao primeiro a pena do crime menos grave que quis, aumentada até metade pela previsibilidade do resultado mais grave."
+          },
+          {
+            "letter": "B",
+            "text": "o crime menos grave deve receber redução de dois terços, prevista especificamente para esse resultado previsível."
+          },
+          {
+            "letter": "C",
+            "text": "a ausência de adesão à violência afasta o nexo com o furto inicialmente ajustado e praticado."
+          },
+          {
+            "letter": "D",
+            "text": "aplica-se a pena do crime mais grave por simples previsibilidade, equiparada ao dolo de participar dele."
+          },
+          {
+            "letter": "E",
+            "text": "a previsibilidade impõe absolvição do primeiro, porque exclui sua adesão ao furto menos grave."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O art. 29, § 2º, limita a pena ao crime menos grave querido pelo concorrente e determina aumento até metade se o resultado mais grave era previsível. Previsibilidade não equivale, por si, a adesão dolosa ao delito mais grave. O caso afasta essa adesão sem eliminar a participação no furto.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "A própria definição fornece o rótulo; aplicar participação em crime menos grave e previsibilidade do resultado.",
+      "previousClassification": {
+        "topic": "Concurso de pessoas",
+        "area": "Cooperação dolosamente distinta"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 29, § 2º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "O art. 29, § 2º, limita a pena ao crime menos grave querido pelo concorrente e determina aumento até metade se o resultado mais grave era previsível. Previsibilidade não equivale, por si, a adesão dolosa ao delito mais grave. O caso afasta essa adesão sem eliminar a participação no furto."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A consequência é aumento até metade, não essa redução."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Não aderir à violência não desfaz a participação no furto."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "A regra distingue previsibilidade de dolo do resultado mais grave."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Previsibilidade não apaga a contribuição ao delito querido."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-081",
+        "subjectId": "direito-penal",
+        "number": 81,
+        "topic": "Crimes contra a inviolabilidade de segredos",
+        "area": "Violação de segredo profissional",
+        "stem": "Profissional comunica a autoridade competente fato conhecido pelo exercício da profissão, cumprindo dever legal expresso. Limita-se ao conteúdo necessário, sem excesso. O interessado invoca violação de segredo profissional apenas porque o fato era reservado. Para o art. 154:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a ausência de divulgação pública impede examinar justa causa, pois o artigo só protege publicações em rede aberta."
+          },
+          {
+            "letter": "B",
+            "text": "a justa causa da comunicação deve ser considerada; segredo profissional não torna criminosa a revelação legalmente exigida nos limites fixados."
+          },
+          {
+            "letter": "C",
+            "text": "o dever legal só afasta responsabilidade se o interessado consentir expressamente, mesmo quando a lei impõe comunicação."
+          },
+          {
+            "letter": "D",
+            "text": "a comunicação torna o documento ideologicamente falso, embora o conteúdo revelado seja verdadeiro."
+          },
+          {
+            "letter": "E",
+            "text": "o caráter reservado basta para o crime, ainda que a revelação cumpra dever legal e se limite ao necessário."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O art. 154 exige revelação sem justa causa e potencial de dano. A hipótese fixa dever legal e ausência de excesso, não simples curiosidade profissional ou autorização genérica para expor dados. O caráter reservado não elimina a relevância da justa causa nem converte comunicação restrita em falsidade documental.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "O tipo é recitado entre crimes distantes; testar revelação profissional, justa causa e potencial de dano.",
+      "previousClassification": {
+        "topic": "Crimes contra a inviolabilidade de segredos",
+        "area": "Violação de segredo profissional"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 154",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "O tipo não se limita a publicações abertas."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "O art. 154 exige revelação sem justa causa e potencial de dano. A hipótese fixa dever legal e ausência de excesso, não simples curiosidade profissional ou autorização genérica para expor dados. O caráter reservado não elimina a relevância da justa causa nem converte comunicação restrita em falsidade documental."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Consentimento não é condição adicional geral de comunicação legalmente obrigatória."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Revelar conteúdo verdadeiro não o torna falsidade ideológica."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A falta de justa causa é requisito da figura."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-082",
+        "subjectId": "direito-penal",
+        "number": 82,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Furto",
+        "stem": "Agente recolhe objeto comprovadamente abandonado pelo proprietário, sem erro sobre essa situação. Não se trata de coisa apenas perdida nem há outra proibição específica. Para o objeto material do furto, falta:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o emprego de violência, porque recolher bem móvel sem oposição física impede furto."
+          },
+          {
+            "letter": "B",
+            "text": "o valor econômico elevado, requisito necessário à existência do furto comum."
+          },
+          {
+            "letter": "C",
+            "text": "o registro de propriedade em cartório, condição penal para coisa móvel ser alheia."
+          },
+          {
+            "letter": "D",
+            "text": "a condição de coisa alheia, pois o abandono efetivo afasta a titularidade que caracteriza esse elemento."
+          },
+          {
+            "letter": "E",
+            "text": "a posse mansa e pacífica por mais de quinze dias, prazo geral para consumar furto."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O furto exige coisa alheia móvel. A coisa efetivamente abandonada não se confunde com coisa perdida, que continua pertencendo ao dono. A hipótese fixa abandono real para evitar presumir essa condição por mero esquecimento ou ausência do proprietário; não cria exigência de alto valor, violência ou registro.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Identificação repetida de furto com opção em qualquer contexto; dar objetivo de consumação ou objeto alheio sem redundância.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Furto"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 155; distinção entre coisa perdida e abandonada",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Violência não é requisito do art. 155."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Valor elevado não é requisito geral do furto."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Titularidade de móvel não depende desse registro como condição penal."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "O furto exige coisa alheia móvel. A coisa efetivamente abandonada não se confunde com coisa perdida, que continua pertencendo ao dono. A hipótese fixa abandono real para evitar presumir essa condição por mero esquecimento ou ausência do proprietário; não cria exigência de alto valor, violência ou registro."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "O prazo não integra a consumação de furto."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-084",
+        "subjectId": "direito-penal",
+        "number": 84,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Furto qualificado",
+        "stem": "Primário furta coisa de pequeno valor mediante rompimento de obstáculo. Essa é a única qualificadora e é de natureza objetiva; os demais pressupostos do privilégio estão presentes. À luz da Súmula 511 do STJ, a qualificadora:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "não impede o reconhecimento do privilégio nas condições delimitadas, pois é objetiva."
+          },
+          {
+            "letter": "B",
+            "text": "impede o privilégio só pela classificação qualificada, sem relevância da natureza da circunstância."
+          },
+          {
+            "letter": "C",
+            "text": "extingue a punibilidade pela primariedade, em lugar de permitir a resposta privilegiada."
+          },
+          {
+            "letter": "D",
+            "text": "converte o rompimento em violência à pessoa, impondo classificação como roubo."
+          },
+          {
+            "letter": "E",
+            "text": "exige que o pequeno valor seja substituído por dano inexistente para admitir o benefício."
+          }
+        ],
+        "answer": "A",
+        "explanation": "A Súmula 511 admite privilégio do § 2º em furto qualificado quando presentes primariedade, pequeno valor e qualificadora objetiva. O rompimento de obstáculo do caso satisfaz esse recorte. Não se confunde privilégio com absolvição, inexistência de dano ou violência pessoal de roubo.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Pergunta chama expressamente o meio de dado qualificante e pede seu nome; aplicar obstáculo versus a própria coisa.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Furto qualificado"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 155, §§ 2º e 4º, I; STJ, Súmula 511",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "A Súmula 511 admite privilégio do § 2º em furto qualificado quando presentes primariedade, pequeno valor e qualificadora objetiva. O rompimento de obstáculo do caso satisfaz esse recorte. Não se confunde privilégio com absolvição, inexistência de dano ou violência pessoal de roubo."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A classificação qualificada não afasta por si a compatibilidade sumulada."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Privilégio não é extinção automática da punibilidade."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Obstáculo à subtração não se equipara a violência pessoal."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A norma exige pequeno valor, não ausência absoluta de prejuízo."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-085",
+        "subjectId": "direito-penal",
+        "number": 85,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Roubo",
+        "stem": "Pessoa já está inconsciente por causa natural quando agente, sem ter provocado esse estado, subtrai seu bem. Não emprega violência ou ameaça nem reduz a resistência por outra ação. No recorte entre furto e roubo:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a mera utilização da condição preexistente não equivale a o agente reduzir a vítima à impossibilidade de resistência exigida nessa modalidade de roubo."
+          },
+          {
+            "letter": "B",
+            "text": "a ausência de resistência torna lícita a subtração, porque equivale a consentimento do proprietário."
+          },
+          {
+            "letter": "C",
+            "text": "a situação impõe apropriação indébita, pois o silêncio da vítima constitui entrega legítima do objeto."
+          },
+          {
+            "letter": "D",
+            "text": "a subtração deve ser classificada como extorsão, porque a vítima não colaborou voluntariamente."
+          },
+          {
+            "letter": "E",
+            "text": "a inconsciência determina roubo por si, independentemente de como surgiu e da atuação do agente."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O roubo contempla, além de violência ou ameaça, subtração depois de o agente reduzir a vítima à impossibilidade de resistência. A hipótese afasta essa atuação e descreve aproveitamento de estado natural anterior, permitindo a distinção com furto. Ausência de resistência não é consentimento ou entrega legítima.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Definição longa termina no nome roubo; testar redução de resistência por meio diverso da violência imediata.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Roubo"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, arts. 155 e 157",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "O roubo contempla, além de violência ou ameaça, subtração depois de o agente reduzir a vítima à impossibilidade de resistência. A hipótese afasta essa atuação e descreve aproveitamento de estado natural anterior, permitindo a distinção com furto. Ausência de resistência não é consentimento ou entrega legítima."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Não resistir por inconsciência não autoriza a retirada."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Silêncio involuntário não constitui entrega contratual legítima."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Extorsão exige dinâmica coercitiva própria, não demonstrada."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Estado preexistente não prova a redução da resistência pelo autor."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-087",
+        "subjectId": "direito-penal",
+        "number": 87,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Extorsão",
+        "stem": "Credor usa ameaça para exigir o valor exato de dívida legítima e exigível, pretendendo satisfazer a própria pretensão fora dos meios legais. Não há vantagem além da devida. Para o núcleo da extorsão, a cobrança ilegal:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "impõe receptação, porque o pagamento pretendido já é produto de crime de terceiro."
+          },
+          {
+            "letter": "B",
+            "text": "torna indevida a própria dívida desde a origem, preenchendo a extorsão apenas pela escolha do meio ameaçador."
+          },
+          {
+            "letter": "C",
+            "text": "não supre o requisito de vantagem econômica indevida, sem afastar o exame de exercício arbitrário das próprias razões ou outro tipo cabível."
+          },
+          {
+            "letter": "D",
+            "text": "afasta responsabilidade penal, pois crédito legítimo autoriza satisfazê-lo mediante ameaça."
+          },
+          {
+            "letter": "E",
+            "text": "equivale a furto, porque a pretensão legítima transfere previamente a posse do dinheiro ao credor."
+          }
+        ],
+        "answer": "C",
+        "explanation": "O art. 158 exige finalidade de vantagem econômica indevida. A hipótese fixa pretensão legítima e valor devido, distinguindo ilegalidade do meio e natureza da vantagem. Isso não legitima ameaça: pode exigir exame do art. 345 e de outros tipos, com seus pressupostos próprios, sem presumir extorsão apenas pela cobrança abusiva.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Transcrição de extorsão pede seu nome; usar finalidade de vantagem devida e distinguir a figura indicada.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Extorsão"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, arts. 158 e 345",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não há produto de crime antecedente de terceiro demonstrado."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Meio ilícito não torna automaticamente inexistente o crédito legítimo fixado."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "O art. 158 exige finalidade de vantagem econômica indevida. A hipótese fixa pretensão legítima e valor devido, distinguindo ilegalidade do meio e natureza da vantagem. Isso não legitima ameaça: pode exigir exame do art. 345 e de outros tipos, com seus pressupostos próprios, sem presumir extorsão apenas pela cobrança abusiva."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Pretensão legítima não autoriza fazer justiça pelas próprias mãos."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Crédito não é posse prévia do dinheiro específico do devedor."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-088",
+        "subjectId": "direito-penal",
+        "number": 88,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Apropriação indébita",
+        "stem": "Pessoa recebeu bem legitimamente e atrasa a devolução. A prova demonstra descumprimento do prazo, mas afasta vontade de apropriar-se ou agir como dona. A acusação pretende inferir o art. 168 apenas do atraso. Nessa delimitação:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o prazo contratual substitui a exigência de coisa alheia, ainda que o próprio agente fosse seu proprietário."
+          },
+          {
+            "letter": "B",
+            "text": "a ausência de vontade determina apropriação indébita culposa, modalidade geral do caput."
+          },
+          {
+            "letter": "C",
+            "text": "a passagem do prazo transforma a posse em dolo por presunção absoluta, independentemente da intenção demonstrada."
+          },
+          {
+            "letter": "D",
+            "text": "o atraso não substitui o dolo de apropriação, que deve ser demonstrado para distinguir o crime de inadimplemento."
+          },
+          {
+            "letter": "E",
+            "text": "o descumprimento converte o recebimento originário em subtração clandestina para imputar furto."
+          }
+        ],
+        "answer": "D",
+        "explanation": "A apropriação indébita exige a inversão dolosa do comportamento possessório para tratar a coisa alheia como própria. Atraso pode ser dado probatório, mas não é prova irrefutável desse dolo. A hipótese afasta a intenção de apropriar-se e não autoriza criar figura culposa ou alterar retroativamente a origem da posse.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Apropriação recitada, repetindo casos de posse inicial; testar a exigência de intenção de assenhoramento e mero atraso.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Apropriação indébita"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 168",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Prazo não elimina a exigência de coisa alheia."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "O caput não prevê modalidade culposa geral."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Prazo vencido não cria presunção absoluta contra a prova do elemento subjetivo."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "A apropriação indébita exige a inversão dolosa do comportamento possessório para tratar a coisa alheia como própria. Atraso pode ser dado probatório, mas não é prova irrefutável desse dolo. A hipótese afasta a intenção de apropriar-se e não autoriza criar figura culposa ou alterar retroativamente a origem da posse."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Mora contratual não reescreve o recebimento como subtração."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-089",
+        "subjectId": "direito-penal",
+        "number": 89,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Estelionato",
+        "stem": "Agente engana empregado que possui poderes de disposição sobre bens da empresa. Por erro causado pela fraude, o empregado entrega valores empresariais, gerando vantagem ilícita e prejuízo à empresa. A diferença entre pessoa enganada e pessoa patrimonialmente lesada:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "não afasta o estelionato quando a fraude determina a disposição e o prejuízo alheio nas condições demonstradas."
+          },
+          {
+            "letter": "B",
+            "text": "transforma a entrega em roubo, mesmo sem violência, ameaça ou redução de resistência."
+          },
+          {
+            "letter": "C",
+            "text": "impede o tipo, que exige identidade pessoal entre quem sofre o engano e o titular final do patrimônio."
+          },
+          {
+            "letter": "D",
+            "text": "elimina o prejuízo, pois a autorização funcional de dispor torna legítimo o engano sofrido pelo empregado."
+          },
+          {
+            "letter": "E",
+            "text": "converte a fraude em receptação culposa do empregado, embora ele desconheça a origem ilícita do recebimento pelo agente."
+          }
+        ],
+        "answer": "A",
+        "explanation": "O art. 171 exige induzir ou manter alguém em erro e obter vantagem ilícita em prejuízo alheio. Não impõe identidade rígida entre pessoa enganada e titular patrimonial, desde que a disposição e o prejuízo estejam ligados à fraude. A autorização de dispor não legitima o ardil nem transforma o empregado de boa-fé em autor.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Nome do estelionato após transcrição com necessariamente no distrator; testar posição do terceiro enganado e prejuízo.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Estelionato"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 171, caput",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": true,
+          "reason": "O art. 171 exige induzir ou manter alguém em erro e obter vantagem ilícita em prejuízo alheio. Não impõe identidade rígida entre pessoa enganada e titular patrimonial, desde que a disposição e o prejuízo estejam ligados à fraude. A autorização de dispor não legitima o ardil nem transforma o empregado de boa-fé em autor."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Faltam os meios pessoais do roubo."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "A figura admite a estrutura triangular delimitada."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Poder de disposição não torna verdadeiro o engano nem elimina o prejuízo."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Não se demonstraram culpa ou conduta de receptação do empregado."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-090",
+        "subjectId": "direito-penal",
+        "number": 90,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Receptação",
+        "stem": "Sabendo que objeto é produto de crime, intermediário influi para que terceiro de boa-fé o adquira, visando proveito próprio. Não recebe nem guarda pessoalmente a coisa. Para a figura do caput do art. 180:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a boa-fé do comprador afasta o dolo do intermediário, mesmo provada a ciência deste sobre a origem."
+          },
+          {
+            "letter": "B",
+            "text": "a falta de posse física impede a figura, limitada à aquisição pessoal do bem pelo intermediário."
+          },
+          {
+            "letter": "C",
+            "text": "a intermediação deve ser tratada como dano, porque o intermediário não praticou o verbo adquirir."
+          },
+          {
+            "letter": "D",
+            "text": "a situação torna o comprador autor do crime antecedente, pois sua aquisição completa a subtração anterior."
+          },
+          {
+            "letter": "E",
+            "text": "influir para aquisição por terceiro de boa-fé também é modalidade prevista, sem exigir posse física do intermediário."
+          }
+        ],
+        "answer": "E",
+        "explanation": "A parte final do caput do art. 180 inclui influir para que terceiro de boa-fé adquira, receba ou oculte coisa produto de crime. Conhecimento e finalidade do intermediário não se confundem com a boa-fé do destinatário. O texto não exige que aquele também tenha posse física da coisa.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Dano culposo sem tipo comum como alternativa e simples repetição; usar receptação imprópria por influir em terceiro de boa-fé.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Receptação"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 180, caput, parte final",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Elementos subjetivos são examinados por agente."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "A modalidade de influência está expressamente prevista."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Ausência de aquisição pessoal não transforma o fato em destruição ou deterioração."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Aquisição posterior não prova autoria na subtração."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "A parte final do caput do art. 180 inclui influir para que terceiro de boa-fé adquira, receba ou oculte coisa produto de crime. Conhecimento e finalidade do intermediário não se confundem com a boa-fé do destinatário. O texto não exige que aquele também tenha posse física da coisa."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-091",
+        "subjectId": "direito-penal",
+        "number": 91,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Receptação culposa",
+        "stem": "A prova descreve apenas transporte culposo de objeto produto de crime, sem aquisição ou recebimento pelo transportador e sem ciência efetiva da origem. A acusação pretende ampliar os verbos do § 3º por analogia. Quanto à modalidade culposa:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "o verbo transportar do caput cria automaticamente modalidade culposa equivalente no § 3º."
+          },
+          {
+            "letter": "B",
+            "text": "a origem criminosa dispensa a identificação de verbo típico e de elemento subjetivo na atuação do transportador."
+          },
+          {
+            "letter": "C",
+            "text": "a falta de ciência demonstra dolo eventual sem necessidade de investigar atitude subjetiva perante a origem."
+          },
+          {
+            "letter": "D",
+            "text": "seus verbos adquirir ou receber não podem ser ampliados por analogia incriminadora para suprir a conduta ausente."
+          },
+          {
+            "letter": "E",
+            "text": "o transporte converte o agente em autor da subtração antecedente, mesmo sem ter participado dela."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O § 3º tipifica adquirir ou receber culposamente nas condições previstas. O caput tem outros verbos, mas isso não autoriza transplantá-los para criar punição culposa por analogia. A hipótese afasta aquisição, recebimento e ciência, sem declarar que transportar coisa criminosa seja atípico sob fatos ou tipos distintos.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Culpa oposta a dolo de matar e motivo torpe; testar os verbos da receptação culposa e limite de sua previsão.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Receptação culposa"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 180, caput e § 3º; art. 1º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "A previsão dolosa não cria por si modalidade culposa do mesmo verbo."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Objeto criminoso não dispensa tipicidade da conduta e elemento subjetivo."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Falta de ciência não é prova automática de aceitação dolosa."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "O § 3º tipifica adquirir ou receber culposamente nas condições previstas. O caput tem outros verbos, mas isso não autoriza transplantá-los para criar punição culposa por analogia. A hipótese afasta aquisição, recebimento e ciência, sem declarar que transportar coisa criminosa seja atípico sob fatos ou tipos distintos."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Não se presume participação no crime antecedente."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-092",
+        "subjectId": "direito-penal",
+        "number": 92,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Dano",
+        "stem": "Para prejudicar proprietário, agente inutiliza dolosamente aparelho alheio, tornando-o incapaz de cumprir sua função. A estrutura externa continua inteira e ele não se apropria do bem. No tipo de dano, a falta de destruição completa:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "transforma o fato em apropriação indébita, independentemente de posse inicial e vontade de assenhoramento."
+          },
+          {
+            "letter": "B",
+            "text": "impede consumação, porque o art. 163 exige desaparecimento físico integral da coisa."
+          },
+          {
+            "letter": "C",
+            "text": "afasta o dolo, porque a permanência da aparência externa comprova ausência de finalidade lesiva."
+          },
+          {
+            "letter": "D",
+            "text": "não afasta a conduta de inutilizar, prevista alternativamente à destruição e à deterioração."
+          },
+          {
+            "letter": "E",
+            "text": "determina furto, pois impedir o uso equivale a subtrair a propriedade para si."
+          }
+        ],
+        "answer": "D",
+        "explanation": "Destruir, inutilizar e deteriorar são condutas alternativas do art. 163. Inutilizar pode comprometer a função sem destruir integralmente a estrutura externa. O caso fixa dolo de causar o dano e ausência de assenhoramento, evitando equiparar perda de utilidade a subtração ou falta de intenção.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Definição de dano entre nomes de outros tipos; testar inutilizar sem destruir e relevância do dolo.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Dano"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 163, caput",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Faltam pressupostos próprios de apropriação."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Desaparecimento físico não é requisito de toda modalidade."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Aparência preservada não afasta dolo de inutilizar demonstrado."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "Destruir, inutilizar e deteriorar são condutas alternativas do art. 163. Inutilizar pode comprometer a função sem destruir integralmente a estrutura externa. O caso fixa dolo de causar o dano e ausência de assenhoramento, evitando equiparar perda de utilidade a subtração ou falta de intenção."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Dano funcional não prova subtração para assenhoramento."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-094",
+        "subjectId": "direito-penal",
+        "number": 94,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Fraude e subtração",
+        "stem": "Autor cria engano para desviar a atenção do possuidor e, enquanto a vigilância diminui, retira pessoalmente o objeto. A vítima não entrega nem dispõe do bem em consequência do erro. Para a função da fraude na dinâmica patrimonial:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a existência de engano impõe estelionato, mesmo sem entrega ou disposição patrimonial da vítima."
+          },
+          {
+            "letter": "B",
+            "text": "a ausência de violência impede qualificação do furto, embora esteja provado o meio fraudulento."
+          },
+          {
+            "letter": "C",
+            "text": "a fraude facilita subtração pelo agente, compatível com furto mediante fraude, em vez de disposição patrimonial por erro."
+          },
+          {
+            "letter": "D",
+            "text": "a vigilância reduzida equivale a consentimento, tornando legítima a retirada do objeto."
+          },
+          {
+            "letter": "E",
+            "text": "o engano gera extorsão, mesmo sem meio coercitivo ou comportamento patrimonial exigido da vítima."
+          }
+        ],
+        "answer": "C",
+        "explanation": "No furto mediante fraude, o ardil pode reduzir a vigilância para que o autor subtraia. No estelionato, o erro determina a disposição patrimonial da vítima. O caso fixa a primeira dinâmica; engano não é consentimento nem coação e pode qualificar o furto sem violência pessoal.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Dois distratores fora da dinâmica e quantificador absoluto; aplicar fraude instrumental para subtração.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Fraude e subtração"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, arts. 155, § 4º, II, e 171",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "É necessário analisar a função da fraude, não apenas sua existência."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "O meio fraudulento é qualificadora própria sem violência à pessoa."
+        },
+        {
+          "letter": "C",
+          "correct": true,
+          "reason": "No furto mediante fraude, o ardil pode reduzir a vigilância para que o autor subtraia. No estelionato, o erro determina a disposição patrimonial da vítima. O caso fixa a primeira dinâmica; engano não é consentimento nem coação e pode qualificar o furto sem violência pessoal."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Desatenção provocada não equivale a autorização da retirada."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Faltam os meios de constrangimento da extorsão."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-099",
+        "subjectId": "direito-penal",
+        "number": 99,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Patrimônio",
+        "stem": "Decisão pretende condenar por delito patrimonial apenas porque houve perda econômica, sem identificar conduta típica, dolo ou culpa prevista e demais elementos legais. A defesa questiona a passagem automática do dano civil ao crime. O critério adequado é:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "converter a dívida civil em modalidade culposa do delito escolhido, mesmo sem previsão dessa forma."
+          },
+          {
+            "letter": "B",
+            "text": "demonstrar os elementos do tipo penal concreto; prejuízo econômico não substitui tipicidade e requisitos subjetivos."
+          },
+          {
+            "letter": "C",
+            "text": "presumir furto pela perda, deixando a acusação dispensada de demonstrar subtração e intenção."
+          },
+          {
+            "letter": "D",
+            "text": "tratar o prejuízo como regra de criação judicial do crime, desde que seu valor seja considerado elevado."
+          },
+          {
+            "letter": "E",
+            "text": "aplicar receptação por existir vantagem econômica possível, sem demonstrar origem criminosa da coisa."
+          }
+        ],
+        "answer": "B",
+        "explanation": "A reserva legal e os elementos de cada crime impedem responsabilidade patrimonial penal automática. Perda econômica pode integrar tipos, mas não cria subtração, fraude, apropriação ou modalidade culposa inexistentes. O caso exige enquadramento concreto, sem afirmar que conflito civil jamais tenha repercussão criminal.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "A pergunta negativa admite também A: prejuízo não cria ilícito penal em qualquer circunstância. Reconstruir para resposta única.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Patrimônio"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, arts. 1º, 18 e tipos patrimoniais aplicáveis",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Punição culposa depende de previsão legal."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "A reserva legal e os elementos de cada crime impedem responsabilidade patrimonial penal automática. Perda econômica pode integrar tipos, mas não cria subtração, fraude, apropriação ou modalidade culposa inexistentes. O caso exige enquadramento concreto, sem afirmar que conflito civil jamais tenha repercussão criminal."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Perda não prova os elementos do furto."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Valor elevado não autoriza criar incriminação."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Receptação exige origem criminosa e conduta própria."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-103",
+        "subjectId": "direito-penal",
+        "number": 103,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Subtração de coisa comum",
+        "stem": "Coerdeiro subtrai de quem legitimamente detém parte de coisa comum fungível. O valor retirado não excede a quota a que ele tem direito, conforme prova inequívoca. No recorte específico do art. 156, § 2º:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a condição de coerdeiro transforma o bem em propriedade exclusiva, afastando o regime de coisa comum desde a origem."
+          },
+          {
+            "letter": "B",
+            "text": "a subtração não é punível nessa hipótese expressa de fungibilidade e valor limitado à quota."
+          },
+          {
+            "letter": "C",
+            "text": "o § 2º exige que a coisa seja infungível, de modo que a fungibilidade impede sua incidência."
+          },
+          {
+            "letter": "D",
+            "text": "o valor dentro da quota aumenta a pena porque torna possível reposição por outra coisa do mesmo gênero."
+          },
+          {
+            "letter": "E",
+            "text": "a fungibilidade impõe furto qualificado, dispensada a consideração da quota reconhecida ao coerdeiro."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O § 2º do art. 156 prevê não punibilidade da subtração de coisa comum fungível cujo valor não exceda a quota do agente. A hipótese fixa os dois requisitos e a detenção legítima por outra pessoa. Isso não converte copropriedade em domínio exclusivo nem generaliza a solução para coisa infungível ou excesso de quota.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Energia equiparada repete a questão 83 recém-revisada; dar objetivo diferente no campo de subtração de bens.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Objeto material do furto"
+      },
+      "classificationChanged": true,
+      "legalBasis": "CP, art. 156, caput e § 2º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Quota não significa propriedade exclusiva sobre o todo."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "O § 2º do art. 156 prevê não punibilidade da subtração de coisa comum fungível cujo valor não exceda a quota do agente. A hipótese fixa os dois requisitos e a detenção legítima por outra pessoa. Isso não converte copropriedade em domínio exclusivo nem generaliza a solução para coisa infungível ou excesso de quota."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Fungibilidade é requisito expresso, e não obstáculo à regra."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "O dispositivo prevê não punibilidade, não aumento por reposição possível."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "A regra especial não é substituída por essa qualificadora."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-104",
+        "subjectId": "direito-penal",
+        "number": 104,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Roubo impróprio",
+        "stem": "Dias depois de subtração encerrada, sem perseguição ou continuidade do episódio, autor agride pessoa para evitar futura denúncia. A prova afasta a relação de imediatidade com a retirada do bem. Para o roubo impróprio:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "a agressão posterior apaga a subtração anterior, restando apenas o fato contra a pessoa."
+          },
+          {
+            "letter": "B",
+            "text": "a violência posterior não preenche por si o requisito logo depois da subtração, devendo os fatos ser examinados sem conversão automática em roubo."
+          },
+          {
+            "letter": "C",
+            "text": "o decurso de dias cria posse legítima inicial e converte o furto em apropriação indébita."
+          },
+          {
+            "letter": "D",
+            "text": "a finalidade de evitar denúncia basta, dispensada a relação temporal exigida no § 1º."
+          },
+          {
+            "letter": "E",
+            "text": "a falta de perseguição torna a violência arrependimento posterior, porque demonstra fim da execução patrimonial."
+          }
+        ],
+        "answer": "B",
+        "explanation": "O § 1º exige violência ou ameaça logo depois da subtração para assegurar impunidade ou detenção da coisa. O caso afasta a continuidade temporal relevante, não apenas indica recuperação tardia. A finalidade de evitar denúncia não dispensa esse requisito; os delitos autônomos eventualmente cabíveis exigem exame próprio.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Falta logo depois, necessário à modalidade imprópria; também duplica a questão 105.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Roubo impróprio"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 157, § 1º",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Violência posterior não elimina o furto já praticado."
+        },
+        {
+          "letter": "B",
+          "correct": true,
+          "reason": "O § 1º exige violência ou ameaça logo depois da subtração para assegurar impunidade ou detenção da coisa. O caso afasta a continuidade temporal relevante, não apenas indica recuperação tardia. A finalidade de evitar denúncia não dispensa esse requisito; os delitos autônomos eventualmente cabíveis exigem exame próprio."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Decurso de tempo não legitima a origem da posse."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Finalidade e vínculo temporal são exigências distintas."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Violência não é reparação voluntária do dano."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-106",
+        "subjectId": "direito-penal",
+        "number": 106,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Extorsão mediante sequestro",
+        "stem": "Agente sequestra pessoa com o fim de obter pagamento de familiar como condição de libertação. A defesa afirma que quem paga teria de ser o próprio sequestrado para incidir o art. 159. A diversidade entre a pessoa privada de liberdade e a chamada a pagar:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "impede a figura, que exige identidade entre pessoa sequestrada e titular do dinheiro destinado ao resgate."
+          },
+          {
+            "letter": "B",
+            "text": "torna o fato roubo, porque a intervenção de familiar substitui a finalidade de libertação."
+          },
+          {
+            "letter": "C",
+            "text": "afasta o dolo, pois o autor não pretende obter dinheiro diretamente das mãos da pessoa confinada."
+          },
+          {
+            "letter": "D",
+            "text": "não afasta a figura, pois a finalidade de resgate pode recair sobre vantagem exigida de familiar da vítima."
+          },
+          {
+            "letter": "E",
+            "text": "converte o caso em apropriação indébita, embora o dinheiro não tivesse sido confiado legitimamente ao autor."
+          }
+        ],
+        "answer": "D",
+        "explanation": "O art. 159 não exige que o sequestrado forneça pessoalmente o resgate. A privação com finalidade de obter vantagem como condição de libertação pode ser dirigida à obtenção de valor de familiar ou terceiro. A separação entre vítima da privação e fonte do pagamento não elimina os elementos do tipo.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "O nome da extorsão mediante sequestro vem após sua definição; explorar condição de resgate e vítima diversa do pagador.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Extorsão mediante sequestro"
+      },
+      "classificationChanged": false,
+      "legalBasis": "CP, art. 159, caput",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Essa identidade não é exigência do caput."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "Participação do familiar no pagamento não muda o núcleo de sequestro para resgate."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Dolo da finalidade econômica não depende de entrega física pela pessoa confinada."
+        },
+        {
+          "letter": "D",
+          "correct": true,
+          "reason": "O art. 159 não exige que o sequestrado forneça pessoalmente o resgate. A privação com finalidade de obter vantagem como condição de libertação pode ser dirigida à obtenção de valor de familiar ou terceiro. A separação entre vítima da privação e fonte do pagamento não elimina os elementos do tipo."
+        },
+        {
+          "letter": "E",
+          "correct": false,
+          "reason": "Não há posse contratual prévia do dinheiro pelo autor."
+        }
+      ]
+    },
+    {
+      "question": {
+        "id": "direito-penal-107",
+        "subjectId": "direito-penal",
+        "number": 107,
+        "topic": "Crimes contra o patrimônio",
+        "area": "Extorsão com restrição da liberdade",
+        "stem": "Para obter transferência, autor constrange vítima e restringe sua liberdade pelo tempo necessário à operação. A restrição é indispensável à obtenção da vantagem, e não se exige preço de resgate por sua libertação. Nesse recorte, incide:",
+        "options": [
+          {
+            "letter": "A",
+            "text": "extorsão básica sem considerar a restrição necessária, pois o § 3º exige confinamento superior a quinze dias."
+          },
+          {
+            "letter": "B",
+            "text": "extorsão mediante sequestro pela mera restrição, mesmo ausente a finalidade de vantagem como condição de resgate."
+          },
+          {
+            "letter": "C",
+            "text": "furto simples, pois a vítima executou a transferência e não houve subtração manual de dinheiro."
+          },
+          {
+            "letter": "D",
+            "text": "apropriação indébita, porque a restrição torna legítima a entrega imposta à vítima."
+          },
+          {
+            "letter": "E",
+            "text": "a forma de extorsão do art. 158, § 3º, cuja restrição da liberdade é condição necessária à vantagem."
+          }
+        ],
+        "answer": "E",
+        "explanation": "O § 3º do art. 158 prevê extorsão mediante restrição da liberdade quando ela é necessária à obtenção da vantagem. Não se confunde com sequestro voltado a vantagem como condição ou preço de resgate do art. 159. O prazo de quinze dias de outra figura não é requisito dessa modalidade.",
+        "contentVersion": "penal-ajustes-20261211-l4"
+      },
+      "decision": "repair_after_preservation_review",
+      "finding": "Transferência sob ameaça repete 125 e 217 antigos; aprofundar restrição de liberdade no art. 158, § 3º.",
+      "previousClassification": {
+        "topic": "Crimes contra o patrimônio",
+        "area": "Extorsão"
+      },
+      "classificationChanged": true,
+      "legalBasis": "CP, art. 158, § 3º; distinção do art. 159",
+      "rationales": [
+        {
+          "letter": "A",
+          "correct": false,
+          "reason": "Não existe esse prazo mínimo no art. 158, § 3º."
+        },
+        {
+          "letter": "B",
+          "correct": false,
+          "reason": "O art. 159 exige a finalidade específica de resgate, afastada no caso."
+        },
+        {
+          "letter": "C",
+          "correct": false,
+          "reason": "Transferência coagida não é furto simples pela ausência de dinheiro físico."
+        },
+        {
+          "letter": "D",
+          "correct": false,
+          "reason": "Coação não cria entrega legítima para posterior apropriação."
+        },
+        {
+          "letter": "E",
+          "correct": true,
+          "reason": "O § 3º do art. 158 prevê extorsão mediante restrição da liberdade quando ela é necessária à obtenção da vantagem. Não se confunde com sequestro voltado a vantagem como condição ou preço de resgate do art. 159. O prazo de quinze dias de outra figura não é requisito dessa modalidade."
+        }
+      ]
+    }
+  ]
+}

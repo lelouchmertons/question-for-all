@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-11",
+  "baseline": "fead1a6",
+  "status": "passed",
+  "changed": 50,
+  "siteTotal": 5350,
+  "penalTotal": 250,
+  "otherQuestionsUnchanged": 5300,
+  "allIdsNumbersPreserved": true,
+  "classificationChanges": [
+    93,
+    103,
+    107,
+    121,
+    122,
+    174,
+    183
+  ],
+  "previousThreeLotsUnchangedAndMatchAuthorReports": true,
+  "distribution": {
+    "A": 11,
+    "B": 8,
+    "C": 9,
+    "D": 11,
+    "E": 11
+  },
+  "maxEqualAnswerRun": 3,
+  "maxEqualAnswerRunByQuestionNumber": 3,
+  "exactDuplicateCompleteItems": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "historyCases": 250,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 50,
+  "individualRationales": 250,
+  "specificDistractorReasons": 200,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm",
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=%40num%3D567",
+      "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?b=SUMU&livre=%40NUM%3D%2718%27&p=true&thesaurus=JURIDICO",
+      "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?b=SUMU&livre=%40NUM%3D%27511%27&p=true&thesaurus=JURIDICO"
+    ],
+    "priorityCorrections": [
+      93,
+      97,
+      101,
+      108,
+      121,
+      122,
+      159,
+      174,
+      183
+    ],
+    "precision": [
+      "Art. 154-A sem requisito antigo de violação de segurança.",
+      "Art. 155, § 1º: metade para fatos posteriores à Lei 15.397/2026.",
+      "Coisa achada com prazo de quinze dias e distinta de recebimento por erro.",
+      "Art. 185 revogado retirado; realocação para punibilidade.",
+      "Licitação nos arts. 337-I e 337-J, delimitando as condutas.",
+      "Questão 99 reescrita para eliminar duas respostas defensáveis.",
+      "Art. 29, § 2º: aumento previsto, e não facultatividade inventada."
+    ]
+  },
+  "preservationReview": {
+    "read": 100,
+    "preserved": 25,
+    "repairsConfirmed": 75,
+    "repairedInThisLot": 50,
+    "pending": 25,
+    "preservedAndPendingUnchanged": true
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 305,
+  "appVersion": 312,
+  "cacheVersion": 329,
+  "remaining": {
+    "initialCandidateLots": 0,
+    "provisionalItemsNotYetRead": 0,
+    "confirmedRepairLots": 1,
+    "confirmedRepairQuestions": 25
+  },
+  "limits": "Conferência editorial e normativa documentada; não é calibração psicométrica nem certificação de uniformidade de dificuldade. Restam 25 reparos identificados antes de encerrar Direito Penal."
+}

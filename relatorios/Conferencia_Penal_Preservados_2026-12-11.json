@@ -1,0 +1,1440 @@
+{
+  "date": "2026-12-11",
+  "baseline": "fead1a6",
+  "read": 100,
+  "preserved": 25,
+  "repairsNeeded": 75,
+  "method": "Leitura integral de enunciado, cinco alternativas, chave e explicação de cada um dos 100 itens. Decisão individual por precisão normativa, resposta única, escopo, repetição de operação e plausibilidade. Dificuldade básica, isoladamente, não foi tratada como erro.",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm"
+  ],
+  "items": [
+    {
+      "id": "direito-penal-002",
+      "number": 2,
+      "topic": "Aplicação da lei penal",
+      "area": "Legalidade e anterioridade",
+      "decision": "preserve_as_foundational",
+      "finding": "Caso de nova incriminação retroativa; cinco princípios jurídicos distintos permitem reconhecer legalidade e anterioridade. Manter como base, não como caso de aprofundamento."
+    },
+    {
+      "id": "direito-penal-005",
+      "number": 5,
+      "topic": "Aplicação da lei penal",
+      "area": "Lei temporária e excepcional",
+      "decision": "repair_needed",
+      "finding": "Ultratividade repetida com três distratores artificiais; trocar por distinção entre expiração da lei e mudança real da valoração penal."
+    },
+    {
+      "id": "direito-penal-009",
+      "number": 9,
+      "topic": "Fato típico",
+      "area": "Omissão imprópria",
+      "decision": "repair_needed",
+      "finding": "Duas exclusões absolutas e exigência fictícia de cartório; testar possibilidade efetiva de agir e fonte de garantia."
+    },
+    {
+      "id": "direito-penal-011",
+      "number": 11,
+      "topic": "Iter criminis",
+      "area": "Desistência voluntária",
+      "decision": "repair_needed",
+      "finding": "Efeito do art. 15 entre alternativas de consumação sem resultado e atipicidade mesmo de outro delito; reconstruir caso e consequências residuais."
+    },
+    {
+      "id": "direito-penal-014",
+      "number": 14,
+      "topic": "Iter criminis",
+      "area": "Crime impossível",
+      "decision": "repair_needed",
+      "finding": "Enunciado já declara a impossibilidade absoluta e a opção a repete; criar distinção entre ineficácia relativa e absoluta."
+    },
+    {
+      "id": "direito-penal-015",
+      "number": 15,
+      "topic": "Elemento subjetivo",
+      "area": "Dolo eventual",
+      "decision": "repair_needed",
+      "finding": "Quatro respostas elimináveis por ausência de dolo direto ou exclusões universais; exigir análise do assentimento ao resultado."
+    },
+    {
+      "id": "direito-penal-018",
+      "number": 18,
+      "topic": "Erro de proibição",
+      "area": "Inevitabilidade",
+      "decision": "repair_needed",
+      "finding": "Erro inevitável contraposto a agravamento, contravenção e irrelevância; testar diferença entre ignorar a lei e erro inevitável sobre ilicitude."
+    },
+    {
+      "id": "direito-penal-019",
+      "number": 19,
+      "topic": "Culpabilidade",
+      "area": "Coação irresistível",
+      "decision": "repair_needed",
+      "finding": "Coação respondida com vítima ou ninguém como responsáveis; delimitar coação moral versus física e culpabilidade."
+    },
+    {
+      "id": "direito-penal-021",
+      "number": 21,
+      "topic": "Ilicitude",
+      "area": "Estado de necessidade",
+      "decision": "preserve_as_foundational",
+      "finding": "Caso completo de salvamento de terceiro com perigo atual e ausência de alternativa; distingue justificante de agressão e de erro. Manter como aplicação básica."
+    },
+    {
+      "id": "direito-penal-022",
+      "number": 22,
+      "topic": "Ilicitude",
+      "area": "Legítima defesa",
+      "decision": "repair_needed",
+      "finding": "Vários quantificadores artificiais; confrontar agressão iminente, defesa de terceiro e excesso sem repetir a definição."
+    },
+    {
+      "id": "direito-penal-027",
+      "number": 27,
+      "topic": "Fato típico",
+      "area": "Tipicidade",
+      "decision": "repair_needed",
+      "finding": "Correta curta entre referências a investigação e regulamento; delimitar ofensividade material sem confundir descriminalização."
+    },
+    {
+      "id": "direito-penal-028",
+      "number": 28,
+      "topic": "Ilicitude",
+      "area": "Estado de necessidade",
+      "decision": "repair_needed",
+      "finding": "Vingança e diversão como preenchimento de alternativas; explorar dever legal de enfrentar perigo e seus limites."
+    },
+    {
+      "id": "direito-penal-029",
+      "number": 29,
+      "topic": "Ilicitude",
+      "area": "Legítima defesa",
+      "decision": "repair_needed",
+      "finding": "Completar seu ou de outrem não exige aplicação; distinguir agressão já encerrada de agressão atual ou iminente."
+    },
+    {
+      "id": "direito-penal-030",
+      "number": 30,
+      "topic": "Ilicitude",
+      "area": "Excludentes de ilicitude",
+      "decision": "repair_needed",
+      "finding": "Enumeração de justificantes pode ser mais útil com confronto entre erro permissivo e justificante real."
+    },
+    {
+      "id": "direito-penal-032",
+      "number": 32,
+      "topic": "Ilicitude",
+      "area": "Estrito cumprimento do dever legal",
+      "decision": "repair_needed",
+      "finding": "Prisão legal identificada apenas pelo nome; comparar dever do agente público e exercício facultativo pelo particular."
+    },
+    {
+      "id": "direito-penal-033",
+      "number": 33,
+      "topic": "Ilicitude",
+      "area": "Exercício regular de direito",
+      "decision": "preserve_as_foundational",
+      "finding": "Atividade esportiva expressamente dentro das regras, com risco inerente; condição delimitada de exercício regular, sem generalizar lesões fora dos limites."
+    },
+    {
+      "id": "direito-penal-034",
+      "number": 34,
+      "topic": "Culpabilidade",
+      "area": "Elementos",
+      "decision": "preserve_as_foundational",
+      "finding": "Organização conceitual dos três componentes da culpabilidade; útil como base estrutural, sem atribuir-lhe dificuldade elevada."
+    },
+    {
+      "id": "direito-penal-035",
+      "number": 35,
+      "topic": "Culpabilidade",
+      "area": "Imputabilidade",
+      "decision": "repair_needed",
+      "finding": "Repete menoridade e contém isenção de qualquer consequência; testar aferição temporal sem duplicar a questão 24."
+    },
+    {
+      "id": "direito-penal-036",
+      "number": 36,
+      "topic": "Culpabilidade",
+      "area": "Imputabilidade",
+      "decision": "repair_needed",
+      "finding": "Conceito de inimputabilidade recitado com respostas de iter criminis; avaliar necessidade de vínculo entre doença e incapacidade no momento relevante."
+    },
+    {
+      "id": "direito-penal-037",
+      "number": 37,
+      "topic": "Culpabilidade",
+      "area": "Semi-imputabilidade",
+      "decision": "repair_needed",
+      "finding": "Alternativa de pena de morte e conversão em contravenção inviabilizam distratores; reconstruir capacidade parcial e efeito legal."
+    },
+    {
+      "id": "direito-penal-038",
+      "number": 38,
+      "topic": "Culpabilidade",
+      "area": "Emoção e paixão",
+      "decision": "preserve_as_foundational",
+      "finding": "Regra do art. 28, I, com explicação que preserva relevâncias legais específicas da emoção. Manter como item curto de base."
+    },
+    {
+      "id": "direito-penal-039",
+      "number": 39,
+      "topic": "Culpabilidade",
+      "area": "Embriaguez",
+      "decision": "repair_needed",
+      "finding": "Quatro exclusões incompatíveis com embriaguez comum; testar imputabilidade sem responsabilidade objetiva pelo resultado."
+    },
+    {
+      "id": "direito-penal-041",
+      "number": 41,
+      "topic": "Culpabilidade",
+      "area": "Coação moral irresistível",
+      "decision": "repair_needed",
+      "finding": "Coator entre vítima, policial e juiz é trivial; delimitar ordem hierárquica manifestamente ilegal em contraste com coação moral."
+    },
+    {
+      "id": "direito-penal-042",
+      "number": 42,
+      "topic": "Culpabilidade",
+      "area": "Obediência hierárquica",
+      "decision": "preserve_as_foundational",
+      "finding": "Qualificador não manifestamente ilegal e origem hierárquica são identificáveis no comando; pergunta de base do art. 22, sem erro de chave identificado."
+    },
+    {
+      "id": "direito-penal-043",
+      "number": 43,
+      "topic": "Erro",
+      "area": "Erro de proibição",
+      "decision": "repair_needed",
+      "finding": "Repete questão 18; dar objetivo próprio ao erro evitável ou consciência potencial, com alternativas reais."
+    },
+    {
+      "id": "direito-penal-044",
+      "number": 44,
+      "topic": "Erro",
+      "area": "Erro de proibição",
+      "decision": "repair_needed",
+      "finding": "Frações entre extinção e aumento sem caso; aplicar redução do erro evitável com cálculo definido."
+    },
+    {
+      "id": "direito-penal-045",
+      "number": 45,
+      "topic": "Erro",
+      "area": "Erro de tipo",
+      "decision": "repair_needed",
+      "finding": "Distratores processuais e civis desconexos; usar erro determinado por terceiro, previsto no art. 20, § 2º."
+    },
+    {
+      "id": "direito-penal-046",
+      "number": 46,
+      "topic": "Erro",
+      "area": "Erro sobre a pessoa",
+      "decision": "repair_needed",
+      "finding": "O nome erro sobre a pessoa já aparece no enunciado; aplicar as qualidades da vítima visada em caso delimitado."
+    },
+    {
+      "id": "direito-penal-047",
+      "number": 47,
+      "topic": "Concurso de pessoas",
+      "area": "Autoria e participação",
+      "decision": "repair_needed",
+      "finding": "Completar culpabilidade entre condição econômica e preferência de pena é insuficiente; delimitar contribuição e vínculo subjetivo."
+    },
+    {
+      "id": "direito-penal-048",
+      "number": 48,
+      "topic": "Concurso de pessoas",
+      "area": "Participação de menor importância",
+      "decision": "repair_needed",
+      "finding": "Perdão da vítima e metade obrigatória são distratores artificiais; distinguir participação acessória e papel de autoria."
+    },
+    {
+      "id": "direito-penal-049",
+      "number": 49,
+      "topic": "Concurso de pessoas",
+      "area": "Cooperação dolosamente distinta",
+      "decision": "repair_needed",
+      "finding": "A própria definição fornece o rótulo; aplicar participação em crime menos grave e previsibilidade do resultado."
+    },
+    {
+      "id": "direito-penal-081",
+      "number": 81,
+      "topic": "Crimes contra a inviolabilidade de segredos",
+      "area": "Violação de segredo profissional",
+      "decision": "repair_needed",
+      "finding": "O tipo é recitado entre crimes distantes; testar revelação profissional, justa causa e potencial de dano."
+    },
+    {
+      "id": "direito-penal-082",
+      "number": 82,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Furto",
+      "decision": "repair_needed",
+      "finding": "Identificação repetida de furto com opção em qualquer contexto; dar objetivo de consumação ou objeto alheio sem redundância."
+    },
+    {
+      "id": "direito-penal-084",
+      "number": 84,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Furto qualificado",
+      "decision": "repair_needed",
+      "finding": "Pergunta chama expressamente o meio de dado qualificante e pede seu nome; aplicar obstáculo versus a própria coisa."
+    },
+    {
+      "id": "direito-penal-085",
+      "number": 85,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Roubo",
+      "decision": "repair_needed",
+      "finding": "Definição longa termina no nome roubo; testar redução de resistência por meio diverso da violência imediata."
+    },
+    {
+      "id": "direito-penal-086",
+      "number": 86,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Roubo",
+      "decision": "preserve_as_foundational",
+      "finding": "Compara elementos compartilhados e elemento distintivo entre dois tipos patrimoniais; alternativas paralelas e juridicamente relevantes."
+    },
+    {
+      "id": "direito-penal-087",
+      "number": 87,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Extorsão",
+      "decision": "repair_needed",
+      "finding": "Transcrição de extorsão pede seu nome; usar finalidade de vantagem devida e distinguir a figura indicada."
+    },
+    {
+      "id": "direito-penal-088",
+      "number": 88,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Apropriação indébita",
+      "decision": "repair_needed",
+      "finding": "Apropriação recitada, repetindo casos de posse inicial; testar a exigência de intenção de assenhoramento e mero atraso."
+    },
+    {
+      "id": "direito-penal-089",
+      "number": 89,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Estelionato",
+      "decision": "repair_needed",
+      "finding": "Nome do estelionato após transcrição com necessariamente no distrator; testar posição do terceiro enganado e prejuízo."
+    },
+    {
+      "id": "direito-penal-090",
+      "number": 90,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Receptação",
+      "decision": "repair_needed",
+      "finding": "Dano culposo sem tipo comum como alternativa e simples repetição; usar receptação imprópria por influir em terceiro de boa-fé."
+    },
+    {
+      "id": "direito-penal-091",
+      "number": 91,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Receptação culposa",
+      "decision": "repair_needed",
+      "finding": "Culpa oposta a dolo de matar e motivo torpe; testar os verbos da receptação culposa e limite de sua previsão."
+    },
+    {
+      "id": "direito-penal-092",
+      "number": 92,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Dano",
+      "decision": "repair_needed",
+      "finding": "Definição de dano entre nomes de outros tipos; testar inutilizar sem destruir e relevância do dolo."
+    },
+    {
+      "id": "direito-penal-093",
+      "number": 93,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Violação de dispositivo informático",
+      "decision": "repair_needed",
+      "finding": "Inclui mecanismo de segurança como exigência atual do art. 154-A, retirada da redação em 2021; também está indevidamente classificado como patrimônio."
+    },
+    {
+      "id": "direito-penal-094",
+      "number": 94,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Fraude e subtração",
+      "decision": "repair_needed",
+      "finding": "Dois distratores fora da dinâmica e quantificador absoluto; aplicar fraude instrumental para subtração."
+    },
+    {
+      "id": "direito-penal-096",
+      "number": 96,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Extorsão",
+      "decision": "preserve_as_foundational",
+      "finding": "Compara mecanismos patrimoniais de coação, entrega espontânea, subtração e posse inicial; manter como contraste básico da extorsão."
+    },
+    {
+      "id": "direito-penal-097",
+      "number": 97,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Apropriação de coisa achada",
+      "decision": "repair_needed",
+      "finding": "Mistura coisa recebida por erro do caput com coisa achada do parágrafo único, II, e não informa os quinze dias."
+    },
+    {
+      "id": "direito-penal-098",
+      "number": 98,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Escusas absolutórias",
+      "decision": "preserve_as_foundational",
+      "finding": "Distingue natureza pessoal da escusa de tipicidade, ilicitude e consequências civis; redação não afirma imunidade familiar ilimitada."
+    },
+    {
+      "id": "direito-penal-099",
+      "number": 99,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Patrimônio",
+      "decision": "repair_needed",
+      "finding": "A pergunta negativa admite também A: prejuízo não cria ilícito penal em qualquer circunstância. Reconstruir para resposta única."
+    },
+    {
+      "id": "direito-penal-101",
+      "number": 101,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Furto noturno",
+      "decision": "repair_needed",
+      "finding": "Majorante do repouso noturno foi alterada para metade pela Lei 15.397/2026; a chave antiga de um terço está desatualizada."
+    },
+    {
+      "id": "direito-penal-103",
+      "number": 103,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Objeto material do furto",
+      "decision": "repair_needed",
+      "finding": "Energia equiparada repete a questão 83 recém-revisada; dar objetivo diferente no campo de subtração de bens."
+    },
+    {
+      "id": "direito-penal-104",
+      "number": 104,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Roubo impróprio",
+      "decision": "repair_needed",
+      "finding": "Falta logo depois, necessário à modalidade imprópria; também duplica a questão 105."
+    },
+    {
+      "id": "direito-penal-106",
+      "number": 106,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Extorsão mediante sequestro",
+      "decision": "repair_needed",
+      "finding": "O nome da extorsão mediante sequestro vem após sua definição; explorar condição de resgate e vítima diversa do pagador."
+    },
+    {
+      "id": "direito-penal-107",
+      "number": 107,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Extorsão",
+      "decision": "repair_needed",
+      "finding": "Transferência sob ameaça repete 125 e 217 antigos; aprofundar restrição de liberdade no art. 158, § 3º."
+    },
+    {
+      "id": "direito-penal-108",
+      "number": 108,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Usurpação",
+      "decision": "repair_needed",
+      "finding": "O fato é alteração de limites do art. 161, caput, mas a explicação cita § 1º, I, relativo a águas."
+    },
+    {
+      "id": "direito-penal-111",
+      "number": 111,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Apropriação indébita",
+      "decision": "repair_needed",
+      "finding": "Depositário que se apropria repete quase o mesmo caso da 100; avaliar efeito de função ou profissão na modalidade comum."
+    },
+    {
+      "id": "direito-penal-112",
+      "number": 112,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Apropriação indébita previdenciária",
+      "decision": "preserve_as_foundational",
+      "finding": "Hipótese própria de contribuição já descontada e não repassada, com prazo e consciência da conduta; manter a base do art. 168-A sem inferir causas extintivas genéricas."
+    },
+    {
+      "id": "direito-penal-113",
+      "number": 113,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Estelionato e furto mediante fraude",
+      "decision": "repair_needed",
+      "finding": "Traz distrator que afirma toda fraude irrelevante; aplicar autonomia da disposição da vítima sem repetir a 124."
+    },
+    {
+      "id": "direito-penal-121",
+      "number": 121,
+      "topic": "Crimes contra a propriedade imaterial",
+      "area": "Direitos autorais",
+      "decision": "repair_needed",
+      "finding": "Propriedade imaterial não integra as rubricas expressas do edital apresentado; realocar a síntese periférica conforme prioridade do plano, sem apagar patrimônio."
+    },
+    {
+      "id": "direito-penal-122",
+      "number": 122,
+      "topic": "Crimes contra a propriedade imaterial",
+      "area": "Usurpação de nome",
+      "decision": "repair_needed",
+      "finding": "Cita como vigente art. 185 revogado desde 2003 e cria falsa oposição geral ao art. 307; substituir o exercício, não só a referência."
+    },
+    {
+      "id": "direito-penal-126",
+      "number": 126,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Escusas familiares",
+      "decision": "repair_needed",
+      "finding": "Um distrator é sem exceção e outro consentimento válido torna a comparação mal delimitada; aplicar exceção por idade ou terceiro estranho."
+    },
+    {
+      "id": "direito-penal-127",
+      "number": 127,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Ação penal",
+      "decision": "repair_needed",
+      "finding": "Correto/incorreto genérico não testa regime específico; considerar redação de 2026 e delimitar data da regra para evitar confusão de representação."
+    },
+    {
+      "id": "direito-penal-128",
+      "number": 128,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Consumação",
+      "decision": "repair_needed",
+      "finding": "Deslocamento e retirada da esfera de disponibilidade estão vagos e a pergunta é tautológica; aplicar inversão da posse em caso concreto."
+    },
+    {
+      "id": "direito-penal-129",
+      "number": 129,
+      "topic": "Crimes contra o patrimônio",
+      "area": "Tentativa",
+      "decision": "repair_needed",
+      "finding": "Completar circunstâncias alheias à vontade não distingue tentativa de consumação; criar dinâmica patrimonial autossuficiente."
+    },
+    {
+      "id": "direito-penal-156",
+      "number": 156,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Peculato",
+      "decision": "preserve_as_foundational",
+      "finding": "Item literal de base do peculato, com posse funcional, bem público ou particular e apropriação ou desvio; alternativas são tipos funcionais reais."
+    },
+    {
+      "id": "direito-penal-157",
+      "number": 157,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Peculato-furto",
+      "decision": "preserve_as_foundational",
+      "finding": "A ausência de posse funcional e a facilidade do cargo distinguem peculato-furto; manter uma identificação básica dessa modalidade."
+    },
+    {
+      "id": "direito-penal-158",
+      "number": 158,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Peculato culposo",
+      "decision": "repair_needed",
+      "finding": "Pena de morte e transformação em crime de menor potencial ofensivo são opções artificiais; testar reparação e limite ao peculato culposo."
+    },
+    {
+      "id": "direito-penal-159",
+      "number": 159,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Inserção de dados falsos",
+      "decision": "repair_needed",
+      "finding": "Não explicita funcionário autorizado, elementar do art. 313-A; reconstruir o caso com sujeitos e finalidade definidos."
+    },
+    {
+      "id": "direito-penal-161",
+      "number": 161,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Extravio de livro oficial",
+      "decision": "repair_needed",
+      "finding": "Transcrição com quatro crimes distantes; comparar guarda em razão do cargo e alcance da figura de extravio."
+    },
+    {
+      "id": "direito-penal-162",
+      "number": 162,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Concussão",
+      "decision": "preserve_as_foundational",
+      "finding": "Definição de base da concussão e comparação com solicitação na explicação; alternativas pertencem ao núcleo funcional do edital."
+    },
+    {
+      "id": "direito-penal-163",
+      "number": 163,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Excesso de exação",
+      "decision": "preserve_as_foundational",
+      "finding": "Distingue modalidade específica de exação da concussão genérica e inclui tributo devido cobrado por meio ilegal; manter base do art. 316, § 1º."
+    },
+    {
+      "id": "direito-penal-164",
+      "number": 164,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Corrupção passiva",
+      "decision": "repair_needed",
+      "finding": "Recita o tipo e usa em qualquer situação no distrator; delimitar recebimento indireto e nexo funcional."
+    },
+    {
+      "id": "direito-penal-165",
+      "number": 165,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Corrupção ativa",
+      "decision": "preserve_as_foundational",
+      "finding": "Definição de base da corrupção ativa com finalidade relativa ao ato de ofício; alternativas funcionais comparáveis e sem erro de chave."
+    },
+    {
+      "id": "direito-penal-166",
+      "number": 166,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Diferença entre corrupção e concussão",
+      "decision": "repair_needed",
+      "finding": "Exigir versus solicitar já foi repetido; comparar exigência privada indevida com cobrança tributária específica."
+    },
+    {
+      "id": "direito-penal-167",
+      "number": 167,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Prevaricação",
+      "decision": "repair_needed",
+      "finding": "Completar pessoal entre interesses legítimos e religiosos institucionais pouco testa; avaliar mero atraso e finalidade específica."
+    },
+    {
+      "id": "direito-penal-168",
+      "number": 168,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Condescendência criminosa",
+      "decision": "repair_needed",
+      "finding": "A identificação da indulgência repete 245 e contém necessariamente; aprofundar subordinação e autoria."
+    },
+    {
+      "id": "direito-penal-169",
+      "number": 169,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Advocacia administrativa",
+      "decision": "preserve_as_foundational",
+      "finding": "Base de advocacia administrativa com patrocínio e uso da qualidade funcional; contrapõe tipos reais sem exigir inscrição na OAB."
+    },
+    {
+      "id": "direito-penal-171",
+      "number": 171,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Abandono de função",
+      "decision": "repair_needed",
+      "finding": "Nome do crime está no verbo e há necessariamente; distinguir abandono penal de ausência episódica sem dolo de abandonar."
+    },
+    {
+      "id": "direito-penal-172",
+      "number": 172,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Exercício funcional ilegal",
+      "decision": "preserve_as_foundational",
+      "finding": "Contempla início antecipado e continuação após ciência oficial; diferencia de usurpação por particular. Mantido como base do art. 324."
+    },
+    {
+      "id": "direito-penal-173",
+      "number": 173,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Violação de sigilo funcional",
+      "decision": "repair_needed",
+      "finding": "Questão sem sujeito explícito, com segredo profissional como alternativa ampla e necessariamente; delimitar dever de segredo e nexo com o cargo."
+    },
+    {
+      "id": "direito-penal-174",
+      "number": 174,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Violação de sigilo de proposta",
+      "decision": "repair_needed",
+      "finding": "Referência isolada ao art. 326 não delimita a hipótese atual de sigilo de proposta em processo licitatório do art. 337-J; atualizar caso e fonte sem afirmar revogação expressa inexistente."
+    },
+    {
+      "id": "direito-penal-176",
+      "number": 176,
+      "topic": "Crimes praticados por particular contra a Administração",
+      "area": "Resistência",
+      "decision": "preserve_as_foundational",
+      "finding": "Regra completa de resistência, incluindo auxiliar e ato legal; manter como base a ser complementada pelos casos de resultado do lote 3."
+    },
+    {
+      "id": "direito-penal-177",
+      "number": 177,
+      "topic": "Crimes praticados por particular contra a Administração",
+      "area": "Desobediência",
+      "decision": "repair_needed",
+      "finding": "Repete o nome após o mesmo verbo e mistura necessariamente; trabalhar ordem dirigida a destinatário e possibilidade de cumprimento."
+    },
+    {
+      "id": "direito-penal-178",
+      "number": 178,
+      "topic": "Crimes praticados por particular contra a Administração",
+      "area": "Desacato",
+      "decision": "repair_needed",
+      "finding": "Desacatar configura desacato é tautologia; delimitar nexo funcional fora do exercício com ofensa presencial."
+    },
+    {
+      "id": "direito-penal-179",
+      "number": 179,
+      "topic": "Crimes praticados por particular contra a Administração",
+      "area": "Tráfico de influência",
+      "decision": "preserve_as_foundational",
+      "finding": "Único item básico específico de negociar influência do art. 332 neste recorte; alternativas reais de crimes funcionais e contra a Administração."
+    },
+    {
+      "id": "direito-penal-180",
+      "number": 180,
+      "topic": "Crimes praticados por particular contra a Administração",
+      "area": "Contrabando",
+      "decision": "repair_needed",
+      "finding": "Importar proibido configura contrabando repete 241; dar objetivo à exportação e à exigência de proibição jurídica."
+    },
+    {
+      "id": "direito-penal-181",
+      "number": 181,
+      "topic": "Crimes praticados por particular contra a Administração",
+      "area": "Descaminho",
+      "decision": "repair_needed",
+      "finding": "Definição pura repete o núcleo; aplicar tributo parcialmente iludido e objeto permitido."
+    },
+    {
+      "id": "direito-penal-182",
+      "number": 182,
+      "topic": "Crimes praticados por particular contra a Administração",
+      "area": "Contrabando e descaminho",
+      "decision": "repair_needed",
+      "finding": "Dolo/culpa, bens públicos/privados e sinonímia criam descarte fácil; aplicar duas operações concretas."
+    },
+    {
+      "id": "direito-penal-183",
+      "number": 183,
+      "topic": "Crimes praticados por particular contra a Administração",
+      "area": "Impedimento ou perturbação de concorrência",
+      "decision": "repair_needed",
+      "finding": "Mistura concorrência e hasta sem delimitar o regime atual; substituir pergunta de bem jurídico por caso de processo licitatório do art. 337-I."
+    },
+    {
+      "id": "direito-penal-184",
+      "number": 184,
+      "topic": "Crimes praticados por particular contra a Administração",
+      "area": "Inutilização de edital",
+      "decision": "preserve_as_foundational",
+      "finding": "Base de inutilização de edital ou sinal oficial do art. 336; delimita origem pública e meios típicos sem referência normativa desatualizada identificada."
+    },
+    {
+      "id": "direito-penal-185",
+      "number": 185,
+      "topic": "Crimes praticados por particular contra a Administração",
+      "area": "Subtração de documento",
+      "decision": "preserve_as_foundational",
+      "finding": "Base da subtração ou inutilização de documento sob custódia funcional, do art. 337; explicação preserva o vínculo com o serviço público."
+    },
+    {
+      "id": "direito-penal-186",
+      "number": 186,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Peculato e corrupção",
+      "decision": "repair_needed",
+      "finding": "Troca nominal em conclusão já explicada, com delitos distantes; usar peculato mediante erro de outrem como objetivo próprio."
+    },
+    {
+      "id": "direito-penal-187",
+      "number": 187,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Prevaricação",
+      "decision": "preserve_as_foundational",
+      "finding": "Caso curto de omissão por finalidade pessoal, sem vantagem; alternativas próximas permitem distinguir prevaricação de concussão e corrupção."
+    },
+    {
+      "id": "direito-penal-188",
+      "number": 188,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Resistência e desobediência",
+      "decision": "repair_needed",
+      "finding": "Repete resistência da 176; aplicar ameaça ao auxiliar do funcionário na execução legal."
+    },
+    {
+      "id": "direito-penal-189",
+      "number": 189,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Sigilo funcional",
+      "decision": "repair_needed",
+      "finding": "Sigilo versus furto, moeda e crime impossível são alternativas distantes; distinguir informação pública de segredo funcional."
+    },
+    {
+      "id": "direito-penal-191",
+      "number": 191,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Equiparação funcional",
+      "decision": "repair_needed",
+      "finding": "Nos termos da lei penal se responde sem conhecer equiparação; avaliar entidade paraestatal sem exigir vínculo estatutário."
+    },
+    {
+      "id": "direito-penal-193",
+      "number": 193,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Bem jurídico",
+      "decision": "repair_needed",
+      "finding": "Função administrativa entre religiosa e familiar não testa conhecimento; usar limites de tutela sem presumir crime por irregularidade."
+    },
+    {
+      "id": "direito-penal-196",
+      "number": 196,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Concurso de crimes",
+      "decision": "repair_needed",
+      "finding": "O enunciado já declara violência autônoma não absorvida e a correta repete concurso; delimitar nexo funcional e meio de exigência."
+    },
+    {
+      "id": "direito-penal-197",
+      "number": 197,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Dolo",
+      "decision": "preserve_as_foundational",
+      "finding": "Pergunta negativa sobre responsabilidade objetiva, preservando análise de elementos subjetivos; não exclui o peculato culposo legalmente previsto."
+    },
+    {
+      "id": "direito-penal-198",
+      "number": 198,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Síntese",
+      "decision": "preserve_as_foundational",
+      "finding": "Uma síntese de associações entre verbos e tipos funcionais, sem ser mantida como substituta dos casos de aplicação já reformulados."
+    },
+    {
+      "id": "direito-penal-199",
+      "number": 199,
+      "topic": "Crimes contra a Administração Pública",
+      "area": "Síntese",
+      "decision": "preserve_as_foundational",
+      "finding": "Uma síntese de distinções entre descaminho, contrabando, resistência, desobediência e desacato; todas as alternativas usam categorias do mesmo núcleo."
+    }
+  ],
+  "priorityNumbers": [
+    93,
+    97,
+    101,
+    108,
+    121,
+    122,
+    159,
+    174,
+    183
+  ],
+  "complementaryLots": [
+    {
+      "lot": 4,
+      "count": 50,
+      "items": [
+        {
+          "id": "direito-penal-093",
+          "number": 93,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Violação de dispositivo informático",
+          "decision": "repair_needed",
+          "finding": "Inclui mecanismo de segurança como exigência atual do art. 154-A, retirada da redação em 2021; também está indevidamente classificado como patrimônio."
+        },
+        {
+          "id": "direito-penal-097",
+          "number": 97,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Apropriação de coisa achada",
+          "decision": "repair_needed",
+          "finding": "Mistura coisa recebida por erro do caput com coisa achada do parágrafo único, II, e não informa os quinze dias."
+        },
+        {
+          "id": "direito-penal-101",
+          "number": 101,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Furto noturno",
+          "decision": "repair_needed",
+          "finding": "Majorante do repouso noturno foi alterada para metade pela Lei 15.397/2026; a chave antiga de um terço está desatualizada."
+        },
+        {
+          "id": "direito-penal-108",
+          "number": 108,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Usurpação",
+          "decision": "repair_needed",
+          "finding": "O fato é alteração de limites do art. 161, caput, mas a explicação cita § 1º, I, relativo a águas."
+        },
+        {
+          "id": "direito-penal-121",
+          "number": 121,
+          "topic": "Crimes contra a propriedade imaterial",
+          "area": "Direitos autorais",
+          "decision": "repair_needed",
+          "finding": "Propriedade imaterial não integra as rubricas expressas do edital apresentado; realocar a síntese periférica conforme prioridade do plano, sem apagar patrimônio."
+        },
+        {
+          "id": "direito-penal-122",
+          "number": 122,
+          "topic": "Crimes contra a propriedade imaterial",
+          "area": "Usurpação de nome",
+          "decision": "repair_needed",
+          "finding": "Cita como vigente art. 185 revogado desde 2003 e cria falsa oposição geral ao art. 307; substituir o exercício, não só a referência."
+        },
+        {
+          "id": "direito-penal-159",
+          "number": 159,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Inserção de dados falsos",
+          "decision": "repair_needed",
+          "finding": "Não explicita funcionário autorizado, elementar do art. 313-A; reconstruir o caso com sujeitos e finalidade definidos."
+        },
+        {
+          "id": "direito-penal-174",
+          "number": 174,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Violação de sigilo de proposta",
+          "decision": "repair_needed",
+          "finding": "Referência isolada ao art. 326 não delimita a hipótese atual de sigilo de proposta em processo licitatório do art. 337-J; atualizar caso e fonte sem afirmar revogação expressa inexistente."
+        },
+        {
+          "id": "direito-penal-183",
+          "number": 183,
+          "topic": "Crimes praticados por particular contra a Administração",
+          "area": "Impedimento ou perturbação de concorrência",
+          "decision": "repair_needed",
+          "finding": "Mistura concorrência e hasta sem delimitar o regime atual; substituir pergunta de bem jurídico por caso de processo licitatório do art. 337-I."
+        },
+        {
+          "id": "direito-penal-005",
+          "number": 5,
+          "topic": "Aplicação da lei penal",
+          "area": "Lei temporária e excepcional",
+          "decision": "repair_needed",
+          "finding": "Ultratividade repetida com três distratores artificiais; trocar por distinção entre expiração da lei e mudança real da valoração penal."
+        },
+        {
+          "id": "direito-penal-009",
+          "number": 9,
+          "topic": "Fato típico",
+          "area": "Omissão imprópria",
+          "decision": "repair_needed",
+          "finding": "Duas exclusões absolutas e exigência fictícia de cartório; testar possibilidade efetiva de agir e fonte de garantia."
+        },
+        {
+          "id": "direito-penal-011",
+          "number": 11,
+          "topic": "Iter criminis",
+          "area": "Desistência voluntária",
+          "decision": "repair_needed",
+          "finding": "Efeito do art. 15 entre alternativas de consumação sem resultado e atipicidade mesmo de outro delito; reconstruir caso e consequências residuais."
+        },
+        {
+          "id": "direito-penal-014",
+          "number": 14,
+          "topic": "Iter criminis",
+          "area": "Crime impossível",
+          "decision": "repair_needed",
+          "finding": "Enunciado já declara a impossibilidade absoluta e a opção a repete; criar distinção entre ineficácia relativa e absoluta."
+        },
+        {
+          "id": "direito-penal-015",
+          "number": 15,
+          "topic": "Elemento subjetivo",
+          "area": "Dolo eventual",
+          "decision": "repair_needed",
+          "finding": "Quatro respostas elimináveis por ausência de dolo direto ou exclusões universais; exigir análise do assentimento ao resultado."
+        },
+        {
+          "id": "direito-penal-018",
+          "number": 18,
+          "topic": "Erro de proibição",
+          "area": "Inevitabilidade",
+          "decision": "repair_needed",
+          "finding": "Erro inevitável contraposto a agravamento, contravenção e irrelevância; testar diferença entre ignorar a lei e erro inevitável sobre ilicitude."
+        },
+        {
+          "id": "direito-penal-019",
+          "number": 19,
+          "topic": "Culpabilidade",
+          "area": "Coação irresistível",
+          "decision": "repair_needed",
+          "finding": "Coação respondida com vítima ou ninguém como responsáveis; delimitar coação moral versus física e culpabilidade."
+        },
+        {
+          "id": "direito-penal-022",
+          "number": 22,
+          "topic": "Ilicitude",
+          "area": "Legítima defesa",
+          "decision": "repair_needed",
+          "finding": "Vários quantificadores artificiais; confrontar agressão iminente, defesa de terceiro e excesso sem repetir a definição."
+        },
+        {
+          "id": "direito-penal-027",
+          "number": 27,
+          "topic": "Fato típico",
+          "area": "Tipicidade",
+          "decision": "repair_needed",
+          "finding": "Correta curta entre referências a investigação e regulamento; delimitar ofensividade material sem confundir descriminalização."
+        },
+        {
+          "id": "direito-penal-028",
+          "number": 28,
+          "topic": "Ilicitude",
+          "area": "Estado de necessidade",
+          "decision": "repair_needed",
+          "finding": "Vingança e diversão como preenchimento de alternativas; explorar dever legal de enfrentar perigo e seus limites."
+        },
+        {
+          "id": "direito-penal-029",
+          "number": 29,
+          "topic": "Ilicitude",
+          "area": "Legítima defesa",
+          "decision": "repair_needed",
+          "finding": "Completar seu ou de outrem não exige aplicação; distinguir agressão já encerrada de agressão atual ou iminente."
+        },
+        {
+          "id": "direito-penal-030",
+          "number": 30,
+          "topic": "Ilicitude",
+          "area": "Excludentes de ilicitude",
+          "decision": "repair_needed",
+          "finding": "Enumeração de justificantes pode ser mais útil com confronto entre erro permissivo e justificante real."
+        },
+        {
+          "id": "direito-penal-032",
+          "number": 32,
+          "topic": "Ilicitude",
+          "area": "Estrito cumprimento do dever legal",
+          "decision": "repair_needed",
+          "finding": "Prisão legal identificada apenas pelo nome; comparar dever do agente público e exercício facultativo pelo particular."
+        },
+        {
+          "id": "direito-penal-035",
+          "number": 35,
+          "topic": "Culpabilidade",
+          "area": "Imputabilidade",
+          "decision": "repair_needed",
+          "finding": "Repete menoridade e contém isenção de qualquer consequência; testar aferição temporal sem duplicar a questão 24."
+        },
+        {
+          "id": "direito-penal-036",
+          "number": 36,
+          "topic": "Culpabilidade",
+          "area": "Imputabilidade",
+          "decision": "repair_needed",
+          "finding": "Conceito de inimputabilidade recitado com respostas de iter criminis; avaliar necessidade de vínculo entre doença e incapacidade no momento relevante."
+        },
+        {
+          "id": "direito-penal-037",
+          "number": 37,
+          "topic": "Culpabilidade",
+          "area": "Semi-imputabilidade",
+          "decision": "repair_needed",
+          "finding": "Alternativa de pena de morte e conversão em contravenção inviabilizam distratores; reconstruir capacidade parcial e efeito legal."
+        },
+        {
+          "id": "direito-penal-039",
+          "number": 39,
+          "topic": "Culpabilidade",
+          "area": "Embriaguez",
+          "decision": "repair_needed",
+          "finding": "Quatro exclusões incompatíveis com embriaguez comum; testar imputabilidade sem responsabilidade objetiva pelo resultado."
+        },
+        {
+          "id": "direito-penal-041",
+          "number": 41,
+          "topic": "Culpabilidade",
+          "area": "Coação moral irresistível",
+          "decision": "repair_needed",
+          "finding": "Coator entre vítima, policial e juiz é trivial; delimitar ordem hierárquica manifestamente ilegal em contraste com coação moral."
+        },
+        {
+          "id": "direito-penal-043",
+          "number": 43,
+          "topic": "Erro",
+          "area": "Erro de proibição",
+          "decision": "repair_needed",
+          "finding": "Repete questão 18; dar objetivo próprio ao erro evitável ou consciência potencial, com alternativas reais."
+        },
+        {
+          "id": "direito-penal-044",
+          "number": 44,
+          "topic": "Erro",
+          "area": "Erro de proibição",
+          "decision": "repair_needed",
+          "finding": "Frações entre extinção e aumento sem caso; aplicar redução do erro evitável com cálculo definido."
+        },
+        {
+          "id": "direito-penal-045",
+          "number": 45,
+          "topic": "Erro",
+          "area": "Erro de tipo",
+          "decision": "repair_needed",
+          "finding": "Distratores processuais e civis desconexos; usar erro determinado por terceiro, previsto no art. 20, § 2º."
+        },
+        {
+          "id": "direito-penal-046",
+          "number": 46,
+          "topic": "Erro",
+          "area": "Erro sobre a pessoa",
+          "decision": "repair_needed",
+          "finding": "O nome erro sobre a pessoa já aparece no enunciado; aplicar as qualidades da vítima visada em caso delimitado."
+        },
+        {
+          "id": "direito-penal-047",
+          "number": 47,
+          "topic": "Concurso de pessoas",
+          "area": "Autoria e participação",
+          "decision": "repair_needed",
+          "finding": "Completar culpabilidade entre condição econômica e preferência de pena é insuficiente; delimitar contribuição e vínculo subjetivo."
+        },
+        {
+          "id": "direito-penal-048",
+          "number": 48,
+          "topic": "Concurso de pessoas",
+          "area": "Participação de menor importância",
+          "decision": "repair_needed",
+          "finding": "Perdão da vítima e metade obrigatória são distratores artificiais; distinguir participação acessória e papel de autoria."
+        },
+        {
+          "id": "direito-penal-049",
+          "number": 49,
+          "topic": "Concurso de pessoas",
+          "area": "Cooperação dolosamente distinta",
+          "decision": "repair_needed",
+          "finding": "A própria definição fornece o rótulo; aplicar participação em crime menos grave e previsibilidade do resultado."
+        },
+        {
+          "id": "direito-penal-081",
+          "number": 81,
+          "topic": "Crimes contra a inviolabilidade de segredos",
+          "area": "Violação de segredo profissional",
+          "decision": "repair_needed",
+          "finding": "O tipo é recitado entre crimes distantes; testar revelação profissional, justa causa e potencial de dano."
+        },
+        {
+          "id": "direito-penal-082",
+          "number": 82,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Furto",
+          "decision": "repair_needed",
+          "finding": "Identificação repetida de furto com opção em qualquer contexto; dar objetivo de consumação ou objeto alheio sem redundância."
+        },
+        {
+          "id": "direito-penal-084",
+          "number": 84,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Furto qualificado",
+          "decision": "repair_needed",
+          "finding": "Pergunta chama expressamente o meio de dado qualificante e pede seu nome; aplicar obstáculo versus a própria coisa."
+        },
+        {
+          "id": "direito-penal-085",
+          "number": 85,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Roubo",
+          "decision": "repair_needed",
+          "finding": "Definição longa termina no nome roubo; testar redução de resistência por meio diverso da violência imediata."
+        },
+        {
+          "id": "direito-penal-087",
+          "number": 87,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Extorsão",
+          "decision": "repair_needed",
+          "finding": "Transcrição de extorsão pede seu nome; usar finalidade de vantagem devida e distinguir a figura indicada."
+        },
+        {
+          "id": "direito-penal-088",
+          "number": 88,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Apropriação indébita",
+          "decision": "repair_needed",
+          "finding": "Apropriação recitada, repetindo casos de posse inicial; testar a exigência de intenção de assenhoramento e mero atraso."
+        },
+        {
+          "id": "direito-penal-089",
+          "number": 89,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Estelionato",
+          "decision": "repair_needed",
+          "finding": "Nome do estelionato após transcrição com necessariamente no distrator; testar posição do terceiro enganado e prejuízo."
+        },
+        {
+          "id": "direito-penal-090",
+          "number": 90,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Receptação",
+          "decision": "repair_needed",
+          "finding": "Dano culposo sem tipo comum como alternativa e simples repetição; usar receptação imprópria por influir em terceiro de boa-fé."
+        },
+        {
+          "id": "direito-penal-091",
+          "number": 91,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Receptação culposa",
+          "decision": "repair_needed",
+          "finding": "Culpa oposta a dolo de matar e motivo torpe; testar os verbos da receptação culposa e limite de sua previsão."
+        },
+        {
+          "id": "direito-penal-092",
+          "number": 92,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Dano",
+          "decision": "repair_needed",
+          "finding": "Definição de dano entre nomes de outros tipos; testar inutilizar sem destruir e relevância do dolo."
+        },
+        {
+          "id": "direito-penal-094",
+          "number": 94,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Fraude e subtração",
+          "decision": "repair_needed",
+          "finding": "Dois distratores fora da dinâmica e quantificador absoluto; aplicar fraude instrumental para subtração."
+        },
+        {
+          "id": "direito-penal-099",
+          "number": 99,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Patrimônio",
+          "decision": "repair_needed",
+          "finding": "A pergunta negativa admite também A: prejuízo não cria ilícito penal em qualquer circunstância. Reconstruir para resposta única."
+        },
+        {
+          "id": "direito-penal-103",
+          "number": 103,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Objeto material do furto",
+          "decision": "repair_needed",
+          "finding": "Energia equiparada repete a questão 83 recém-revisada; dar objetivo diferente no campo de subtração de bens."
+        },
+        {
+          "id": "direito-penal-104",
+          "number": 104,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Roubo impróprio",
+          "decision": "repair_needed",
+          "finding": "Falta logo depois, necessário à modalidade imprópria; também duplica a questão 105."
+        },
+        {
+          "id": "direito-penal-106",
+          "number": 106,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Extorsão mediante sequestro",
+          "decision": "repair_needed",
+          "finding": "O nome da extorsão mediante sequestro vem após sua definição; explorar condição de resgate e vítima diversa do pagador."
+        },
+        {
+          "id": "direito-penal-107",
+          "number": 107,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Extorsão",
+          "decision": "repair_needed",
+          "finding": "Transferência sob ameaça repete 125 e 217 antigos; aprofundar restrição de liberdade no art. 158, § 3º."
+        }
+      ]
+    },
+    {
+      "lot": 5,
+      "count": 25,
+      "items": [
+        {
+          "id": "direito-penal-111",
+          "number": 111,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Apropriação indébita",
+          "decision": "repair_needed",
+          "finding": "Depositário que se apropria repete quase o mesmo caso da 100; avaliar efeito de função ou profissão na modalidade comum."
+        },
+        {
+          "id": "direito-penal-113",
+          "number": 113,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Estelionato e furto mediante fraude",
+          "decision": "repair_needed",
+          "finding": "Traz distrator que afirma toda fraude irrelevante; aplicar autonomia da disposição da vítima sem repetir a 124."
+        },
+        {
+          "id": "direito-penal-126",
+          "number": 126,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Escusas familiares",
+          "decision": "repair_needed",
+          "finding": "Um distrator é sem exceção e outro consentimento válido torna a comparação mal delimitada; aplicar exceção por idade ou terceiro estranho."
+        },
+        {
+          "id": "direito-penal-127",
+          "number": 127,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Ação penal",
+          "decision": "repair_needed",
+          "finding": "Correto/incorreto genérico não testa regime específico; considerar redação de 2026 e delimitar data da regra para evitar confusão de representação."
+        },
+        {
+          "id": "direito-penal-128",
+          "number": 128,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Consumação",
+          "decision": "repair_needed",
+          "finding": "Deslocamento e retirada da esfera de disponibilidade estão vagos e a pergunta é tautológica; aplicar inversão da posse em caso concreto."
+        },
+        {
+          "id": "direito-penal-129",
+          "number": 129,
+          "topic": "Crimes contra o patrimônio",
+          "area": "Tentativa",
+          "decision": "repair_needed",
+          "finding": "Completar circunstâncias alheias à vontade não distingue tentativa de consumação; criar dinâmica patrimonial autossuficiente."
+        },
+        {
+          "id": "direito-penal-158",
+          "number": 158,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Peculato culposo",
+          "decision": "repair_needed",
+          "finding": "Pena de morte e transformação em crime de menor potencial ofensivo são opções artificiais; testar reparação e limite ao peculato culposo."
+        },
+        {
+          "id": "direito-penal-161",
+          "number": 161,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Extravio de livro oficial",
+          "decision": "repair_needed",
+          "finding": "Transcrição com quatro crimes distantes; comparar guarda em razão do cargo e alcance da figura de extravio."
+        },
+        {
+          "id": "direito-penal-164",
+          "number": 164,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Corrupção passiva",
+          "decision": "repair_needed",
+          "finding": "Recita o tipo e usa em qualquer situação no distrator; delimitar recebimento indireto e nexo funcional."
+        },
+        {
+          "id": "direito-penal-166",
+          "number": 166,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Diferença entre corrupção e concussão",
+          "decision": "repair_needed",
+          "finding": "Exigir versus solicitar já foi repetido; comparar exigência privada indevida com cobrança tributária específica."
+        },
+        {
+          "id": "direito-penal-167",
+          "number": 167,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Prevaricação",
+          "decision": "repair_needed",
+          "finding": "Completar pessoal entre interesses legítimos e religiosos institucionais pouco testa; avaliar mero atraso e finalidade específica."
+        },
+        {
+          "id": "direito-penal-168",
+          "number": 168,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Condescendência criminosa",
+          "decision": "repair_needed",
+          "finding": "A identificação da indulgência repete 245 e contém necessariamente; aprofundar subordinação e autoria."
+        },
+        {
+          "id": "direito-penal-171",
+          "number": 171,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Abandono de função",
+          "decision": "repair_needed",
+          "finding": "Nome do crime está no verbo e há necessariamente; distinguir abandono penal de ausência episódica sem dolo de abandonar."
+        },
+        {
+          "id": "direito-penal-173",
+          "number": 173,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Violação de sigilo funcional",
+          "decision": "repair_needed",
+          "finding": "Questão sem sujeito explícito, com segredo profissional como alternativa ampla e necessariamente; delimitar dever de segredo e nexo com o cargo."
+        },
+        {
+          "id": "direito-penal-177",
+          "number": 177,
+          "topic": "Crimes praticados por particular contra a Administração",
+          "area": "Desobediência",
+          "decision": "repair_needed",
+          "finding": "Repete o nome após o mesmo verbo e mistura necessariamente; trabalhar ordem dirigida a destinatário e possibilidade de cumprimento."
+        },
+        {
+          "id": "direito-penal-178",
+          "number": 178,
+          "topic": "Crimes praticados por particular contra a Administração",
+          "area": "Desacato",
+          "decision": "repair_needed",
+          "finding": "Desacatar configura desacato é tautologia; delimitar nexo funcional fora do exercício com ofensa presencial."
+        },
+        {
+          "id": "direito-penal-180",
+          "number": 180,
+          "topic": "Crimes praticados por particular contra a Administração",
+          "area": "Contrabando",
+          "decision": "repair_needed",
+          "finding": "Importar proibido configura contrabando repete 241; dar objetivo à exportação e à exigência de proibição jurídica."
+        },
+        {
+          "id": "direito-penal-181",
+          "number": 181,
+          "topic": "Crimes praticados por particular contra a Administração",
+          "area": "Descaminho",
+          "decision": "repair_needed",
+          "finding": "Definição pura repete o núcleo; aplicar tributo parcialmente iludido e objeto permitido."
+        },
+        {
+          "id": "direito-penal-182",
+          "number": 182,
+          "topic": "Crimes praticados por particular contra a Administração",
+          "area": "Contrabando e descaminho",
+          "decision": "repair_needed",
+          "finding": "Dolo/culpa, bens públicos/privados e sinonímia criam descarte fácil; aplicar duas operações concretas."
+        },
+        {
+          "id": "direito-penal-186",
+          "number": 186,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Peculato e corrupção",
+          "decision": "repair_needed",
+          "finding": "Troca nominal em conclusão já explicada, com delitos distantes; usar peculato mediante erro de outrem como objetivo próprio."
+        },
+        {
+          "id": "direito-penal-188",
+          "number": 188,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Resistência e desobediência",
+          "decision": "repair_needed",
+          "finding": "Repete resistência da 176; aplicar ameaça ao auxiliar do funcionário na execução legal."
+        },
+        {
+          "id": "direito-penal-189",
+          "number": 189,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Sigilo funcional",
+          "decision": "repair_needed",
+          "finding": "Sigilo versus furto, moeda e crime impossível são alternativas distantes; distinguir informação pública de segredo funcional."
+        },
+        {
+          "id": "direito-penal-191",
+          "number": 191,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Equiparação funcional",
+          "decision": "repair_needed",
+          "finding": "Nos termos da lei penal se responde sem conhecer equiparação; avaliar entidade paraestatal sem exigir vínculo estatutário."
+        },
+        {
+          "id": "direito-penal-193",
+          "number": 193,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Bem jurídico",
+          "decision": "repair_needed",
+          "finding": "Função administrativa entre religiosa e familiar não testa conhecimento; usar limites de tutela sem presumir crime por irregularidade."
+        },
+        {
+          "id": "direito-penal-196",
+          "number": 196,
+          "topic": "Crimes contra a Administração Pública",
+          "area": "Concurso de crimes",
+          "decision": "repair_needed",
+          "finding": "O enunciado já declara violência autônoma não absorvida e a correta repete concurso; delimitar nexo funcional e meio de exigência."
+        }
+      ]
+    }
+  ],
+  "limits": "75 ajustes não significam 75 gabaritos errados. Há erros normativos, ambiguidade, deficiência de distratores e redundância, individualmente separados. Não declara encerramento da matéria nem acrescenta questões."
+}

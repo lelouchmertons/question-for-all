@@ -1,3 +1,4 @@
+import {penalAjustesLote4} from './penal-ajustes-lote4.js?v=1';
 import {penalAjustesLote1} from './penal-ajustes-lote1.js?v=1';
 import {penalAjustesLote2} from './penal-ajustes-lote2.js?v=1';
 import {penalAjustesLote3} from './penal-ajustes-lote3.js?v=1';
@@ -24042,3 +24043,8 @@ const penalAjustesL3=new Map(penalAjustesLote3.map(q=>[q.id,q]));
 if(penalAjustesL3.size!==50)throw new Error('Lote 3 de ajustes de Penal deve conter 50 IDs.');
 questionBank.questions=questionBank.questions.map(q=>penalAjustesL3.get(q.id)||q);
 questionBank.review.penalAjustesLote3={date:'2026-12-11',count:50,ids:[...penalAjustesL3.keys()],contentVersion:'penal-ajustes-20261211-l3'};
+
+const penalAjustesL4=new Map(penalAjustesLote4.map(q=>[q.id,q]));
+if(penalAjustesL4.size!==50)throw new Error('Lote complementar 4 de Penal deve conter 50 IDs.');
+questionBank.questions=questionBank.questions.map(q=>penalAjustesL4.get(q.id)||q);
+questionBank.review.penalAjustesLote4={date:'2026-12-11',count:50,ids:[...penalAjustesL4.keys()],contentVersion:'penal-ajustes-20261211-l4'};

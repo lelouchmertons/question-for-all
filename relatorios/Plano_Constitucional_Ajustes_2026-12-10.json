@@ -9,7 +9,7 @@
   "lots": [
     {
       "lot": 1,
-      "status": "implemented_verified_pending_publication",
+      "status": "published_verified",
       "count": 50,
       "items": [
         {
@@ -2376,6 +2376,11 @@
         "preservationChecksRead": 80,
         "editorialAttention": 71,
         "report": "Constitucional_Conferencia_Complementar_Lote_1_2026-12-10.json"
+      },
+      "publication": {
+        "commit": "dc3307c",
+        "url": "https://question-for-all.vercel.app/",
+        "report": "Publicacao_Constitucional_Ajustes_Lote_1_2026-12-10.json"
       }
     },
     {

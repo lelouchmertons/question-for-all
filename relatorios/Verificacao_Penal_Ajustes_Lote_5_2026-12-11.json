@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-11",
+  "baseline": "aa927e1",
+  "status": "passed",
+  "changed": 26,
+  "planned": 25,
+  "incidental": 1,
+  "siteTotal": 5350,
+  "penalTotal": 250,
+  "otherQuestionsUnchanged": 5324,
+  "allIdsNumbersPreserved": true,
+  "classificationChanges": [
+    98,
+    161,
+    166,
+    186,
+    193,
+    196
+  ],
+  "previousFourLotsUnchangedAndMatchAuthorReports": true,
+  "distribution": {
+    "A": 4,
+    "B": 6,
+    "C": 6,
+    "D": 5,
+    "E": 5
+  },
+  "maxEqualAnswerRun": 3,
+  "maxEqualAnswerRunByQuestionNumber": 3,
+  "exactDuplicateCompleteItems": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "historyCases": 130,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 26,
+  "individualRationales": 130,
+  "specificDistractorReasons": 104,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/corrupcao-ativa-corrupcao-passiva-peculato-e-concussao",
+      "https://www.stj.jus.br/websecstj/cgi/revista/REJ.cgi/ATC?dt=20110908&formato=HTML&nreg=200300518676&salvar=false&seq=15844800&tipo=91",
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm",
+      "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=1185",
+      "https://noticias.stf.jus.br/postsnoticias/fim-da-isencao-de-pena-em-crimes-patrimoniais-entre-familiares-vale-a-partir-do-julgamento-decide-stf/",
+      "https://www.stf.jus.br/arquivo/cms/informativoSTF/anexo/Informativo_PDF/Informativo_stf_1239.pdf",
+      "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=%27582%27.num."
+    ],
+    "precision": [
+      "Art. 168, § 1º, III: aumento por recebimento profissional, sem presumir fraude inicial.",
+      "Arts. 181 e 182: decisão final do STF de novembro, não mera proposta inicial do relator.",
+      "Art. 171: fato posterior à Lei 15.397/2026, sem retroatividade presumida.",
+      "Súmula 582: inversão da posse versus recuperação imediata.",
+      "Art. 312, § 3º: reparação com benefício específico para forma culposa.",
+      "Art. 325, § 1º, I: fornecimento de senha para acesso indevido.",
+      "Art. 334-A, § 1º, II: mercadoria sujeita a autorização e importação clandestina.",
+      "Art. 316: qualidade de servidor não substitui nexo da exigência com a função."
+    ]
+  },
+  "preservationReview": {
+    "originalRead": 100,
+    "originallyPreserved": 25,
+    "retainedAfterCurrentSTFCheck": 24,
+    "confirmedRepairsCompleted": 75,
+    "incidentalRepairCompleted": 1,
+    "pending": 0
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 306,
+  "appVersion": 313,
+  "cacheVersion": 330,
+  "remaining": {
+    "initialCandidateLots": 0,
+    "provisionalItemsNotYetRead": 0,
+    "confirmedRepairLots": 0,
+    "confirmedRepairQuestions": 0
+  },
+  "limits": "Fecha a execução das decisões documentadas: 226 revisadas/substituídas e 24 mantidas. Não equivale a calibração psicométrica, cobertura de toda a legislação penal ou garantia absoluta de ausência de erros."
+}

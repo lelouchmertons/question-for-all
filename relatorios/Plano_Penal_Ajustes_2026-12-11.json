@@ -6,7 +6,7 @@
   "total": 250,
   "selected": 150,
   "provisionallyPreserved": 100,
-  "status": "complementary_repairs_in_progress",
+  "status": "all_identified_repairs_implemented_pending_publication",
   "priorities": [
     "Corrigir a classificação da questão 120 e revisar a explicação inteira.",
     "Ampliar punibilidade: não há questão cujo tópico seja punibilidade, e suas quatro ocorrências textuais são incidentais. Nenhuma ocorrência textual de prescrição/decadência nesta matéria.",
@@ -6351,7 +6351,7 @@
     {
       "lot": 5,
       "count": 25,
-      "status": "planned",
+      "status": "implemented_verified_pending_publication",
       "source": "Conferencia_Penal_Preservados_2026-12-11.json",
       "items": [
         {
@@ -6554,7 +6554,14 @@
           "decision": "repair_needed",
           "finding": "O enunciado já declara violência autônoma não absorvida e a correta repete concurso; delimitar nexo funcional e meio de exigência."
         }
-      ]
+      ],
+      "result": {
+        "rewritten": 26,
+        "planned": 25,
+        "incidental": 1,
+        "report": "Autoria_Penal_Ajustes_Lote_5_2026-12-11.json",
+        "verification": "Verificacao_Penal_Ajustes_Lote_5_2026-12-11.json"
+      }
     }
   ],
   "provisionalPreservationChecks": [
@@ -6837,7 +6844,7 @@
     {
       "id": "direito-penal-098",
       "number": 98,
-      "status": "preserve_as_foundational",
+      "status": "repaired_pending_publication",
       "finding": "Distingue natureza pessoal da escusa de tipicidade, ilicitude e consequências civis; redação não afirma imunidade familiar ilimitada."
     },
     {
@@ -6885,7 +6892,7 @@
     {
       "id": "direito-penal-111",
       "number": 111,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Depositário que se apropria repete quase o mesmo caso da 100; avaliar efeito de função ou profissão na modalidade comum."
     },
     {
@@ -6897,7 +6904,7 @@
     {
       "id": "direito-penal-113",
       "number": 113,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Traz distrator que afirma toda fraude irrelevante; aplicar autonomia da disposição da vítima sem repetir a 124."
     },
     {
@@ -6915,25 +6922,25 @@
     {
       "id": "direito-penal-126",
       "number": 126,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Um distrator é sem exceção e outro consentimento válido torna a comparação mal delimitada; aplicar exceção por idade ou terceiro estranho."
     },
     {
       "id": "direito-penal-127",
       "number": 127,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Correto/incorreto genérico não testa regime específico; considerar redação de 2026 e delimitar data da regra para evitar confusão de representação."
     },
     {
       "id": "direito-penal-128",
       "number": 128,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Deslocamento e retirada da esfera de disponibilidade estão vagos e a pergunta é tautológica; aplicar inversão da posse em caso concreto."
     },
     {
       "id": "direito-penal-129",
       "number": 129,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Completar circunstâncias alheias à vontade não distingue tentativa de consumação; criar dinâmica patrimonial autossuficiente."
     },
     {
@@ -6951,7 +6958,7 @@
     {
       "id": "direito-penal-158",
       "number": 158,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Pena de morte e transformação em crime de menor potencial ofensivo são opções artificiais; testar reparação e limite ao peculato culposo."
     },
     {
@@ -6963,7 +6970,7 @@
     {
       "id": "direito-penal-161",
       "number": 161,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Transcrição com quatro crimes distantes; comparar guarda em razão do cargo e alcance da figura de extravio."
     },
     {
@@ -6981,7 +6988,7 @@
     {
       "id": "direito-penal-164",
       "number": 164,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Recita o tipo e usa em qualquer situação no distrator; delimitar recebimento indireto e nexo funcional."
     },
     {
@@ -6993,19 +7000,19 @@
     {
       "id": "direito-penal-166",
       "number": 166,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Exigir versus solicitar já foi repetido; comparar exigência privada indevida com cobrança tributária específica."
     },
     {
       "id": "direito-penal-167",
       "number": 167,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Completar pessoal entre interesses legítimos e religiosos institucionais pouco testa; avaliar mero atraso e finalidade específica."
     },
     {
       "id": "direito-penal-168",
       "number": 168,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "A identificação da indulgência repete 245 e contém necessariamente; aprofundar subordinação e autoria."
     },
     {
@@ -7017,7 +7024,7 @@
     {
       "id": "direito-penal-171",
       "number": 171,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Nome do crime está no verbo e há necessariamente; distinguir abandono penal de ausência episódica sem dolo de abandonar."
     },
     {
@@ -7029,7 +7036,7 @@
     {
       "id": "direito-penal-173",
       "number": 173,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Questão sem sujeito explícito, com segredo profissional como alternativa ampla e necessariamente; delimitar dever de segredo e nexo com o cargo."
     },
     {
@@ -7047,13 +7054,13 @@
     {
       "id": "direito-penal-177",
       "number": 177,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Repete o nome após o mesmo verbo e mistura necessariamente; trabalhar ordem dirigida a destinatário e possibilidade de cumprimento."
     },
     {
       "id": "direito-penal-178",
       "number": 178,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Desacatar configura desacato é tautologia; delimitar nexo funcional fora do exercício com ofensa presencial."
     },
     {
@@ -7065,19 +7072,19 @@
     {
       "id": "direito-penal-180",
       "number": 180,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Importar proibido configura contrabando repete 241; dar objetivo à exportação e à exigência de proibição jurídica."
     },
     {
       "id": "direito-penal-181",
       "number": 181,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Definição pura repete o núcleo; aplicar tributo parcialmente iludido e objeto permitido."
     },
     {
       "id": "direito-penal-182",
       "number": 182,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Dolo/culpa, bens públicos/privados e sinonímia criam descarte fácil; aplicar duas operações concretas."
     },
     {
@@ -7101,7 +7108,7 @@
     {
       "id": "direito-penal-186",
       "number": 186,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Troca nominal em conclusão já explicada, com delitos distantes; usar peculato mediante erro de outrem como objetivo próprio."
     },
     {
@@ -7113,31 +7120,31 @@
     {
       "id": "direito-penal-188",
       "number": 188,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Repete resistência da 176; aplicar ameaça ao auxiliar do funcionário na execução legal."
     },
     {
       "id": "direito-penal-189",
       "number": 189,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Sigilo versus furto, moeda e crime impossível são alternativas distantes; distinguir informação pública de segredo funcional."
     },
     {
       "id": "direito-penal-191",
       "number": 191,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Nos termos da lei penal se responde sem conhecer equiparação; avaliar entidade paraestatal sem exigir vínculo estatutário."
     },
     {
       "id": "direito-penal-193",
       "number": 193,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "Função administrativa entre religiosa e familiar não testa conhecimento; usar limites de tutela sem presumir crime por irregularidade."
     },
     {
       "id": "direito-penal-196",
       "number": 196,
-      "status": "repair_needed",
+      "status": "repaired_pending_publication",
       "finding": "O enunciado já declara violência autônoma não absorvida e a correta repete concurso; delimitar nexo funcional e meio de exigência."
     },
     {
@@ -7162,17 +7169,29 @@
   "remaining": {
     "initialCandidateLots": 0,
     "provisionalItemsNotYetRead": 0,
-    "confirmedRepairLots": 1,
-    "confirmedRepairQuestions": 25
+    "confirmedRepairLots": 0,
+    "confirmedRepairQuestions": 0
   },
-  "notes": "Os 150 candidatos iniciais foram publicados. A leitura dos 100 provisórios está concluída: 25 mantidos como base e 75 reparos confirmados, dos quais 50 implementados neste lote e 25 pendentes no lote 5.",
+  "notes": "150 candidatos iniciais e 75 reparos complementares concluídos. A consulta atual ao STF exigiu corrigir também o item 98: o retrato inicial de 25 preservados passa a 24 preservados e 1 correção incidental, documentada sem apagar a decisão anterior.",
   "completedCandidateQuestions": 150,
-  "nextAction": "No próximo comando, aplicar lote 5 com os 25 reparos já identificados; depois verificar o fechamento de Direito Penal.",
+  "nextAction": "Publicar e verificar lote 5 e relatório de fechamento.",
   "preservationReview": {
     "read": 100,
     "preserved": 25,
     "repairsNeeded": 75,
     "report": "Conferencia_Penal_Preservados_2026-12-11.json"
   },
-  "completedComplementaryQuestions": 50
+  "completedComplementaryQuestions": 75,
+  "incidentalCorrections": [
+    {
+      "id": "direito-penal-098",
+      "number": 98,
+      "lot": 5,
+      "reason": "Julgamento final das ADPFs 1.185 e 1.241; não perpetuar imunidades dos arts. 181 e 182 para fatos novos.",
+      "status": "implemented_verified_pending_publication"
+    }
+  ],
+  "completedIncidentalQuestions": 1,
+  "finallyPreserved": 24,
+  "totalRewritten": 226
 }

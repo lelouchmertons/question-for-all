@@ -1,3 +1,4 @@
+import {penalAjustesLote1} from './penal-ajustes-lote1.js?v=1';
 import {constitucionalAjustesLote1} from './constitucional-ajustes-lote1.js?v=1';
 import {constitucionalDirigidosLote3} from './constitucional-dirigidos-lote3.js?v=1';
 import {constitucionalDirigidosLote4} from './constitucional-dirigidos-lote4.js?v=1';
@@ -24027,3 +24028,7 @@ const constitucionalFechamento=new Map(constitucionalFechamentoPontual.map(q=>[q
 if(constitucionalFechamento.size!==1)throw new Error('Refinamento de fechamento deve conter 1 ID.');
 questionBank.questions=questionBank.questions.map(q=>constitucionalFechamento.get(q.id)||q);
 questionBank.review.constitucionalFechamento={date:'2026-12-11',count:1,ids:[...constitucionalFechamento.keys()],contentVersion:'constitucional-fechamento-20261211'};
+const penalAjustesL1=new Map(penalAjustesLote1.map(q=>[q.id,q]));
+if(penalAjustesL1.size!==50)throw new Error('Lote 1 de ajustes de Penal deve conter 50 IDs.');
+questionBank.questions=questionBank.questions.map(q=>penalAjustesL1.get(q.id)||q);
+questionBank.review.penalAjustesLote1={date:'2026-12-11',count:50,ids:[...penalAjustesL1.keys()],contentVersion:'penal-ajustes-20261211-l1'};

@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-11",
+  "baseline": "fec7a59",
+  "status": "passed",
+  "changed": 50,
+  "siteTotal": 5350,
+  "penalTotal": 250,
+  "otherQuestionsUnchanged": 5300,
+  "allIdsNumbersPreserved": true,
+  "classificationChanges": [
+    50,
+    52
+  ],
+  "distribution": {
+    "A": 11,
+    "B": 10,
+    "C": 12,
+    "D": 8,
+    "E": 9
+  },
+  "maxEqualAnswerRun": 3,
+  "exactDuplicateCompleteItems": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "historyCases": 250,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 50,
+  "individualRationales": 250,
+  "specificDistractorReasons": 200,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "secondReadingRepairs": [
+      55,
+      56,
+      58,
+      69,
+      120
+    ],
+    "coverageObjectives": [
+      {
+        "number": 50,
+        "objective": "Punibilidade: prescrição e distinção de abolitio, ilicitude e culpabilidade."
+      },
+      {
+        "number": 52,
+        "objective": "Feminicídio autônomo e hipóteses alternativas do § 1º."
+      }
+    ],
+    "normativeCorrection120": "O original descrevia defraudação de penhor do art. 171, § 2º, III. O substituto delimita fraude à execução do art. 179, preservando o assunto do filtro e comparando expressamente as figuras.",
+    "correspondence79": "Delimitação de correspondência postal e referência à legislação especial necessária para precisão do mesmo tema histórico; não criação de rubrica nova de crimes postais."
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 302,
+  "appVersion": 309,
+  "cacheVersion": 326,
+  "remaining": {
+    "plannedCandidateLots": 2,
+    "plannedCandidateQuestions": 100,
+    "provisionalItemsNotYetRead": 100
+  },
+  "limits": "Verificações estruturais não substituem resolução editorial e jurídica. Não afirma leitura atual das outras 200 questões, equivalência psicométrica ou encerramento da matéria."
+}

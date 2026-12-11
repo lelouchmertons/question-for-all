@@ -3,7 +3,7 @@
   "subjectId": "direito-constitucional",
   "auditedProvisional": 159,
   "initialCandidateRewrites": 91,
-  "remainingEditorialItems": 134,
+  "remainingEditorialItems": 84,
   "method": "União por ID dos achados dos 159 provisórios lidos nos dois lotes. A seleção inicial de 91 não representava aprovação dos outros 159. Não são novos erros de gabarito nem reescrita total automática.",
   "distribution": [
     50,
@@ -13,7 +13,7 @@
   "lots": [
     {
       "lot": 3,
-      "status": "planned",
+      "status": "implemented_verified_pending_publication",
       "count": 50,
       "items": [
         {
@@ -316,7 +316,11 @@
           "finding": "Quatro negações amplas ao acesso à Justiça dispensam análise real; a base normativa está correta.",
           "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
         }
-      ]
+      ],
+      "result": {
+        "count": 50,
+        "verification": "Verificacao_Constitucional_Dirigidos_Lote_3_2026-12-11.json"
+      }
     },
     {
       "lot": 4,
@@ -837,5 +841,11 @@
       ]
     }
   ],
-  "closure": "Após os reparos, reler os itens alterados e cruzar cobertura do recorte do edital. Não adicionar lote por pontuação automatizada isolada."
+  "closure": "Após os reparos, reler os itens alterados e cruzar cobertura do recorte do edital. Não adicionar lote por pontuação automatizada isolada.",
+  "remainingDistribution": [
+    50,
+    34
+  ],
+  "completedEditorialItems": 50,
+  "originalEditorialItems": 134
 }

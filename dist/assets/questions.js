@@ -1,4 +1,5 @@
 import {constitucionalAjustesLote1} from './constitucional-ajustes-lote1.js?v=1';
+import {constitucionalDirigidosLote3} from './constitucional-dirigidos-lote3.js?v=1';
 import {constitucionalAjustesLote2} from './constitucional-ajustes-lote2.js?v=1';
 import {constitucionalCorrecaoNormativaL2} from './constitucional-correcao-normativa-l2.js?v=1';
 import {constitucionalCorrecaoNormativaL1} from './constitucional-correcao-normativa-l1.js?v=1';
@@ -24007,3 +24008,7 @@ const constitucionalNormativaL2=new Map(constitucionalCorrecaoNormativaL2.map(q=
 if(constitucionalNormativaL2.size!==5)throw new Error('Correção incidental do lote 2 deve conter 5 IDs.');
 questionBank.questions=questionBank.questions.map(q=>constitucionalNormativaL2.get(q.id)||q);
 questionBank.review.constitucionalNormativaL2={date:'2026-12-11',count:5,ids:[...constitucionalNormativaL2.keys()],contentVersion:'constitucional-ajustes-20261211-n2'};
+const constitucionalDirigidosL3=new Map(constitucionalDirigidosLote3.map(q=>[q.id,q]));
+if(constitucionalDirigidosL3.size!==50)throw new Error('Lote dirigido 3 de Constitucional deve conter 50 IDs.');
+questionBank.questions=questionBank.questions.map(q=>constitucionalDirigidosL3.get(q.id)||q);
+questionBank.review.constitucionalDirigidosLote3={date:'2026-12-11',count:50,ids:[...constitucionalDirigidosL3.keys()],contentVersion:'constitucional-dirigidos-20261211-l3'};

@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "baseline": "3e59165",
+  "status": "passed",
+  "siteTotal": 5350,
+  "constitutionalTotal": 250,
+  "changed": 50,
+  "otherQuestionsUnchanged": 5300,
+  "originalIdsNumbersTopicsAndAreasPreserved": true,
+  "distribution": {
+    "A": 8,
+    "B": 11,
+    "C": 8,
+    "D": 10,
+    "E": 13
+  },
+  "maxEqualAnswerRun": 2,
+  "exactDuplicateCompleteItems": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "progressCases": 250,
+  "oldRecordsPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "appLogicUnchanged": true,
+  "bankVersion": 299,
+  "appVersion": 306,
+  "cacheVersion": 323,
+  "remainingEditorialItems": 84,
+  "remainingLotSizes": [
+    50,
+    34
+  ],
+  "editorial": {
+    "individualLegalBasis": true,
+    "individualRationales": 250,
+    "specificDistractorRationales": 200,
+    "noAutomaticOptionPadding": true,
+    "secondReadingRemovedRemoteDistractors": [
+      16,
+      28,
+      29,
+      66,
+      69,
+      78,
+      81,
+      82,
+      89,
+      91,
+      95,
+      105
+    ],
+    "sourceCutoff": "2026-12-11",
+    "conceptsDifferentiated": [
+      "regulamentação ausente versus ato ilegal",
+      "direitos eleitorais ativos versus elegibilidade",
+      "competência material versus legislativa",
+      "autonomia versus soberania",
+      "segurança ostensiva versus polícia judiciária"
+    ]
+  },
+  "limits": "Controle de integração e revisão jurídica/editorial dos 50 itens previstos. Duplicação semântica e nível são juízos editoriais, não demonstrados pelo teste de igualdade textual nem certificados psicometricamente. Os outros 84 achados permanecem planejados; não houve reauditoria de todas as matérias."
+}

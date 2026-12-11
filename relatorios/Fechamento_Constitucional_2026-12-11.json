@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "baseline": "b109a23",
-  "status": "completed_pending_live_verification",
+  "status": "completed_published_verified",
   "scope": "Fechamento dos cinco lotes constitucionais e dos achados complementares efetivamente registrados; não é certificação psicométrica.",
   "siteTotal": 5350,
   "constitutionalTotal": 250,
@@ -3498,5 +3498,43 @@
     "A leitura editorial e jurídica não permite garantir dificuldade uniforme ou desempenho em ampla concorrência.",
     "Os 22 itens preservados foram relidos e mantidos como questões de base, sem erro jurídico identificado nesta conferência.",
     "Conclui apenas o planejamento constitucional desta revisão; não declara encerradas revisões pendentes de outras matérias."
-  ]
+  ],
+  "publication": {
+    "date": "2026-12-11",
+    "commit": "dd84410",
+    "site": "https://question-for-all.vercel.app/",
+    "checks": [
+      {
+        "path": "",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "assets/app.js?v=308",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "assets/questions.js?v=301",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "assets/constitucional-dirigidos-lote5.js?v=1",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "assets/constitucional-fechamento-pontual.js?v=1",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "sw.js",
+        "status": 200,
+        "matchesLocal": true
+      }
+    ],
+    "verified": true
+  }
 }

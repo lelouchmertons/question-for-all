@@ -4411,5 +4411,17 @@
     "complementaryDistribution": [],
     "completedDirectedLot": 5,
     "report": "Constitucional_Pendencias_Dirigidas_2026-12-11.json"
+  },
+  "status": "completed_published_verified",
+  "closure": {
+    "report": "Fechamento_Constitucional_2026-12-11.json",
+    "constitutionalTotal": 250,
+    "uniqueQuestionsChanged": 228,
+    "preserved": 22,
+    "pendingLots": [],
+    "publication": {
+      "commit": "dd84410",
+      "report": "Publicacao_Constitucional_Dirigidos_Lote_5_2026-12-11.json"
+    }
   }
 }

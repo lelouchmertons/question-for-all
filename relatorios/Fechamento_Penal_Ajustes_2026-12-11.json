@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "subject": "Direito Penal",
-  "status": "verified_pending_publication",
+  "status": "documented_review_closed_and_publication_verified",
   "total": 250,
   "rewritten": 226,
   "preservedFoundational": 24,
@@ -1074,7 +1074,7 @@
     "note": "Questão 98 passou de preservada a corrigida incidentalmente; relatório inicial mantido como retrato histórico."
   },
   "contentSHA256": "102f6b77187fea77411c0c1597c3b798296fb6c7bc2dd51422818728ec5704bc",
-  "publicationVerified": false,
+  "publicationVerified": true,
   "limits": [
     "Cobertura conferida pelas rubricas de Noções de Direito Penal do edital de perícia fornecido: não é inventário de todo o Código Penal.",
     "Preservados 24 itens de base; dificuldade varia e não houve calibração psicométrica.",

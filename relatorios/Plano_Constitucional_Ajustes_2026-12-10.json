@@ -2385,7 +2385,7 @@
     },
     {
       "lot": 2,
-      "status": "planned",
+      "status": "implemented_pending_verification",
       "count": 41,
       "items": [
         {
@@ -4388,14 +4388,26 @@
           "number": 248,
           "decision": "preserve_provisionally_verify_before_closure"
         }
-      ]
+      ],
+      "result": {
+        "rewritten": 41,
+        "incidentalCorrections": 5,
+        "preservationChecksRead": 79,
+        "editorialAttention": 63,
+        "report": "Constitucional_Conferencia_Complementar_Lote_2_2026-12-11.json"
+      }
     }
   ],
   "notes": "Triagem é seleção para leitura, não diagnóstico automático de erro. A auditoria dos itens provisoriamente preservados deve ser documentada separadamente. Alterações normativas detectadas fora dos lotes devem ser registradas por ID.",
   "remaining": {
-    "nextPlannedLot": 41,
-    "provisionalItemsNotYetRead": 79,
-    "editorialFindingsFromFirst80": 71,
-    "finalAdditionalLotCount": "not_determined_before_reading_remaining_79"
+    "initialCandidateLotsRemaining": 0,
+    "provisionalItemsNotYetRead": 0,
+    "remainingEditorialItems": 134,
+    "complementaryDistribution": [
+      50,
+      50,
+      34
+    ],
+    "report": "Constitucional_Pendencias_Dirigidas_2026-12-11.json"
   }
 }

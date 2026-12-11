@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-11",
+  "baseline": "dfb5bab",
+  "status": "passed",
+  "siteTotal": 5350,
+  "constitutionalTotal": 250,
+  "plannedRewrites": 41,
+  "incidentalCorrections": 5,
+  "changed": 46,
+  "otherQuestionsUnchanged": 5304,
+  "initialCandidatesRewrittenAcrossBothLots": 91,
+  "preservationChecksReadThisLot": 79,
+  "preservationChecksReadAcrossBothLots": 159,
+  "remainingEditorialItems": 134,
+  "remainingLotSizes": [
+    50,
+    50,
+    34
+  ],
+  "distribution": {
+    "A": 7,
+    "B": 6,
+    "C": 10,
+    "D": 9,
+    "E": 9
+  },
+  "maxEqualAnswerRun": 2,
+  "exactDuplicateCompleteItems": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "progressCases": 230,
+  "oldRecordsPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "appLogicUnchanged": true,
+  "bankVersion": 298,
+  "appVersion": 305,
+  "cacheVersion": 322,
+  "editorial": {
+    "individualLegalBasis": true,
+    "individualRationales": 230,
+    "noAutomaticOptionPadding": true,
+    "sourceCutoff": "2026-12-11",
+    "concreteScopeCorrections": [
+      180,
+      182
+    ],
+    "incidentalIds": [
+      "direito-constitucional-043",
+      "direito-constitucional-175",
+      "direito-constitucional-185",
+      "direito-constitucional-097",
+      "direito-constitucional-248"
+    ]
+  },
+  "limits": "Verificação estrutural, cotejo jurídico e revisão editorial do lote, sem certificação psicométrica. Os 134 achados remanescentes estão discriminados por ID, não são novas questões nem erros de chave presumidos. Matéria não encerrada."
+}

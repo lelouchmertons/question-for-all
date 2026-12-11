@@ -1,0 +1,841 @@
+{
+  "date": "2026-12-11",
+  "subjectId": "direito-constitucional",
+  "auditedProvisional": 159,
+  "initialCandidateRewrites": 91,
+  "remainingEditorialItems": 134,
+  "method": "União por ID dos achados dos 159 provisórios lidos nos dois lotes. A seleção inicial de 91 não representava aprovação dos outros 159. Não são novos erros de gabarito nem reescrita total automática.",
+  "distribution": [
+    50,
+    50,
+    34
+  ],
+  "lots": [
+    {
+      "lot": 3,
+      "status": "planned",
+      "count": 50,
+      "items": [
+        {
+          "id": "administracao-publica-023",
+          "number": 14,
+          "finding": "O próprio enunciado praticamente recita o mandado de segurança; ação popular obrigatória e reclamação como único meio são descartes artificiais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "administracao-publica-024",
+          "number": 15,
+          "finding": "Conhecer e corrigir dados quase recita a finalidade; ADI e segurança coletivo necessariamente são distratores distantes.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "administracao-publica-025",
+          "number": 16,
+          "finding": "A descrição recita a injunção; a opção de segurança sem direito líquido e certo enfraquece a comparação entre remédios.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "administracao-publica-031",
+          "number": 22,
+          "finding": "Idade inferior a dezesseis e ausência de filiação/domicílio tornam as opções erradas excessivamente evidentes.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-023",
+          "number": 23,
+          "finding": "Partidos, autarquias, Ministério Público e Judiciário são usados como entes federativos, tornando a seleção trivial.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-024",
+          "number": 24,
+          "finding": "Moeda, guerra e diplomacia são distratores remotos para interesse local.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-027",
+          "number": 27,
+          "finding": "Eliminação de todas as garantias e exigência de prova documental completa para investigar são erros excessivamente ostensivos.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-028",
+          "number": 28,
+          "finding": "Quatro restrições ostensivas à expressão deixam a identificação excessivamente guiada.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-029",
+          "number": 29,
+          "finding": "Religião oficial e alcance limitado a religiões de representação nacional reduzem a plausibilidade dos distratores.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-030",
+          "number": 30,
+          "finding": "Eliminação automática de registros, proibição de todo tratamento privado e sigilo absoluto facilitam descarte verbal.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-031",
+          "number": 31,
+          "finding": "A correta concentra seis direitos; extradição como direito social e as qualificações exclusivo/único facilitam descarte.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-034",
+          "number": 34,
+          "finding": "Lista de voto facultativo pertinente; alterar generalizações sobre militares e naturalizados para condições mais próximas.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-035",
+          "number": 35,
+          "finding": "Filiação mínima de dez anos e organização paramilitar concorrem com uma correta composta; aproximar as condições partidárias comparadas.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-037",
+          "number": 37,
+          "finding": "A regra comum de saúde compete com guerra e emissão de moeda; exige pouca distinção de regimes próximos.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-039",
+          "number": 39,
+          "finding": "Atribuição legislativa do DF corretamente identificada, mas ausência de toda autonomia é distrator fraco.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-041",
+          "number": 41,
+          "finding": "Moeda municipal, estado de sítio municipal e representação internacional tornam a identificação do serviço local excessivamente fácil.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-043",
+          "number": 43,
+          "finding": "Explicação desatualizada quanto à alínea b: desde a EC 138/2025 professor pode acumular com outro cargo de qualquer natureza. Corrigir texto e fundamento.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-046",
+          "number": 46,
+          "finding": "Avaliação informal, decreto independente de processo e discordância da chefia são distratores fracos; a expressão entre outras evita falsa exaustividade.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-048",
+          "number": 48,
+          "finding": "Dever facultativo e exclusividades infundadas tornam a única alternativa positiva destacada.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-049",
+          "number": 49,
+          "finding": "Contrastes entre corporações são superficiais; explicitar ressalvas da apuração federal e evitar impressão de exclusividade geral do policiamento ostensivo.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-051",
+          "number": 51,
+          "finding": "Duas opções com mistura de fundamento e princípio são pertinentes; retirar religião oficial e participação direta como única forma, distratores mais óbvios.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-052",
+          "number": 52,
+          "finding": "Somente exercício direto e delegação permanente são descartes ostensivos; há proximidade excessiva com a questão 1.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-057",
+          "number": 57,
+          "finding": "Criação de Municípios e reserva ao Judiciário são distratores remotos para o objetivo de não discriminação.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-059",
+          "number": 59,
+          "finding": "Forças Armadas e competência de Estados/Municípios são distratores remotos para finalidade constitucional; comparar categorias próximas.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-062",
+          "number": 62,
+          "finding": "Nacionalidade portuguesa equiparada e residência de quinze anos tornam o contraste de nacionalidade originária muito simples.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-064",
+          "number": 64,
+          "finding": "Contravenção e infração administrativa são comparações fracas para a hipótese constitucional de extradição por tráfico.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-065",
+          "number": 65,
+          "finding": "Uma resposta muito curta sintetiza a regra; exceção apenas para países sul-americanos é distrator artificial.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-066",
+          "number": 66,
+          "finding": "Decisão administrativa e prazo arbitrário de vinte anos facilitam a regra de reserva constitucional das distinções.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-068",
+          "number": 68,
+          "finding": "Equiparação portuguesa é tema pertinente; imunidade diplomática e nacionalidade nata automática fragilizam a disputa.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-069",
+          "number": 69,
+          "finding": "Reserva de nato é pertinente, mas repete reconhecimento de um cargo sem explorar condições como faz o novo item 63.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-071",
+          "number": 71,
+          "finding": "Idades sem relação com regra de voto e exclusões ostensivas tornam a recordação simples demais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-072",
+          "number": 72,
+          "finding": "A correta é regra relevante; cargo comissionado e ausência de renda pouco disputam com as hipóteses constitucionais próximas.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-074",
+          "number": 74,
+          "finding": "Ausência de domicílio e exercício prévio de mandato são distratores fracos; converter em comparação de requisitos de candidatura.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-075",
+          "number": 75,
+          "finding": "Profissão privada e filiação há mais de um ano são distratores fracos para inelegibilidade de analfabetos.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-077",
+          "number": 77,
+          "finding": "Milícias partidárias, autorização do STF e subordinação executiva criam descartes ostensivos.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-078",
+          "number": 78,
+          "finding": "Veto popular automático e consulta a conselho em toda lei são construções artificiais; comparar efeitos de instrumentos reais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-079",
+          "number": 79,
+          "finding": "Debate insuficiente e experiência prévia não concorrem seriamente com abuso, corrupção e fraude.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-081",
+          "number": 81,
+          "finding": "Autarquias com personalidade internacional e subordinação ao DF tornam reconhecimento da lista pouco discriminante.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-082",
+          "number": 82,
+          "finding": "Competências apenas municipais e integração a Estado tornam a identificação da indivisibilidade do DF demasiadamente simples.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-083",
+          "number": 83,
+          "finding": "Quatro distratores repetem regime exclusivo em matérias concorrentes; isso cria pista verbal, apesar do gabarito correto.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-085",
+          "number": 85,
+          "finding": "Atos individuais e leis orgânicas municipais são distantes da discussão de normas gerais federais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-086",
+          "number": 86,
+          "finding": "Município legislar sobre segurança nacional ou relações internacionais torna o reconhecimento de interesse local trivial.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-089",
+          "number": 89,
+          "finding": "Autorização anual da União e política monetária não são dúvidas plausíveis sobre competência residual.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-091",
+          "number": 91,
+          "finding": "Finalidade de segurança concorre com disciplina partidária e equilíbrio fiscal; precisa aproximar funções públicas de segurança.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-092",
+          "number": 92,
+          "finding": "A identificação da polícia judiciária federal usa quatro órgãos muito distantes; aproximar atribuições de investigação e execução.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-094",
+          "number": 94,
+          "finding": "Perícia médico-legal e polícia federal como alternativas à PM simplificam a seleção; comparar funções com condições.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-095",
+          "number": 95,
+          "finding": "A lacuna defesa civil concorre com migração e perícia financeira; reformular comparações de resposta a desastres e investigação.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-098",
+          "number": 98,
+          "finding": "A literalidade do § 8º continua válida; fronteiras, unidades militares e instalações diplomáticas tornam a alternativa óbvia.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-104",
+          "number": 104,
+          "finding": "Prisão automática e supressão de defesa não disputam com direito de resposta; explorar resposta e reparação sem restrições artificiais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-105",
+          "number": 105,
+          "finding": "Quatro negações amplas ao acesso à Justiça dispensam análise real; a base normativa está correta.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        }
+      ]
+    },
+    {
+      "lot": 4,
+      "status": "planned",
+      "count": 50,
+      "items": [
+        {
+          "id": "direito-constitucional-107",
+          "number": 107,
+          "finding": "Uso de qualquer prova útil e prevalência de prova ilícita são erradas ostensivas; criar discussão de admissibilidade sem dilemas óbvios.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-108",
+          "number": 108,
+          "finding": "Pena sem processo e culpa de todo investigado são exclusões óbvias; conservar cautela sobre requisitos legais e jurisprudenciais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-111",
+          "number": 111,
+          "finding": "Caso de segurança coletiva válido, mas substituição do MP em toda ação penal é artificial; a redação sobre um ano merece precisão antes do retoque.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-113",
+          "number": 113,
+          "finding": "Habeas data está corretamente identificado, mas ação popular necessariamente e reclamação sem Judiciário são distratores artificiais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-119",
+          "number": 119,
+          "finding": "Adicional mínimo pertinente; pedido do empregador e exclusividade a servidores são descartes remotos.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-120",
+          "number": 120,
+          "finding": "Quatro negativas improváveis de proteção à gestante contrastam com resposta muito mais completa; precisa reconstruir alternativas.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-123",
+          "number": 123,
+          "finding": "Seguridade social concorre com punição trabalhista e atividade privada exclusiva; baixa plausibilidade.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-126",
+          "number": 126,
+          "finding": "Adicional de férias é pertinente; opções de valor sobre salário mínimo e livre fixação pelo empregador são fracas.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-128",
+          "number": 128,
+          "finding": "Obrigatoriedade de participação sindical para contratação e dissolução administrativa facilitam o descarte; aproximar situações de liberdade sindical.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-129",
+          "number": 129,
+          "finding": "Autorização patronal, renúncia e proibição de negociação tornam óbvia a resposta sobre lei.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-131",
+          "number": 131,
+          "finding": "Completar a frase com nos termos da Constituição exige pouca operação intelectual e tem quatro restrições artificiais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-132",
+          "number": 132,
+          "finding": "Alternativa legal é a única obrigação compatível, enquanto crença minoritária e opinião escrita são desvios evidentes.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-134",
+          "number": 134,
+          "finding": "Qualificação em lei compete com preferência privada e autorização judicial; aplicar a reserva em situação concreta.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-135",
+          "number": 135,
+          "finding": "Função social é cobrada por lacuna, com lucro obrigatório e autorização anual como distratores artificiais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-137",
+          "number": 137,
+          "finding": "Diretoria reservada a natos e proibição de finalidade lícita não são disputas plausíveis sobre liberdade associativa.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-140",
+          "number": 140,
+          "finding": "Todos os filiados comparecerem e associação ter natureza sindical tornam fácil completar a expressão judicial/extrajudicial.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-141",
+          "number": 141,
+          "finding": "Completar cominação legal compete com concordância da vítima e aprovação policial; substituir por conflito temporal/normativo concreto.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-142",
+          "number": 142,
+          "finding": "Retroatividade benéfica é pertinente, mas os erros se limitam a agravar pena e repercussão social; exigir aplicação temporal concreta.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-146",
+          "number": 146,
+          "finding": "Renda do condenado e profissão da vítima são critérios remotos; reformular a comparação das condições de execução.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-149",
+          "number": 149,
+          "finding": "As quatro opções restringem ostensivamente direitos do preso, sem disputa real com a correta.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-150",
+          "number": 150,
+          "finding": "Multa substitutiva e confirmação automática da captura são distratores fracos; melhorar distinção de relaxamento e liberdade provisória.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-152",
+          "number": 152,
+          "finding": "Competência municipal de declarar guerra e atribuição do Judiciário são distratores remotos.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-153",
+          "number": 153,
+          "finding": "Proteção ambiental comum compete com moeda e guerra; aproximar execução comum e legislação concorrente.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-154",
+          "number": 154,
+          "finding": "Revogar a Constituição e delegação municipal tornam trivial a competência legislativa plena estadual.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-155",
+          "number": 155,
+          "finding": "Transformar lei estadual em municipal e nova aprovação para validar lei federal são opções artificiais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-157",
+          "number": 157,
+          "finding": "Ministério Público municipal integrante da Câmara e Presidente delegado criam alternativas artificiais de controle.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-159",
+          "number": 159,
+          "finding": "Anular diretamente ato e sancionar Prefeito por decisão privada tornam a garantia de exame de contas óbvia.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-160",
+          "number": 160,
+          "finding": "Divergência política e conveniência arrecadatória tornam a única hipótese legítima excessivamente destacada.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-161",
+          "number": 161,
+          "finding": "Pede apenas o número do artigo e oferece direitos individuais e segurança como alternativas; mudar a operação intelectual.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-162",
+          "number": 162,
+          "finding": "Quórum do Congresso para lei orgânica e maioria da população não competem com quóruns reais da Câmara.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-165",
+          "number": 165,
+          "finding": "Moeda estadual, guerra e subordinação dos Municípios são distratores remotos para competência residual.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-166",
+          "number": 166,
+          "finding": "Supremacia privada, favorecimento e segredo criam pistas na lista de princípios; substituir a pura recitação por aplicação.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-167",
+          "number": 167,
+          "finding": "Parentes em cargo efetivo e contratação verbal tornam demasiado fácil a identificação de cargo em comissão.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-168",
+          "number": 168,
+          "finding": "Vínculo de terceirizada e seleção simplificada não disputam com efetividade para função de confiança.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-169",
+          "number": 169,
+          "finding": "Jurisdição e policiamento ostensivo são alternativas muito distantes de funções de confiança; melhorar a proximidade entre atribuições.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-171",
+          "number": 171,
+          "finding": "Mandato eletivo e terceirização são remotos para prioridade de aprovado em carreira.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-172",
+          "number": 172,
+          "finding": "Acordo individual e resolução sem publicação fragilizam a seleção de lei específica; explorar iniciativa e revisão/remuneração.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-173",
+          "number": 173,
+          "finding": "STF é correto, mas Congresso tratado como tribunal e ministro de CNJ fragilizam alternativas institucionais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-174",
+          "number": 174,
+          "finding": "Gabarito sobre dois professores permanece correto, mas a explicação precisa refletir professor com outro de qualquer natureza (EC 138/2025); os distratores ainda merecem aproximação editorial.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-175",
+          "number": 175,
+          "finding": "Explicação atribui ao art. 37, XVI, b, redação substituída pela EC 138/2025; atualizar professor com cargo de qualquer natureza.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-176",
+          "number": 176,
+          "finding": "Condenação penal prévia e afastamento total de responsabilidade facilitam a seleção do regresso por dolo ou culpa.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-177",
+          "number": 177,
+          "finding": "Pena de morte, prisão perpétua e perda da nacionalidade dispensam análise real de improbidade.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-179",
+          "number": 179,
+          "finding": "Substituição de concurso e exclusão de qualquer avaliação são alternativas artificiais para participação do usuário.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-181",
+          "number": 181,
+          "finding": "Pede decorar o número do artigo e concorre com artigos remotos; substituir a operação por análise do conselho, não mera numeração.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-183",
+          "number": 183,
+          "finding": "Regra de afastamento em mandato federal/estadual/distrital correta; transferência ao governador e exoneração definitiva fragilizam distratores.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-184",
+          "number": 184,
+          "finding": "Transferência automática para outro Município e exoneração definitiva tornam a opção constitucional destacada.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-185",
+          "number": 185,
+          "finding": "Há erro de remissão: art. 38, III, não contém alínea a. Corrigir referência; os distratores precisam de posterior aproximação.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-186",
+          "number": 186,
+          "finding": "Vínculos de terceirização, mandato e comissão simplificam a identificação do efetivo; falta explorar avaliação especial na aplicação da estabilidade.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-190",
+          "number": 190,
+          "finding": "A lacuna essa finalidade compete com eleições e sanções penais; exige apenas completar a frase.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-191",
+          "number": 191,
+          "finding": "Livre escolha do valor e equiparação a plano privado são distratores remotos para equilíbrio atuarial.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        }
+      ]
+    },
+    {
+      "lot": 5,
+      "status": "planned",
+      "count": 34,
+      "items": [
+        {
+          "id": "direito-constitucional-193",
+          "number": 193,
+          "finding": "Regulamento secreto e decreto municipal obrigatório a todos os entes são distratores artificiais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-194",
+          "number": 194,
+          "finding": "Mandato bienal e empresa privada sem fiscalização tornam a identificação da carreira específica trivial.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-195",
+          "number": 195,
+          "finding": "Metas de lucro obrigatório e eliminação de contas não competem com desempenho; exigir análise de autonomia e controle.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-196",
+          "number": 196,
+          "finding": "A lacuna admissão compete com exoneração automática e substituição por terceirizados, sem análise de acesso e reserva.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-197",
+          "number": 197,
+          "finding": "Nomeação política e substituição de todo quadro são distratores ostensivos para temporários.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-198",
+          "number": 198,
+          "finding": "Dispensa de processo e extinção automática de responsabilidade são distratores fracos para independência das instâncias.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-199",
+          "number": 199,
+          "finding": "Quatro práticas constitucionais opostas à única promoção pessoal tornam o comando negativo guiado.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-203",
+          "number": 203,
+          "finding": "Regra de prazo relevante, mas prorrogação indefinida e fixação exclusiva pelo Judiciário facilitam a escolha.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-205",
+          "number": 205,
+          "finding": "Conveniência, desejo do gestor e autorização judicial não são opções próximas sobre temporariedade excepcional.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-206",
+          "number": 206,
+          "finding": "Autorização verbal e mesmo ente não concorrem bem com compatibilidade; precisar que teto se aplica conforme regime constitucional/jurisprudencial de cada vínculo.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-209",
+          "number": 209,
+          "finding": "Diplomacia estadual versus federal é válida, mas as opções de delegação de soberania e autorização estadual são remotas.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-212",
+          "number": 212,
+          "finding": "Judiciário substituir o Legislativo e Município como único suplementador são distratores artificiais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-214",
+          "number": 214,
+          "finding": "DF como administração indireta ou ente sem autonomia são distratores artificiais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-217",
+          "number": 217,
+          "finding": "O fato aponta diretamente à PF, concorrendo com bombeiros e polícia penal; distinguir competência e ressalvas em situação menos guiada.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-218",
+          "number": 218,
+          "finding": "Corporações inexistentes (Polícia Civil do Município, PM da União) tornam a identificação da PRF trivial; o campo rodoviário segue verdadeiro.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-224",
+          "number": 224,
+          "finding": "Todas as erradas propõem violações flagrantes em oposição à eficiência; reconstruir escolhas de gestão igualmente defensáveis à primeira leitura.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-226",
+          "number": 226,
+          "finding": "Completar à imagem compete com restrições artificiais; melhorar relação entre modalidades de dano e resposta.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-227",
+          "number": 227,
+          "finding": "Completar com violação compete com proteção regular e utilização lícita; baixo poder discriminante por contraste verbal.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-229",
+          "number": 229,
+          "finding": "Sigilo por conveniência e proteção de atos ilegais permitem descarte moral, sem analisar hipóteses jurídicas.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-230",
+          "number": 230,
+          "finding": "Completar com direito é trivial; alternativas de ato legislativo sem controle e interesse exclusivo criam pistas.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-231",
+          "number": 231,
+          "finding": "Coisa julgada é lacuna óbvia diante de conveniência ou decisão não formalizada; aplicar direito adquirido e expectativa em caso concreto.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-232",
+          "number": 232,
+          "finding": "Identificação do juiz natural válida, mas sigilo absoluto e convencimento sem fundamentação são distratores fracos.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-234",
+          "number": 234,
+          "finding": "Reclusão compete com sanções administrativas ou advertência sem processo; formular alternativas penais próximas.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-236",
+          "number": 236,
+          "finding": "Estágio probatório e investigação sem prisão são remotos para amamentação; exigir aplicação de garantia com condições.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-237",
+          "number": 237,
+          "finding": "Assistência sindical ou de empregador é remota; melhorar condições de comunicação, assistência e silêncio.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-238",
+          "number": 238,
+          "finding": "Custódia por suspeita e execução sem devido processo facilitam completar a regra de liberdade provisória.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-239",
+          "number": 239,
+          "finding": "Filiação, capital federal e interesse eleitoral são critérios artificiais para insuficiência de recursos.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-240",
+          "number": 240,
+          "finding": "A alternativa sentença é a única fonte jurisdicional entre denúncia, portaria, investigação e ato administrativo.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-241",
+          "number": 241,
+          "finding": "Núcleo federal correto, mas sem ressalvas atuais e com distratores vagos; melhorar limites de investigação sem generalizar exclusividade.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-242",
+          "number": 242,
+          "finding": "Todos os distratores restringem ou substituem ostensivamente a PF; melhorar convivência de atribuições sem exclusões artificiais.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-244",
+          "number": 244,
+          "finding": "Substituição por empresas e suspensão de direitos ordinária não disputam seriamente com eficiência.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-245",
+          "number": 245,
+          "finding": "Pagamento secreto e comissão sem limite são distratores muito fracos para subsídio.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-247",
+          "number": 247,
+          "finding": "A única negativa sobre polícia judiciária se destaca entre quatro permissões genéricas; reformular o comando e a simetria.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        },
+        {
+          "id": "direito-constitucional-249",
+          "number": 249,
+          "finding": "Tortura é a única conduta ilícita entre quatro atribuições regulares; não exige domínio do desenho de segurança pública.",
+          "scope": "Reparar distratores e operação conforme achado; manter núcleo e trechos válidos, sem preenchimento automático."
+        }
+      ]
+    }
+  ],
+  "closure": "Após os reparos, reler os itens alterados e cruzar cobertura do recorte do edital. Não adicionar lote por pontuação automatizada isolada."
+}

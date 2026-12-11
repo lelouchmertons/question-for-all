@@ -1990,7 +1990,7 @@
     {
       "lot": 2,
       "count": 50,
-      "status": "planned",
+      "status": "implemented_verified_pending_publication",
       "items": [
         {
           "id": "direito-penal-083",
@@ -3949,7 +3949,12 @@
           },
           "concreteFinding": false
         }
-      ]
+      ],
+      "result": {
+        "rewritten": 50,
+        "report": "Autoria_Penal_Ajustes_Lote_2_2026-12-11.json",
+        "verification": "Verificacao_Penal_Ajustes_Lote_2_2026-12-11.json"
+      }
     },
     {
       "lot": 3,
@@ -6414,8 +6419,8 @@
     }
   ],
   "remaining": {
-    "candidateLots": 2,
-    "candidateQuestions": 100,
+    "candidateLots": 1,
+    "candidateQuestions": 50,
     "provisionalItemsNotYetRead": 100
   },
   "notes": "Candidatos de triagem não são automaticamente erros jurídicos. O primeiro lote contém 50 decisões de reescrita após leitura. Demais lotes e os 100 itens provisoriamente preservados ainda não foram revalidados nesta etapa. A inclusão de punibilidade e feminicídio começa no lote 1 e será conferida na cobertura final; não se promete cobertura integral a partir de uma questão por tema."

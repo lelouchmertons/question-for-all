@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-11",
+  "baseline": "467f7b7",
+  "status": "passed",
+  "changed": 50,
+  "siteTotal": 5350,
+  "penalTotal": 250,
+  "otherQuestionsUnchanged": 5300,
+  "allIdsNumbersPreserved": true,
+  "classificationChanges": [
+    130,
+    145,
+    150,
+    200
+  ],
+  "firstLotUnchangedAndMatchesAuthorReport": true,
+  "distribution": {
+    "A": 12,
+    "B": 9,
+    "C": 10,
+    "D": 11,
+    "E": 8
+  },
+  "maxEqualAnswerRun": 3,
+  "exactDuplicateCompleteItems": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "historyCases": 250,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 50,
+  "individualRationales": 250,
+  "specificDistractorReasons": 200,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "secondReading": [
+      "Reescrita das opções que continham palavras generalizantes, substituídas por erros de subsunção do caso ou requisitos legais concretos.",
+      "Conclusões corretas formuladas diretamente quando as premissas já permitem a solução, reduzindo o contraste de resposta cautelosa versus distrator absoluto.",
+      "149: objetivo próprio de consunção entre falso e estelionato, evitando repetir adulteração documental da 133.",
+      "125: vítima efetivamente realiza a operação, explicitando efeito do constrangimento na autodeterminação.",
+      "145: retirada frase que adiantava contraste conceitual no comando."
+    ],
+    "scope": "50 itens autossuficientes, sem remissão a outro exercício; não se declara independência estatística ou equivalência psicométrica.",
+    "normativePrecision": [
+      {
+        "number": 109,
+        "point": "Pena do dano qualificado além da correspondente à violência; não exige que esta seja delito mais grave."
+      },
+      {
+        "number": 141,
+        "point": "Distingue estrangeiro que usa nome alheio do caput e falsa qualidade atribuída a estrangeiro no parágrafo único."
+      },
+      {
+        "number": 151,
+        "point": "Petrechos ligados aos papéis do art. 293, sem generalizar para qualquer documento público."
+      },
+      {
+        "number": 153,
+        "point": "Título ao portador OU transmissível por endosso: categorias alternativas."
+      },
+      {
+        "number": 195,
+        "point": "Participação consciente do particular em crime funcional e comunicação de elementares."
+      }
+    ],
+    "coverageObjectives": [
+      {
+        "number": 130,
+        "objective": "Decadência e queixa em dano simples."
+      },
+      {
+        "number": 150,
+        "objective": "Prazo ordinário de prescrição pela pena abstrata."
+      },
+      {
+        "number": 200,
+        "objective": "Reparação no peculato culposo antes e depois da sentença irrecorrível."
+      }
+    ],
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=%40NUM%3D%2796%27",
+      "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=%40NUM%3D%2717%27",
+      "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?b=SUMU&livre=%40NUM%3D%27522%27&p=true&thesaurus=JURIDICO",
+      "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=08%2F09%2F2025&num_registro=202404396401",
+      "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=26%2F05%2F2026&num_registro=202503593600",
+      "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D021147",
+      "https://www.stf.jus.br/arquivo/cms/publicacaoRTJ/anexo/210_2.pdf"
+    ]
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 303,
+  "appVersion": 310,
+  "cacheVersion": 327,
+  "remaining": {
+    "plannedCandidateLots": 1,
+    "plannedCandidateQuestions": 50,
+    "provisionalItemsNotYetRead": 100
+  },
+  "limits": "Estrutura, distribuição e igualdade textual não provam sozinhas qualidade editorial ou jurídica. Não afirma leitura atual das outras 150 questões nem encerramento da matéria."
+}

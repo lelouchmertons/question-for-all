@@ -1990,7 +1990,7 @@
     {
       "lot": 2,
       "count": 50,
-      "status": "implemented_verified_pending_publication",
+      "status": "published_verified",
       "items": [
         {
           "id": "direito-penal-083",
@@ -3954,6 +3954,11 @@
         "rewritten": 50,
         "report": "Autoria_Penal_Ajustes_Lote_2_2026-12-11.json",
         "verification": "Verificacao_Penal_Ajustes_Lote_2_2026-12-11.json"
+      },
+      "publication": {
+        "commit": "7e1eea9",
+        "site": "https://question-for-all.vercel.app/",
+        "report": "Publicacao_Penal_Ajustes_Lote_2_2026-12-11.json"
       }
     },
     {
@@ -6423,5 +6428,6 @@
     "candidateQuestions": 50,
     "provisionalItemsNotYetRead": 100
   },
-  "notes": "Candidatos de triagem não são automaticamente erros jurídicos. O primeiro lote contém 50 decisões de reescrita após leitura. Demais lotes e os 100 itens provisoriamente preservados ainda não foram revalidados nesta etapa. A inclusão de punibilidade e feminicídio começa no lote 1 e será conferida na cobertura final; não se promete cobertura integral a partir de uma questão por tema."
+  "notes": "Candidatos de triagem não são automaticamente erros jurídicos. O primeiro lote contém 50 decisões de reescrita após leitura. Demais lotes e os 100 itens provisoriamente preservados ainda não foram revalidados nesta etapa. A inclusão de punibilidade e feminicídio começa no lote 1 e será conferida na cobertura final; não se promete cobertura integral a partir de uma questão por tema.",
+  "completedCandidateQuestions": 100
 }

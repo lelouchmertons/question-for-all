@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-12",
+  "baseline": "bbc7fde",
+  "status": "passed",
+  "changed": 39,
+  "siteTotal": 5350,
+  "processualPenalTotal": 300,
+  "otherQuestionsUnchanged": 5311,
+  "allIdsNumbersTopicsAreasPreserved": true,
+  "previousAdministrativeClosingUnchanged": true,
+  "previousProcessualLots1Through4Unchanged": true,
+  "distribution": {
+    "A": 7,
+    "B": 10,
+    "C": 7,
+    "D": 6,
+    "E": 9
+  },
+  "maxEqualAnswerRun": 3,
+  "exactDuplicateCompleteItems": 0,
+  "repeatedCompleteDistractorSets": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "historyCases": 195,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 39,
+  "individualRationales": 195,
+  "specificDistractorReasons": 156,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm",
+      "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "https://sistemas.web.stj.jus.br/api/portal-jurisprudencia/informativos/0891/download?extensao=PDF",
+      "https://processo.stj.jus.br/SCON/GetPDFINFJ?edicao=0878",
+      "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=184",
+      "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=2641697&numeroProcesso=593727&numeroTema=184.+",
+      "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ARE&numeroProcesso=1042075",
+      "https://www.stf.jus.br/arquivo/informativo/documento/informativo1184.htm"
+    ],
+    "method": "Resolução individual com fundamento da correta e motivo específico de descarte dos quatro distratores. Refinamento adicional de erros processuais concretos nos distratores; testes lexicais são triagem, não certificação de dificuldade.",
+    "scope": "Cadeia de custódia, prova técnica, peritos e intérpretes e integração processual nas rubricas existentes. Casos autossuficientes; não exige ler questões anteriores."
+  },
+  "normativeChecks": [
+    {
+      "numbers": [
+        262
+      ],
+      "point": "Suprimento testemunhal do complementar no art. 168, parágrafo 3, sem dispensar exame inicial possível ou garantir suficiência de cada relato."
+    },
+    {
+      "numbers": [
+        265,
+        267,
+        268,
+        270
+      ],
+      "point": "Preservação como marco inicial, fixação também no corpo de delito, encaminhamento mesmo com complementação e abertura motivada por autorizado."
+    },
+    {
+      "numbers": [
+        274,
+        279
+      ],
+      "point": "Falha de cadeia avaliada concretamente; diferença de hash em derivado transformado não demonstra por si alteração do original preservado."
+    },
+    {
+      "numbers": [
+        286
+      ],
+      "point": "Parecer particular prévio e posterior nomeação para mesmo objeto delimitam art. 279, II; não confundir com esclarecimentos do próprio laudo regular."
+    },
+    {
+      "numbers": [
+        287,
+        290
+      ],
+      "point": "Auto circunstanciado após busca com testemunhas conforme art. 245, parágrafo 7; revisão ministerial provocada pela chefia de representação judicial nos termos do art. 28, parágrafo 2."
+    },
+    {
+      "numbers": [
+        291
+      ],
+      "point": "Tema 184 reconhece investigação própria do MP, sujeita a garantias e parâmetros; questão não pretende exaurir os requisitos atuais de condução."
+    },
+    {
+      "numbers": [
+        292,
+        297
+      ],
+      "point": "Assistência jurídica ao cliente não excluída por inquisitoriedade; intérprete nomeado equiparado a perito, ressalvada escusa atendível."
+    },
+    {
+      "numbers": [
+        298
+      ],
+      "point": "Tema 977 distingue apreensão, acesso e preservação justificada; caso afasta exploração de conversas e não dá licença para devassa."
+    },
+    {
+      "numbers": [
+        299
+      ],
+      "point": "Precatória para pessoa ausente em lugar certo e palavras consignadas; enunciado fixa colaboração voluntária informada e não afasta não autoincriminação."
+    }
+  ],
+  "overlapTriage": {
+    "method": "Jaccard para seleção de leitura dirigida; afinidade lexical não prova repetição semântica.",
+    "directedPairReadings": [
+      {
+        "numbers": [
+          34,
+          292
+        ],
+        "point": "Documento pertinente no inquérito versus assistência do advogado constituído presente ao cliente durante ato investigativo."
+      },
+      {
+        "numbers": [
+          98,
+          273
+        ],
+        "point": "Admissibilidade de depósito diverso por insuficiência ambiental versus continuidade da custódia depois de autorizado o depósito externo."
+      },
+      {
+        "numbers": [
+          37,
+          295
+        ],
+        "point": "Cadastro neutro não confirma prática; resultado preliminar lícito ligado à conduta é avaliado sem tornar automática a medida invasiva."
+      },
+      {
+        "numbers": [
+          66,
+          266
+        ],
+        "point": "Responsabilidade de preservar versus diferença entre reconhecimento, isolamento e recolhimento; 66 continua provisório."
+      },
+      {
+        "numbers": [
+          176,
+          293
+        ],
+        "point": "Dia, hora e auto da exumação versus providências diante da recusa de indicação da sepultura."
+      },
+      {
+        "numbers": [
+          84,
+          268
+        ],
+        "point": "Devolução após perícia versus encaminhamento da coleta mesmo com necessidade de complementação."
+      },
+      {
+        "numbers": [
+          67,
+          65,
+          265
+        ],
+        "point": "Conceito de vestígio, detecção pericial sem portaria e início com preservação do local antes de protocolo individual são recortes distintos."
+      },
+      {
+        "numbers": [
+          233,
+          282
+        ],
+        "point": "Testemunhas de leitura não são observadoras do crime; repetição de fonte comum não equivale a três percepções independentes."
+      },
+      {
+        "numbers": [
+          79,
+          294
+        ],
+        "point": "Autorização judicial pertinente não é substituída por termo interno; descarte é liberação legal, não incineração obrigatória universal."
+      },
+      {
+        "numbers": [
+          97,
+          278
+        ],
+        "point": "O novo 278 integra acesso e tramitação como registros diferentes. O antigo 97 continua candidato de conferência provisória por sobreposição direta e baixa exigência."
+      },
+      {
+        "numbers": [
+          151,
+          286
+        ],
+        "point": "Depoimento anterior como testemunha versus parecer particular anterior sobre o mesmo objeto e posterior nomeação pericial."
+      },
+      {
+        "numbers": [
+          45,
+          298
+        ],
+        "point": "Apreensão não autoriza devassa; preservação lícita sem exploração de conversas não depende da conclusão contrária de que o aparelho deva ser devolvido."
+      },
+      {
+        "numbers": [
+          63,
+          263
+        ],
+        "point": "Esclarecer contradição versus possibilidade de novo exame sem declarar juridicamente inexistente o primeiro."
+      },
+      {
+        "numbers": [
+          149,
+          274
+        ],
+        "point": "Documentar retificação auditável versus analisar efeito de erro isolado diante de registros contemporâneos convergentes."
+      },
+      {
+        "numbers": [
+          74,
+          147,
+          270,
+          277
+        ],
+        "point": "Registros e finalidade de abertura, hipótese de pessoa autorizada e preservação de lacres ao longo de duas intervenções são objetivos especificados para evitar repetição de regra genérica."
+      }
+    ],
+    "mostSimilarPairs": [
+      {
+        "a": 34,
+        "b": 292,
+        "jaccard": 0.23529411764705882
+      },
+      {
+        "a": 98,
+        "b": 273,
+        "jaccard": 0.21621621621621623
+      },
+      {
+        "a": 37,
+        "b": 295,
+        "jaccard": 0.2
+      },
+      {
+        "a": 66,
+        "b": 266,
+        "jaccard": 0.2
+      },
+      {
+        "a": 176,
+        "b": 293,
+        "jaccard": 0.1875
+      },
+      {
+        "a": 84,
+        "b": 268,
+        "jaccard": 0.17647058823529413
+      },
+      {
+        "a": 67,
+        "b": 265,
+        "jaccard": 0.16216216216216217
+      },
+      {
+        "a": 233,
+        "b": 282,
+        "jaccard": 0.16216216216216217
+      },
+      {
+        "a": 79,
+        "b": 294,
+        "jaccard": 0.15789473684210525
+      },
+      {
+        "a": 97,
+        "b": 278,
+        "jaccard": 0.15625
+      },
+      {
+        "a": 65,
+        "b": 265,
+        "jaccard": 0.15384615384615385
+      },
+      {
+        "a": 151,
+        "b": 286,
+        "jaccard": 0.15
+      },
+      {
+        "a": 45,
+        "b": 298,
+        "jaccard": 0.14583333333333334
+      },
+      {
+        "a": 63,
+        "b": 263,
+        "jaccard": 0.14285714285714285
+      },
+      {
+        "a": 149,
+        "b": 274,
+        "jaccard": 0.14285714285714285
+      }
+    ]
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 316,
+  "appVersion": 323,
+  "cacheVersion": 340,
+  "remaining": {
+    "candidateLots": 0,
+    "candidateQuestions": 0,
+    "provisionalItemsNotYetRead": 61
+  },
+  "limits": "Conclui os cinco lotes de candidatos. Os 61 itens provisórios ainda exigem decisões individuais antes de encerrar a matéria; ausência de duplicata exata não certifica ausência de redundância conceitual. Nível superior é avaliação editorial, sem calibração psicométrica ou garantia de erro zero."
+}

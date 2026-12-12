@@ -28,20 +28,19 @@
     {
       "subject": "Direito Processual Penal",
       "total": 300,
-      "candidateLots": [
-        39
-      ],
-      "candidateQuestions": 39,
+      "candidateLots": [],
+      "candidateQuestions": 0,
       "provisionalChecks": 61,
-      "completedCandidateLots": 4,
-      "completedCandidateQuestions": 200,
-      "activeLot": null,
-      "nextLot": 5,
+      "completedCandidateLots": 5,
+      "completedCandidateQuestions": 239,
+      "activeLot": 5,
+      "nextLot": null,
       "planReport": "Plano_Processual_Penal_Ajustes_2026-12-12.json",
-      "currentPublication": "published_verified",
+      "currentPublication": "pending",
       "publicationReport": "Publicacao_Processual_Penal_Ajustes_Lote_4_2026-12-12.json",
       "lastPublishedLot": 4,
-      "contentCommit": "3d35267"
+      "contentCommit": "3d35267",
+      "nextStep": "individual_audit_of_61_provisional_items"
     }
   ],
   "limits": "As quantidades são reservas de conferência da triagem anterior, não contagem definitiva de questões erradas. As demais matérias não são reabertas neste roteiro.",

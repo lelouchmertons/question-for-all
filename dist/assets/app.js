@@ -1,12 +1,12 @@
 import {migratePortugueseAnswerLayouts} from './portugues-fechamento-final.js?v=1';
-import { questionBank } from "./questions.js?v=316";
+import { questionBank } from "./questions.js?v=317";
 import { progressKey, progressRecord } from "./progress-identity.js?v=1";
 
 const STORAGE_KEY = "caderno330-progress-v1";
 const FOCUS_KEY = "caderno330-focus-mode";
 const SIMULATION_STORAGE_KEY = "caderno330-simulations-v1";
 const recommendedOrder = ["portugues", "ingles", "matematica", "direito-constitucional", "direito-administrativo", "direito-penal", "direito-processual-penal", "medicina-legal", "criminalistica", "farmacia"];
-const ids = ["subject-filter","topic-filter","order-filter","question-number","setup-message","start-study","open-simulator","simulador","back-from-simulator","simulator-config","sim-total","sim-subjects","sim-message","start-simulation","simulation-results","simulation-summary","simulation-subject-results","simulation-topic-results","save-simulation","review-simulation-errors","new-simulation","simulation-history-list","answered-count","answered-total","correct-count","wrong-count","accuracy-rate","progress-fill","progress-subject-filter","reset-progress","reset-dialog","estudo","back-home","session-position","session-label","question-strip","question-subject","question-display-number","question-topic","question-stem","alternatives","confirm-answer","answer-hint","feedback","feedback-result","feedback-explanation","correct-answer","feedback-topic","previous-question","next-question","focus-toggle","total-count"];
+const ids = ["subject-filter","topic-filter","order-filter","question-number","setup-message","start-study","open-simulator","simulador","back-from-simulator","simulator-config","sim-total","sim-subjects","sim-message","start-simulation","simulation-results","simulation-summary","simulation-subject-results","simulation-topic-results","save-simulation","review-simulation-errors","new-simulation","simulation-history-list","answered-count","answered-total","correct-count","wrong-count","accuracy-rate","progress-fill","progress-subject-filter","reset-progress","reset-dialog","estudo","back-home","session-position","session-label","question-strip","question-subject","question-display-number","question-topic","question-stem","alternatives","confirm-answer","answer-hint","feedback","feedback-result","feedback-explanation","correct-answer","feedback-topic","previous-question","next-question","focus-toggle","total-count","subject-count"];
 const els = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
 let progress = loadJson(STORAGE_KEY, {});
 if (migratePortugueseAnswerLayouts(progress, questionBank.questions)) { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(progress)); } catch {} }
@@ -41,6 +41,7 @@ function renderBankCounts() {
   const total = questionBank.questions.length;
   const highestQuestionNumber = Math.max(...questionBank.questions.map(question => question.number));
   els["total-count"].textContent = String(total);
+  els["subject-count"].textContent = String(questionBank.subjects.length);
   els["sim-total"].max = String(total);
   els["question-number"].max = String(highestQuestionNumber);
   document.querySelector('meta[name="description"]')?.setAttribute("content", `Question for All: PWA de estudos com ${total} questões de concurso comentadas, filtros por matéria e progresso local.`);

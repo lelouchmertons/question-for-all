@@ -24114,3 +24114,7 @@ const processualPenalAjustesL5=new Map(processualPenalAjustesLote5.map(q=>[q.id,
 if(processualPenalAjustesL5.size!==39)throw new Error('Lote 5 de Processual Penal deve conter 39 IDs.');
 questionBank.questions=questionBank.questions.map(q=>processualPenalAjustesL5.get(q.id)||q);
 questionBank.review.processualPenalAjustesLote5={date:'2026-12-12',count:39,ids:[...processualPenalAjustesL5.keys()],contentVersion:'processual-penal-ajustes-20261212-l5'};
+
+// Correção pontual: o comando anterior não delimitava o tempo verbal cobrado.
+questionBank.questions=questionBank.questions.map(q=>q.id==='portugues-734'?{...q,stem:'Assinale a frase em que o verbo intervir está corretamente flexionado no pretérito perfeito do indicativo.',contentVersion:'portugues-correcao-734-20261212'}:q);
+questionBank.review.portuguesCorrecao73420261212={date:'2026-12-12',ids:['portugues-734'],reason:'Delimita o pretérito perfeito para eliminar ambiguidade com a alternativa no presente; mantém opções e gabarito C.'};

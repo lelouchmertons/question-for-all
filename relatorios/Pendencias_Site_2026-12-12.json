@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-12",
+  "scope": "Conferência de pendências documentadas, estrutura atual e lógica funcional; não é nova resolução das 5.350 questões.",
+  "bank": {
+    "total": 5350,
+    "subjects": 10,
+    "structureReport": "Estrutura_Site_2026-12-12.json",
+    "technicalReport": "Verificacao_Tecnica_Site_2026-12-12.json"
+  },
+  "confirmedPending": [
+    {
+      "subject": "Direito Processual Penal",
+      "kind": "editorial_closing",
+      "count": 61,
+      "status": "pending_individual_decision",
+      "basis": "Plano_Processual_Penal_Ajustes_2026-12-12.json",
+      "meaning": "Os 239 candidatos foram concluídos. Os 61 provisórios ainda exigem leitura individual; não são 61 erros confirmados."
+    },
+    {
+      "kind": "browser_acceptance",
+      "status": "not_performed_in_this_check",
+      "scope": [
+        "scroll e teclado nativos",
+        "layout desktop e móvel",
+        "instalação e uso realmente offline",
+        "perfil de desempenho no navegador"
+      ],
+      "meaning": "A verificação em VM testa lógica, não comprova estes comportamentos reais."
+    }
+  ],
+  "fixedNow": [
+    {
+      "kind": "home_subject_counter",
+      "before": "5 matérias fixas",
+      "after": "10 matérias, atualizado dinamicamente a partir do banco"
+    },
+    {
+      "id": "portugues-734",
+      "kind": "ambiguous_instruction",
+      "before": "Assinale a alternativa correta: presente e pretérito eram gramaticalmente possíveis.",
+      "after": "Comando delimita pretérito perfeito; opções e gabarito C preservados, nova versão isola respostas antigas."
+    }
+  ],
+  "completedPlans": [
+    [
+      "Matemática",
+      "Auditoria_Final_Matematica_2026-11-30.txt"
+    ],
+    [
+      "Criminalística",
+      "Execucao_Criminalistica_Final_2026-11-30.json"
+    ],
+    [
+      "Farmácia",
+      "Execucao_Complemento344_Lote_3_2026-12-01.json"
+    ],
+    [
+      "Português",
+      "Fechamento_Portugues_2026-12-04.json"
+    ],
+    [
+      "Medicina Legal",
+      "Verificacao_Medicina_Legal_Ajustes_Lote_7_2026-12-10.json"
+    ],
+    [
+      "Inglês",
+      "Fechamento_Ingles_2026-12-10.txt"
+    ],
+    [
+      "Constitucional",
+      "Fechamento_Constitucional_2026-12-11.json"
+    ],
+    [
+      "Penal",
+      "Fechamento_Penal_Ajustes_2026-12-11.json"
+    ],
+    [
+      "Administrativo",
+      "Fechamento_Administrativo_Ajustes_2026-12-12.json"
+    ]
+  ],
+  "historicalPlans": "Planos antigos propostos não devem ser somados novamente aos fechamentos posteriores. O plano amplo de 85 lotes de novembro não é fila ativa.",
+  "maintenance": {
+    "runtimeModules": 87,
+    "uncompressedRuntimeBytes": 7611094,
+    "performance": "87 módulos e aproximadamente 7,6 MB de JavaScript sem compressão merecem medição de carregamento; isto não demonstra causa de lentidão no scroll.",
+    "readme": "Pipeline histórico de parse/refine sobrescreve questions.js e não preserva por si a cadeia atual de revisões; documentação atualizada."
+  },
+  "limits": [
+    "Não afirma ausência de erro semântico, clínico ou jurídico em todos os itens.",
+    "Não reabre automaticamente matérias encerradas nem transforma sinais lexicais em erros.",
+    "Abrangência literal integral do edital original de farmacêutico continua sem certificação quando o documento integral não está disponível."
+  ],
+  "publication": {
+    "status": "pending"
+  }
+}

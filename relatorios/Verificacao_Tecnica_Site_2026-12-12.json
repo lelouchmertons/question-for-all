@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-12",
+  "status": "passed",
+  "adapter": "Node VM com DOM e armazenamento isolados; não é teste visual em navegador",
+  "total": 5350,
+  "subjects": 10,
+  "allSubjectSelection": [
+    {
+      "subject": "matematica",
+      "topics": 79,
+      "trials": 15
+    },
+    {
+      "subject": "direito-constitucional",
+      "topics": 97,
+      "trials": 15
+    },
+    {
+      "subject": "direito-administrativo",
+      "topics": 203,
+      "trials": 15
+    },
+    {
+      "subject": "direito-penal",
+      "topics": 200,
+      "trials": 15
+    },
+    {
+      "subject": "direito-processual-penal",
+      "topics": 95,
+      "trials": 15
+    },
+    {
+      "subject": "medicina-legal",
+      "topics": 12,
+      "trials": 15
+    },
+    {
+      "subject": "criminalistica",
+      "topics": 17,
+      "trials": 15
+    },
+    {
+      "subject": "portugues",
+      "topics": 40,
+      "trials": 15
+    },
+    {
+      "subject": "farmacia",
+      "topics": 128,
+      "trials": 15
+    },
+    {
+      "subject": "ingles",
+      "topics": 6,
+      "trials": 15
+    }
+  ],
+  "checks": [
+    "contadores e filtros",
+    "diversidade de assuntos no simulado",
+    "ordem e seleção por matéria",
+    "gabarito oculto e pendências",
+    "encerramento automático e estatísticas",
+    "salvamento local sem duplicar",
+    "preservação de histórico",
+    "revisão de erros sem abrir configurações",
+    "progresso por versão e matéria"
+  ],
+  "limits": "Não verifica layout, pintura, scroll real, teclado nativo, instalação do service worker nem funcionamento offline em navegador."
+}

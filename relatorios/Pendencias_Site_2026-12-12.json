@@ -92,6 +92,18 @@
     "Abrangência literal integral do edital original de farmacêutico continua sem certificação quando o documento integral não está disponível."
   ],
   "publication": {
-    "status": "pending"
+    "status": "published_verified",
+    "commit": "66034b4",
+    "report": "Publicacao_Conferencia_Site_2026-12-12.json",
+    "verifiedFiles": 90
+  },
+  "scopeVerification": {
+    "baseline": "e6b516c",
+    "changedQuestionIds": [
+      "portugues-734"
+    ],
+    "otherQuestionsUnchanged": 5349,
+    "optionsAndKeyPreserved": true,
+    "oldAnswerNotInherited": true
   }
 }

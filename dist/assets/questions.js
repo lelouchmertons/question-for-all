@@ -1,3 +1,4 @@
+import {processualPenalAjustesLote1} from './processual-penal-ajustes-lote1.js?v=1';
 import {administrativoFechamento20261212} from './administrativo-fechamento-20261212.js?v=1';
 import {administrativoAjustesLote4} from './administrativo-ajustes-lote4.js?v=1';
 import {administrativoAjustesLote3} from './administrativo-ajustes-lote3.js?v=1';
@@ -24084,3 +24085,8 @@ const administrativoFechamentoMap=new Map(administrativoFechamento20261212.map(q
 if(administrativoFechamentoMap.size!==88)throw new Error('Fechamento de Administrativo deve conter 88 reparos.');
 questionBank.questions=questionBank.questions.map(q=>administrativoFechamentoMap.get(q.id)||q);
 questionBank.review.administrativoFechamento20261212={date:'2026-12-12',audited:100,rewritten:86,distractorRepairs:2,preserved:12,ids:[...administrativoFechamentoMap.keys()],contentVersion:'administrativo-fechamento-20261212'};
+
+const processualPenalAjustesL1=new Map(processualPenalAjustesLote1.map(q=>[q.id,q]));
+if(processualPenalAjustesL1.size!==50)throw new Error('Lote 1 de Processual Penal deve conter 50 IDs.');
+questionBank.questions=questionBank.questions.map(q=>processualPenalAjustesL1.get(q.id)||q);
+questionBank.review.processualPenalAjustesLote1={date:'2026-12-12',count:50,ids:[...processualPenalAjustesL1.keys()],contentVersion:'processual-penal-ajustes-20261212-l1'};

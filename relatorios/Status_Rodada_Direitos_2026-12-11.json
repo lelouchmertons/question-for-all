@@ -32,11 +32,16 @@
         50,
         50,
         50,
-        50,
         39
       ],
-      "candidateQuestions": 239,
-      "provisionalChecks": 61
+      "candidateQuestions": 189,
+      "provisionalChecks": 61,
+      "completedCandidateLots": 1,
+      "completedCandidateQuestions": 50,
+      "activeLot": 1,
+      "nextLot": 2,
+      "planReport": "Plano_Processual_Penal_Ajustes_2026-12-12.json",
+      "currentPublication": "pending"
     }
   ],
   "limits": "As quantidades são reservas de conferência da triagem anterior, não contagem definitiva de questões erradas. As demais matérias não são reabertas neste roteiro.",

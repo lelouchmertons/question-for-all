@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-12",
+  "baseline": "811d888",
+  "status": "passed",
+  "changed": 50,
+  "siteTotal": 5350,
+  "processualPenalTotal": 300,
+  "otherQuestionsUnchanged": 5300,
+  "allIdsNumbersTopicsAreasPreserved": true,
+  "previousAdministrativeClosingUnchanged": true,
+  "distribution": {
+    "A": 11,
+    "B": 9,
+    "C": 12,
+    "D": 9,
+    "E": 9
+  },
+  "maxEqualAnswerRun": 3,
+  "exactDuplicateCompleteItems": 0,
+  "repeatedCompleteDistractorSets": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "historyCases": 250,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 50,
+  "individualRationales": 250,
+  "specificDistractorReasons": 200,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12830.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm",
+      "https://www.stf.jus.br/arquivo/informativo/documento/informativo1106.htm",
+      "https://www.stf.jus.br/arquivo/cms/informativoSTF/anexo/Informativo_PDF/Informativo_stf_1106.pdf",
+      "https://noticias.stf.jus.br/postsnoticias/stf-considera-obrigatoria-implementacao-do-juiz-das-garantias/",
+      "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=5173898&numeroProcesso=1042075&numeroTema=977",
+      "https://processo.stj.jus.br/docs_internet/informativos/ramosdedireito/informativo_ramos_2014.pdf",
+      "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=22%2F04%2F2026&num_registro=202503930140"
+    ],
+    "method": "Resolução individual com fundamento da correta e motivo específico de descarte dos quatro distratores. Refinamento adicional de erros processuais concretos nos distratores; testes lexicais são triagem, não certificação de dificuldade.",
+    "scope": "Inquérito, garantias e prova pericial nas rubricas existentes. Casos autossuficientes; não exige ler questões anteriores."
+  },
+  "normativeChecks": [
+    {
+      "numbers": [
+        48,
+        202
+      ],
+      "point": "Art. 28 com interpretação conforme do STF, sem afirmar homologação interna automática geral."
+    },
+    {
+      "numbers": [
+        47
+      ],
+      "point": "Termo final no oferecimento, não no recebimento, pressupondo incidência do juiz das garantias."
+    },
+    {
+      "numbers": [
+        45
+      ],
+      "point": "Tema 977: hipótese afasta consentimento, autorização e exceção aplicável, sem proibição genérica para todo acesso a telefone."
+    },
+    {
+      "numbers": [
+        19
+      ],
+      "point": "Prazo inicial ordinário e execução da preventiva; sem conclusão automática sobre prorrogação ou soltura."
+    },
+    {
+      "numbers": [
+        56
+      ],
+      "point": "Distingue preferência da área do diploma e exigência de habilitação relacionada à natureza do exame."
+    }
+  ],
+  "overlapTriage": {
+    "method": "Jaccard para seleção de leitura dirigida; afinidade lexical não prova repetição semântica.",
+    "directedPairReadings": [
+      {
+        "numbers": [
+          48,
+          49,
+          202
+        ],
+        "point": "Provocação judicial por ilegalidade qualificada, revisão requerida pela vítima e destinatários das comunicações são objetivos distintos."
+      },
+      {
+        "numbers": [
+          63,
+          263
+        ],
+        "point": "Novo item cobra procedimento de esclarecimento, admissibilidade de novo exame e limites das exigências das partes; 263 ainda é candidato a revisão posterior."
+      },
+      {
+        "numbers": [
+          56,
+          145,
+          57
+        ],
+        "point": "Aptidão técnica relacionada apesar do diploma, finalidade abstrata da qualificação e compromisso formal são recortes distintos; 145 permanece candidato."
+      },
+      {
+        "numbers": [
+          28,
+          51,
+          52
+        ],
+        "point": "Limite ao indeferimento de perícia requerida, regra geral de indispensabilidade e desaparecimento de vestígios têm pressupostos diferentes."
+      },
+      {
+        "numbers": [
+          6,
+          220
+        ],
+        "point": "Cumulação indevida com requerimento da vítima versus natureza da requisição; o segundo está no roteiro posterior de candidatos."
+      },
+      {
+        "numbers": [
+          22,
+          216
+        ],
+        "point": "Imprescindibilidade para devolver autos versus ausência de indiciamento como obstáculo à denúncia."
+      },
+      {
+        "numbers": [
+          5,
+          6,
+          9
+        ],
+        "point": "Vontade da vítima em ação incondicionada, requisição ministerial e condição legal de representação não são intercambiáveis."
+      },
+      {
+        "numbers": [
+          55,
+          257
+        ],
+        "point": "Um perito oficial versus dupla de não oficiais; 257 cobra qualificação geral e ainda receberá decisão própria."
+      },
+      {
+        "numbers": [
+          42,
+          237
+        ],
+        "point": "Autonomia da conclusão ministerial frente ao relatório versus necessidade de diligência por lacuna essencial de materialidade."
+      },
+      {
+        "numbers": [
+          52,
+          256
+        ],
+        "point": "Limite específico da confissão frente à via testemunhal supletiva; 256 tem objetivo geral próximo e será revisto em seu lote, sem certificação antecipada de independência de toda a matéria."
+      },
+      {
+        "numbers": [
+          65,
+          265
+        ],
+        "point": "Detecção em procedimento pericial antes de portaria e sem local delimitado versus preservação inicial no local de crime."
+      },
+      {
+        "numbers": [
+          4,
+          44
+        ],
+        "point": "Comunicação oral por terceiro versus dados exigíveis sempre que possível no requerimento do ofendido."
+      }
+    ],
+    "mostSimilarPairs": [
+      {
+        "a": 48,
+        "b": 49,
+        "jaccard": 0.3157894736842105
+      },
+      {
+        "a": 63,
+        "b": 263,
+        "jaccard": 0.2608695652173913
+      },
+      {
+        "a": 56,
+        "b": 145,
+        "jaccard": 0.25
+      },
+      {
+        "a": 28,
+        "b": 51,
+        "jaccard": 0.24
+      },
+      {
+        "a": 6,
+        "b": 220,
+        "jaccard": 0.23529411764705882
+      },
+      {
+        "a": 48,
+        "b": 202,
+        "jaccard": 0.23333333333333334
+      },
+      {
+        "a": 22,
+        "b": 216,
+        "jaccard": 0.21428571428571427
+      },
+      {
+        "a": 5,
+        "b": 6,
+        "jaccard": 0.21052631578947367
+      },
+      {
+        "a": 56,
+        "b": 57,
+        "jaccard": 0.20833333333333334
+      },
+      {
+        "a": 55,
+        "b": 257,
+        "jaccard": 0.20689655172413793
+      },
+      {
+        "a": 4,
+        "b": 44,
+        "jaccard": 0.20588235294117646
+      },
+      {
+        "a": 5,
+        "b": 9,
+        "jaccard": 0.2
+      },
+      {
+        "a": 42,
+        "b": 237,
+        "jaccard": 0.2
+      },
+      {
+        "a": 52,
+        "b": 256,
+        "jaccard": 0.2
+      },
+      {
+        "a": 65,
+        "b": 265,
+        "jaccard": 0.1935483870967742
+      }
+    ]
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 312,
+  "appVersion": 319,
+  "cacheVersion": 336,
+  "remaining": {
+    "candidateLots": 4,
+    "candidateQuestions": 189,
+    "provisionalItemsNotYetRead": 61
+  },
+  "limits": "Conclui apenas o primeiro lote. Os 250 itens restantes ainda exigem decisões próprias; ausência de duplicata exata não certifica ausência de redundância conceitual. Nível superior é avaliação editorial, sem calibração psicométrica ou garantia de erro zero."
+}

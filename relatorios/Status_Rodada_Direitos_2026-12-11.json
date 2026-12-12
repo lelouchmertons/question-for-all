@@ -19,16 +19,15 @@
       "subject": "Direito Administrativo",
       "total": 300,
       "candidateLots": [
-        50,
         50
       ],
-      "candidateQuestions": 100,
+      "candidateQuestions": 50,
       "provisionalChecks": 100,
-      "activeLot": null,
-      "completedCandidateLots": 2,
-      "completedQuestions": 100,
-      "nextLot": 3,
-      "currentPublication": "published_verified",
+      "activeLot": 3,
+      "completedCandidateLots": 3,
+      "completedQuestions": 150,
+      "nextLot": 4,
+      "currentPublication": "pending",
       "publicationReport": "Publicacao_Administrativo_Ajustes_Lote_2_2026-12-11.json"
     },
     {

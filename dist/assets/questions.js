@@ -1,3 +1,4 @@
+import {administrativoAjustesLote3} from './administrativo-ajustes-lote3.js?v=1';
 import {administrativoAjustesLote2} from './administrativo-ajustes-lote2.js?v=1';
 import {administrativoAjustesLote1} from './administrativo-ajustes-lote1.js?v=1';
 import {penalAjustesLote5} from './penal-ajustes-lote5.js?v=1';
@@ -24066,3 +24067,8 @@ const administrativoAjustesL2=new Map(administrativoAjustesLote2.map(q=>[q.id,q]
 if(administrativoAjustesL2.size!==50)throw new Error('Lote 2 de Administrativo deve conter 50 IDs.');
 questionBank.questions=questionBank.questions.map(q=>administrativoAjustesL2.get(q.id)||q);
 questionBank.review.administrativoAjustesLote2={date:'2026-12-11',count:50,ids:[...administrativoAjustesL2.keys()],contentVersion:'administrativo-ajustes-20261211-l2'};
+
+const administrativoAjustesL3=new Map(administrativoAjustesLote3.map(q=>[q.id,q]));
+if(administrativoAjustesL3.size!==50)throw new Error('Lote 3 de Administrativo deve conter 50 IDs.');
+questionBank.questions=questionBank.questions.map(q=>administrativoAjustesL3.get(q.id)||q);
+questionBank.review.administrativoAjustesLote3={date:'2026-12-11',count:50,ids:[...administrativoAjustesL3.keys()],contentVersion:'administrativo-ajustes-20261211-l3'};

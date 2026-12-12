@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-11",
+  "baseline": "ce9e298",
+  "status": "passed",
+  "changed": 50,
+  "siteTotal": 5350,
+  "administrativoTotal": 300,
+  "otherQuestionsUnchanged": 5300,
+  "allIdsNumbersPreserved": true,
+  "allTopicsPreserved": true,
+  "classificationChanges": [
+    187
+  ],
+  "areaCorrection": {
+    "number": 187,
+    "previous": "Prescrição",
+    "current": "Decadência e efeitos patrimoniais contínuos"
+  },
+  "previousTwoLotsUnchangedAndMatchAuthorReports": true,
+  "distribution": {
+    "A": 12,
+    "B": 11,
+    "C": 8,
+    "D": 11,
+    "E": 8
+  },
+  "maxEqualAnswerRun": 3,
+  "maxEqualAnswerRunByQuestionNumber": 3,
+  "exactDuplicateCompleteItems": 0,
+  "repeatedCompleteDistractorSets": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "historyCases": 250,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 50,
+  "individualRationales": 250,
+  "specificDistractorReasons": 200,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5136782&numeroProcesso=1027633&numeroTema=940",
+      "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=2635450&numeroTema=130",
+      "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4645403&numeroProcesso=841526&numeroTema=592",
+      "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=3838114&numeroProcesso=608880&numeroTema=362",
+      "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=27%2F11%2F2008&num_registro=200501092437"
+    ],
+    "precision": [
+      "Controle externo: parecer sobre contas presidenciais distinto do julgamento de contas de administradores.",
+      "Dispensa de registro de cargo em comissão não é imunidade à fiscalização.",
+      "Decadência em prestações contínuas: primeiro pagamento; não renovação integral mensal.",
+      "LINDB 28 delimitada à responsabilidade pessoal por decisões e opiniões técnicas.",
+      "Responsabilidade por ato lícito, dano especial/anormal e nexo; sem generalizar dever de reparar.",
+      "Temas 130, 592, 940 e 362 do STF aplicados com suas condições.",
+      "Regresso e sucessão: patrimônio transmitido limita responsabilidade dos sucessores.",
+      "Improbidade: participação dolosa do particular e distinção dos elementos dos arts. 9º, 10 e 11.",
+      "Art. 18, § 2º: mínimo do ETP e justificativa para omitir os demais elementos.",
+      "Maior desconto: referência de preço no edital; maior retorno econômico: economia efetiva na remuneração.",
+      "Pregão e serviço comum de engenharia; distinção de obra e serviço especial.",
+      "PNCP: eficácia com exceções afastadas no caso, sem confundir assinatura e publicidade.",
+      "Reajuste deve ser previsto independentemente da duração; aplicação não é imediata por isso.",
+      "Matriz: risco assumido e exceções afastadas antes de negar reequilíbrio automático.",
+      "Alteração de edital que afeta propostas exige divulgação na mesma forma e prazos correspondentes."
+    ]
+  },
+  "overlapTriage": {
+    "method": "Jaccard de palavras de quatro ou mais letras; indício de proximidade que exige contraste de objetivo, não certificação semântica.",
+    "directedPairReadings": [
+      {
+        "numbers": [
+          192,
+          273
+        ],
+        "point": "Exclusividade causal da vítima versus falta de prova de dano em item posterior a conferir."
+      },
+      {
+        "numbers": [
+          195,
+          275
+        ],
+        "point": "Terceiro não usuário e Tema 130 versus regra básica do passageiro."
+      },
+      {
+        "numbers": [
+          192,
+          198
+        ],
+        "point": "Causa exclusiva e contribuição concorrente com redução proporcional, em casos próprios."
+      },
+      {
+        "numbers": [
+          134,
+          187
+        ],
+        "point": "Limite geral de decadência e termo inicial específico de efeitos patrimoniais contínuos."
+      },
+      {
+        "numbers": [
+          120,
+          184
+        ],
+        "point": "Destinação constitucional de cargo em comissão versus exceção de registro sem imunidade a controle."
+      },
+      {
+        "numbers": [
+          162,
+          181
+        ],
+        "point": "Cabimento de revogação por mérito versus limite diante de direito adquirido."
+      }
+    ],
+    "mostSimilarPairs": [
+      {
+        "a": 192,
+        "b": 273,
+        "jaccard": 0.21428571428571427
+      },
+      {
+        "a": 195,
+        "b": 275,
+        "jaccard": 0.2
+      },
+      {
+        "a": 192,
+        "b": 198,
+        "jaccard": 0.19444444444444445
+      },
+      {
+        "a": 7,
+        "b": 192,
+        "jaccard": 0.1891891891891892
+      },
+      {
+        "a": 134,
+        "b": 187,
+        "jaccard": 0.17391304347826086
+      },
+      {
+        "a": 120,
+        "b": 184,
+        "jaccard": 0.16216216216216217
+      },
+      {
+        "a": 192,
+        "b": 271,
+        "jaccard": 0.16129032258064516
+      },
+      {
+        "a": 162,
+        "b": 181,
+        "jaccard": 0.15789473684210525
+      },
+      {
+        "a": 192,
+        "b": 200,
+        "jaccard": 0.14634146341463414
+      },
+      {
+        "a": 26,
+        "b": 188,
+        "jaccard": 0.14285714285714285
+      },
+      {
+        "a": 191,
+        "b": 193,
+        "jaccard": 0.14285714285714285
+      },
+      {
+        "a": 7,
+        "b": 200,
+        "jaccard": 0.13953488372093023
+      }
+    ]
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 309,
+  "appVersion": 316,
+  "cacheVersion": 333,
+  "remaining": {
+    "candidateLots": 1,
+    "candidateQuestions": 50,
+    "provisionalItemsNotYetRead": 100
+  },
+  "limits": "Lote 3 apenas. Restam 50 candidatos do lote 4 e 100 provisórios ainda sem conferência de fechamento atual. A presença de itens básicos e variação de dificuldade é reconhecida; não houve calibração psicométrica ou certificação de erro zero."
+}

@@ -3,7 +3,7 @@
   "baseline": "811d888",
   "subjectId": "direito-processual-penal",
   "total": 300,
-  "status": "lot_3_published_next_lot_4",
+  "status": "lot_4_verified_pending_publication",
   "source": "Pendencias_Ingles_Direitos_2026-12-10.json",
   "meaning": "239 candidatos em lotes de 50, 50, 50, 50 e 39 para decisão editorial individual; não são 239 erros confirmados. Os outros 61 serão conferidos antes do fechamento.",
   "priorities": [
@@ -6149,7 +6149,7 @@
     },
     {
       "lot": 4,
-      "status": "planned",
+      "status": "verified_pending_publication",
       "count": 50,
       "items": [
         {
@@ -8188,7 +8188,13 @@
           "number": 204,
           "decision": "preserve_provisionally_verify_before_closure"
         }
-      ]
+      ],
+      "rewritten": 50,
+      "normativeRepairIds": [
+        "direito-processual-penal-258"
+      ],
+      "authorReport": "Autoria_Processual_Penal_Ajustes_Lote_4_2026-12-12.json",
+      "verificationReport": "Verificacao_Processual_Penal_Ajustes_Lote_4_2026-12-12.json"
     },
     {
       "lot": 5,
@@ -10124,11 +10130,11 @@
     }
   ],
   "remaining": {
-    "candidateLots": 2,
-    "candidateQuestions": 89,
+    "candidateLots": 1,
+    "candidateQuestions": 39,
     "provisionalChecks": 61
   },
-  "nextLot": 4,
+  "nextLot": 5,
   "directedFollowUps": [
     {
       "numbers": [
@@ -10141,22 +10147,28 @@
     },
     {
       "numbers": [
-        259,
         262,
         272,
         273
       ],
       "stage": "respective_candidate_lots",
-      "reason": "166 e 168 resolvidos no lote 3: impossibilidade de conservação sem excluir contraditório e preferência de coleta por oficial. Comparar ainda os candidatos seguintes com lotes 2 e 3 para evitar repetição."
+      "reason": "166, 168 e 259 já receberam objetivos específicos nos lotes 3 e 4. Comparar os candidatos restantes com os quatro lotes para evitar repetição de complementação, acesso e depósito diverso."
     },
     {
       "numbers": [
-        256,
         263,
-        270
+        270,
+        291
       ],
       "stage": "lot_5",
-      "reason": "Comparar suprimento de exame, fundamento técnico de nova perícia e procedimento de lacre com casos já reescritos, sem repetir a conclusão apenas com novo cenário."
+      "reason": "256 resolvido no lote 4: desaparecimento por ação humana não é excluído do art. 167. Comparar nova perícia, procedimento de lacre e controle externo no lote 5 com casos já reescritos."
+    },
+    {
+      "numbers": [
+        8
+      ],
+      "stage": "provisional_closing",
+      "reason": "Comparar com 234: regra básica de recurso ao chefe de Polícia e distinção da revisão ministerial. Não certificar antes de decidir o item provisório."
     }
   ]
 }

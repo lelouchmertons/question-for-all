@@ -29,17 +29,16 @@
       "subject": "Direito Processual Penal",
       "total": 300,
       "candidateLots": [
-        50,
         39
       ],
-      "candidateQuestions": 89,
+      "candidateQuestions": 39,
       "provisionalChecks": 61,
-      "completedCandidateLots": 3,
-      "completedCandidateQuestions": 150,
-      "activeLot": null,
-      "nextLot": 4,
+      "completedCandidateLots": 4,
+      "completedCandidateQuestions": 200,
+      "activeLot": 4,
+      "nextLot": 5,
       "planReport": "Plano_Processual_Penal_Ajustes_2026-12-12.json",
-      "currentPublication": "published_verified",
+      "currentPublication": "pending",
       "publicationReport": "Publicacao_Processual_Penal_Ajustes_Lote_3_2026-12-12.json",
       "lastPublishedLot": 3,
       "contentCommit": "f41b394"

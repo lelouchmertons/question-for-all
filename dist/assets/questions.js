@@ -1,3 +1,4 @@
+import {processualPenalAjustesLote4} from './processual-penal-ajustes-lote4.js?v=1';
 import {processualPenalAjustesLote3} from './processual-penal-ajustes-lote3.js?v=1';
 import {processualPenalAjustesLote2} from './processual-penal-ajustes-lote2.js?v=1';
 import {processualPenalAjustesLote1} from './processual-penal-ajustes-lote1.js?v=1';
@@ -24102,3 +24103,8 @@ const processualPenalAjustesL3=new Map(processualPenalAjustesLote3.map(q=>[q.id,
 if(processualPenalAjustesL3.size!==50)throw new Error('Lote 3 de Processual Penal deve conter 50 IDs.');
 questionBank.questions=questionBank.questions.map(q=>processualPenalAjustesL3.get(q.id)||q);
 questionBank.review.processualPenalAjustesLote3={date:'2026-12-12',count:50,ids:[...processualPenalAjustesL3.keys()],contentVersion:'processual-penal-ajustes-20261212-l3'};
+
+const processualPenalAjustesL4=new Map(processualPenalAjustesLote4.map(q=>[q.id,q]));
+if(processualPenalAjustesL4.size!==50)throw new Error('Lote 4 de Processual Penal deve conter 50 IDs.');
+questionBank.questions=questionBank.questions.map(q=>processualPenalAjustesL4.get(q.id)||q);
+questionBank.review.processualPenalAjustesLote4={date:'2026-12-12',count:50,ids:[...processualPenalAjustesL4.keys()],contentVersion:'processual-penal-ajustes-20261212-l4'};

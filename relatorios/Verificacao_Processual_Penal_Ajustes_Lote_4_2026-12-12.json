@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-12",
+  "baseline": "a7271a0",
+  "status": "passed",
+  "changed": 50,
+  "siteTotal": 5350,
+  "processualPenalTotal": 300,
+  "otherQuestionsUnchanged": 5300,
+  "allIdsNumbersTopicsAreasPreserved": true,
+  "previousAdministrativeClosingUnchanged": true,
+  "previousProcessualLots1Through3Unchanged": true,
+  "distribution": {
+    "A": 11,
+    "B": 8,
+    "C": 12,
+    "D": 8,
+    "E": 11
+  },
+  "maxEqualAnswerRun": 3,
+  "exactDuplicateCompleteItems": 0,
+  "repeatedCompleteDistractorSets": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "historyCases": 250,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 50,
+  "individualRationales": 250,
+  "specificDistractorReasons": 200,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm",
+      "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12830.htm",
+      "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1230",
+      "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=2731",
+      "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202401466916",
+      "https://www.stj.jus.br/websecstj/cgi/revista/REJ.cgi/ATC?CodOrgaoJgdr=&SeqCgrmaSessao=&dt=20150619&formato=PDF&nreg=201303551172&salvar=false&seq=48591332&tipo=91",
+      "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?classe=HC&numero=77135"
+    ],
+    "method": "Resolução individual com fundamento da correta e motivo específico de descarte dos quatro distratores. Refinamento adicional de erros processuais concretos nos distratores; testes lexicais são triagem, não certificação de dificuldade.",
+    "scope": "Inquérito, acesso, obtenção e valoração de prova nas rubricas existentes. Casos autossuficientes; não exige ler questões anteriores."
+  },
+  "normativeChecks": [
+    {
+      "numbers": [
+        210,
+        224,
+        236,
+        243
+      ],
+      "point": "Mandato para autos sigilosos, acesso documentado pertinente, limites de diligências em andamento, cópias e controle de fornecimento incompleto."
+    },
+    {
+      "numbers": [
+        220,
+        238
+      ],
+      "point": "Requisição não substitui representação exigida; manifestação oral inequívoca tempestiva perante autoridade policial é admitida no art. 39."
+    },
+    {
+      "numbers": [
+        239
+      ],
+      "point": "Decisão judicial definitiva de atipicidade sobre os mesmos fatos não é mera insuficiência de prova; sem generalizar a excludentes ou fato diferente."
+    },
+    {
+      "numbers": [
+        229,
+        246
+      ],
+      "point": "Novidade substancial não é nova data de cópia; fonte antes conhecida pode revelar conteúdo novo sujeito a verificação."
+    },
+    {
+      "numbers": [
+        242
+      ],
+      "point": "Enunciado fixa pessoa presa, e art. 6º, X, inclui idades, deficiência e contato de responsável indicado."
+    },
+    {
+      "numbers": [
+        247
+      ],
+      "point": "Prazo de trinta dias da comunicação e revisão ministerial; distinto de recurso de indeferimento de abertura."
+    },
+    {
+      "numbers": [
+        249
+      ],
+      "point": "Compulsão para criar padrões de próprio punho é distinta de exame de padrões preexistentes licitamente obtidos."
+    },
+    {
+      "numbers": [
+        258
+      ],
+      "point": "Correção de erro normativo da versão anterior: preferência é relativa à área do diploma, e aptidão relacionada é exigida. Novo objetivo principal é o pressuposto de falta de oficial."
+    },
+    {
+      "numbers": [
+        260
+      ],
+      "point": "Quesitos ao exame inicial no art. 176, sem confundir com prazo da oitiva em audiência."
+    }
+  ],
+  "overlapTriage": {
+    "method": "Jaccard para seleção de leitura dirigida; afinidade lexical não prova repetição semântica.",
+    "directedPairReadings": [
+      {
+        "numbers": [
+          56,
+          145,
+          258
+        ],
+        "point": "Após comparação, 258 passou a testar a falta de oficial como pressuposto supletivo, distinto da habilitação técnica em 56 e do compromisso em 145. A explicação corrige a antiga preferência indevida da aptidão."
+      },
+      {
+        "numbers": [
+          231,
+          291
+        ],
+        "point": "Competência para demissão administrativa direta versus alcance genérico do controle externo; 291 permanece candidato ao lote 5."
+      },
+      {
+        "numbers": [
+          52,
+          256
+        ],
+        "point": "Confissão não equivale a suprimento testemunhal; o novo 256 cobra ausência de restrição do art. 167 à causa natural do desaparecimento."
+      },
+      {
+        "numbers": [
+          8,
+          234,
+          247
+        ],
+        "point": "Recurso ao chefe de Polícia por indeferimento de abertura versus revisão ministerial do arquivamento e prazo a partir da comunicação. O item 8 permanece provisório para avaliação de redundância."
+      },
+      {
+        "numbers": [
+          22,
+          237
+        ],
+        "point": "Devolução por mera conveniência versus lacuna de materialidade e diligência concretamente imprescindível."
+      },
+      {
+        "numbers": [
+          11,
+          223
+        ],
+        "point": "Preservação antes de liberação pericial versus tentativa de substituí-la por autorização patrimonial do gestor."
+      },
+      {
+        "numbers": [
+          27,
+          260
+        ],
+        "point": "Exame de autos findos sem mandato no recorte público versus prazo para quesitos ao exame inicial; proximidade apenas lexical."
+      },
+      {
+        "numbers": [
+          55,
+          257
+        ],
+        "point": "Número de examinadores no regime oficial versus diploma não substituível por experiência ou assinatura de terceiro."
+      },
+      {
+        "numbers": [
+          59,
+          259
+        ],
+        "point": "Marcos de atuação do assistente versus intimação da decisão de admissão."
+      },
+      {
+        "numbers": [
+          202,
+          247
+        ],
+        "point": "Destinatários das comunicações versus termo inicial e instância da revisão provocada pela vítima."
+      },
+      {
+        "numbers": [
+          35,
+          216,
+          237
+        ],
+        "point": "Dispensabilidade do inquérito formal, ausência de indiciamento e complementação necessária à formação da justa causa são condições distintas."
+      },
+      {
+        "numbers": [
+          232,
+          244
+        ],
+        "point": "Requerimento de diligência por representante do ofendido versus destinação dos autos em ação privada."
+      },
+      {
+        "numbers": [
+          44,
+          232
+        ],
+        "point": "Dados possíveis do requerimento de instauração versus legitimidade para pedir diligência sem prévia assistência de acusação."
+      },
+      {
+        "numbers": [
+          129,
+          260
+        ],
+        "point": "Legitimidade para pedir complementação de lesões versus marco temporal de quesitos ao exame inicial."
+      }
+    ],
+    "mostSimilarPairs": [
+      {
+        "a": 231,
+        "b": 291,
+        "jaccard": 0.2608695652173913
+      },
+      {
+        "a": 52,
+        "b": 256,
+        "jaccard": 0.23529411764705882
+      },
+      {
+        "a": 8,
+        "b": 234,
+        "jaccard": 0.21739130434782608
+      },
+      {
+        "a": 56,
+        "b": 258,
+        "jaccard": 0.2
+      },
+      {
+        "a": 22,
+        "b": 237,
+        "jaccard": 0.19444444444444445
+      },
+      {
+        "a": 11,
+        "b": 223,
+        "jaccard": 0.19047619047619047
+      },
+      {
+        "a": 27,
+        "b": 260,
+        "jaccard": 0.17647058823529413
+      },
+      {
+        "a": 55,
+        "b": 257,
+        "jaccard": 0.17142857142857143
+      },
+      {
+        "a": 59,
+        "b": 259,
+        "jaccard": 0.17142857142857143
+      },
+      {
+        "a": 202,
+        "b": 247,
+        "jaccard": 0.17142857142857143
+      },
+      {
+        "a": 35,
+        "b": 237,
+        "jaccard": 0.17073170731707318
+      },
+      {
+        "a": 35,
+        "b": 216,
+        "jaccard": 0.16666666666666666
+      },
+      {
+        "a": 232,
+        "b": 244,
+        "jaccard": 0.16666666666666666
+      },
+      {
+        "a": 44,
+        "b": 232,
+        "jaccard": 0.16216216216216217
+      },
+      {
+        "a": 145,
+        "b": 258,
+        "jaccard": 0.16216216216216217
+      }
+    ]
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 315,
+  "appVersion": 322,
+  "cacheVersion": 339,
+  "remaining": {
+    "candidateLots": 1,
+    "candidateQuestions": 39,
+    "provisionalItemsNotYetRead": 61
+  },
+  "limits": "Conclui apenas o quarto lote. Os 100 itens restantes ainda exigem decisões próprias; ausência de duplicata exata não certifica ausência de redundância conceitual. Nível superior é avaliação editorial, sem calibração psicométrica ou garantia de erro zero."
+}

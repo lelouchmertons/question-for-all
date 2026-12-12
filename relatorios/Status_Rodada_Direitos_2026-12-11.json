@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "completedCurrentRound": [
     {
       "subject": "Inglês",
@@ -18,17 +18,16 @@
     {
       "subject": "Direito Administrativo",
       "total": 300,
-      "candidateLots": [
-        50
-      ],
-      "candidateQuestions": 50,
+      "candidateLots": [],
+      "candidateQuestions": 0,
       "provisionalChecks": 100,
-      "activeLot": null,
-      "completedCandidateLots": 3,
-      "completedQuestions": 150,
-      "nextLot": 4,
-      "currentPublication": "published_verified",
-      "publicationReport": "Publicacao_Administrativo_Ajustes_Lote_3_2026-12-11.json"
+      "activeLot": 4,
+      "completedCandidateLots": 4,
+      "completedQuestions": 200,
+      "nextLot": null,
+      "currentPublication": "pending",
+      "publicationReport": "Publicacao_Administrativo_Ajustes_Lote_3_2026-12-11.json",
+      "nextStep": "Conferência dos 100 preservados provisoriamente; correções somente após decisão individual."
     },
     {
       "subject": "Direito Processual Penal",

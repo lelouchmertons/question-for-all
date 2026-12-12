@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-11",
+  "baseline": "bf68fb9",
+  "status": "passed",
+  "changed": 50,
+  "siteTotal": 5350,
+  "administrativoTotal": 300,
+  "otherQuestionsUnchanged": 5300,
+  "allIdsNumbersTopicsAreasPreserved": true,
+  "previousLotUnchangedAndMatchesAuthorReport": true,
+  "classificationChanges": [],
+  "distribution": {
+    "A": 11,
+    "B": 12,
+    "C": 9,
+    "D": 8,
+    "E": 10
+  },
+  "maxEqualAnswerRun": 3,
+  "maxEqualAnswerRunByQuestionNumber": 3,
+  "exactDuplicateCompleteItems": 0,
+  "repeatedCompleteDistractorSets": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "historyCases": 250,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 50,
+  "individualRationales": 250,
+  "specificDistractorReasons": 200,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "sources": [
+      "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=07%2F08%2F2013&num_registro=201001066003",
+      "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+      "https://jurisprudencia.stf.jus.br/pages/search/seq-sumula473/false",
+      "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=1602",
+      "https://www.stf.jus.br/arquivo/informativo/documento/informativo996.htm",
+      "https://portal.stf.jus.br/processos/downloadPeca.asp?ext=.pdf&id=15368754308"
+    ],
+    "precision": [
+      "Anulação: art. 54 delimitado sem má-fé ou exceção não narrada.",
+      "Caducidade de ato diferenciada da acepção contratual em concessões.",
+      "Convalidação válida: efeito retroativo, sem equiparar a anulação ou revogação.",
+      "Atos individuais plúrimos não confundidos com norma geral por contagem de destinatários.",
+      "Revogação prospectiva e efeitos exauridos tratados em objetivos distintos.",
+      "Delegação de polícia conforme requisitos institucionais do Tema 532, sem proibição absoluta ou liberação a empresa comum.",
+      "Permissão de uso e permissão de serviço separadas por regime.",
+      "Formalidade essencial e dupla invalidade: ratificar competência não substitui defesa omitida.",
+      "Art. 65: vedação de agravamento em revisão não importada da disciplina de recursos.",
+      "Art. 66: dias contínuos, exclusão inicial e prorrogação do vencimento conforme regime próprio.",
+      "Indeferimento de suspeição e recurso sem suspensão automática, ressalvada outra determinação."
+    ]
+  },
+  "overlapTriage": {
+    "method": "Jaccard de palavras de quatro ou mais letras, para apontar proximidades; não prova por si independência pedagógica.",
+    "directedPairReadings": [
+      {
+        "numbers": [
+          153,
+          166
+        ],
+        "point": "Hipótese positiva de decreto autônomo versus criação de órgão vedada mesmo sem aumento de despesa."
+      },
+      {
+        "numbers": [
+          136,
+          285
+        ],
+        "point": "O lote cobra efeitos retroativos do saneamento; o item posterior permanece como definição a conferir no seu lote."
+      },
+      {
+        "numbers": [
+          156,
+          84
+        ],
+        "point": "Comparação de excesso e desvio em dois casos versus identificação de finalidade em um caso básico."
+      },
+      {
+        "numbers": [
+          143,
+          255
+        ],
+        "point": "Distinguir permissão de uso e contrato de permissão de serviço, em vez de apenas titularidade e execução."
+      },
+      {
+        "numbers": [
+          133,
+          268
+        ],
+        "point": "Alegação concreta de vício de finalidade e motivação versus regra geral de alcance do controle, ainda provisório."
+      }
+    ],
+    "mostSimilarPairs": [
+      {
+        "a": 153,
+        "b": 166,
+        "jaccard": 0.28125
+      },
+      {
+        "a": 84,
+        "b": 156,
+        "jaccard": 0.2692307692307692
+      },
+      {
+        "a": 136,
+        "b": 285,
+        "jaccard": 0.24
+      },
+      {
+        "a": 97,
+        "b": 156,
+        "jaccard": 0.21428571428571427
+      },
+      {
+        "a": 143,
+        "b": 255,
+        "jaccard": 0.2
+      },
+      {
+        "a": 22,
+        "b": 166,
+        "jaccard": 0.17647058823529413
+      },
+      {
+        "a": 37,
+        "b": 174,
+        "jaccard": 0.17142857142857143
+      },
+      {
+        "a": 123,
+        "b": 173,
+        "jaccard": 0.17142857142857143
+      },
+      {
+        "a": 37,
+        "b": 176,
+        "jaccard": 0.16666666666666666
+      },
+      {
+        "a": 133,
+        "b": 268,
+        "jaccard": 0.16666666666666666
+      },
+      {
+        "a": 136,
+        "b": 156,
+        "jaccard": 0.16666666666666666
+      },
+      {
+        "a": 156,
+        "b": 298,
+        "jaccard": 0.16666666666666666
+      }
+    ]
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 308,
+  "appVersion": 315,
+  "cacheVersion": 332,
+  "remaining": {
+    "candidateLots": 2,
+    "candidateQuestions": 100,
+    "provisionalItemsNotYetRead": 100
+  },
+  "limits": "Lote 2 concluído: restam 100 candidatos dos lotes 3 e 4 e 100 provisórios sem conferência de fechamento nesta rodada. Não certifica uniformidade psicométrica nem ausência absoluta de erros."
+}

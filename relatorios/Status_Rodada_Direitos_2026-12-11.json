@@ -35,13 +35,13 @@
       "provisionalChecks": 61,
       "completedCandidateLots": 4,
       "completedCandidateQuestions": 200,
-      "activeLot": 4,
+      "activeLot": null,
       "nextLot": 5,
       "planReport": "Plano_Processual_Penal_Ajustes_2026-12-12.json",
-      "currentPublication": "pending",
-      "publicationReport": "Publicacao_Processual_Penal_Ajustes_Lote_3_2026-12-12.json",
-      "lastPublishedLot": 3,
-      "contentCommit": "f41b394"
+      "currentPublication": "published_verified",
+      "publicationReport": "Publicacao_Processual_Penal_Ajustes_Lote_4_2026-12-12.json",
+      "lastPublishedLot": 4,
+      "contentCommit": "3d35267"
     }
   ],
   "limits": "As quantidades são reservas de conferência da triagem anterior, não contagem definitiva de questões erradas. As demais matérias não são reabertas neste roteiro.",

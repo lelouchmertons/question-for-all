@@ -30,7 +30,9 @@
       "reviewed": 300,
       "rewritten": 299,
       "preservedFoundational": 1,
-      "publicationStatus": "pending"
+      "publicationStatus": "published_verified",
+      "publicationReport": "Publicacao_Processual_Penal_Fechamento_2026-12-12.json",
+      "contentCommit": "d5ce890"
     }
   ],
   "remaining": [],

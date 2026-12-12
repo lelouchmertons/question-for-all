@@ -109,7 +109,9 @@
       "rewritten": 60,
       "preserved": 1,
       "report": "Fechamento_Processual_Penal_Ajustes_2026-12-12.json",
-      "publicationStatus": "pending"
+      "publicationStatus": "published_verified",
+      "publicationReport": "Publicacao_Processual_Penal_Fechamento_2026-12-12.json",
+      "contentCommit": "d5ce890"
     }
   ]
 }

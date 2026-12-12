@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "completed_verified_pending_publication",
+  "status": "completed_published_verified",
   "subject": "Direito Processual Penal",
   "total": 300,
   "candidateLotsCompleted": 5,
@@ -1150,6 +1150,10 @@
     "O fechamento editorial não substitui validação visual, de teclado/scroll nativos ou instalação offline no navegador."
   ],
   "publication": {
-    "status": "pending"
+    "status": "published_verified",
+    "commit": "d5ce890",
+    "report": "Publicacao_Processual_Penal_Fechamento_2026-12-12.json",
+    "verifiedFiles": 91,
+    "site": "https://question-for-all.vercel.app/"
   }
 }

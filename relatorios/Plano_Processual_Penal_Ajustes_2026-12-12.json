@@ -3,9 +3,9 @@
   "baseline": "811d888",
   "subjectId": "direito-processual-penal",
   "total": 300,
-  "status": "completed_verified_pending_publication",
+  "status": "completed_published_verified",
   "source": "Pendencias_Ingles_Direitos_2026-12-10.json",
-  "meaning": "239 candidatos em lotes de 50, 50, 50, 50 e 39 para decisão editorial individual; não são 239 erros confirmados. Os outros 61 serão conferidos antes do fechamento.",
+  "meaning": "Os 239 candidatos foram reformulados nos cinco lotes. Os 61 provisórios foram conferidos individualmente no fechamento: 60 reformulados e um preservado. Não há itens pendentes neste plano.",
   "priorities": [
     "Reduzir repetição entre inquérito 1–50 e 201–250, sem eliminar suas condições legais e prazos.",
     "Substituir sínteses morais por aplicação dos arts. 158–184 e 275–281 do CPP no escopo fornecido.",
@@ -10270,6 +10270,13 @@
     "preserved": 1,
     "authorReport": "Autoria_Processual_Penal_Fechamento_2026-12-12.json",
     "verificationReport": "Verificacao_Processual_Penal_Fechamento_2026-12-12.json",
-    "closingReport": "Fechamento_Processual_Penal_Ajustes_2026-12-12.json"
+    "closingReport": "Fechamento_Processual_Penal_Ajustes_2026-12-12.json",
+    "publication": {
+      "status": "published_verified",
+      "commit": "d5ce890",
+      "report": "Publicacao_Processual_Penal_Fechamento_2026-12-12.json",
+      "verifiedFiles": 91,
+      "site": "https://question-for-all.vercel.app/"
+    }
   }
 }

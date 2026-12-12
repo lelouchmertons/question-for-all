@@ -81,3 +81,7 @@ A avaliação editorial não é calibração psicométrica nem garantia de erro 
 A aceitação visual e os testes nativos de scroll, teclado e uso offline em navegador continuam separados deste fechamento editorial.
 
 Evidências detalhadas: Autoria_Processual_Penal_Fechamento_2026-12-12.json, Verificacao_Processual_Penal_Fechamento_2026-12-12.json e Fechamento_Processual_Penal_Ajustes_2026-12-12.json.
+
+## Publicação
+
+Confirmada no Vercel: commit d5ce890, com 91 arquivos HTTP 200 correspondentes aos locais. Comprovação em Publicacao_Processual_Penal_Fechamento_2026-12-12.json.

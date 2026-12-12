@@ -21,12 +21,12 @@
       "candidateLots": [],
       "candidateQuestions": 0,
       "provisionalChecks": 100,
-      "activeLot": 4,
+      "activeLot": null,
       "completedCandidateLots": 4,
       "completedQuestions": 200,
       "nextLot": null,
-      "currentPublication": "pending",
-      "publicationReport": "Publicacao_Administrativo_Ajustes_Lote_3_2026-12-11.json",
+      "currentPublication": "published_verified",
+      "publicationReport": "Publicacao_Administrativo_Ajustes_Lote_4_2026-12-12.json",
       "nextStep": "Conferência dos 100 preservados provisoriamente; correções somente após decisão individual."
     },
     {

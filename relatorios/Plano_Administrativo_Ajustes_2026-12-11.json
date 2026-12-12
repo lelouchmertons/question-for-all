@@ -3,7 +3,7 @@
   "baseline": "d0043df",
   "subjectId": "direito-administrativo",
   "total": 300,
-  "status": "lot_4_implemented_pending_publication",
+  "status": "candidate_lots_published_provisional_checks_pending",
   "source": "Pendencias_Ingles_Direitos_2026-12-10.json",
   "meaning": "200 candidatos em quatro lotes de até 50 para decisão individual. Os 100 provisórios exigem conferência de fechamento; não são promessa de preservação nem 100 erros.",
   "priorities": [
@@ -5941,7 +5941,7 @@
     {
       "lot": 4,
       "count": 50,
-      "status": "implemented_verified_pending_publication",
+      "status": "published_verified",
       "items": [
         {
           "id": "direito-administrativo-232",
@@ -7902,6 +7902,11 @@
         "rewritten": 50,
         "report": "Autoria_Administrativo_Ajustes_Lote_4_2026-12-12.json",
         "verification": "Verificacao_Administrativo_Ajustes_Lote_4_2026-12-12.json"
+      },
+      "publication": {
+        "commit": "587d261",
+        "report": "Publicacao_Administrativo_Ajustes_Lote_4_2026-12-12.json",
+        "site": "https://question-for-all.vercel.app/"
       }
     }
   ],
@@ -8412,6 +8417,6 @@
     "candidateQuestions": 0,
     "provisionalItemsNotYetRead": 100
   },
-  "nextAction": "Publicar e conferir o lote 4; depois conferir os 100 itens preservados provisoriamente antes do fechamento de Administrativo.",
+  "nextAction": "Conferir os 100 itens preservados provisoriamente, decidir individualmente eventuais correções e somente então avaliar fechamento de Direito Administrativo.",
   "completedCandidateQuestions": 200
 }

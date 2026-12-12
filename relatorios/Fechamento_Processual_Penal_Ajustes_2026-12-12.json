@@ -1,0 +1,1155 @@
+{
+  "date": "2026-12-12",
+  "status": "completed_verified_pending_publication",
+  "subject": "Direito Processual Penal",
+  "total": 300,
+  "candidateLotsCompleted": 5,
+  "candidateQuestionsRewritten": 239,
+  "provisionalClosing": {
+    "audited": 61,
+    "rewritten": 60,
+    "preserved": 1
+  },
+  "totalRewritten": 299,
+  "totalPreserved": 1,
+  "remainingMappedFindings": 0,
+  "remainingProvisionalChecks": 0,
+  "allIdsNumbersTopicsAreasPreserved": true,
+  "siteTotal": 5350,
+  "coverage": [
+    {
+      "requirement": "Inquérito: natureza, instauração, requerimento, representação e prazos",
+      "examples": [
+        {
+          "id": "direito-processual-penal-001",
+          "number": 1,
+          "topic": "Inquérito policial",
+          "area": "Finalidade e natureza"
+        },
+        {
+          "id": "direito-processual-penal-004",
+          "number": 4,
+          "topic": "Instauração do inquérito",
+          "area": "Notitia criminis"
+        },
+        {
+          "id": "direito-processual-penal-007",
+          "number": 7,
+          "topic": "Instauração do inquérito",
+          "area": "Requerimento do ofendido"
+        },
+        {
+          "id": "direito-processual-penal-008",
+          "number": 8,
+          "topic": "Instauração do inquérito",
+          "area": "Indeferimento"
+        },
+        {
+          "id": "direito-processual-penal-009",
+          "number": 9,
+          "topic": "Instauração do inquérito",
+          "area": "Ação pública condicionada"
+        },
+        {
+          "id": "direito-processual-penal-018",
+          "number": 18,
+          "topic": "Inquérito policial",
+          "area": "Forma"
+        },
+        {
+          "id": "direito-processual-penal-019",
+          "number": 19,
+          "topic": "Inquérito policial",
+          "area": "Prazo — investigado preso"
+        },
+        {
+          "id": "direito-processual-penal-020",
+          "number": 20,
+          "topic": "Inquérito policial",
+          "area": "Prazo — investigado solto"
+        },
+        {
+          "id": "direito-processual-penal-221",
+          "number": 221,
+          "topic": "Representação",
+          "area": "Ação pública condicionada"
+        },
+        {
+          "id": "direito-processual-penal-238",
+          "number": 238,
+          "topic": "Caso integrado",
+          "area": "Investigação e controle de legalidade"
+        }
+      ]
+    },
+    {
+      "requirement": "Inquérito: diligências, relatório, indiciamento, sigilo e atuação defensiva",
+      "examples": [
+        {
+          "id": "direito-processual-penal-012",
+          "number": 12,
+          "topic": "Inquérito policial",
+          "area": "Apreensão de objetos"
+        },
+        {
+          "id": "direito-processual-penal-017",
+          "number": 17,
+          "topic": "Inquérito policial",
+          "area": "Indiciamento"
+        },
+        {
+          "id": "direito-processual-penal-021",
+          "number": 21,
+          "topic": "Inquérito policial",
+          "area": "Relatório"
+        },
+        {
+          "id": "direito-processual-penal-026",
+          "number": 26,
+          "topic": "Inquérito policial",
+          "area": "Sigilo"
+        },
+        {
+          "id": "direito-processual-penal-027",
+          "number": 27,
+          "topic": "Inquérito policial",
+          "area": "Acesso da defesa"
+        },
+        {
+          "id": "direito-processual-penal-028",
+          "number": 28,
+          "topic": "Inquérito policial",
+          "area": "Diligência defensiva"
+        },
+        {
+          "id": "direito-processual-penal-034",
+          "number": 34,
+          "topic": "Inquérito policial",
+          "area": "Inquisitoriedade"
+        },
+        {
+          "id": "direito-processual-penal-036",
+          "number": 36,
+          "topic": "Inquérito policial",
+          "area": "Indisponibilidade"
+        },
+        {
+          "id": "direito-processual-penal-042",
+          "number": 42,
+          "topic": "Inquérito policial",
+          "area": "Relatório policial"
+        },
+        {
+          "id": "direito-processual-penal-204",
+          "number": 204,
+          "topic": "Diligências complementares",
+          "area": "Imprescindibilidade"
+        },
+        {
+          "id": "direito-processual-penal-210",
+          "number": 210,
+          "topic": "Acesso aos autos",
+          "area": "Elementos documentados"
+        },
+        {
+          "id": "direito-processual-penal-292",
+          "number": 292,
+          "topic": "Investigação defensiva",
+          "area": "Integração processual penal"
+        }
+      ]
+    },
+    {
+      "requirement": "Arquivamento, revisão e novas provas",
+      "examples": [
+        {
+          "id": "direito-processual-penal-023",
+          "number": 23,
+          "topic": "Inquérito policial",
+          "area": "Arquivamento"
+        },
+        {
+          "id": "direito-processual-penal-024",
+          "number": 24,
+          "topic": "Inquérito policial",
+          "area": "Reabertura"
+        },
+        {
+          "id": "direito-processual-penal-048",
+          "number": 48,
+          "topic": "Inquérito policial",
+          "area": "Arquivamento"
+        },
+        {
+          "id": "direito-processual-penal-049",
+          "number": 49,
+          "topic": "Inquérito policial",
+          "area": "Revisão do arquivamento"
+        },
+        {
+          "id": "direito-processual-penal-201",
+          "number": 201,
+          "topic": "Arquivamento",
+          "area": "Sistema acusatório"
+        },
+        {
+          "id": "direito-processual-penal-202",
+          "number": 202,
+          "topic": "Arquivamento",
+          "area": "Comunicação"
+        },
+        {
+          "id": "direito-processual-penal-203",
+          "number": 203,
+          "topic": "Arquivamento",
+          "area": "Reabertura"
+        },
+        {
+          "id": "direito-processual-penal-229",
+          "number": 229,
+          "topic": "Prova nova",
+          "area": "Investigação e controle de legalidade"
+        },
+        {
+          "id": "direito-processual-penal-239",
+          "number": 239,
+          "topic": "Caso integrado",
+          "area": "Investigação e controle de legalidade"
+        },
+        {
+          "id": "direito-processual-penal-247",
+          "number": 247,
+          "topic": "Arquivamento",
+          "area": "Investigação e controle de legalidade"
+        },
+        {
+          "id": "direito-processual-penal-290",
+          "number": 290,
+          "topic": "Vítima",
+          "area": "Integração processual penal"
+        }
+      ]
+    },
+    {
+      "requirement": "Corpo de delito direto, indireto, suprimento e complementar",
+      "examples": [
+        {
+          "id": "direito-processual-penal-051",
+          "number": 51,
+          "topic": "Exame de corpo de delito",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-052",
+          "number": 52,
+          "topic": "Exame de corpo de delito",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-053",
+          "number": 53,
+          "topic": "Exame direto e indireto",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-092",
+          "number": 92,
+          "topic": "Exame complementar",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-106",
+          "number": 106,
+          "topic": "Exame indireto",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-114",
+          "number": 114,
+          "topic": "Lesões corporais",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-161",
+          "number": 161,
+          "topic": "Perícia direta",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-255",
+          "number": 255,
+          "topic": "Exame de corpo de delito",
+          "area": "Indispensabilidade"
+        },
+        {
+          "id": "direito-processual-penal-256",
+          "number": 256,
+          "topic": "Exame de corpo de delito",
+          "area": "Exame indireto"
+        },
+        {
+          "id": "direito-processual-penal-262",
+          "number": 262,
+          "topic": "Perícia",
+          "area": "Exame complementar"
+        }
+      ]
+    },
+    {
+      "requirement": "Custódia: reconhecimento, isolamento, fixação, coleta e acondicionamento",
+      "examples": [
+        {
+          "id": "direito-processual-penal-065",
+          "number": 65,
+          "topic": "Início da cadeia de custódia",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-066",
+          "number": 66,
+          "topic": "Responsável pelo vestígio",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-067",
+          "number": 67,
+          "topic": "Conceito de vestígio",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-068",
+          "number": 68,
+          "topic": "Reconhecimento",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-069",
+          "number": 69,
+          "topic": "Isolamento",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-070",
+          "number": 70,
+          "topic": "Fixação",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-071",
+          "number": 71,
+          "topic": "Coleta",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-072",
+          "number": 72,
+          "topic": "Acondicionamento",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-073",
+          "number": 73,
+          "topic": "Embalagem",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-090",
+          "number": 90,
+          "topic": "Documentação pericial",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-093",
+          "number": 93,
+          "topic": "Preservação do local",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-096",
+          "number": 96,
+          "topic": "Caso integrado",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-265",
+          "number": 265,
+          "topic": "Cadeia de custódia",
+          "area": "Início"
+        },
+        {
+          "id": "direito-processual-penal-266",
+          "number": 266,
+          "topic": "Cadeia de custódia",
+          "area": "Reconhecimento e isolamento"
+        },
+        {
+          "id": "direito-processual-penal-267",
+          "number": 267,
+          "topic": "Cadeia de custódia",
+          "area": "Fixação"
+        },
+        {
+          "id": "direito-processual-penal-269",
+          "number": 269,
+          "topic": "Cadeia de custódia",
+          "area": "Acondicionamento"
+        }
+      ]
+    },
+    {
+      "requirement": "Custódia: transporte, recebimento, processamento, armazenamento e descarte",
+      "examples": [
+        {
+          "id": "direito-processual-penal-075",
+          "number": 75,
+          "topic": "Transporte",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-076",
+          "number": 76,
+          "topic": "Recebimento",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-077",
+          "number": 77,
+          "topic": "Processamento",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-078",
+          "number": 78,
+          "topic": "Armazenamento",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-079",
+          "number": 79,
+          "topic": "Descarte",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-080",
+          "number": 80,
+          "topic": "Central de custódia",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-081",
+          "number": 81,
+          "topic": "Protocolo de custódia",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-082",
+          "number": 82,
+          "topic": "Controle de acesso",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-083",
+          "number": 83,
+          "topic": "Tramitação do vestígio",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-084",
+          "number": 84,
+          "topic": "Retorno pós-perícia",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-085",
+          "number": 85,
+          "topic": "Depósito diverso",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-094",
+          "number": 94,
+          "topic": "Resposta técnica",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-097",
+          "number": 97,
+          "topic": "Caso integrado",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-268",
+          "number": 268,
+          "topic": "Cadeia de custódia",
+          "area": "Coleta"
+        },
+        {
+          "id": "direito-processual-penal-270",
+          "number": 270,
+          "topic": "Cadeia de custódia",
+          "area": "Lacre"
+        },
+        {
+          "id": "direito-processual-penal-271",
+          "number": 271,
+          "topic": "Cadeia de custódia",
+          "area": "Transporte e recebimento"
+        },
+        {
+          "id": "direito-processual-penal-272",
+          "number": 272,
+          "topic": "Cadeia de custódia",
+          "area": "Central de custódia"
+        },
+        {
+          "id": "direito-processual-penal-273",
+          "number": 273,
+          "topic": "Cadeia de custódia",
+          "area": "Armazenamento"
+        },
+        {
+          "id": "direito-processual-penal-276",
+          "number": 276,
+          "topic": "Embalagem",
+          "area": "Integração processual penal"
+        },
+        {
+          "id": "direito-processual-penal-277",
+          "number": 277,
+          "topic": "Lacre",
+          "area": "Integração processual penal"
+        },
+        {
+          "id": "direito-processual-penal-278",
+          "number": 278,
+          "topic": "Armazenamento",
+          "area": "Integração processual penal"
+        },
+        {
+          "id": "direito-processual-penal-294",
+          "number": 294,
+          "topic": "Caso integrado",
+          "area": "Integração processual penal"
+        }
+      ]
+    },
+    {
+      "requirement": "Confiabilidade e controle da prova técnica e digital",
+      "examples": [
+        {
+          "id": "direito-processual-penal-087",
+          "number": 87,
+          "topic": "Quebra de custódia",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-088",
+          "number": 88,
+          "topic": "Corpo de delito e cadeia",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-089",
+          "number": 89,
+          "topic": "Prova técnica",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-095",
+          "number": 95,
+          "topic": "Caso integrado",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-099",
+          "number": 99,
+          "topic": "Síntese",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-101",
+          "number": 101,
+          "topic": "Laudo pericial",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-102",
+          "number": 102,
+          "topic": "Prova pericial",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-117",
+          "number": 117,
+          "topic": "Prova digital",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-124",
+          "number": 124,
+          "topic": "Livre convencimento motivado",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-126",
+          "number": 126,
+          "topic": "Prova ilícita",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-131",
+          "number": 131,
+          "topic": "Imparcialidade técnica",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-132",
+          "number": 132,
+          "topic": "Limites do laudo",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-138",
+          "number": 138,
+          "topic": "Caso integrado",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-163",
+          "number": 163,
+          "topic": "Objeto da perícia",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-167",
+          "number": 167,
+          "topic": "Laudo complementar",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-173",
+          "number": 173,
+          "topic": "Amostra de controle",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-264",
+          "number": 264,
+          "topic": "Cadeia de custódia",
+          "area": "Conceito"
+        },
+        {
+          "id": "direito-processual-penal-279",
+          "number": 279,
+          "topic": "Prova digital",
+          "area": "Integração processual penal"
+        },
+        {
+          "id": "direito-processual-penal-284",
+          "number": 284,
+          "topic": "Valoração judicial",
+          "area": "Integração processual penal"
+        },
+        {
+          "id": "direito-processual-penal-285",
+          "number": 285,
+          "topic": "Divergência técnica",
+          "area": "Integração processual penal"
+        }
+      ]
+    },
+    {
+      "requirement": "Perícias em cadáver, exumação e documentação de local",
+      "examples": [
+        {
+          "id": "direito-processual-penal-111",
+          "number": 111,
+          "topic": "Exame necroscópico",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-112",
+          "number": 112,
+          "topic": "Exumação",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-113",
+          "number": 113,
+          "topic": "Autópsia",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-115",
+          "number": 115,
+          "topic": "Documentação fotográfica",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-142",
+          "number": 142,
+          "topic": "Síntese",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-144",
+          "number": 144,
+          "topic": "Síntese",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-176",
+          "number": 176,
+          "topic": "Perícia e tempo",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-182",
+          "number": 182,
+          "topic": "Caso prático",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-190",
+          "number": 190,
+          "topic": "Finalidade da perícia",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-281",
+          "number": 281,
+          "topic": "Fotografia pericial",
+          "area": "Integração processual penal"
+        },
+        {
+          "id": "direito-processual-penal-293",
+          "number": 293,
+          "topic": "Caso integrado",
+          "area": "Integração processual penal"
+        },
+        {
+          "id": "direito-processual-penal-296",
+          "number": 296,
+          "topic": "Caso integrado",
+          "area": "Integração processual penal"
+        }
+      ]
+    },
+    {
+      "requirement": "Peritos: requisitos, nomeação, compromisso, impedimento e suspeição",
+      "examples": [
+        {
+          "id": "direito-processual-penal-055",
+          "number": 55,
+          "topic": "Perito oficial",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-056",
+          "number": 56,
+          "topic": "Ausência de perito oficial",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-057",
+          "number": 57,
+          "topic": "Nomeação de não oficiais",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-145",
+          "number": 145,
+          "topic": "Perito não oficial",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-148",
+          "number": 148,
+          "topic": "Imparcialidade",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-151",
+          "number": 151,
+          "topic": "Impedimento do perito",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-152",
+          "number": 152,
+          "topic": "Suspeição",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-155",
+          "number": 155,
+          "topic": "Nomeação",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-156",
+          "number": 156,
+          "topic": "Compromisso",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-171",
+          "number": 171,
+          "topic": "Perícia particular",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-257",
+          "number": 257,
+          "topic": "Perícia",
+          "area": "Perito oficial"
+        },
+        {
+          "id": "direito-processual-penal-258",
+          "number": 258,
+          "topic": "Perícia",
+          "area": "Ausência de perito oficial"
+        },
+        {
+          "id": "direito-processual-penal-286",
+          "number": 286,
+          "topic": "Perito",
+          "area": "Integração processual penal"
+        }
+      ]
+    },
+    {
+      "requirement": "Peritos: encargo, disciplina, escusa e responsabilidade",
+      "examples": [
+        {
+          "id": "direito-processual-penal-153",
+          "number": 153,
+          "topic": "Dever do perito",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-154",
+          "number": 154,
+          "topic": "Escusa de perito",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-184",
+          "number": 184,
+          "topic": "Síntese",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-185",
+          "number": 185,
+          "topic": "Síntese",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-186",
+          "number": 186,
+          "topic": "Síntese",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-297",
+          "number": 297,
+          "topic": "Síntese",
+          "area": "Integração processual penal"
+        }
+      ]
+    },
+    {
+      "requirement": "Intérpretes e tradução",
+      "examples": [
+        {
+          "id": "direito-processual-penal-157",
+          "number": 157,
+          "topic": "Intérprete",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-158",
+          "number": 158,
+          "topic": "Tradução",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-159",
+          "number": 159,
+          "topic": "Imparcialidade do intérprete",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-180",
+          "number": 180,
+          "topic": "Caso prático",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-192",
+          "number": 192,
+          "topic": "Caso integrado",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-195",
+          "number": 195,
+          "topic": "Síntese",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-297",
+          "number": 297,
+          "topic": "Síntese",
+          "area": "Integração processual penal"
+        }
+      ]
+    },
+    {
+      "requirement": "Quesitos, assistência, laudos, divergência e esclarecimentos",
+      "examples": [
+        {
+          "id": "direito-processual-penal-058",
+          "number": 58,
+          "topic": "Quesitos e assistência técnica",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-059",
+          "number": 59,
+          "topic": "Assistente técnico",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-060",
+          "number": 60,
+          "topic": "Prazo do laudo",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-061",
+          "number": 61,
+          "topic": "Conteúdo do laudo",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-062",
+          "number": 62,
+          "topic": "Divergência entre peritos",
+          "area": "Prova pericial e cadeia de custódia"
+        },
+        {
+          "id": "direito-processual-penal-103",
+          "number": 103,
+          "topic": "Perito oficial",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-104",
+          "number": 104,
+          "topic": "Assistente técnico",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-105",
+          "number": 105,
+          "topic": "Quesitos",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-108",
+          "number": 108,
+          "topic": "Confronto técnico",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-109",
+          "number": 109,
+          "topic": "Esclarecimentos",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-110",
+          "number": 110,
+          "topic": "Nova perícia",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-125",
+          "number": 125,
+          "topic": "Contraditório",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-129",
+          "number": 129,
+          "topic": "Perícia complementar",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-130",
+          "number": 130,
+          "topic": "Confronto de laudos",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-133",
+          "number": 133,
+          "topic": "Preservação de amostra",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-134",
+          "number": 134,
+          "topic": "Metodologia",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-165",
+          "number": 165,
+          "topic": "Perícia e contraditório",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-166",
+          "number": 166,
+          "topic": "Acesso ao material",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-177",
+          "number": 177,
+          "topic": "Documentação de divergência",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-197",
+          "number": 197,
+          "topic": "Conclusão",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-198",
+          "number": 198,
+          "topic": "Exame técnico",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-199",
+          "number": 199,
+          "topic": "Comunicação pericial",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-259",
+          "number": 259,
+          "topic": "Perícia",
+          "area": "Assistente técnico"
+        },
+        {
+          "id": "direito-processual-penal-260",
+          "number": 260,
+          "topic": "Perícia",
+          "area": "Quesitos"
+        },
+        {
+          "id": "direito-processual-penal-261",
+          "number": 261,
+          "topic": "Perícia",
+          "area": "Laudo pericial"
+        },
+        {
+          "id": "direito-processual-penal-263",
+          "number": 263,
+          "topic": "Perícia",
+          "area": "Nova perícia"
+        },
+        {
+          "id": "direito-processual-penal-283",
+          "number": 283,
+          "topic": "Contraditório",
+          "area": "Integração processual penal"
+        }
+      ]
+    },
+    {
+      "requirement": "Instrumentos, incêndio e confronto de escrita",
+      "examples": [
+        {
+          "id": "direito-processual-penal-118",
+          "number": 118,
+          "topic": "Autenticidade",
+          "area": "Perícias e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-164",
+          "number": 164,
+          "topic": "Limite de competência",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-173",
+          "number": 173,
+          "topic": "Amostra de controle",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-175",
+          "number": 175,
+          "topic": "Exame comparativo",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-187",
+          "number": 187,
+          "topic": "Síntese",
+          "area": "Peritos, intérpretes e prova técnica"
+        },
+        {
+          "id": "direito-processual-penal-249",
+          "number": 249,
+          "topic": "Controle de legalidade",
+          "area": "Investigação e controle de legalidade"
+        },
+        {
+          "id": "direito-processual-penal-299",
+          "number": 299,
+          "topic": "Síntese",
+          "area": "Integração processual penal"
+        },
+        {
+          "id": "direito-processual-penal-300",
+          "number": 300,
+          "topic": "Síntese",
+          "area": "Integração processual penal"
+        }
+      ]
+    }
+  ],
+  "coverageScope": "Presença identificada dos macroblocos do recorte fornecido: inquérito; corpo de delito, cadeia e perícias (capítulo II); peritos e intérpretes (capítulo VI). Os exemplos não certificam uma questão por dispositivo nem distribuição empírica da banca.",
+  "verification": "Verificacao_Processual_Penal_Fechamento_2026-12-12.json",
+  "authorship": "Autoria_Processual_Penal_Fechamento_2026-12-12.json",
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12030.htm",
+    "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=512814",
+    "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=RE&numeroProcesso=603616",
+    "https://jurisprudencia.stf.jus.br/pages/search/seq-sumula762/false",
+    "https://sistemas.web.stj.jus.br/api/portal-jurisprudencia/informativos/0891/download?extensao=PDF",
+    "https://stj.jus.br/websecstj/cgi/revista/REJ.cgi/ITA?dt=20220201&formato=HTML&nreg=202100831087&salvar=false&seq=2073941&tipo=0",
+    "https://www.stf.jus.br/arquivo/informativo/documento/informativo1106.htm"
+  ],
+  "limits": [
+    "Os 61 provisórios foram lidos e decididos individualmente; um fundamento objetivo foi preservado e 60 foram reformulados.",
+    "Dificuldade é avaliação editorial; fundamentos podem reaparecer em condições diferentes, e não há calibração com respostas reais ou garantia de erro zero.",
+    "A pergunta 156 delimita a redação expressa do art. 279, III; não pretende resolver controvérsias não enunciadas sobre capacidade civil ou nulidade automática.",
+    "O fechamento editorial não substitui validação visual, de teclado/scroll nativos ou instalação offline no navegador."
+  ],
+  "publication": {
+    "status": "pending"
+  }
+}

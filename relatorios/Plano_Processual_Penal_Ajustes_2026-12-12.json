@@ -3,7 +3,7 @@
   "baseline": "811d888",
   "subjectId": "direito-processual-penal",
   "total": 300,
-  "status": "candidate_lots_published_provisional_audit_pending",
+  "status": "completed_verified_pending_publication",
   "source": "Pendencias_Ingles_Direitos_2026-12-10.json",
   "meaning": "239 candidatos em lotes de 50, 50, 50, 50 e 39 para decisão editorial individual; não são 239 erros confirmados. Os outros 61 serão conferidos antes do fechamento.",
   "priorities": [
@@ -9835,313 +9835,374 @@
     {
       "id": "direito-processual-penal-007",
       "number": 7,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-008",
       "number": 8,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-009",
       "number": 9,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-012",
       "number": 12,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-018",
       "number": 18,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-020",
       "number": 20,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "preserved_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-023",
       "number": 23,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-024",
       "number": 24,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-026",
       "number": 26,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-031",
       "number": 31,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-036",
       "number": 36,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-039",
       "number": 39,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-041",
       "number": 41,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-049",
       "number": 49,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-051",
       "number": 51,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-053",
       "number": 53,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-057",
       "number": 57,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-058",
       "number": 58,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-061",
       "number": 61,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-062",
       "number": 62,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-066",
       "number": 66,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-072",
       "number": 72,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-073",
       "number": 73,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-077",
       "number": 77,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-081",
       "number": 81,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-082",
       "number": 82,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-083",
       "number": 83,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-087",
       "number": 87,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-088",
       "number": 88,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-089",
       "number": 89,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-093",
       "number": 93,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-094",
       "number": 94,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-096",
       "number": 96,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-097",
       "number": 97,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-101",
       "number": 101,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-102",
       "number": 102,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-109",
       "number": 109,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-111",
       "number": 111,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-112",
       "number": 112,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-113",
       "number": 113,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-117",
       "number": 117,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-124",
       "number": 124,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-126",
       "number": 126,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-131",
       "number": 131,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-132",
       "number": 132,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-138",
       "number": 138,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-152",
       "number": 152,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-153",
       "number": 153,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-154",
       "number": 154,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-156",
       "number": 156,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-157",
       "number": 157,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-158",
       "number": 158,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-161",
       "number": 161,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-163",
       "number": 163,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-164",
       "number": 164,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-167",
       "number": 167,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-173",
       "number": 173,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-201",
       "number": 201,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-204",
       "number": 204,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-214",
       "number": 214,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     },
     {
       "id": "direito-processual-penal-221",
       "number": 221,
-      "decision": "preserve_provisionally_verify_before_closure"
+      "decision": "rewritten_after_individual_reading",
+      "reviewedOn": "2026-12-12"
     }
   ],
   "remaining": {
     "candidateLots": 0,
     "candidateQuestions": 0,
-    "provisionalChecks": 61
+    "provisionalChecks": 0
   },
   "nextLot": null,
   "directedFollowUps": [
@@ -10152,7 +10213,9 @@
         97
       ],
       "stage": "provisional_closing",
-      "reason": "Conferir sobreposição residual e nível: compromisso de não oficiais, responsabilidade de preservação e acesso à central. Não são itens certificados como encerrados."
+      "reason": "Conferir sobreposição residual e nível: compromisso de não oficiais, responsabilidade de preservação e acesso à central. Não são itens certificados como encerrados.",
+      "status": "resolved_in_provisional_closing",
+      "resolution": "Itens lidos individualmente e reformulados com objetivos e erros concorrentes próprios; comparação dirigida documentada na verificação de fechamento."
     },
     {
       "numbers": [
@@ -10181,20 +10244,32 @@
         8
       ],
       "stage": "provisional_closing",
-      "reason": "Comparar com 234: regra básica de recurso ao chefe de Polícia e distinção da revisão ministerial. Não certificar antes de decidir o item provisório."
+      "reason": "Comparar com 234: regra básica de recurso ao chefe de Polícia e distinção da revisão ministerial. Não certificar antes de decidir o item provisório.",
+      "status": "resolved_in_provisional_closing",
+      "resolution": "Itens lidos individualmente e reformulados com objetivos e erros concorrentes próprios; comparação dirigida documentada na verificação de fechamento."
     },
     {
       "numbers": [
         97
       ],
       "stage": "provisional_closing",
-      "reason": "Comparar especificamente com 278: controle de acesso e de movimentação. Decidir preservação ou reparo antes do fechamento."
+      "reason": "Comparar especificamente com 278: controle de acesso e de movimentação. Decidir preservação ou reparo antes do fechamento.",
+      "status": "resolved_in_provisional_closing",
+      "resolution": "Itens lidos individualmente e reformulados com objetivos e erros concorrentes próprios; comparação dirigida documentada na verificação de fechamento."
     }
   ],
-  "nextStep": "individual_audit_of_61_provisional_items",
+  "nextStep": null,
   "candidateReview": {
     "planned": 239,
     "completed": 239,
     "remaining": 0
+  },
+  "provisionalClosing": {
+    "audited": 61,
+    "rewritten": 60,
+    "preserved": 1,
+    "authorReport": "Autoria_Processual_Penal_Fechamento_2026-12-12.json",
+    "verificationReport": "Verificacao_Processual_Penal_Fechamento_2026-12-12.json",
+    "closingReport": "Fechamento_Processual_Penal_Ajustes_2026-12-12.json"
   }
 }

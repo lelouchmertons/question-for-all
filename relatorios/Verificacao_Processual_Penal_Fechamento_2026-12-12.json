@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-12",
+  "baseline": "4688a62",
+  "status": "passed",
+  "audited": 61,
+  "rewritten": 60,
+  "preserved": 1,
+  "siteTotal": 5350,
+  "subjectTotal": 300,
+  "otherQuestionsUnchanged": 5290,
+  "prior239CandidatesUnchanged": true,
+  "allIdsNumbersTopicsAreasPreserved": true,
+  "individualRationales": 305,
+  "specificDistractorReasons": 244,
+  "historyCases": 300,
+  "oldHistoryPreserved": true,
+  "newVersionsDoNotInheritOldAnswers": true,
+  "exactDuplicateCompleteItems": 0,
+  "repeatedCompleteDistractorSets": 0,
+  "lengthAlerts": [],
+  "markerAlerts": [],
+  "distribution": {
+    "A": 13,
+    "B": 10,
+    "C": 12,
+    "D": 12,
+    "E": 13
+  },
+  "maxEqualAnswerRun": 3,
+  "directedPairReadings": [
+    {
+      "numbers": [
+        201,
+        202,
+        48,
+        231
+      ],
+      "decision": "Mantidos objetivos distintos: submissão ao juiz, comunicações adicionais, provocação revisora e controle externo."
+    },
+    {
+      "numbers": [
+        93,
+        144,
+        182
+      ],
+      "decision": "93 cobra informação de intervenção assistencial conhecida pela autoridade; 144 o dever de o perito discutir mudanças; 182 o limite de fotografia posterior. Afinidade de fundamento, sem mesma pergunta."
+    },
+    {
+      "numbers": [
+        22,
+        204,
+        237
+      ],
+      "decision": "Necessidade em lugar de conveniência, delimitação de repetição indiscriminada e devolução apesar de relatório policial são aplicações diversas do art. 16."
+    },
+    {
+      "numbers": [
+        112,
+        293,
+        176
+      ],
+      "decision": "Âmbito público/particular, recusa do administrador e prévio agendamento/auto são obrigações diferentes da exumação."
+    },
+    {
+      "numbers": [
+        72,
+        269
+      ],
+      "decision": "Correção documentada de recipiente inadequado versus insuficiência da individualização sem adequação material."
+    },
+    {
+      "numbers": [
+        118,
+        173
+      ],
+      "decision": "Uso de padrão antigo reconhecido versus falta de atribuição idônea de padrão contestado."
+    },
+    {
+      "numbers": [
+        156,
+        171,
+        145,
+        57
+      ],
+      "decision": "156 foi substituído por requisito etário textual, evitando repetir contratação sem investidura; 145 trata de qualificação e compromisso; 57 de assunção pessoal na dupla."
+    },
+    {
+      "numbers": [
+        58,
+        232,
+        165
+      ],
+      "decision": "Assistência técnica do acusado não é assistência acusatória; diligência do ofendido e legitimidade do ofendido para assistência são outros objetos."
+    },
+    {
+      "numbers": [
+        28,
+        51
+      ],
+      "decision": "Diligência defensiva que não pode ser dispensada versus confissão que não se converte em perícia indireta."
+    },
+    {
+      "numbers": [
+        49,
+        247,
+        290
+      ],
+      "decision": "Representante legal da vítima, marco de prazo e representação de ente público são legitimidades/condições distintas."
+    },
+    {
+      "numbers": [
+        161,
+        255,
+        53,
+        256
+      ],
+      "decision": "Exame instrumental do próprio objeto, base idônea indireta, natureza testemunhal e causa de desaparecimento cobram distinções diferentes."
+    },
+    {
+      "numbers": [
+        61,
+        137,
+        187
+      ],
+      "decision": "Resposta a quesito omitido, inferência além de vestígio e eficiência do instrumento não são a mesma operação."
+    },
+    {
+      "numbers": [
+        97,
+        82,
+        278
+      ],
+      "decision": "Credencial compartilhada impede individualizar autoria do acesso; visitante também deve ser identificado; acesso e tramitação têm deveres distintos."
+    },
+    {
+      "numbers": [
+        66,
+        68,
+        91
+      ],
+      "decision": "Incerteza sobre natureza criminosa, desconhecimento da composição e falta de domínio da técnica de revelação não impedem preservar; fundamentos recorrentes com condições específicas."
+    }
+  ],
+  "mostSimilarPairs": [
+    {
+      "a": 201,
+      "b": 202,
+      "jaccard": 0.25
+    },
+    {
+      "a": 93,
+      "b": 144,
+      "jaccard": 0.24242424242424243
+    },
+    {
+      "a": 56,
+      "b": 156,
+      "jaccard": 0.22857142857142856
+    },
+    {
+      "a": 22,
+      "b": 204,
+      "jaccard": 0.21875
+    },
+    {
+      "a": 48,
+      "b": 201,
+      "jaccard": 0.20689655172413793
+    },
+    {
+      "a": 112,
+      "b": 293,
+      "jaccard": 0.20689655172413793
+    },
+    {
+      "a": 72,
+      "b": 269,
+      "jaccard": 0.2
+    },
+    {
+      "a": 118,
+      "b": 173,
+      "jaccard": 0.1935483870967742
+    },
+    {
+      "a": 145,
+      "b": 156,
+      "jaccard": 0.1891891891891892
+    },
+    {
+      "a": 58,
+      "b": 232,
+      "jaccard": 0.1875
+    },
+    {
+      "a": 28,
+      "b": 51,
+      "jaccard": 0.1794871794871795
+    },
+    {
+      "a": 49,
+      "b": 247,
+      "jaccard": 0.17647058823529413
+    },
+    {
+      "a": 161,
+      "b": 255,
+      "jaccard": 0.17647058823529413
+    },
+    {
+      "a": 201,
+      "b": 231,
+      "jaccard": 0.17647058823529413
+    },
+    {
+      "a": 22,
+      "b": 36,
+      "jaccard": 0.16216216216216217
+    },
+    {
+      "a": 49,
+      "b": 290,
+      "jaccard": 0.16216216216216217
+    },
+    {
+      "a": 81,
+      "b": 232,
+      "jaccard": 0.15625
+    },
+    {
+      "a": 49,
+      "b": 201,
+      "jaccard": 0.15384615384615385
+    },
+    {
+      "a": 61,
+      "b": 137,
+      "jaccard": 0.15151515151515152
+    },
+    {
+      "a": 61,
+      "b": 187,
+      "jaccard": 0.14705882352941177
+    }
+  ],
+  "allOriginalsRead": true,
+  "allReplacementsResolvedAfterShuffle": true,
+  "appLogicUnchanged": true,
+  "cacheVersion": 342,
+  "appVersion": 325,
+  "bankVersion": 318,
+  "remainingProvisionalItems": 0,
+  "limits": "Autorrevisão editorial e jurídica com razões por alternativa e triagem lexical seguida de leitura dirigida. Não há garantia de dificuldade uniforme, calibração psicométrica ou erro zero; proximidade lexical não é prova de duplicação."
+}

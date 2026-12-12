@@ -4,7 +4,7 @@ O banco tem **5.350 questões em 10 matérias**. As contagens declaradas corresp
 
 ## O que resta
 
-- **Direito Processual Penal:** conferir individualmente os 61 itens provisórios. Os cinco lotes de candidatos (239 itens) estão concluídos e publicados. Os 61 são reservas de conferência, não 61 erros confirmados.
+- **Direito Processual Penal:** os 61 provisórios foram conferidos individualmente após esta análise inicial: 60 reformulados e um preservado. Não resta pendência editorial mapeada dessa matéria; consulte Fechamento_Processual_Penal_Ajustes_2026-12-12.json.
 - **Validação prática em navegador:** scroll, teclado, layout desktop/móvel, instalação e uso offline. A verificação desta sessão usou as funções reais do app em uma VM com DOM/armazenamento isolados; não avaliou renderização nem eventos nativos do navegador.
 
 ## O que foi corrigido nesta conferência
@@ -13,7 +13,7 @@ O banco tem **5.350 questões em 10 matérias**. As contagens declaradas corresp
 - Português 734 tinha comando ambíguo, admitindo presente e pretérito em alternativas gramaticais. O comando agora pede expressamente o pretérito perfeito. Alternativas e gabarito C foram preservados; a nova versão não herda respostas do conteúdo anterior.
 - O README foi atualizado porque seu roteiro histórico de geração sobrescreve o arquivo que integra as revisões atuais.
 
-As outras 5.349 questões ficaram iguais. A publicação foi confirmada por comparação de 90 arquivos do Vercel com os locais, todos HTTP 200 e correspondentes.
+Na conferência inicial, as outras 5.349 questões ficaram iguais. A publicação foi confirmada por comparação de 90 arquivos do Vercel com os locais, todos HTTP 200 e correspondentes.
 
 ## Planos encerrados nos registros mais recentes
 

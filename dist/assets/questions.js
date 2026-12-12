@@ -1,3 +1,4 @@
+import {processualPenalFechamento20261212} from './processual-penal-fechamento-20261212.js?v=1';
 import {processualPenalAjustesLote5} from './processual-penal-ajustes-lote5.js?v=1';
 import {processualPenalAjustesLote4} from './processual-penal-ajustes-lote4.js?v=1';
 import {processualPenalAjustesLote3} from './processual-penal-ajustes-lote3.js?v=1';
@@ -24118,3 +24119,8 @@ questionBank.review.processualPenalAjustesLote5={date:'2026-12-12',count:39,ids:
 // Correção pontual: o comando anterior não delimitava o tempo verbal cobrado.
 questionBank.questions=questionBank.questions.map(q=>q.id==='portugues-734'?{...q,stem:'Assinale a frase em que o verbo intervir está corretamente flexionado no pretérito perfeito do indicativo.',contentVersion:'portugues-correcao-734-20261212'}:q);
 questionBank.review.portuguesCorrecao73420261212={date:'2026-12-12',ids:['portugues-734'],reason:'Delimita o pretérito perfeito para eliminar ambiguidade com a alternativa no presente; mantém opções e gabarito C.'};
+
+const processualPenalFechamentoMap=new Map(processualPenalFechamento20261212.map(q=>[q.id,q]));
+if(processualPenalFechamentoMap.size!==60)throw Error('Fechamento de Processual Penal exige 60 reparos.');
+questionBank.questions=questionBank.questions.map(q=>processualPenalFechamentoMap.get(q.id)||q);
+questionBank.review.processualPenalFechamento20261212={date:'2026-12-12',audited:61,rewritten:60,preserved:1,ids:[...processualPenalFechamentoMap.keys()],contentVersion:'processual-penal-fechamento-20261212'};

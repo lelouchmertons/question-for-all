@@ -22,27 +22,18 @@
       "distractorRepairs": 2,
       "preservedFoundational": 12,
       "publicationReport": "Publicacao_Administrativo_Fechamento_2026-12-12.json"
-    }
-  ],
-  "remaining": [
+    },
     {
       "subject": "Direito Processual Penal",
+      "report": "Fechamento_Processual_Penal_Ajustes_2026-12-12.json",
       "total": 300,
-      "candidateLots": [],
-      "candidateQuestions": 0,
-      "provisionalChecks": 61,
-      "completedCandidateLots": 5,
-      "completedCandidateQuestions": 239,
-      "activeLot": null,
-      "nextLot": null,
-      "planReport": "Plano_Processual_Penal_Ajustes_2026-12-12.json",
-      "currentPublication": "published_verified",
-      "publicationReport": "Publicacao_Processual_Penal_Ajustes_Lote_5_2026-12-12.json",
-      "lastPublishedLot": 5,
-      "contentCommit": "928b528",
-      "nextStep": "individual_audit_of_61_provisional_items"
+      "reviewed": 300,
+      "rewritten": 299,
+      "preservedFoundational": 1,
+      "publicationStatus": "pending"
     }
   ],
-  "limits": "As quantidades são reservas de conferência da triagem anterior, não contagem definitiva de questões erradas. As demais matérias não são reabertas neste roteiro.",
-  "nextSubject": "Direito Processual Penal"
+  "remaining": [],
+  "limits": "Planos editoriais desta rodada encerrados conforme seus relatórios. Isto não certifica erro zero nem substitui aceitação prática em navegador.",
+  "nextSubject": null
 }

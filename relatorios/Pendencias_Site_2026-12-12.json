@@ -9,14 +9,6 @@
   },
   "confirmedPending": [
     {
-      "subject": "Direito Processual Penal",
-      "kind": "editorial_closing",
-      "count": 61,
-      "status": "pending_individual_decision",
-      "basis": "Plano_Processual_Penal_Ajustes_2026-12-12.json",
-      "meaning": "Os 239 candidatos foram concluídos. Os 61 provisórios ainda exigem leitura individual; não são 61 erros confirmados."
-    },
-    {
       "kind": "browser_acceptance",
       "status": "not_performed_in_this_check",
       "scope": [
@@ -77,6 +69,10 @@
     [
       "Administrativo",
       "Fechamento_Administrativo_Ajustes_2026-12-12.json"
+    ],
+    [
+      "Direito Processual Penal",
+      "Fechamento_Processual_Penal_Ajustes_2026-12-12.json"
     ]
   ],
   "historicalPlans": "Planos antigos propostos não devem ser somados novamente aos fechamentos posteriores. O plano amplo de 85 lotes de novembro não é fila ativa.",
@@ -105,5 +101,15 @@
     "otherQuestionsUnchanged": 5349,
     "optionsAndKeyPreserved": true,
     "oldAnswerNotInherited": true
-  }
+  },
+  "resolvedSinceInitialCheck": [
+    {
+      "subject": "Direito Processual Penal",
+      "audited": 61,
+      "rewritten": 60,
+      "preserved": 1,
+      "report": "Fechamento_Processual_Penal_Ajustes_2026-12-12.json",
+      "publicationStatus": "pending"
+    }
+  ]
 }

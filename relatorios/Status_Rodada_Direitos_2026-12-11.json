@@ -20,14 +20,17 @@
       "total": 300,
       "candidateLots": [],
       "candidateQuestions": 0,
-      "provisionalChecks": 100,
+      "provisionalChecks": 0,
       "activeLot": null,
       "completedCandidateLots": 4,
-      "completedQuestions": 200,
+      "completedQuestions": 300,
       "nextLot": null,
-      "currentPublication": "published_verified",
+      "currentPublication": "pending",
       "publicationReport": "Publicacao_Administrativo_Ajustes_Lote_4_2026-12-12.json",
-      "nextStep": "Conferência dos 100 preservados provisoriamente; correções somente após decisão individual."
+      "nextStep": "Publicação e conferência do fechamento.",
+      "rewrittenCurrentRound": 286,
+      "distractorRepairsCurrentRound": 2,
+      "preservedFoundationalCurrentRound": 12
     },
     {
       "subject": "Direito Processual Penal",

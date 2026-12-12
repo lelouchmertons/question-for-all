@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-12",
+  "baseline": "606998e",
+  "status": "passed",
+  "audited": 100,
+  "rewritten": 86,
+  "distractorRepairs": 2,
+  "preserved": 12,
+  "changed": 88,
+  "siteTotal": 5350,
+  "subjectTotal": 300,
+  "otherQuestionsUnchanged": 5262,
+  "previousFourLotsUnchanged": true,
+  "allIdsNumbersTopicsAreasPreserved": true,
+  "historyCases": 440,
+  "oldHistoryPreserved": true,
+  "updatedVersionsDoNotInheritOldAnswers": true,
+  "exactDuplicateCompleteItems": 0,
+  "repeatedCompleteDistractorSetsInRewrites": 0,
+  "exclusionMarkerTriage": [],
+  "longCorrectAlerts": [],
+  "distribution": {
+    "A": 18,
+    "B": 19,
+    "C": 14,
+    "D": 16,
+    "E": 19
+  },
+  "maxSameAnswerRunInAudited100": 3,
+  "appLogicUnchanged": true,
+  "bankVersion": 311,
+  "appVersion": 318,
+  "cacheVersion": 335,
+  "sources": [
+    "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "https://www.stf.jus.br/arquivo/informativo/documento/informativo1084.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l9649cons.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l9637.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l8745cons.htm",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm",
+    "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4245763&numeroTema=1022",
+    "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4511459&numeroProcesso=789874&numeroTema=569",
+    "https://portal.stf.jus.br/processos/detalhe.asp?incidente=4312969",
+    "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4189164&numeroProcesso=669069&numeroTema=666",
+    "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?b=SUMU&livre=591",
+    "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?b=SUMU&livre=266",
+    "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=17%2F04%2F2024&num_registro=202303161671",
+    "https://www2.camara.leg.br/legin/fed/lei/2005/lei-11107-6-abril-2005-536328-publicacaooriginal-26791-pl.html",
+    "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?livre=%27266%27.num."
+  ],
+  "allHundredDecisionsRecorded": true,
+  "overlapTriage": {
+    "method": "Proximidade lexical de enunciados, para leitura dirigida; não certificação semântica automática.",
+    "directedPairReadings": [
+      {
+        "numbers": [
+          26,
+          262
+        ],
+        "point": "Cobrança forçada de multa versus controle judicial posterior da execução direta; caso repetido substituído."
+      },
+      {
+        "numbers": [
+          41,
+          118
+        ],
+        "point": "Prova subjetiva no regresso versus extensão do ressarcimento e acréscimo punitivo sem base; caso repetido substituído."
+      },
+      {
+        "numbers": [
+          50,
+          143
+        ],
+        "point": "Revogabilidade unilateral da permissão versus distinção entre uso e serviço e formalização contratual."
+      },
+      {
+        "numbers": [
+          274,
+          275
+        ],
+        "point": "Fortuito interno da operação versus terceirização e responsabilidade da concessionária."
+      },
+      {
+        "numbers": [
+          110,
+          277
+        ],
+        "point": "Avaliação especial do servidor efetivo versus ausência de estabilidade no emprego de estatal."
+      },
+      {
+        "numbers": [
+          42,
+          191
+        ],
+        "point": "Dano moral sem perda financeira versus sacrifício especial por ato lícito."
+      },
+      {
+        "numbers": [
+          105,
+          276
+        ],
+        "point": "Efetividade sem estabilidade como requisito de função versus efeitos da dispensa de chefia sobre o cargo de origem."
+      },
+      {
+        "numbers": [
+          37,
+          258
+        ],
+        "point": "Prazo para decidir versus direito à manifestação após instrução."
+      },
+      {
+        "numbers": [
+          53,
+          22,
+          286
+        ],
+        "point": "Iniciativa reservada, criação por ato interno e extinção de autarquia por decreto são problemas distintos."
+      },
+      {
+        "numbers": [
+          3,
+          93
+        ],
+        "point": "Promoção pessoal em campanha útil versus finalidades alternativas da publicidade oficial."
+      },
+      {
+        "numbers": [
+          56,
+          57,
+          287
+        ],
+        "point": "Flexibilidade de forma da empresa pública, forma obrigatória da sociedade mista e regime de contratação das estatais."
+      }
+    ],
+    "mostSimilarPairs": [
+      {
+        "a": 274,
+        "b": 275,
+        "jaccard": 0.24390243902439024
+      },
+      {
+        "a": 110,
+        "b": 277,
+        "jaccard": 0.2413793103448276
+      },
+      {
+        "a": 42,
+        "b": 191,
+        "jaccard": 0.22857142857142856
+      },
+      {
+        "a": 192,
+        "b": 273,
+        "jaccard": 0.20588235294117646
+      },
+      {
+        "a": 105,
+        "b": 276,
+        "jaccard": 0.20512820512820512
+      },
+      {
+        "a": 37,
+        "b": 258,
+        "jaccard": 0.2
+      },
+      {
+        "a": 77,
+        "b": 287,
+        "jaccard": 0.19230769230769232
+      },
+      {
+        "a": 50,
+        "b": 143,
+        "jaccard": 0.18518518518518517
+      },
+      {
+        "a": 56,
+        "b": 75,
+        "jaccard": 0.18518518518518517
+      },
+      {
+        "a": 22,
+        "b": 53,
+        "jaccard": 0.17857142857142858
+      },
+      {
+        "a": 40,
+        "b": 72,
+        "jaccard": 0.17647058823529413
+      },
+      {
+        "a": 79,
+        "b": 256,
+        "jaccard": 0.17142857142857143
+      },
+      {
+        "a": 56,
+        "b": 287,
+        "jaccard": 0.17073170731707318
+      },
+      {
+        "a": 42,
+        "b": 192,
+        "jaccard": 0.16666666666666666
+      },
+      {
+        "a": 53,
+        "b": 166,
+        "jaccard": 0.16666666666666666
+      },
+      {
+        "a": 105,
+        "b": 121,
+        "jaccard": 0.16279069767441862
+      },
+      {
+        "a": 3,
+        "b": 93,
+        "jaccard": 0.15789473684210525
+      },
+      {
+        "a": 53,
+        "b": 286,
+        "jaccard": 0.15625
+      },
+      {
+        "a": 32,
+        "b": 223,
+        "jaccard": 0.15384615384615385
+      },
+      {
+        "a": 143,
+        "b": 255,
+        "jaccard": 0.15384615384615385
+      }
+    ]
+  },
+  "limits": "Fechamento editorial dos 300 por quatro lotes anteriores e conferência dos 100 provisórios. Mantém 12 fundamentos como questões básicas. Não certifica dificuldade uniforme, calibração psicométrica ou erro zero. Publicação exige verificação própria."
+}

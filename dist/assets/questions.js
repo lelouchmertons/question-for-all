@@ -1,3 +1,4 @@
+import {administrativoFechamento20261212} from './administrativo-fechamento-20261212.js?v=1';
 import {administrativoAjustesLote4} from './administrativo-ajustes-lote4.js?v=1';
 import {administrativoAjustesLote3} from './administrativo-ajustes-lote3.js?v=1';
 import {administrativoAjustesLote2} from './administrativo-ajustes-lote2.js?v=1';
@@ -24078,3 +24079,8 @@ const administrativoAjustesL4=new Map(administrativoAjustesLote4.map(q=>[q.id,q]
 if(administrativoAjustesL4.size!==50)throw new Error('Lote 4 de Administrativo deve conter 50 IDs.');
 questionBank.questions=questionBank.questions.map(q=>administrativoAjustesL4.get(q.id)||q);
 questionBank.review.administrativoAjustesLote4={date:'2026-12-12',count:50,ids:[...administrativoAjustesL4.keys()],contentVersion:'administrativo-ajustes-20261212-l4'};
+
+const administrativoFechamentoMap=new Map(administrativoFechamento20261212.map(q=>[q.id,q]));
+if(administrativoFechamentoMap.size!==88)throw new Error('Fechamento de Administrativo deve conter 88 reparos.');
+questionBank.questions=questionBank.questions.map(q=>administrativoFechamentoMap.get(q.id)||q);
+questionBank.review.administrativoFechamento20261212={date:'2026-12-12',audited:100,rewritten:86,distractorRepairs:2,preserved:12,ids:[...administrativoFechamentoMap.keys()],contentVersion:'administrativo-fechamento-20261212'};

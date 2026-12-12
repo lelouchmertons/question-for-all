@@ -1,0 +1,1037 @@
+{
+  "date": "2026-12-12",
+  "subject": "Direito Administrativo",
+  "status": "editorial_verified_pending_publication",
+  "total": 300,
+  "round": {
+    "previousFourLots": 200,
+    "provisionalAuditedNow": 100,
+    "rewrittenNow": 86,
+    "distractorRepairsNow": 2,
+    "preservedNow": 12,
+    "rewrittenTotal": 286,
+    "distractorRepairsTotal": 2,
+    "preservedFoundationalTotal": 12
+  },
+  "coverage": [
+    {
+      "requirement": "Organização administrativa, direta e indireta, centralização, descentralização e desconcentração",
+      "examples": [
+        {
+          "number": 10,
+          "id": "direito-administrativo-010",
+          "topic": "Organização administrativa",
+          "area": "Autarquia"
+        },
+        {
+          "number": 12,
+          "id": "direito-administrativo-012",
+          "topic": "Organização administrativa",
+          "area": "Descentralização"
+        },
+        {
+          "number": 51,
+          "id": "direito-administrativo-051",
+          "topic": "Organização administrativa",
+          "area": "Administração direta"
+        },
+        {
+          "number": 52,
+          "id": "direito-administrativo-052",
+          "topic": "Organização administrativa",
+          "area": "Administração indireta"
+        },
+        {
+          "number": 61,
+          "id": "direito-administrativo-061",
+          "topic": "Organização administrativa",
+          "area": "Descentralização"
+        },
+        {
+          "number": 62,
+          "id": "direito-administrativo-062",
+          "topic": "Organização administrativa",
+          "area": "Desconcentração"
+        },
+        {
+          "number": 63,
+          "id": "direito-administrativo-063",
+          "topic": "Organização administrativa",
+          "area": "Outorga"
+        },
+        {
+          "number": 65,
+          "id": "direito-administrativo-065",
+          "topic": "Organização administrativa",
+          "area": "Centralização"
+        },
+        {
+          "number": 290,
+          "id": "direito-administrativo-290",
+          "topic": "Organização administrativa",
+          "area": "Desconcentração"
+        }
+      ]
+    },
+    {
+      "requirement": "Princípios expressos e implícitos",
+      "examples": [
+        {
+          "number": 2,
+          "id": "administracao-publica-002",
+          "topic": "Princípios administrativos",
+          "area": "Legalidade"
+        },
+        {
+          "number": 3,
+          "id": "administracao-publica-003",
+          "topic": "Princípios administrativos",
+          "area": "Impessoalidade"
+        },
+        {
+          "number": 5,
+          "id": "administracao-publica-005",
+          "topic": "Princípios administrativos",
+          "area": "Eficiência"
+        },
+        {
+          "number": 19,
+          "id": "direito-administrativo-019",
+          "topic": "Princípios administrativos",
+          "area": "Proporcionalidade"
+        },
+        {
+          "number": 78,
+          "id": "direito-administrativo-078",
+          "topic": "Organização administrativa",
+          "area": "Princípio da legalidade"
+        },
+        {
+          "number": 81,
+          "id": "direito-administrativo-081",
+          "topic": "Princípios administrativos",
+          "area": "Moralidade"
+        },
+        {
+          "number": 83,
+          "id": "direito-administrativo-083",
+          "topic": "Princípios administrativos",
+          "area": "Eficiência"
+        },
+        {
+          "number": 86,
+          "id": "direito-administrativo-086",
+          "topic": "Princípios administrativos",
+          "area": "Razoabilidade e proporcionalidade"
+        },
+        {
+          "number": 87,
+          "id": "direito-administrativo-087",
+          "topic": "Princípios administrativos",
+          "area": "Segurança jurídica"
+        },
+        {
+          "number": 92,
+          "id": "direito-administrativo-092",
+          "topic": "Princípios administrativos",
+          "area": "Supremacia do interesse público"
+        },
+        {
+          "number": 98,
+          "id": "direito-administrativo-098",
+          "topic": "Princípios administrativos",
+          "area": "Princípios da Lei 9.784/1999"
+        }
+      ]
+    },
+    {
+      "requirement": "Órgãos públicos",
+      "examples": [
+        {
+          "number": 14,
+          "id": "direito-administrativo-014",
+          "topic": "Organização administrativa",
+          "area": "Órgãos públicos"
+        },
+        {
+          "number": 16,
+          "id": "direito-administrativo-016",
+          "topic": "Organização administrativa",
+          "area": "Administração direta"
+        },
+        {
+          "number": 59,
+          "id": "direito-administrativo-059",
+          "topic": "Organização administrativa",
+          "area": "Órgãos públicos"
+        },
+        {
+          "number": 60,
+          "id": "direito-administrativo-060",
+          "topic": "Organização administrativa",
+          "area": "Teoria do órgão"
+        },
+        {
+          "number": 289,
+          "id": "direito-administrativo-289",
+          "topic": "Organização administrativa",
+          "area": "Órgãos públicos"
+        }
+      ]
+    },
+    {
+      "requirement": "Agentes públicos",
+      "examples": [
+        {
+          "number": 101,
+          "id": "direito-administrativo-101",
+          "topic": "Agentes públicos",
+          "area": "Agentes políticos"
+        },
+        {
+          "number": 103,
+          "id": "direito-administrativo-103",
+          "topic": "Agentes públicos",
+          "area": "Empregado público"
+        },
+        {
+          "number": 104,
+          "id": "direito-administrativo-104",
+          "topic": "Agentes públicos",
+          "area": "Cargo, emprego e função"
+        },
+        {
+          "number": 105,
+          "id": "direito-administrativo-105",
+          "topic": "Agentes públicos",
+          "area": "Função de confiança"
+        },
+        {
+          "number": 106,
+          "id": "direito-administrativo-106",
+          "topic": "Agentes públicos",
+          "area": "Cargo em comissão"
+        },
+        {
+          "number": 108,
+          "id": "direito-administrativo-108",
+          "topic": "Agentes públicos",
+          "area": "Contratação temporária"
+        },
+        {
+          "number": 109,
+          "id": "direito-administrativo-109",
+          "topic": "Agentes públicos",
+          "area": "Acumulação"
+        },
+        {
+          "number": 110,
+          "id": "direito-administrativo-110",
+          "topic": "Agentes públicos",
+          "area": "Estágio probatório"
+        },
+        {
+          "number": 112,
+          "id": "direito-administrativo-112",
+          "topic": "Agentes públicos",
+          "area": "Responsabilização"
+        },
+        {
+          "number": 113,
+          "id": "direito-administrativo-113",
+          "topic": "Agentes públicos",
+          "area": "Acesso a cargos"
+        },
+        {
+          "number": 114,
+          "id": "direito-administrativo-114",
+          "topic": "Agentes públicos",
+          "area": "Teto remuneratório"
+        },
+        {
+          "number": 119,
+          "id": "direito-administrativo-119",
+          "topic": "Agentes públicos",
+          "area": "Deveres funcionais"
+        }
+      ]
+    },
+    {
+      "requirement": "Processo administrativo",
+      "examples": [
+        {
+          "number": 36,
+          "id": "direito-administrativo-036",
+          "topic": "Processo administrativo - princípios",
+          "area": "Processo administrativo"
+        },
+        {
+          "number": 37,
+          "id": "direito-administrativo-037",
+          "topic": "Processo administrativo - dever de decidir",
+          "area": "Processo administrativo"
+        },
+        {
+          "number": 171,
+          "id": "direito-administrativo-171",
+          "topic": "Processo administrativo",
+          "area": "Princípios"
+        },
+        {
+          "number": 172,
+          "id": "direito-administrativo-172",
+          "topic": "Processo administrativo",
+          "area": "Direitos do administrado"
+        },
+        {
+          "number": 174,
+          "id": "direito-administrativo-174",
+          "topic": "Processo administrativo",
+          "area": "Impedimento"
+        },
+        {
+          "number": 175,
+          "id": "direito-administrativo-175",
+          "topic": "Processo administrativo",
+          "area": "Suspeição"
+        },
+        {
+          "number": 176,
+          "id": "direito-administrativo-176",
+          "topic": "Processo administrativo",
+          "area": "Motivação"
+        },
+        {
+          "number": 177,
+          "id": "direito-administrativo-177",
+          "topic": "Processo administrativo",
+          "area": "Recurso"
+        },
+        {
+          "number": 178,
+          "id": "direito-administrativo-178",
+          "topic": "Processo administrativo",
+          "area": "Revisão"
+        },
+        {
+          "number": 179,
+          "id": "direito-administrativo-179",
+          "topic": "Processo administrativo",
+          "area": "Prazo"
+        },
+        {
+          "number": 256,
+          "id": "direito-administrativo-256",
+          "topic": "Processo administrativo",
+          "area": "Âmbito da Lei 9.784/1999"
+        },
+        {
+          "number": 257,
+          "id": "direito-administrativo-257",
+          "topic": "Processo administrativo",
+          "area": "Princípios"
+        },
+        {
+          "number": 258,
+          "id": "direito-administrativo-258",
+          "topic": "Processo administrativo",
+          "area": "Direitos do administrado"
+        },
+        {
+          "number": 259,
+          "id": "direito-administrativo-259",
+          "topic": "Processo administrativo",
+          "area": "Dever de decidir"
+        },
+        {
+          "number": 260,
+          "id": "direito-administrativo-260",
+          "topic": "Processo administrativo",
+          "area": "Motivação"
+        }
+      ]
+    },
+    {
+      "requirement": "Poderes administrativos",
+      "examples": [
+        {
+          "number": 31,
+          "id": "direito-administrativo-031",
+          "topic": "Poderes administrativos - hierárquico",
+          "area": "Poderes administrativos"
+        },
+        {
+          "number": 32,
+          "id": "direito-administrativo-032",
+          "topic": "Poderes administrativos - disciplinar",
+          "area": "Poderes administrativos"
+        },
+        {
+          "number": 33,
+          "id": "direito-administrativo-033",
+          "topic": "Poderes administrativos - regulamentar",
+          "area": "Poderes administrativos"
+        },
+        {
+          "number": 34,
+          "id": "direito-administrativo-034",
+          "topic": "Poderes administrativos - poder de polícia",
+          "area": "Poderes administrativos"
+        },
+        {
+          "number": 151,
+          "id": "direito-administrativo-151",
+          "topic": "Poderes administrativos",
+          "area": "Hierárquico"
+        },
+        {
+          "number": 152,
+          "id": "direito-administrativo-152",
+          "topic": "Poderes administrativos",
+          "area": "Disciplinar"
+        },
+        {
+          "number": 153,
+          "id": "direito-administrativo-153",
+          "topic": "Poderes administrativos",
+          "area": "Regulamentar"
+        },
+        {
+          "number": 154,
+          "id": "direito-administrativo-154",
+          "topic": "Poderes administrativos",
+          "area": "Polícia administrativa"
+        },
+        {
+          "number": 155,
+          "id": "direito-administrativo-155",
+          "topic": "Poderes administrativos",
+          "area": "Atributos da polícia"
+        },
+        {
+          "number": 156,
+          "id": "direito-administrativo-156",
+          "topic": "Poderes administrativos",
+          "area": "Abuso de poder"
+        },
+        {
+          "number": 161,
+          "id": "direito-administrativo-161",
+          "topic": "Poderes administrativos",
+          "area": "Delegação de polícia"
+        },
+        {
+          "number": 167,
+          "id": "direito-administrativo-167",
+          "topic": "Poderes administrativos",
+          "area": "Hierarquia"
+        },
+        {
+          "number": 168,
+          "id": "direito-administrativo-168",
+          "topic": "Poderes administrativos",
+          "area": "Polícia administrativa"
+        },
+        {
+          "number": 264,
+          "id": "direito-administrativo-264",
+          "topic": "Poderes administrativos",
+          "area": "Limites do poder de polícia"
+        },
+        {
+          "number": 265,
+          "id": "direito-administrativo-265",
+          "topic": "Poderes administrativos",
+          "area": "Sanção de polícia"
+        }
+      ]
+    },
+    {
+      "requirement": "Ato administrativo",
+      "examples": [
+        {
+          "number": 26,
+          "id": "direito-administrativo-026",
+          "topic": "Atos administrativos - autoexecutoriedade",
+          "area": "Atos administrativos"
+        },
+        {
+          "number": 27,
+          "id": "direito-administrativo-027",
+          "topic": "Atos administrativos - anulação e revogação",
+          "area": "Atos administrativos"
+        },
+        {
+          "number": 28,
+          "id": "direito-administrativo-028",
+          "topic": "Atos administrativos - convalidação",
+          "area": "Atos administrativos"
+        },
+        {
+          "number": 29,
+          "id": "direito-administrativo-029",
+          "topic": "Atos administrativos - vinculação e discricionariedade",
+          "area": "Atos administrativos"
+        },
+        {
+          "number": 30,
+          "id": "direito-administrativo-030",
+          "topic": "Atos administrativos - motivação",
+          "area": "Atos administrativos"
+        },
+        {
+          "number": 122,
+          "id": "direito-administrativo-122",
+          "topic": "Atos administrativos",
+          "area": "Conceito"
+        },
+        {
+          "number": 123,
+          "id": "direito-administrativo-123",
+          "topic": "Atos administrativos",
+          "area": "Competência"
+        },
+        {
+          "number": 126,
+          "id": "direito-administrativo-126",
+          "topic": "Atos administrativos",
+          "area": "Motivo"
+        },
+        {
+          "number": 130,
+          "id": "direito-administrativo-130",
+          "topic": "Atos administrativos",
+          "area": "Imperatividade"
+        },
+        {
+          "number": 132,
+          "id": "direito-administrativo-132",
+          "topic": "Atos administrativos",
+          "area": "Atos vinculados"
+        },
+        {
+          "number": 134,
+          "id": "direito-administrativo-134",
+          "topic": "Atos administrativos",
+          "area": "Anulação"
+        },
+        {
+          "number": 136,
+          "id": "direito-administrativo-136",
+          "topic": "Atos administrativos",
+          "area": "Convalidação"
+        },
+        {
+          "number": 137,
+          "id": "direito-administrativo-137",
+          "topic": "Atos administrativos",
+          "area": "Cassação"
+        },
+        {
+          "number": 138,
+          "id": "direito-administrativo-138",
+          "topic": "Atos administrativos",
+          "area": "Caducidade"
+        },
+        {
+          "number": 139,
+          "id": "direito-administrativo-139",
+          "topic": "Atos administrativos",
+          "area": "Contraposição"
+        },
+        {
+          "number": 140,
+          "id": "direito-administrativo-140",
+          "topic": "Atos administrativos",
+          "area": "Teoria dos motivos determinantes"
+        },
+        {
+          "number": 142,
+          "id": "direito-administrativo-142",
+          "topic": "Atos administrativos",
+          "area": "Licença e autorização"
+        },
+        {
+          "number": 147,
+          "id": "direito-administrativo-147",
+          "topic": "Atos administrativos",
+          "area": "Extinção do ato"
+        },
+        {
+          "number": 281,
+          "id": "direito-administrativo-281",
+          "topic": "Atos administrativos",
+          "area": "Presunção de legitimidade"
+        },
+        {
+          "number": 283,
+          "id": "direito-administrativo-283",
+          "topic": "Atos administrativos",
+          "area": "Anulação"
+        },
+        {
+          "number": 285,
+          "id": "direito-administrativo-285",
+          "topic": "Atos administrativos",
+          "area": "Convalidação"
+        }
+      ]
+    },
+    {
+      "requirement": "Controle administrativo, judicial e legislativo e responsabilização",
+      "examples": [
+        {
+          "number": 38,
+          "id": "direito-administrativo-038",
+          "topic": "Controle da Administração - autotutela",
+          "area": "Controle da Administração"
+        },
+        {
+          "number": 39,
+          "id": "direito-administrativo-039",
+          "topic": "Controle da Administração - controle judicial",
+          "area": "Controle da Administração"
+        },
+        {
+          "number": 40,
+          "id": "direito-administrativo-040",
+          "topic": "Controle da Administração - controle externo",
+          "area": "Controle da Administração"
+        },
+        {
+          "number": 181,
+          "id": "direito-administrativo-181",
+          "topic": "Controle da Administração",
+          "area": "Autotutela"
+        },
+        {
+          "number": 182,
+          "id": "direito-administrativo-182",
+          "topic": "Controle da Administração",
+          "area": "Controle judicial"
+        },
+        {
+          "number": 183,
+          "id": "direito-administrativo-183",
+          "topic": "Controle da Administração",
+          "area": "Controle legislativo"
+        },
+        {
+          "number": 184,
+          "id": "direito-administrativo-184",
+          "topic": "Controle da Administração",
+          "area": "Tribunal de Contas"
+        },
+        {
+          "number": 185,
+          "id": "direito-administrativo-185",
+          "topic": "Controle da Administração",
+          "area": "Controle interno"
+        },
+        {
+          "number": 186,
+          "id": "direito-administrativo-186",
+          "topic": "Controle da Administração",
+          "area": "Controle social"
+        },
+        {
+          "number": 266,
+          "id": "direito-administrativo-266",
+          "topic": "Controle da Administração",
+          "area": "Controle interno"
+        },
+        {
+          "number": 267,
+          "id": "direito-administrativo-267",
+          "topic": "Controle da Administração",
+          "area": "Controle externo"
+        },
+        {
+          "number": 268,
+          "id": "direito-administrativo-268",
+          "topic": "Controle da Administração",
+          "area": "Controle judicial"
+        },
+        {
+          "number": 269,
+          "id": "direito-administrativo-269",
+          "topic": "Controle da Administração",
+          "area": "Controle social"
+        },
+        {
+          "number": 270,
+          "id": "direito-administrativo-270",
+          "topic": "Controle da Administração",
+          "area": "Autotutela"
+        }
+      ]
+    },
+    {
+      "requirement": "Improbidade administrativa",
+      "examples": [
+        {
+          "number": 43,
+          "id": "direito-administrativo-043",
+          "topic": "Improbidade administrativa - elemento subjetivo",
+          "area": "Improbidade administrativa"
+        },
+        {
+          "number": 44,
+          "id": "direito-administrativo-044",
+          "topic": "Improbidade administrativa - ilegalidade e improbidade",
+          "area": "Improbidade administrativa"
+        },
+        {
+          "number": 201,
+          "id": "direito-administrativo-201",
+          "topic": "Improbidade administrativa",
+          "area": "Dolo e tipicidade"
+        },
+        {
+          "number": 202,
+          "id": "direito-administrativo-202",
+          "topic": "Improbidade administrativa",
+          "area": "Enriquecimento ilícito"
+        },
+        {
+          "number": 203,
+          "id": "direito-administrativo-203",
+          "topic": "Improbidade administrativa",
+          "area": "Lesão ao erário"
+        },
+        {
+          "number": 204,
+          "id": "direito-administrativo-204",
+          "topic": "Improbidade administrativa",
+          "area": "Atos contra princípios"
+        },
+        {
+          "number": 205,
+          "id": "direito-administrativo-205",
+          "topic": "Improbidade administrativa",
+          "area": "Sanções e proporcionalidade"
+        },
+        {
+          "number": 206,
+          "id": "direito-administrativo-206",
+          "topic": "Improbidade administrativa",
+          "area": "Natureza da ação"
+        },
+        {
+          "number": 291,
+          "id": "direito-administrativo-291",
+          "topic": "Improbidade administrativa",
+          "area": "Tipicidade e dolo"
+        },
+        {
+          "number": 292,
+          "id": "direito-administrativo-292",
+          "topic": "Improbidade administrativa",
+          "area": "Enriquecimento ilícito"
+        },
+        {
+          "number": 293,
+          "id": "direito-administrativo-293",
+          "topic": "Improbidade administrativa",
+          "area": "Lesão ao erário"
+        },
+        {
+          "number": 294,
+          "id": "direito-administrativo-294",
+          "topic": "Improbidade administrativa",
+          "area": "Ação sancionatória"
+        },
+        {
+          "number": 295,
+          "id": "direito-administrativo-295",
+          "topic": "Improbidade administrativa",
+          "area": "Dosimetria"
+        }
+      ]
+    },
+    {
+      "requirement": "Responsabilidade civil do Estado",
+      "examples": [
+        {
+          "number": 7,
+          "id": "administracao-publica-007",
+          "topic": "Responsabilidade civil do Estado",
+          "area": "Regra constitucional"
+        },
+        {
+          "number": 41,
+          "id": "direito-administrativo-041",
+          "topic": "Responsabilidade civil do Estado - ação regressiva",
+          "area": "Responsabilidade civil do Estado"
+        },
+        {
+          "number": 42,
+          "id": "direito-administrativo-042",
+          "topic": "Responsabilidade civil do Estado - elementos",
+          "area": "Responsabilidade civil do Estado"
+        },
+        {
+          "number": 118,
+          "id": "direito-administrativo-118",
+          "topic": "Agentes públicos",
+          "area": "Responsabilidade do agente"
+        },
+        {
+          "number": 191,
+          "id": "direito-administrativo-191",
+          "topic": "Responsabilidade civil",
+          "area": "Risco administrativo"
+        },
+        {
+          "number": 192,
+          "id": "direito-administrativo-192",
+          "topic": "Responsabilidade civil",
+          "area": "Excludentes"
+        },
+        {
+          "number": 193,
+          "id": "direito-administrativo-193",
+          "topic": "Responsabilidade civil",
+          "area": "Omissão estatal"
+        },
+        {
+          "number": 194,
+          "id": "direito-administrativo-194",
+          "topic": "Responsabilidade civil",
+          "area": "Ação regressiva"
+        },
+        {
+          "number": 195,
+          "id": "direito-administrativo-195",
+          "topic": "Responsabilidade civil",
+          "area": "Pessoa privada prestadora"
+        },
+        {
+          "number": 196,
+          "id": "direito-administrativo-196",
+          "topic": "Responsabilidade civil",
+          "area": "Revisão integrada"
+        },
+        {
+          "number": 197,
+          "id": "direito-administrativo-197",
+          "topic": "Responsabilidade civil",
+          "area": "Revisão integrada"
+        },
+        {
+          "number": 198,
+          "id": "direito-administrativo-198",
+          "topic": "Responsabilidade civil",
+          "area": "Revisão integrada"
+        },
+        {
+          "number": 199,
+          "id": "direito-administrativo-199",
+          "topic": "Responsabilidade civil",
+          "area": "Revisão integrada"
+        },
+        {
+          "number": 200,
+          "id": "direito-administrativo-200",
+          "topic": "Responsabilidade civil",
+          "area": "Revisão integrada"
+        },
+        {
+          "number": 271,
+          "id": "direito-administrativo-271",
+          "topic": "Responsabilidade civil do Estado",
+          "area": "Responsabilidade objetiva"
+        },
+        {
+          "number": 272,
+          "id": "direito-administrativo-272",
+          "topic": "Responsabilidade civil do Estado",
+          "area": "Ação regressiva"
+        },
+        {
+          "number": 273,
+          "id": "direito-administrativo-273",
+          "topic": "Responsabilidade civil do Estado",
+          "area": "Dano e nexo causal"
+        },
+        {
+          "number": 274,
+          "id": "direito-administrativo-274",
+          "topic": "Responsabilidade civil do Estado",
+          "area": "Excludentes"
+        },
+        {
+          "number": 275,
+          "id": "direito-administrativo-275",
+          "topic": "Responsabilidade civil do Estado",
+          "area": "Prestadores de serviços públicos"
+        }
+      ]
+    },
+    {
+      "requirement": "Licitações e contratos: Lei 14.133/2021",
+      "examples": [
+        {
+          "number": 45,
+          "id": "direito-administrativo-045",
+          "topic": "Licitações - princípios",
+          "area": "Licitações e contratos"
+        },
+        {
+          "number": 46,
+          "id": "direito-administrativo-046",
+          "topic": "Licitações - modalidades",
+          "area": "Licitações e contratos"
+        },
+        {
+          "number": 47,
+          "id": "direito-administrativo-047",
+          "topic": "Licitações - inexigibilidade",
+          "area": "Licitações e contratos"
+        },
+        {
+          "number": 48,
+          "id": "direito-administrativo-048",
+          "topic": "Licitações - fases do procedimento",
+          "area": "Licitações e contratos"
+        },
+        {
+          "number": 207,
+          "id": "direito-administrativo-207",
+          "topic": "Licitações e contratos",
+          "area": "Princípios"
+        },
+        {
+          "number": 210,
+          "id": "direito-administrativo-210",
+          "topic": "Licitações e contratos",
+          "area": "Segregação de funções"
+        },
+        {
+          "number": 214,
+          "id": "direito-administrativo-214",
+          "topic": "Licitações e contratos",
+          "area": "Orçamento estimado"
+        },
+        {
+          "number": 217,
+          "id": "direito-administrativo-217",
+          "topic": "Licitações e contratos",
+          "area": "Critérios de julgamento"
+        },
+        {
+          "number": 218,
+          "id": "direito-administrativo-218",
+          "topic": "Licitações e contratos",
+          "area": "Pregão"
+        },
+        {
+          "number": 219,
+          "id": "direito-administrativo-219",
+          "topic": "Licitações e contratos",
+          "area": "Diálogo competitivo"
+        },
+        {
+          "number": 220,
+          "id": "direito-administrativo-220",
+          "topic": "Licitações e contratos",
+          "area": "Contratação direta"
+        },
+        {
+          "number": 223,
+          "id": "direito-administrativo-223",
+          "topic": "Licitações e contratos",
+          "area": "PNCP"
+        },
+        {
+          "number": 225,
+          "id": "direito-administrativo-225",
+          "topic": "Licitações e contratos",
+          "area": "Cláusulas necessárias"
+        },
+        {
+          "number": 227,
+          "id": "direito-administrativo-227",
+          "topic": "Licitações e contratos",
+          "area": "Fase preparatória"
+        },
+        {
+          "number": 228,
+          "id": "direito-administrativo-228",
+          "topic": "Licitações e contratos",
+          "area": "Gestão de riscos"
+        },
+        {
+          "number": 232,
+          "id": "direito-administrativo-232",
+          "topic": "Licitações e contratos",
+          "area": "Diligência"
+        },
+        {
+          "number": 235,
+          "id": "direito-administrativo-235",
+          "topic": "Licitações e contratos",
+          "area": "Recursos"
+        },
+        {
+          "number": 237,
+          "id": "direito-administrativo-237",
+          "topic": "Licitações e contratos",
+          "area": "Alteração contratual"
+        },
+        {
+          "number": 239,
+          "id": "direito-administrativo-239",
+          "topic": "Licitações e contratos",
+          "area": "Recebimento do objeto"
+        },
+        {
+          "number": 240,
+          "id": "direito-administrativo-240",
+          "topic": "Licitações e contratos",
+          "area": "Duração e prorrogação"
+        },
+        {
+          "number": 241,
+          "id": "direito-administrativo-241",
+          "topic": "Licitações e contratos",
+          "area": "Sanções administrativas"
+        },
+        {
+          "number": 243,
+          "id": "direito-administrativo-243",
+          "topic": "Licitações e contratos",
+          "area": "Impedimento de licitar"
+        },
+        {
+          "number": 244,
+          "id": "direito-administrativo-244",
+          "topic": "Licitações e contratos",
+          "area": "Declaração de inidoneidade"
+        },
+        {
+          "number": 245,
+          "id": "direito-administrativo-245",
+          "topic": "Licitações e contratos",
+          "area": "Recurso e reconsideração"
+        }
+      ]
+    }
+  ],
+  "coverageSource": "Trecho do edital de perito fornecido pelo usuário na conversa. Exemplos identificam presença de conteúdo, não distribuição estatística validada por banca.",
+  "historicalComplement": "Serviços públicos e governança já existentes foram mantidos, com correções nos itens alcançados; não são apresentados como rubricas autônomas expressas do trecho de perito. Não houve criação de matéria nem aumento do banco.",
+  "verification": "Verificacao_Administrativo_Fechamento_2026-12-12.json",
+  "authorReport": "Autoria_Administrativo_Fechamento_2026-12-12.json",
+  "checks": {
+    "all300CoveredByCurrentRoundRecords": true,
+    "allHundredProvisionalDecisionsRecorded": true,
+    "numberingAndTopicsPreserved": true,
+    "previous200Unchanged": true,
+    "otherSubjectsUnchanged": true,
+    "appLogicUnchanged": true
+  },
+  "editorialAssessment": "Conjunto com predominância de aplicação, distinção entre institutos e leitura de condições normativas, acompanhado de doze fundamentos introdutórios preservados. A rodada não exige dificuldade idêntica entre itens.",
+  "limits": "Revisão editorial/normativa e verificações técnicas não são calibração psicométrica, certificação de discriminação entre candidatos ou garantia de ausência absoluta de erros. Publicação e arquivos servidos são conferidos separadamente.",
+  "nextSubject": "Direito Processual Penal",
+  "remainingInAdministrativo": 0
+}

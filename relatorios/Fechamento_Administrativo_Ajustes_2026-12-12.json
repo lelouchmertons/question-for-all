@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "subject": "Direito Administrativo",
-  "status": "editorial_verified_pending_publication",
+  "status": "completed_published_verified",
   "total": 300,
   "round": {
     "previousFourLots": 200,
@@ -1033,5 +1033,11 @@
   "editorialAssessment": "Conjunto com predominância de aplicação, distinção entre institutos e leitura de condições normativas, acompanhado de doze fundamentos introdutórios preservados. A rodada não exige dificuldade idêntica entre itens.",
   "limits": "Revisão editorial/normativa e verificações técnicas não são calibração psicométrica, certificação de discriminação entre candidatos ou garantia de ausência absoluta de erros. Publicação e arquivos servidos são conferidos separadamente.",
   "nextSubject": "Direito Processual Penal",
-  "remainingInAdministrativo": 0
+  "remainingInAdministrativo": 0,
+  "publication": {
+    "commit": "038a5c4",
+    "report": "Publicacao_Administrativo_Fechamento_2026-12-12.json",
+    "site": "https://question-for-all.vercel.app/",
+    "verified": true
+  }
 }

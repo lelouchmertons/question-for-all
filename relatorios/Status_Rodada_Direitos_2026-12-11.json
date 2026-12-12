@@ -12,26 +12,19 @@
     {
       "subject": "Direito Penal",
       "report": "Fechamento_Penal_Ajustes_2026-12-11.json"
+    },
+    {
+      "subject": "Direito Administrativo",
+      "report": "Fechamento_Administrativo_Ajustes_2026-12-12.json",
+      "total": 300,
+      "reviewed": 300,
+      "rewritten": 286,
+      "distractorRepairs": 2,
+      "preservedFoundational": 12,
+      "publicationReport": "Publicacao_Administrativo_Fechamento_2026-12-12.json"
     }
   ],
   "remaining": [
-    {
-      "subject": "Direito Administrativo",
-      "total": 300,
-      "candidateLots": [],
-      "candidateQuestions": 0,
-      "provisionalChecks": 0,
-      "activeLot": null,
-      "completedCandidateLots": 4,
-      "completedQuestions": 300,
-      "nextLot": null,
-      "currentPublication": "pending",
-      "publicationReport": "Publicacao_Administrativo_Ajustes_Lote_4_2026-12-12.json",
-      "nextStep": "Publicação e conferência do fechamento.",
-      "rewrittenCurrentRound": 286,
-      "distractorRepairsCurrentRound": 2,
-      "preservedFoundationalCurrentRound": 12
-    },
     {
       "subject": "Direito Processual Penal",
       "total": 300,
@@ -46,5 +39,6 @@
       "provisionalChecks": 61
     }
   ],
-  "limits": "As quantidades são reservas de conferência da triagem anterior, não contagem definitiva de questões erradas. As demais matérias não são reabertas neste roteiro."
+  "limits": "As quantidades são reservas de conferência da triagem anterior, não contagem definitiva de questões erradas. As demais matérias não são reabertas neste roteiro.",
+  "nextSubject": "Direito Processual Penal"
 }

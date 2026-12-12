@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-12",
+  "commit": "038a5c4",
+  "site": "https://question-for-all.vercel.app/",
+  "checks": [
+    {
+      "path": "",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/app.js?v=318",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/questions.js?v=311",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/administrativo-fechamento-20261212.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/administrativo-ajustes-lote4.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/administrativo-ajustes-lote3.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/administrativo-ajustes-lote2.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/administrativo-ajustes-lote1.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "sw.js",
+      "status": 200,
+      "matchesLocal": true
+    }
+  ],
+  "verified": true
+}

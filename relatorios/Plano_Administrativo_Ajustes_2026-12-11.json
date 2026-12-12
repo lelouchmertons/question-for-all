@@ -3,7 +3,7 @@
   "baseline": "d0043df",
   "subjectId": "direito-administrativo",
   "total": 300,
-  "status": "review_complete_pending_publication",
+  "status": "completed_published_verified",
   "source": "Pendencias_Ingles_Direitos_2026-12-10.json",
   "meaning": "200 candidatos em quatro lotes de até 50 para decisão individual. Os 100 provisórios exigem conferência de fechamento; não são promessa de preservação nem 100 erros.",
   "priorities": [
@@ -8417,7 +8417,7 @@
     "candidateQuestions": 0,
     "provisionalItemsNotYetRead": 0
   },
-  "nextAction": "Publicar e conferir os arquivos do fechamento; depois iniciar o roteiro de Direito Processual Penal.",
+  "nextAction": "Direito Administrativo encerrado nesta rodada. Próximo: conferir o primeiro lote de Direito Processual Penal mediante novo comando.",
   "completedCandidateQuestions": 200,
   "provisionalReview": {
     "date": "2026-12-12",
@@ -8425,8 +8425,14 @@
     "rewritten": 86,
     "distractorRepairs": 2,
     "preserved": 12,
-    "status": "verified_pending_publication",
+    "status": "published_verified",
     "authorReport": "Autoria_Administrativo_Fechamento_2026-12-12.json",
-    "verification": "Verificacao_Administrativo_Fechamento_2026-12-12.json"
-  }
+    "verification": "Verificacao_Administrativo_Fechamento_2026-12-12.json",
+    "publication": {
+      "commit": "038a5c4",
+      "report": "Publicacao_Administrativo_Fechamento_2026-12-12.json",
+      "site": "https://question-for-all.vercel.app/"
+    }
+  },
+  "closureReport": "Fechamento_Administrativo_Ajustes_2026-12-12.json"
 }

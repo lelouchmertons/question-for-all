@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-12",
+  "baseline": "0dbb064",
+  "status": "passed",
+  "changed": 50,
+  "siteTotal": 5350,
+  "processualPenalTotal": 300,
+  "otherQuestionsUnchanged": 5300,
+  "allIdsNumbersTopicsAreasPreserved": true,
+  "previousAdministrativeClosingUnchanged": true,
+  "previousProcessualLot1Unchanged": true,
+  "distribution": {
+    "A": 8,
+    "B": 9,
+    "C": 11,
+    "D": 12,
+    "E": 10
+  },
+  "maxEqualAnswerRun": 3,
+  "exactDuplicateCompleteItems": 0,
+  "repeatedCompleteDistractorSets": 0,
+  "longCorrectComparedWithAllDistractors": [],
+  "categoricalMarkerAlerts": [],
+  "historyCases": 250,
+  "oldHistoryPreserved": true,
+  "newContentDoesNotInheritOldAnswers": true,
+  "individualLegalReferences": 50,
+  "individualRationales": 250,
+  "specificDistractorReasons": 200,
+  "editorial": {
+    "allOriginalsRead": true,
+    "allReplacementsRead": true,
+    "noAutomaticOptionPadding": true,
+    "sources": [
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+      "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "https://processo.stj.jus.br/SCON/GetInteiroTeorDoAcordao?dt_publicacao=01%2F10%2F2024&num_registro=202201882597",
+      "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=455.num.",
+      "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisar&aplicacao=informativo&livre=%40CNOT%3D%27022145%27",
+      "https://sistemas.web.stj.jus.br/api/portal-jurisprudencia/informativos/0891/download?extensao=PDF"
+    ],
+    "method": "Resolução individual com fundamento da correta e motivo específico de descarte dos quatro distratores. Refinamento adicional de erros processuais concretos nos distratores; testes lexicais são triagem, não certificação de dificuldade.",
+    "scope": "Cadeia de custódia e prova técnica nas rubricas existentes. Casos autossuficientes; não exige ler questões anteriores."
+  },
+  "normativeChecks": [
+    {
+      "numbers": [
+        74
+      ],
+      "point": "Abertura motivada por pessoa autorizada é admitida; registrar rompimento e acondicionar lacre anterior conforme parágrafos 3 a 5."
+    },
+    {
+      "numbers": [
+        92
+      ],
+      "point": "Trinta dias contados do crime na finalidade específica do art. 168, parágrafo 2."
+    },
+    {
+      "numbers": [
+        118
+      ],
+      "point": "Padrões de escrita no inciso II do art. 174, sem exigir compulsoriamente novo escrito pelo acusado."
+    },
+    {
+      "numbers": [
+        119
+      ],
+      "point": "Prova emprestada sem identidade absoluta de partes, assegurado contraditório adequado, conforme STJ."
+    },
+    {
+      "numbers": [
+        122
+      ],
+      "point": "Súmula 455 limitada à antecipação na hipótese do art. 366; não baseada só no decurso do tempo."
+    },
+    {
+      "numbers": [
+        95,
+        136
+      ],
+      "point": "Falha de custódia exige apreciação concreta; hash posterior não autentica retroativamente percurso desconhecido."
+    },
+    {
+      "numbers": [
+        120,
+        139
+      ],
+      "point": "Horário livre para exame não suprime garantia domiciliar ou reserva de autorização de medida invasiva."
+    }
+  ],
+  "overlapTriage": {
+    "method": "Jaccard para seleção de leitura dirigida; afinidade lexical não prova repetição semântica.",
+    "directedPairReadings": [
+      {
+        "numbers": [
+          56,
+          145,
+          57
+        ],
+        "point": "Aptidão técnica na seleção versus compromisso dos não oficiais. O item básico 57 será conferido na reserva provisória antes do fechamento."
+      },
+      {
+        "numbers": [
+          66,
+          91,
+          67
+        ],
+        "point": "Regra de responsabilidade, aplicação ao agente que não domina revelação e conceito de latência. A sobreposição residual do item 66 precisa de decisão no fechamento dos provisórios."
+      },
+      {
+        "numbers": [
+          16,
+          110
+        ],
+        "point": "Pedido de oitiva no inquérito e indeferimento judicial de repetição de perícia desnecessária fora da ressalva do corpo de delito."
+      },
+      {
+        "numbers": [
+          51,
+          107,
+          139
+        ],
+        "point": "Indispensabilidade quando existem vestígios, inexistência originária de vestígio e horário permitido do exame."
+      },
+      {
+        "numbers": [
+          85,
+          98,
+          273
+        ],
+        "point": "Competências no depósito diverso e hipótese ambiental com espaço físico disponível. O item 273 permanece no roteiro para decisão própria."
+      },
+      {
+        "numbers": [
+          78,
+          97,
+          272
+        ],
+        "point": "O item 78 foi refeito novamente nesta autoria: ambiente da central, em lugar de repetir a regra de acesso de 97 e 272. Estes dois exigem comparação no fechamento e no lote correspondente."
+      },
+      {
+        "numbers": [
+          84,
+          133,
+          273
+        ],
+        "point": "Devolução ordinária após exame, reserva laboratorial viável e exceção de depósito diverso."
+      },
+      {
+        "numbers": [
+          125,
+          259
+        ],
+        "point": "Forma oral da manifestação do assistente versus função geral da assistência técnica."
+      },
+      {
+        "numbers": [
+          114,
+          262
+        ],
+        "point": "Uso do auto inicial para suprir ou retificar versus cabimento geral do exame complementar."
+      },
+      {
+        "numbers": [
+          104,
+          166
+        ],
+        "point": "Ambiente, guarda e presença de oficial no exame pelo assistente versus condições gerais de acesso."
+      },
+      {
+        "numbers": [
+          84,
+          168
+        ],
+        "point": "Retorno após perícia versus recebimento inicial para exame."
+      }
+    ],
+    "mostSimilarPairs": [
+      {
+        "a": 56,
+        "b": 145,
+        "jaccard": 0.4642857142857143
+      },
+      {
+        "a": 66,
+        "b": 91,
+        "jaccard": 0.2916666666666667
+      },
+      {
+        "a": 16,
+        "b": 110,
+        "jaccard": 0.21052631578947367
+      },
+      {
+        "a": 51,
+        "b": 107,
+        "jaccard": 0.19230769230769232
+      },
+      {
+        "a": 98,
+        "b": 273,
+        "jaccard": 0.1875
+      },
+      {
+        "a": 84,
+        "b": 273,
+        "jaccard": 0.18518518518518517
+      },
+      {
+        "a": 85,
+        "b": 98,
+        "jaccard": 0.1794871794871795
+      },
+      {
+        "a": 125,
+        "b": 259,
+        "jaccard": 0.17857142857142858
+      },
+      {
+        "a": 114,
+        "b": 262,
+        "jaccard": 0.1724137931034483
+      },
+      {
+        "a": 133,
+        "b": 273,
+        "jaccard": 0.1724137931034483
+      },
+      {
+        "a": 84,
+        "b": 168,
+        "jaccard": 0.16666666666666666
+      },
+      {
+        "a": 51,
+        "b": 139,
+        "jaccard": 0.16
+      },
+      {
+        "a": 104,
+        "b": 166,
+        "jaccard": 0.16
+      },
+      {
+        "a": 34,
+        "b": 129,
+        "jaccard": 0.15789473684210525
+      },
+      {
+        "a": 64,
+        "b": 140,
+        "jaccard": 0.15789473684210525
+      }
+    ]
+  },
+  "appLogicUnchanged": true,
+  "bankVersion": 313,
+  "appVersion": 320,
+  "cacheVersion": 337,
+  "remaining": {
+    "candidateLots": 3,
+    "candidateQuestions": 139,
+    "provisionalItemsNotYetRead": 61
+  },
+  "limits": "Conclui apenas o segundo lote. Os 200 itens restantes ainda exigem decisões próprias; ausência de duplicata exata não certifica ausência de redundância conceitual. Nível superior é avaliação editorial, sem calibração psicométrica ou garantia de erro zero."
+}

@@ -31,17 +31,16 @@
       "candidateLots": [
         50,
         50,
-        50,
         39
       ],
-      "candidateQuestions": 189,
+      "candidateQuestions": 139,
       "provisionalChecks": 61,
-      "completedCandidateLots": 1,
-      "completedCandidateQuestions": 50,
-      "activeLot": null,
-      "nextLot": 2,
+      "completedCandidateLots": 2,
+      "completedCandidateQuestions": 100,
+      "activeLot": 2,
+      "nextLot": 3,
       "planReport": "Plano_Processual_Penal_Ajustes_2026-12-12.json",
-      "currentPublication": "published_verified",
+      "currentPublication": "pending",
       "publicationReport": "Publicacao_Processual_Penal_Ajustes_Lote_1_2026-12-12.json",
       "lastPublishedLot": 1,
       "contentCommit": "4583b01"

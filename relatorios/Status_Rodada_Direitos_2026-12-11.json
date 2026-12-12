@@ -33,13 +33,13 @@
       "provisionalChecks": 61,
       "completedCandidateLots": 5,
       "completedCandidateQuestions": 239,
-      "activeLot": 5,
+      "activeLot": null,
       "nextLot": null,
       "planReport": "Plano_Processual_Penal_Ajustes_2026-12-12.json",
-      "currentPublication": "pending",
-      "publicationReport": "Publicacao_Processual_Penal_Ajustes_Lote_4_2026-12-12.json",
-      "lastPublishedLot": 4,
-      "contentCommit": "3d35267",
+      "currentPublication": "published_verified",
+      "publicationReport": "Publicacao_Processual_Penal_Ajustes_Lote_5_2026-12-12.json",
+      "lastPublishedLot": 5,
+      "contentCommit": "928b528",
       "nextStep": "individual_audit_of_61_provisional_items"
     }
   ],

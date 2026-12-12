@@ -3,7 +3,7 @@
   "baseline": "d0043df",
   "subjectId": "direito-administrativo",
   "total": 300,
-  "status": "lot_2_implemented_pending_publication",
+  "status": "lot_2_published_next_lot_3",
   "source": "Pendencias_Ingles_Direitos_2026-12-10.json",
   "meaning": "200 candidatos em quatro lotes de até 50 para decisão individual. Os 100 provisórios exigem conferência de fechamento; não são promessa de preservação nem 100 erros.",
   "priorities": [
@@ -1993,7 +1993,7 @@
     {
       "lot": 2,
       "count": 50,
-      "status": "implemented_verified_pending_publication",
+      "status": "published_verified",
       "items": [
         {
           "id": "direito-administrativo-131",
@@ -3957,6 +3957,11 @@
         "rewritten": 50,
         "report": "Autoria_Administrativo_Ajustes_Lote_2_2026-12-11.json",
         "verification": "Verificacao_Administrativo_Ajustes_Lote_2_2026-12-11.json"
+      },
+      "publication": {
+        "commit": "39455ae",
+        "report": "Publicacao_Administrativo_Ajustes_Lote_2_2026-12-11.json",
+        "site": "https://question-for-all.vercel.app/"
       }
     },
     {
@@ -8392,6 +8397,6 @@
     "candidateQuestions": 100,
     "provisionalItemsNotYetRead": 100
   },
-  "nextAction": "Publicar e verificar lote 2; depois conferir os 50 candidatos do lote 3.",
+  "nextAction": "Conferir individualmente os 50 candidatos do lote 3, aplicar os reparos necessários e publicar. Os 100 provisórios precisam de conferência antes do fechamento.",
   "completedCandidateQuestions": 100
 }

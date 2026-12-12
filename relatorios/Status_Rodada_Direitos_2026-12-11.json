@@ -24,12 +24,12 @@
       ],
       "candidateQuestions": 100,
       "provisionalChecks": 100,
-      "activeLot": 2,
+      "activeLot": null,
       "completedCandidateLots": 2,
       "completedQuestions": 100,
       "nextLot": 3,
-      "currentPublication": "pending",
-      "publicationReport": "Publicacao_Administrativo_Ajustes_Lote_1_2026-12-11.json"
+      "currentPublication": "published_verified",
+      "publicationReport": "Publicacao_Administrativo_Ajustes_Lote_2_2026-12-11.json"
     },
     {
       "subject": "Direito Processual Penal",

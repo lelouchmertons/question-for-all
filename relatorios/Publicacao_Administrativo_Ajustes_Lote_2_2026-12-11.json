@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-11",
+  "verified": true,
+  "commit": "39455ae",
+  "checks": [
+    {
+      "path": "",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/app.js?v=315",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/questions.js?v=308",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/administrativo-ajustes-lote2.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/administrativo-ajustes-lote1.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "assets/penal-ajustes-lote5.js?v=1",
+      "status": 200,
+      "matchesLocal": true
+    },
+    {
+      "path": "sw.js",
+      "status": 200,
+      "matchesLocal": true
+    }
+  ],
+  "site": "https://question-for-all.vercel.app/"
+}

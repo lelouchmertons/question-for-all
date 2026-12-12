@@ -3,7 +3,7 @@
   "baseline": "811d888",
   "subjectId": "direito-processual-penal",
   "total": 300,
-  "status": "lot_1_verified_pending_publication",
+  "status": "lot_1_published_next_lot_2",
   "source": "Pendencias_Ingles_Direitos_2026-12-10.json",
   "meaning": "239 candidatos em lotes de 50, 50, 50, 50 e 39 para decisão editorial individual; não são 239 erros confirmados. Os outros 61 serão conferidos antes do fechamento.",
   "priorities": [
@@ -33,7 +33,7 @@
   "lots": [
     {
       "lot": 1,
-      "status": "verified_pending_publication",
+      "status": "published_verified",
       "count": 50,
       "items": [
         {
@@ -2064,7 +2064,10 @@
       ],
       "rewritten": 50,
       "authorReport": "Autoria_Processual_Penal_Ajustes_Lote_1_2026-12-12.json",
-      "verificationReport": "Verificacao_Processual_Penal_Ajustes_Lote_1_2026-12-12.json"
+      "verificationReport": "Verificacao_Processual_Penal_Ajustes_Lote_1_2026-12-12.json",
+      "contentCommit": "4583b01",
+      "publicationReport": "Publicacao_Processual_Penal_Ajustes_Lote_1_2026-12-12.json",
+      "site": "https://question-for-all.vercel.app/"
     },
     {
       "lot": 2,
